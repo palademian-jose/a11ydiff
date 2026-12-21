@@ -129,7 +129,7 @@ The check fails when `compare` exits with 1. Each commit gets its own port, so t
 
 ## How matching works
 
-The build plugin writes the position of every JSX element into the page, as `file:line:column|Component|tag`. The collector runs axe, reads that attribute from each violating element, and also reads the React component call sites that rendered it. The result is a chain from the element up to the root, for example `IconButton` used in `Header`, used in `App`.
+The build plugin writes the position of every JSX element into the page, as `file:line:col|Component|tag`. The collector runs axe, reads that attribute from each violating element, and also reads the React component call sites that rendered it. The result is a chain from the element up to the root, for example `IconButton` used in `Header`, used in `App`.
 
 To compare two scans, each base element must be paired with its head element. The pairing has three steps:
 
@@ -255,7 +255,7 @@ npm test
 npm run experiment -- shop 60 1 normal
 ```
 
-Node 22.18 or later is needed. The tests start a Vite server and a Chromium browser. `npx vitest run tests/e2e.test.ts` writes `.work/sample-report.md`. The CI workflow in `.github/workflows/ci.yml` runs the same steps.
+Node 22.18 or later is needed. The tests start a Vite server and a Chromium browser. `npx vitest run tests/e2e.test.ts` writes `.work/sample-report.md`. The CI workflow in `.github/workflows/ci.yml` runs the same steps, except the experiment.
 
 ## Licence
 
