@@ -60,8 +60,7 @@ function tagName(node: Node): string {
   return node.name as string;
 }
 
-const isComponentName = (name: unknown): name is string =>
-  typeof name === 'string' && /^[A-Z]/.test(name);
+const isComponentName = (name: unknown): name is string => typeof name === 'string' && /^[A-Z]/.test(name);
 
 /** Lists the JSX elements of a file in source order. */
 export function listJsx(code: string, file: string): JsxElement[] {
@@ -72,7 +71,13 @@ export function listJsx(code: string, file: string): JsxElement[] {
   }) as unknown as Node;
   const out: JsxElement[] = [];
 
-  const visit = (node: Node, parent: number, component: string, nameHint: string | null, direct = false): void => {
+  const visit = (
+    node: Node,
+    parent: number,
+    component: string,
+    nameHint: string | null,
+    direct = false,
+  ): void => {
     let next = parent;
     let comp = component;
     let hint: string | null = null;
@@ -145,10 +150,20 @@ export function listJsx(code: string, file: string): JsxElement[] {
     }
 
     for (const key in node) {
-      if (key === 'loc' || key === 'leadingComments' || key === 'trailingComments' || key === 'innerComments' || key === 'tokens' || key === 'errors') continue;
+      if (
+        key === 'loc' ||
+        key === 'leadingComments' ||
+        key === 'trailingComments' ||
+        key === 'innerComments' ||
+        key === 'tokens' ||
+        key === 'errors'
+      )
+        continue;
       const value = node[key];
       if (Array.isArray(value)) {
-        for (const v of value) if (v && typeof (v as Node).type === 'string') visit(v as Node, next, comp, hint, node.type === 'JSXElement' && key === 'children');
+        for (const v of value)
+          if (v && typeof (v as Node).type === 'string')
+            visit(v as Node, next, comp, hint, node.type === 'JSXElement' && key === 'children');
       } else if (value && typeof (value as Node).type === 'string') {
         visit(value as Node, next, comp, hint);
       }

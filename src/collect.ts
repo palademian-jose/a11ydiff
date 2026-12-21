@@ -54,7 +54,11 @@ export interface RawViolation extends Violation {
 }
 
 /** Runs axe on the current page and returns each violation with its source and DOM features. */
-export async function collect(page: Page, state: string, options: CollectOptions = {}): Promise<RawViolation[]> {
+export async function collect(
+  page: Page,
+  state: string,
+  options: CollectOptions = {},
+): Promise<RawViolation[]> {
   await page.evaluate(axeSource);
   return page.evaluate(collectInPage, {
     state,
@@ -81,7 +85,8 @@ async function collectInPage(arg: { state: string; attr: string; tags: string[];
   };
 
   // The attributes are removed below, so later states of the same page read them from here.
-  const seen: WeakMap<Element, Record<string, string | null>> = ((window as any).__a11ydiff ??= new WeakMap());
+  const seen: WeakMap<Element, Record<string, string | null>> = ((window as any).__a11ydiff ??=
+    new WeakMap());
   const read = (el: Element, name: string) => seen.get(el)?.[name] ?? null;
   const elements = [...document.querySelectorAll('*')];
   for (const el of elements) {
@@ -113,7 +118,9 @@ async function collectInPage(arg: { state: string; attr: string; tags: string[];
     return { src: own ? split(own).src : null, chain, extra };
   };
 
-  const info = new Map(elements.map((el) => [el, { ...ownersOf(el), own: extraAttr ? read(el, extraAttr) : null }]));
+  const info = new Map(
+    elements.map((el) => [el, { ...ownersOf(el), own: extraAttr ? read(el, extraAttr) : null }]),
+  );
 
   const results = await (window as any).axe.run(document, {
     elementRef: true,
@@ -130,7 +137,8 @@ async function collectInPage(arg: { state: string; attr: string; tags: string[];
       const el = node.element as Element;
       const own = info.get(el) ?? { src: null, chain: [], extra: [], own: null };
       const path: string[] = [];
-      for (let p = el.parentElement; p && p !== document.body; p = p.parentElement) path.push(p.tagName.toLowerCase());
+      for (let p = el.parentElement; p && p !== document.body; p = p.parentElement)
+        path.push(p.tagName.toLowerCase());
       const peers = byTag.get(el.tagName) ?? [el];
       out.push({
         state,

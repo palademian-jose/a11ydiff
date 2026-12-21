@@ -30,22 +30,34 @@ export const APPS: Record<string, App> = {
     dir: path.join(here, '../../trace-explorer'),
     states: [
       ['start', async () => {}],
-      ['overview', async (page) => {
-        await page.getByText('Load bundled sample').click();
-        await page.locator('.recharts-surface').first().waitFor();
-      }],
-      ['traces', async (page) => {
-        await page.getByText('Traces', { exact: true }).first().click();
-        await page.getByTestId('trace-row').first().waitFor();
-      }],
-      ['trace', async (page) => {
-        await page.getByTestId('trace-row').first().click();
-        await page.waitForTimeout(50);
-      }],
-      ['compare', async (page) => {
-        await page.getByText('Compare', { exact: true }).first().click();
-        await page.waitForTimeout(50);
-      }],
+      [
+        'overview',
+        async (page) => {
+          await page.getByText('Load bundled sample').click();
+          await page.locator('.recharts-surface').first().waitFor();
+        },
+      ],
+      [
+        'traces',
+        async (page) => {
+          await page.getByText('Traces', { exact: true }).first().click();
+          await page.getByTestId('trace-row').first().waitFor();
+        },
+      ],
+      [
+        'trace',
+        async (page) => {
+          await page.getByTestId('trace-row').first().click();
+          await page.waitForTimeout(50);
+        },
+      ],
+      [
+        'compare',
+        async (page) => {
+          await page.getByText('Compare', { exact: true }).first().click();
+          await page.waitForTimeout(50);
+        },
+      ],
     ],
   },
 };

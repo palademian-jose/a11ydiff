@@ -100,7 +100,15 @@ function matchSubtrees(b: Item[], h: Item[], link: Link, toHead: Map<Item, Item>
   for (const [x, y] of unique) if (!toHead.has(x) && !toBase.has(y)) both(x, y);
 }
 
-function matchLines(base: Files, head: Files, b: Item[], h: Item[], link: Link, toHead: Map<Item, Item>, toBase: Map<Item, Item>) {
+function matchLines(
+  base: Files,
+  head: Files,
+  b: Item[],
+  h: Item[],
+  link: Link,
+  toHead: Map<Item, Item>,
+  toBase: Map<Item, Item>,
+) {
   for (const [file, before] of base) {
     const after = head.get(file);
     if (after === undefined || !/\.[jt]sx$/.test(file)) continue;
@@ -189,7 +197,8 @@ function similarity(x: Item, y: Item, toHead: Map<Item, Item>, samePlace: boolea
     [1, x.el.file === y.el.file ? 1 : 0],
     [3, samePlace ? 1 : 0],
   ];
-  if (x.el.text || y.el.text) parts.push([2, x.el.text === y.el.text ? 1 : jaccard(words(x.el.text), words(y.el.text))]);
+  if (x.el.text || y.el.text)
+    parts.push([2, x.el.text === y.el.text ? 1 : jaccard(words(x.el.text), words(y.el.text))]);
   if (kids) parts.push([3, (2 * sharedKids) / kids]);
   const total = parts.reduce((n, [w]) => n + w, 0);
   const score = parts.reduce((n, [w, s]) => n + w * s, 0) / total;

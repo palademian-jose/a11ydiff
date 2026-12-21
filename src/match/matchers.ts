@@ -84,7 +84,9 @@ function domScore(a: Violation, b: Violation): number {
   const x = a.dom;
   const y = b.dom;
   const attrs = (d: typeof x) =>
-    new Set(Object.entries(d.attrs).flatMap(([k, v]) => (k === 'class' || k === 'id' ? [] : [k, k + '=' + v])));
+    new Set(
+      Object.entries(d.attrs).flatMap(([k, v]) => (k === 'class' || k === 'id' ? [] : [k, k + '=' + v])),
+    );
   const parts: [number, number][] = [
     [2, x.tag === y.tag ? 1 : 0],
     [2, jaccard(new Set(x.classes), new Set(y.classes))],
@@ -148,4 +150,11 @@ export function sourceKey(v: Violation, map: ElementMap, side: 'base' | 'head'):
   return [v.state, v.rule, v.src ? here(v.src) : 'lib:' + v.dom.tag, ...chain].join('\n');
 }
 
-export const MATCHERS: Matcher[] = [ruleCount, selector, htmlHash, domSimilarity, domSimilarityStrict, source];
+export const MATCHERS: Matcher[] = [
+  ruleCount,
+  selector,
+  htmlHash,
+  domSimilarity,
+  domSimilarityStrict,
+  source,
+];

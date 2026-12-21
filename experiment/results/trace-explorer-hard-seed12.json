@@ -1,0 +1,4251 @@
+{
+ "app": "trace-explorer",
+ "mode": "hard",
+ "seed": 12,
+ "trials": [
+  {
+   "id": "0.0",
+   "changes": [
+    "renameClass",
+    "addContent",
+    "wrap",
+    "wrap",
+    "extract",
+    "addContent",
+    "wrap",
+    "reorder",
+    "reword",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 15,
+   "flagged": {
+    "rule-count": [],
+    "selector": [],
+    "html-hash": [],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "0.1",
+   "changes": [
+    "reword",
+    "extract",
+    "wrap",
+    "renameClass",
+    "remove",
+    "retag",
+    "removeOld",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [
+    "dropLabel"
+   ],
+   "truth": [],
+   "old": 12,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "overview label old0-35 g18 g111",
+     "trace color-contrast g109 g58 g196 g19 g111"
+    ],
+    "html-hash": [
+     "overview label old0-35 g18 g111",
+     "trace color-contrast g109 g58 g196 g19 g111"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "0.2",
+   "changes": [
+    "wrap",
+    "extract",
+    "reorder",
+    "remove",
+    "wrap",
+    "removeOld",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 12,
+   "flagged": {
+    "rule-count": [],
+    "selector": [],
+    "html-hash": [],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "0.3",
+   "changes": [
+    "extract",
+    "retag",
+    "extract",
+    "addContent",
+    "reorder",
+    "renameClass",
+    "retag",
+    "remove",
+    "addContent",
+    "addContent",
+    "removeOld",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [
+    "badRole",
+    "lowContrast"
+   ],
+   "truth": [
+    "traces aria-roles r7 g19 g111",
+    "trace aria-roles r7 g19 g111",
+    "compare color-contrast g114 g20 g111",
+    "compare color-contrast g115 g20 g111"
+   ],
+   "old": 13,
+   "flagged": {
+    "rule-count": [
+     "traces aria-roles r7 g19 g111",
+     "trace aria-roles r7 g19 g111",
+     "compare color-contrast g114 g20 g111",
+     "compare color-contrast g115 g20 g111"
+    ],
+    "selector": [
+     "traces aria-roles g188 g19 g111",
+     "traces aria-roles r7 g19 g111",
+     "trace aria-roles g188 g19 g111",
+     "trace aria-roles r7 g19 g111",
+     "trace color-contrast g109 g58 g196 g19 g111",
+     "trace label old0-43 g25 g189 g19 g111",
+     "compare color-contrast g114 g20 g111",
+     "compare color-contrast g115 g20 g111"
+    ],
+    "html-hash": [
+     "traces aria-roles g188 g19 g111",
+     "traces aria-roles r7 g19 g111",
+     "trace aria-roles g188 g19 g111",
+     "trace aria-roles r7 g19 g111",
+     "trace color-contrast g109 g58 g196 g19 g111",
+     "trace label old0-43 g25 g189 g19 g111",
+     "compare color-contrast g114 g20 g111",
+     "compare color-contrast g115 g20 g111"
+    ],
+    "dom-similarity": [
+     "traces aria-roles r7 g19 g111",
+     "trace aria-roles r7 g19 g111",
+     "compare color-contrast g114 g20 g111",
+     "compare color-contrast g115 g20 g111"
+    ],
+    "dom-similarity-strict": [
+     "traces aria-roles r7 g19 g111",
+     "trace aria-roles r7 g19 g111",
+     "compare color-contrast g114 g20 g111",
+     "compare color-contrast g115 g20 g111"
+    ],
+    "source": [
+     "traces aria-roles r7 g19 g111",
+     "trace aria-roles r7 g19 g111",
+     "compare color-contrast g114 g20 g111",
+     "compare color-contrast g115 g20 g111"
+    ]
+   }
+  },
+  {
+   "id": "0.4",
+   "changes": [
+    "wrap",
+    "reword",
+    "retag",
+    "addContent",
+    "renameClass",
+    "removeOld",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 17,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "overview label old0-35 g18 g111"
+    ],
+    "html-hash": [
+     "start select-name old0-14 g111",
+     "overview label old0-35 g18 g111",
+     "overview select-name old0-14 g111",
+     "traces select-name old0-14 g111",
+     "trace select-name old0-14 g111",
+     "compare select-name old0-14 g111"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "0.5",
+   "changes": [
+    "wrap",
+    "extract",
+    "reword",
+    "renameClass",
+    "retag",
+    "extract",
+    "reorder",
+    "remove",
+    "reorder",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [
+    "dropLabel",
+    "badRole"
+   ],
+   "truth": [
+    "overview aria-roles r0 g18 g111"
+   ],
+   "old": 15,
+   "flagged": {
+    "rule-count": [
+     "overview aria-roles r0 g18 g111"
+    ],
+    "selector": [
+     "overview aria-roles r0 g18 g111",
+     "trace label old0-43 g25 g189 g19 g111"
+    ],
+    "html-hash": [
+     "overview aria-roles r0 g18 g111",
+     "trace label old0-43 g25 g189 g19 g111"
+    ],
+    "dom-similarity": [
+     "overview aria-roles r0 g18 g111"
+    ],
+    "dom-similarity-strict": [
+     "overview aria-roles r0 g18 g111"
+    ],
+    "source": [
+     "overview aria-roles r0 g18 g111"
+    ]
+   }
+  },
+  {
+   "id": "0.6",
+   "changes": [
+    "retag",
+    "reorder",
+    "wrap",
+    "remove",
+    "addContent",
+    "renameClass",
+    "removeOld",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 19,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "trace label old0-43 g25 g189 g19 g111"
+    ],
+    "html-hash": [
+     "start select-name old0-14 g111",
+     "overview select-name old0-14 g111",
+     "traces select-name old0-14 g111",
+     "trace label old0-43 g25 g189 g19 g111",
+     "trace select-name old0-14 g111",
+     "compare select-name old0-14 g111"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "0.7",
+   "changes": [
+    "renameClass",
+    "addContent",
+    "reorder",
+    "extract",
+    "wrap",
+    "reorder",
+    "reword",
+    "addContent",
+    "reword",
+    "removeOld"
+   ],
+   "defects": [
+    "badElement"
+   ],
+   "truth": [
+    "traces aria-required-children g81 g195 g19 g111",
+    "trace aria-required-children g81 g195 g19 g111",
+    "trace button-name inj1 g196 g19 g111"
+   ],
+   "old": 19,
+   "flagged": {
+    "rule-count": [
+     "traces aria-required-children g81 g195 g19 g111",
+     "trace aria-required-children g81 g195 g19 g111",
+     "trace button-name inj1 g196 g19 g111"
+    ],
+    "selector": [
+     "traces aria-required-children g81 g195 g19 g111",
+     "trace aria-required-children g81 g195 g19 g111",
+     "trace button-name inj1 g196 g19 g111",
+     "trace color-contrast g109 g58 g196 g19 g111",
+     "trace label old0-43 g25 g189 g19 g111"
+    ],
+    "html-hash": [
+     "traces aria-required-children g81 g195 g19 g111",
+     "trace aria-required-children g81 g195 g19 g111",
+     "trace button-name inj1 g196 g19 g111",
+     "trace label old0-43 g25 g189 g19 g111"
+    ],
+    "dom-similarity": [
+     "traces aria-required-children g81 g195 g19 g111",
+     "trace aria-required-children g81 g195 g19 g111",
+     "trace button-name inj1 g196 g19 g111"
+    ],
+    "dom-similarity-strict": [
+     "traces aria-required-children g81 g195 g19 g111",
+     "trace aria-required-children g81 g195 g19 g111",
+     "trace button-name inj1 g196 g19 g111"
+    ],
+    "source": [
+     "traces aria-required-children g81 g195 g19 g111",
+     "trace aria-required-children g81 g195 g19 g111",
+     "trace button-name inj1 g196 g19 g111"
+    ]
+   }
+  },
+  {
+   "id": "0.8",
+   "changes": [
+    "extract",
+    "retag",
+    "wrap",
+    "reword",
+    "renameClass",
+    "extract",
+    "renameClass",
+    "extract",
+    "removeOld"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 19,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "traces aria-roles g188 g19 g111",
+     "trace aria-roles g188 g19 g111"
+    ],
+    "html-hash": [
+     "overview label old0-35 g18 g111",
+     "traces aria-roles g188 g19 g111",
+     "trace aria-roles g188 g19 g111"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "0.9",
+   "changes": [
+    "wrap",
+    "retag",
+    "reword",
+    "reorder",
+    "retag",
+    "renameClass",
+    "reword",
+    "removeOld",
+    "reformat"
+   ],
+   "defects": [
+    "dropLabel"
+   ],
+   "truth": [],
+   "old": 16,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "trace label old0-3 g58 g196 g19 g111",
+     "compare label old0-27 g20 g111"
+    ],
+    "html-hash": [
+     "trace label old0-3 g58 g196 g19 g111",
+     "compare label old0-27 g20 g111"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "1.0",
+   "changes": [
+    "remove",
+    "addContent",
+    "addContent",
+    "addContent",
+    "renameClass",
+    "reword",
+    "extract",
+    "reword",
+    "renameClass",
+    "removeOld",
+    "reformat"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 17,
+   "flagged": {
+    "rule-count": [],
+    "selector": [],
+    "html-hash": [
+     "trace select-name old1-38 g196 g19 g111"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "1.1",
+   "changes": [
+    "wrap",
+    "reorder",
+    "addContent",
+    "retag",
+    "remove",
+    "wrap",
+    "reorder",
+    "wrap",
+    "reorder",
+    "removeOld",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [
+    "badRole",
+    "lowContrast"
+   ],
+   "truth": [
+    "trace aria-roles g46 g196 g19 g111"
+   ],
+   "old": 15,
+   "flagged": {
+    "rule-count": [
+     "trace aria-roles g46 g196 g19 g111"
+    ],
+    "selector": [
+     "overview image-alt old1-16 g18 g111",
+     "overview select-name g22 g29 g25 g148 g18 g111",
+     "traces select-name g22 g29 g25 g189 g19 g111",
+     "trace aria-roles g46 g196 g19 g111",
+     "trace select-name g22 g29 g25 g189 g19 g111"
+    ],
+    "html-hash": [
+     "overview image-alt old1-16 g18 g111",
+     "overview select-name g22 g29 g25 g148 g18 g111",
+     "overview select-name old1-30 g25 g148 g18 g111",
+     "traces select-name g22 g29 g25 g189 g19 g111",
+     "traces select-name old1-30 g25 g189 g19 g111",
+     "trace aria-roles g46 g196 g19 g111",
+     "trace select-name g22 g29 g25 g189 g19 g111",
+     "trace select-name old1-30 g25 g189 g19 g111"
+    ],
+    "dom-similarity": [
+     "trace aria-roles g46 g196 g19 g111"
+    ],
+    "dom-similarity-strict": [
+     "trace aria-roles g46 g196 g19 g111"
+    ],
+    "source": [
+     "trace aria-roles g46 g196 g19 g111"
+    ]
+   }
+  },
+  {
+   "id": "1.2",
+   "changes": [
+    "renameClass",
+    "retag",
+    "reword",
+    "remove",
+    "reword",
+    "extract",
+    "reword",
+    "extract",
+    "extract",
+    "removeOld",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 11,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "overview select-name g22 g32 g25 g148 g18 g111",
+     "traces select-name g22 g32 g25 g189 g19 g111",
+     "trace select-name g22 g32 g25 g189 g19 g111"
+    ],
+    "html-hash": [],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "1.3",
+   "changes": [
+    "reorder",
+    "extract",
+    "reorder",
+    "renameClass",
+    "remove",
+    "renameClass",
+    "remove",
+    "reword",
+    "wrap",
+    "removeOld",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [
+    "badRole",
+    "badRole"
+   ],
+   "truth": [
+    "traces aria-roles g188 g19 g111",
+    "trace aria-roles g188 g19 g111"
+   ],
+   "old": 11,
+   "flagged": {
+    "rule-count": [
+     "traces aria-roles g188 g19 g111",
+     "trace aria-roles g188 g19 g111"
+    ],
+    "selector": [
+     "overview select-name g22 g32 g25 g148 g18 g111",
+     "traces aria-roles g188 g19 g111",
+     "traces select-name g22 g32 g25 g189 g19 g111",
+     "trace aria-roles g188 g19 g111",
+     "trace select-name g22 g32 g25 g189 g19 g111"
+    ],
+    "html-hash": [
+     "traces aria-roles g188 g19 g111",
+     "trace aria-roles g188 g19 g111"
+    ],
+    "dom-similarity": [
+     "traces aria-roles g188 g19 g111",
+     "trace aria-roles g188 g19 g111"
+    ],
+    "dom-similarity-strict": [
+     "traces aria-roles g188 g19 g111",
+     "trace aria-roles g188 g19 g111"
+    ],
+    "source": [
+     "traces aria-roles g188 g19 g111",
+     "trace aria-roles g188 g19 g111"
+    ]
+   }
+  },
+  {
+   "id": "1.4",
+   "changes": [
+    "wrap",
+    "remove",
+    "addContent",
+    "reword",
+    "extract",
+    "reorder",
+    "removeOld",
+    "removeOld",
+    "reformat"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 15,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "overview image-alt old1-16 g18 g111",
+     "overview select-name g22 g29 g25 g148 g18 g111",
+     "traces select-name g22 g29 g25 g189 g19 g111",
+     "trace select-name g22 g29 g25 g189 g19 g111"
+    ],
+    "html-hash": [
+     "overview image-alt old1-16 g18 g111"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "1.5",
+   "changes": [
+    "reword",
+    "reorder",
+    "extract",
+    "addContent",
+    "addContent",
+    "reorder",
+    "reword",
+    "addContent",
+    "remove",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [
+    "badRole",
+    "dropLabel"
+   ],
+   "truth": [
+    "trace aria-roles g109 g58 g196 g19 g111"
+   ],
+   "old": 13,
+   "flagged": {
+    "rule-count": [
+     "trace aria-roles g109 g58 g196 g19 g111"
+    ],
+    "selector": [
+     "overview select-name g22 g32 g25 g148 g18 g111",
+     "traces select-name g22 g32 g25 g189 g19 g111",
+     "trace aria-roles g109 g58 g196 g19 g111",
+     "trace select-name g22 g32 g25 g189 g19 g111"
+    ],
+    "html-hash": [
+     "trace aria-roles g109 g58 g196 g19 g111"
+    ],
+    "dom-similarity": [
+     "trace aria-roles g109 g58 g196 g19 g111"
+    ],
+    "dom-similarity-strict": [
+     "trace aria-roles g109 g58 g196 g19 g111"
+    ],
+    "source": [
+     "trace aria-roles g109 g58 g196 g19 g111"
+    ]
+   }
+  },
+  {
+   "id": "1.6",
+   "changes": [
+    "extract",
+    "wrap",
+    "remove",
+    "extract",
+    "addContent",
+    "extract",
+    "removeOld",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 15,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "overview image-alt old1-16 g18 g111"
+    ],
+    "html-hash": [
+     "overview image-alt old1-16 g18 g111",
+     "overview select-name old1-30 g25 g148 g18 g111",
+     "traces select-name old1-30 g25 g189 g19 g111",
+     "trace select-name old1-30 g25 g189 g19 g111",
+     "trace select-name old1-38 g196 g19 g111"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "1.7",
+   "changes": [
+    "reword",
+    "remove",
+    "addContent",
+    "retag",
+    "remove",
+    "reword",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [
+    "lowContrast",
+    "lowContrast"
+   ],
+   "truth": [],
+   "old": 13,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "overview image-alt old1-16 g18 g111",
+     "overview select-name g22 g32 g25 g148 g18 g111",
+     "traces select-name g22 g32 g25 g189 g19 g111",
+     "trace select-name g22 g32 g25 g189 g19 g111"
+    ],
+    "html-hash": [
+     "overview image-alt old1-16 g18 g111",
+     "trace link-name old1-4 g196 g19 g111"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "1.8",
+   "changes": [
+    "reword",
+    "reorder",
+    "renameClass",
+    "reword",
+    "extract",
+    "retag",
+    "reword",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 16,
+   "flagged": {
+    "rule-count": [],
+    "selector": [],
+    "html-hash": [
+     "trace link-name old1-4 g196 g19 g111"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "1.9",
+   "changes": [
+    "addContent",
+    "addContent",
+    "reorder",
+    "remove",
+    "wrap",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [
+    "badElement",
+    "badRole"
+   ],
+   "truth": [
+    "overview image-alt inj0 g25 g148 g18 g111",
+    "traces image-alt inj0 g25 g189 g19 g111",
+    "trace aria-roles g57 g196 g19 g111",
+    "trace image-alt inj0 g25 g189 g19 g111"
+   ],
+   "old": 15,
+   "flagged": {
+    "rule-count": [
+     "traces image-alt inj0 g25 g189 g19 g111",
+     "trace aria-roles g57 g196 g19 g111",
+     "trace image-alt inj0 g25 g189 g19 g111"
+    ],
+    "selector": [
+     "overview image-alt inj0 g25 g148 g18 g111",
+     "overview select-name g22 g32 g25 g148 g18 g111",
+     "traces image-alt inj0 g25 g189 g19 g111",
+     "traces select-name g22 g32 g25 g189 g19 g111",
+     "trace aria-roles g57 g196 g19 g111",
+     "trace image-alt inj0 g25 g189 g19 g111",
+     "trace select-name g22 g32 g25 g189 g19 g111"
+    ],
+    "html-hash": [
+     "overview image-alt inj0 g25 g148 g18 g111",
+     "traces image-alt inj0 g25 g189 g19 g111",
+     "trace aria-roles g57 g196 g19 g111",
+     "trace image-alt inj0 g25 g189 g19 g111",
+     "trace link-name old1-4 g196 g19 g111"
+    ],
+    "dom-similarity": [
+     "traces image-alt inj0 g25 g189 g19 g111",
+     "trace aria-roles g57 g196 g19 g111",
+     "trace image-alt inj0 g25 g189 g19 g111"
+    ],
+    "dom-similarity-strict": [
+     "overview image-alt inj0 g25 g148 g18 g111",
+     "traces image-alt inj0 g25 g189 g19 g111",
+     "trace aria-roles g57 g196 g19 g111",
+     "trace image-alt inj0 g25 g189 g19 g111"
+    ],
+    "source": [
+     "overview image-alt inj0 g25 g148 g18 g111",
+     "traces image-alt inj0 g25 g189 g19 g111",
+     "trace aria-roles g57 g196 g19 g111",
+     "trace image-alt inj0 g25 g189 g19 g111"
+    ]
+   }
+  },
+  {
+   "id": "2.0",
+   "changes": [
+    "reword",
+    "addContent",
+    "extract",
+    "renameClass",
+    "addContent",
+    "remove",
+    "addContent",
+    "remove",
+    "wrap",
+    "retag",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 17,
+   "flagged": {
+    "rule-count": [],
+    "selector": [],
+    "html-hash": [
+     "overview aria-roles g151 g18 g111"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "2.1",
+   "changes": [
+    "renameClass",
+    "reword",
+    "renameClass",
+    "reword",
+    "reorder",
+    "reword",
+    "remove",
+    "renameClass",
+    "wrap",
+    "addContent",
+    "removeOld",
+    "reformat"
+   ],
+   "defects": [
+    "lowContrast"
+   ],
+   "truth": [
+    "trace color-contrast g48 g196 g19 g111"
+   ],
+   "old": 20,
+   "flagged": {
+    "rule-count": [
+     "trace color-contrast g98 g58 g196 g19 g111"
+    ],
+    "selector": [
+     "overview label old2-3 g18 g111",
+     "trace color-contrast g48 g196 g19 g111"
+    ],
+    "html-hash": [
+     "overview aria-roles g151 g18 g111",
+     "trace color-contrast g48 g196 g19 g111"
+    ],
+    "dom-similarity": [
+     "trace color-contrast g48 g196 g19 g111"
+    ],
+    "dom-similarity-strict": [
+     "trace color-contrast g48 g196 g19 g111"
+    ],
+    "source": [
+     "trace color-contrast g48 g196 g19 g111"
+    ]
+   }
+  },
+  {
+   "id": "2.2",
+   "changes": [
+    "wrap",
+    "wrap",
+    "reword",
+    "addContent",
+    "wrap",
+    "removeOld",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 20,
+   "flagged": {
+    "rule-count": [],
+    "selector": [],
+    "html-hash": [
+     "start button-name old2-17 g111",
+     "overview aria-roles g151 g18 g111",
+     "overview button-name old2-17 g111",
+     "traces button-name old2-17 g111",
+     "trace button-name old2-17 g111",
+     "compare button-name old2-17 g111"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "2.3",
+   "changes": [
+    "wrap",
+    "extract",
+    "reorder",
+    "extract",
+    "renameClass",
+    "reorder",
+    "extract",
+    "removeOld",
+    "reformat"
+   ],
+   "defects": [
+    "badElement"
+   ],
+   "truth": [
+    "traces aria-required-children g81 g195 g19 g111",
+    "traces link-name inj4 g195 g19 g111",
+    "trace aria-required-children g81 g195 g19 g111",
+    "trace link-name inj4 g195 g19 g111"
+   ],
+   "old": 21,
+   "flagged": {
+    "rule-count": [
+     "traces aria-required-children g81 g195 g19 g111",
+     "traces link-name inj4 g195 g19 g111",
+     "trace aria-required-children g81 g195 g19 g111",
+     "trace link-name inj4 g195 g19 g111"
+    ],
+    "selector": [
+     "traces aria-required-children g81 g195 g19 g111",
+     "traces link-name inj4 g195 g19 g111",
+     "trace aria-required-children g81 g195 g19 g111",
+     "trace link-name inj4 g195 g19 g111"
+    ],
+    "html-hash": [
+     "start button-name old2-17 g111",
+     "overview aria-roles g151 g18 g111",
+     "overview button-name old2-17 g111",
+     "traces aria-required-children g81 g195 g19 g111",
+     "traces button-name old2-17 g111",
+     "traces link-name inj4 g195 g19 g111",
+     "trace aria-required-children g81 g195 g19 g111",
+     "trace button-name old2-17 g111",
+     "trace link-name inj4 g195 g19 g111",
+     "compare button-name old2-17 g111"
+    ],
+    "dom-similarity": [
+     "traces aria-required-children g81 g195 g19 g111",
+     "traces link-name inj4 g195 g19 g111",
+     "trace aria-required-children g81 g195 g19 g111",
+     "trace link-name inj4 g195 g19 g111"
+    ],
+    "dom-similarity-strict": [
+     "traces aria-required-children g81 g195 g19 g111",
+     "traces link-name inj4 g195 g19 g111",
+     "trace aria-required-children g81 g195 g19 g111",
+     "trace link-name inj4 g195 g19 g111"
+    ],
+    "source": [
+     "traces aria-required-children g81 g195 g19 g111",
+     "traces link-name inj4 g195 g19 g111",
+     "trace aria-required-children g81 g195 g19 g111",
+     "trace link-name inj4 g195 g19 g111"
+    ]
+   }
+  },
+  {
+   "id": "2.4",
+   "changes": [
+    "reorder",
+    "extract",
+    "wrap",
+    "retag",
+    "renameClass",
+    "reorder",
+    "extract",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 20,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "trace color-contrast g95 g58 g196 g19 g111",
+     "trace color-contrast g98 g58 g196 g19 g111"
+    ],
+    "html-hash": [
+     "start button-name old2-17 g111",
+     "overview aria-roles g151 g18 g111",
+     "overview button-name old2-17 g111",
+     "traces button-name old2-17 g111",
+     "trace button-name old2-17 g111",
+     "trace color-contrast g98 g58 g196 g19 g111",
+     "compare button-name old2-17 g111"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "2.5",
+   "changes": [
+    "remove",
+    "remove",
+    "remove",
+    "addContent",
+    "removeOld"
+   ],
+   "defects": [
+    "badElement"
+   ],
+   "truth": [
+    "start link-name inj4 g15 g111",
+    "compare link-name inj4 g116 g20 g111"
+   ],
+   "old": 18,
+   "flagged": {
+    "rule-count": [
+     "start link-name inj4 g15 g111",
+     "compare link-name inj4 g116 g20 g111"
+    ],
+    "selector": [
+     "start link-name inj4 g15 g111",
+     "trace color-contrast g95 g58 g196 g19 g111",
+     "compare link-name inj4 g116 g20 g111"
+    ],
+    "html-hash": [
+     "start link-name inj4 g15 g111",
+     "overview aria-roles g151 g18 g111",
+     "trace aria-roles g46 g196 g19 g111",
+     "compare link-name inj4 g116 g20 g111"
+    ],
+    "dom-similarity": [
+     "start link-name inj4 g15 g111",
+     "compare link-name inj4 g116 g20 g111"
+    ],
+    "dom-similarity-strict": [
+     "start link-name inj4 g15 g111",
+     "compare link-name inj4 g116 g20 g111"
+    ],
+    "source": [
+     "start link-name inj4 g15 g111",
+     "compare link-name inj4 g116 g20 g111"
+    ]
+   }
+  },
+  {
+   "id": "2.6",
+   "changes": [
+    "reorder",
+    "addContent",
+    "remove",
+    "retag",
+    "renameClass",
+    "reword",
+    "extract",
+    "retag",
+    "extract",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 20,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "overview label old2-3 g18 g111",
+     "trace color-contrast g95 g58 g196 g19 g111",
+     "trace color-contrast g98 g58 g196 g19 g111"
+    ],
+    "html-hash": [
+     "start button-name old2-17 g111",
+     "overview aria-roles g151 g18 g111",
+     "overview button-name old2-17 g111",
+     "traces button-name old2-17 g111",
+     "trace button-name old2-17 g111",
+     "trace color-contrast g95 g58 g196 g19 g111",
+     "compare button-name old2-17 g111"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [
+     "trace color-contrast g95 g58 g196 g19 g111"
+    ],
+    "source": []
+   }
+  },
+  {
+   "id": "2.7",
+   "changes": [
+    "wrap",
+    "renameClass",
+    "reword",
+    "remove",
+    "extract",
+    "reorder",
+    "wrap",
+    "renameClass",
+    "renameClass",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [
+    "lowContrast",
+    "dropLabel"
+   ],
+   "truth": [
+    "overview select-name g22 g32 g25 g148 g18 g111",
+    "traces select-name g22 g32 g25 g189 g19 g111",
+    "trace select-name g22 g32 g25 g189 g19 g111"
+   ],
+   "old": 20,
+   "flagged": {
+    "rule-count": [
+     "overview select-name old2-14 g18 g111",
+     "traces select-name g22 g32 g25 g189 g19 g111",
+     "trace select-name g22 g32 g25 g189 g19 g111"
+    ],
+    "selector": [
+     "overview select-name g22 g32 g25 g148 g18 g111",
+     "traces select-name g22 g32 g25 g189 g19 g111",
+     "trace select-name g22 g32 g25 g189 g19 g111"
+    ],
+    "html-hash": [
+     "start aria-roles g41 g15 g111",
+     "overview aria-roles g151 g18 g111",
+     "overview select-name g22 g32 g25 g148 g18 g111",
+     "overview select-name old2-14 g18 g111",
+     "traces select-name g22 g32 g25 g189 g19 g111",
+     "trace select-name g22 g32 g25 g189 g19 g111",
+     "compare aria-roles g41 g116 g20 g111"
+    ],
+    "dom-similarity": [
+     "overview select-name g22 g32 g25 g148 g18 g111",
+     "traces select-name g22 g32 g25 g189 g19 g111",
+     "trace select-name g22 g32 g25 g189 g19 g111"
+    ],
+    "dom-similarity-strict": [
+     "overview select-name g22 g32 g25 g148 g18 g111",
+     "traces select-name g22 g32 g25 g189 g19 g111",
+     "trace select-name g22 g32 g25 g189 g19 g111"
+    ],
+    "source": [
+     "overview select-name g22 g32 g25 g148 g18 g111",
+     "traces select-name g22 g32 g25 g189 g19 g111",
+     "trace select-name g22 g32 g25 g189 g19 g111"
+    ]
+   }
+  },
+  {
+   "id": "2.8",
+   "changes": [
+    "wrap",
+    "retag",
+    "reword",
+    "wrap",
+    "addContent",
+    "remove",
+    "addContent",
+    "retag",
+    "remove",
+    "remove",
+    "removeOld"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 19,
+   "flagged": {
+    "rule-count": [],
+    "selector": [],
+    "html-hash": [
+     "overview aria-roles g151 g18 g111",
+     "trace aria-roles g46 g196 g19 g111"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "2.9",
+   "changes": [
+    "remove",
+    "reword",
+    "addContent",
+    "remove",
+    "renameClass",
+    "wrap",
+    "retag",
+    "wrap",
+    "reorder",
+    "removeOld"
+   ],
+   "defects": [
+    "badElement",
+    "lowContrast"
+   ],
+   "truth": [
+    "overview select-name inj6 g18 g111",
+    "overview target-size old2-14 g18 g111",
+    "trace color-contrast g109 g58 g196 g19 g111"
+   ],
+   "old": 16,
+   "flagged": {
+    "rule-count": [
+     "overview select-name old2-14 g18 g111",
+     "overview select-name inj6 g18 g111",
+     "overview target-size old2-14 g18 g111",
+     "trace color-contrast g109 g58 g196 g19 g111"
+    ],
+    "selector": [
+     "overview select-name inj6 g18 g111",
+     "overview target-size old2-14 g18 g111",
+     "trace color-contrast g109 g58 g196 g19 g111"
+    ],
+    "html-hash": [
+     "overview aria-roles g151 g18 g111",
+     "overview select-name inj6 g18 g111",
+     "overview target-size old2-14 g18 g111",
+     "trace color-contrast g109 g58 g196 g19 g111"
+    ],
+    "dom-similarity": [
+     "overview select-name inj6 g18 g111",
+     "overview target-size old2-14 g18 g111",
+     "trace color-contrast g109 g58 g196 g19 g111"
+    ],
+    "dom-similarity-strict": [
+     "overview select-name inj6 g18 g111",
+     "overview target-size old2-14 g18 g111",
+     "trace color-contrast g109 g58 g196 g19 g111"
+    ],
+    "source": [
+     "overview select-name inj6 g18 g111",
+     "overview target-size old2-14 g18 g111",
+     "trace color-contrast g109 g58 g196 g19 g111"
+    ]
+   }
+  },
+  {
+   "id": "3.0",
+   "changes": [
+    "reword",
+    "reword",
+    "wrap",
+    "retag",
+    "extract",
+    "reorder",
+    "reword",
+    "removeOld",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 17,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "overview color-contrast g35 g25 g148 g18 g111",
+     "traces color-contrast g35 g25 g189 g19 g111",
+     "trace color-contrast g35 g25 g189 g19 g111",
+     "trace select-name old3-30 g58 g196 g19 g111"
+    ],
+    "html-hash": [
+     "trace select-name old3-30 g58 g196 g19 g111"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": [
+     "trace select-name old3-30 g58 g196 g19 g111"
+    ]
+   }
+  },
+  {
+   "id": "3.1",
+   "changes": [
+    "wrap",
+    "addContent",
+    "reword",
+    "remove",
+    "extract",
+    "extract",
+    "renameClass",
+    "wrap",
+    "wrap",
+    "removeOld"
+   ],
+   "defects": [
+    "badRole",
+    "lowContrast"
+   ],
+   "truth": [
+    "overview aria-roles g149 g18 g111",
+    "overview color-contrast g6 g111",
+    "traces color-contrast g6 g111",
+    "trace color-contrast g6 g111",
+    "compare color-contrast g6 g111"
+   ],
+   "old": 19,
+   "flagged": {
+    "rule-count": [
+     "overview aria-roles g149 g18 g111",
+     "overview color-contrast g149 g18 g111",
+     "traces color-contrast g35 g25 g189 g19 g111",
+     "trace color-contrast g35 g25 g189 g19 g111",
+     "compare color-contrast g115 g20 g111"
+    ],
+    "selector": [
+     "overview aria-roles g149 g18 g111",
+     "overview color-contrast g6 g111",
+     "traces color-contrast g6 g111",
+     "trace aria-roles g79 g196 g19 g111",
+     "trace color-contrast g6 g111",
+     "compare color-contrast g6 g111",
+     "compare color-contrast g114 g20 g111"
+    ],
+    "html-hash": [
+     "overview aria-roles g149 g18 g111",
+     "overview color-contrast g6 g111",
+     "overview color-contrast g149 g18 g111",
+     "traces color-contrast g6 g111",
+     "trace aria-roles g79 g196 g19 g111",
+     "trace color-contrast g6 g111",
+     "trace link-name old3-4 g196 g19 g111",
+     "compare color-contrast g6 g111",
+     "compare color-contrast g114 g20 g111"
+    ],
+    "dom-similarity": [
+     "overview aria-roles g149 g18 g111",
+     "overview color-contrast g6 g111",
+     "traces color-contrast g6 g111",
+     "trace color-contrast g6 g111",
+     "compare color-contrast g6 g111"
+    ],
+    "dom-similarity-strict": [
+     "overview aria-roles g149 g18 g111",
+     "overview color-contrast g6 g111",
+     "traces color-contrast g6 g111",
+     "trace color-contrast g6 g111",
+     "compare color-contrast g6 g111"
+    ],
+    "source": [
+     "overview aria-roles g149 g18 g111",
+     "overview color-contrast g6 g111",
+     "traces color-contrast g6 g111",
+     "trace color-contrast g6 g111",
+     "compare color-contrast g6 g111"
+    ]
+   }
+  },
+  {
+   "id": "3.2",
+   "changes": [
+    "extract",
+    "addContent",
+    "retag",
+    "addContent",
+    "reorder",
+    "removeOld",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 17,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "overview color-contrast g35 g25 g148 g18 g111",
+     "traces color-contrast g35 g25 g189 g19 g111",
+     "trace aria-roles g79 g196 g19 g111",
+     "trace color-contrast g35 g25 g189 g19 g111"
+    ],
+    "html-hash": [
+     "overview button-name old3-9 g25 g148 g18 g111",
+     "traces button-name old3-9 g25 g189 g19 g111",
+     "trace aria-roles g79 g196 g19 g111",
+     "trace button-name old3-9 g25 g189 g19 g111"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "3.3",
+   "changes": [
+    "reword",
+    "retag",
+    "renameClass",
+    "reword",
+    "extract",
+    "reword",
+    "removeOld",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [
+    "badElement",
+    "dropLabel"
+   ],
+   "truth": [
+    "overview image-alt inj0 g25 g148 g18 g111",
+    "traces image-alt inj0 g25 g189 g19 g111",
+    "trace image-alt inj0 g25 g189 g19 g111"
+   ],
+   "old": 18,
+   "flagged": {
+    "rule-count": [
+     "overview image-alt inj0 g25 g148 g18 g111",
+     "traces image-alt inj0 g25 g189 g19 g111",
+     "trace image-alt old3-32 g196 g19 g111"
+    ],
+    "selector": [
+     "overview color-contrast g35 g25 g148 g18 g111",
+     "overview image-alt inj0 g25 g148 g18 g111",
+     "traces color-contrast g35 g25 g189 g19 g111",
+     "traces image-alt inj0 g25 g189 g19 g111",
+     "trace color-contrast g35 g25 g189 g19 g111",
+     "trace image-alt inj0 g25 g189 g19 g111",
+     "trace image-alt old3-32 g196 g19 g111",
+     "trace select-name old3-30 g58 g196 g19 g111"
+    ],
+    "html-hash": [
+     "overview image-alt inj0 g25 g148 g18 g111",
+     "traces image-alt inj0 g25 g189 g19 g111",
+     "trace image-alt inj0 g25 g189 g19 g111",
+     "trace image-alt old3-32 g196 g19 g111",
+     "trace select-name old3-30 g58 g196 g19 g111"
+    ],
+    "dom-similarity": [
+     "overview image-alt inj0 g25 g148 g18 g111",
+     "traces image-alt inj0 g25 g189 g19 g111",
+     "trace image-alt inj0 g25 g189 g19 g111"
+    ],
+    "dom-similarity-strict": [
+     "overview image-alt inj0 g25 g148 g18 g111",
+     "traces image-alt inj0 g25 g189 g19 g111",
+     "trace image-alt inj0 g25 g189 g19 g111"
+    ],
+    "source": [
+     "overview image-alt inj0 g25 g148 g18 g111",
+     "traces image-alt inj0 g25 g189 g19 g111",
+     "trace image-alt inj0 g25 g189 g19 g111"
+    ]
+   }
+  },
+  {
+   "id": "3.4",
+   "changes": [
+    "reorder",
+    "retag",
+    "reorder",
+    "remove",
+    "renameClass",
+    "removeOld",
+    "removeOld",
+    "reformat"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 18,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "overview color-contrast g35 g25 g148 g18 g111",
+     "traces color-contrast g35 g25 g189 g19 g111",
+     "trace color-contrast g35 g25 g189 g19 g111"
+    ],
+    "html-hash": [
+     "trace link-name old3-4 g196 g19 g111"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "3.5",
+   "changes": [
+    "addContent",
+    "wrap",
+    "reorder",
+    "retag",
+    "wrap",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [
+    "badRole"
+   ],
+   "truth": [
+    "overview aria-roles g151 g18 g111"
+   ],
+   "old": 17,
+   "flagged": {
+    "rule-count": [
+     "overview aria-roles g151 g18 g111"
+    ],
+    "selector": [
+     "overview aria-roles g151 g18 g111",
+     "compare color-contrast g114 g20 g111"
+    ],
+    "html-hash": [
+     "overview aria-roles g151 g18 g111",
+     "compare color-contrast g114 g20 g111"
+    ],
+    "dom-similarity": [
+     "overview aria-roles g151 g18 g111"
+    ],
+    "dom-similarity-strict": [
+     "overview aria-roles g151 g18 g111"
+    ],
+    "source": [
+     "overview aria-roles g151 g18 g111"
+    ]
+   }
+  },
+  {
+   "id": "3.6",
+   "changes": [
+    "addContent",
+    "retag",
+    "extract",
+    "reword",
+    "extract",
+    "wrap",
+    "retag",
+    "remove",
+    "renameClass",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [],
+   "truth": [
+    "trace target-size old3-30 g58 g196 g19 g111"
+   ],
+   "old": 18,
+   "flagged": {
+    "rule-count": [
+     "trace target-size g100 g58 g196 g19 g111"
+    ],
+    "selector": [
+     "trace aria-roles g79 g196 g19 g111",
+     "trace target-size old3-30 g58 g196 g19 g111"
+    ],
+    "html-hash": [
+     "trace aria-roles g79 g196 g19 g111",
+     "trace select-name old3-30 g58 g196 g19 g111",
+     "trace target-size old3-30 g58 g196 g19 g111"
+    ],
+    "dom-similarity": [
+     "trace target-size old3-30 g58 g196 g19 g111"
+    ],
+    "dom-similarity-strict": [
+     "trace target-size old3-30 g58 g196 g19 g111"
+    ],
+    "source": [
+     "trace target-size old3-30 g58 g196 g19 g111"
+    ]
+   }
+  },
+  {
+   "id": "3.7",
+   "changes": [
+    "renameClass",
+    "addContent",
+    "wrap",
+    "extract",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [
+    "lowContrast"
+   ],
+   "truth": [
+    "traces aria-required-children g81 g195 g19 g111",
+    "traces aria-required-children g86 g195 g19 g111",
+    "trace aria-required-children g81 g195 g19 g111",
+    "trace aria-required-children g86 g195 g19 g111"
+   ],
+   "old": 17,
+   "flagged": {
+    "rule-count": [
+     "traces aria-required-children g81 g195 g19 g111",
+     "traces aria-required-children g86 g195 g19 g111",
+     "trace aria-required-children g81 g195 g19 g111",
+     "trace aria-required-children g86 g195 g19 g111"
+    ],
+    "selector": [
+     "traces aria-required-children g81 g195 g19 g111",
+     "traces aria-required-children g86 g195 g19 g111",
+     "trace aria-required-children g81 g195 g19 g111",
+     "trace aria-required-children g86 g195 g19 g111",
+     "trace aria-roles g57 g196 g19 g111"
+    ],
+    "html-hash": [
+     "traces aria-required-children g81 g195 g19 g111",
+     "traces aria-required-children g86 g195 g19 g111",
+     "trace aria-required-children g81 g195 g19 g111",
+     "trace aria-required-children g86 g195 g19 g111",
+     "trace aria-roles g57 g196 g19 g111"
+    ],
+    "dom-similarity": [
+     "traces aria-required-children g81 g195 g19 g111",
+     "traces aria-required-children g86 g195 g19 g111",
+     "trace aria-required-children g81 g195 g19 g111",
+     "trace aria-required-children g86 g195 g19 g111"
+    ],
+    "dom-similarity-strict": [
+     "traces aria-required-children g81 g195 g19 g111",
+     "traces aria-required-children g86 g195 g19 g111",
+     "trace aria-required-children g81 g195 g19 g111",
+     "trace aria-required-children g86 g195 g19 g111"
+    ],
+    "source": [
+     "traces aria-required-children g81 g195 g19 g111",
+     "traces aria-required-children g86 g195 g19 g111",
+     "trace aria-required-children g81 g195 g19 g111",
+     "trace aria-required-children g86 g195 g19 g111"
+    ]
+   }
+  },
+  {
+   "id": "3.8",
+   "changes": [
+    "renameClass",
+    "reorder",
+    "renameClass",
+    "extract",
+    "reorder",
+    "addContent",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 15,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "overview color-contrast g35 g25 g148 g18 g111",
+     "traces color-contrast g35 g25 g189 g19 g111",
+     "trace color-contrast g35 g25 g189 g19 g111"
+    ],
+    "html-hash": [
+     "traces aria-roles g190 g19 g111",
+     "trace aria-roles g190 g19 g111"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "3.9",
+   "changes": [
+    "retag",
+    "reorder",
+    "reorder",
+    "renameClass",
+    "reword",
+    "removeOld",
+    "removeOld",
+    "removeOld",
+    "reformat"
+   ],
+   "defects": [
+    "dropLabel",
+    "badElement"
+   ],
+   "truth": [
+    "trace image-alt inj0 g196 g19 g111"
+   ],
+   "old": 16,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "trace button-name old3-9 g25 g189 g19 g111"
+    ],
+    "html-hash": [
+     "overview color-contrast g35 g25 g148 g18 g111",
+     "traces color-contrast g35 g25 g189 g19 g111",
+     "trace button-name old3-9 g25 g189 g19 g111",
+     "trace color-contrast g35 g25 g189 g19 g111",
+     "trace image-alt inj0 g196 g19 g111"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": [
+     "trace image-alt inj0 g196 g19 g111"
+    ]
+   }
+  },
+  {
+   "id": "4.0",
+   "changes": [
+    "reorder",
+    "renameClass",
+    "addContent",
+    "renameClass",
+    "retag",
+    "renameClass",
+    "wrap",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 27,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "start aria-roles g41 g15 g111",
+     "trace button-name old4-17 g196 g19 g111",
+     "compare aria-roles g41 g116 g20 g111"
+    ],
+    "html-hash": [
+     "start aria-roles g41 g15 g111",
+     "trace button-name old4-17 g196 g19 g111",
+     "compare aria-roles g41 g116 g20 g111"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "4.1",
+   "changes": [
+    "wrap",
+    "addContent",
+    "extract",
+    "reorder",
+    "renameClass",
+    "retag",
+    "wrap",
+    "removeOld"
+   ],
+   "defects": [
+    "badElement",
+    "badRole"
+   ],
+   "truth": [
+    "overview select-name inj6 g18 g111",
+    "traces aria-roles g190 g19 g111",
+    "trace aria-roles g190 g19 g111"
+   ],
+   "old": 30,
+   "flagged": {
+    "rule-count": [
+     "overview select-name inj6 g18 g111",
+     "traces aria-roles g190 g19 g111",
+     "trace aria-roles g79 g196 g19 g111"
+    ],
+    "selector": [
+     "overview select-name inj6 g18 g111",
+     "traces aria-roles g190 g19 g111",
+     "trace aria-roles g190 g19 g111"
+    ],
+    "html-hash": [
+     "overview select-name inj6 g18 g111",
+     "traces aria-roles g190 g19 g111",
+     "trace aria-roles g190 g19 g111",
+     "trace button-name old4-17 g196 g19 g111"
+    ],
+    "dom-similarity": [
+     "overview select-name inj6 g18 g111",
+     "traces aria-roles g190 g19 g111",
+     "trace aria-roles g190 g19 g111"
+    ],
+    "dom-similarity-strict": [
+     "overview select-name inj6 g18 g111",
+     "traces aria-roles g190 g19 g111",
+     "trace aria-roles g190 g19 g111"
+    ],
+    "source": [
+     "overview select-name inj6 g18 g111",
+     "traces aria-roles g190 g19 g111",
+     "trace aria-roles g190 g19 g111"
+    ]
+   }
+  },
+  {
+   "id": "4.2",
+   "changes": [
+    "remove",
+    "extract",
+    "reorder",
+    "retag",
+    "wrap",
+    "removeOld",
+    "reformat"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 28,
+   "flagged": {
+    "rule-count": [],
+    "selector": [],
+    "html-hash": [],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "4.3",
+   "changes": [
+    "remove",
+    "addContent",
+    "renameClass",
+    "retag",
+    "wrap",
+    "wrap",
+    "remove",
+    "addContent",
+    "addContent",
+    "removeOld",
+    "removeOld",
+    "removeOld",
+    "reformat"
+   ],
+   "defects": [
+    "badElement",
+    "badRole"
+   ],
+   "truth": [
+    "start label inj3 g15 g111",
+    "trace target-size old4-38 g196 g19 g111",
+    "compare label inj3 g116 g20 g111"
+   ],
+   "old": 24,
+   "flagged": {
+    "rule-count": [
+     "start label inj3 g15 g111",
+     "trace target-size g100 g58 g196 g19 g111",
+     "compare label inj3 g116 g20 g111"
+    ],
+    "selector": [
+     "start label inj3 g15 g111",
+     "trace target-size old4-38 g196 g19 g111",
+     "compare label inj3 g116 g20 g111"
+    ],
+    "html-hash": [
+     "start label inj3 g15 g111",
+     "trace select-name old4-38 g196 g19 g111",
+     "trace target-size old4-38 g196 g19 g111",
+     "compare label inj3 g116 g20 g111"
+    ],
+    "dom-similarity": [
+     "start label inj3 g15 g111",
+     "trace target-size old4-38 g196 g19 g111",
+     "compare label inj3 g116 g20 g111"
+    ],
+    "dom-similarity-strict": [
+     "start label inj3 g15 g111",
+     "trace target-size old4-38 g196 g19 g111",
+     "compare label inj3 g116 g20 g111"
+    ],
+    "source": [
+     "start label inj3 g15 g111",
+     "trace target-size old4-38 g196 g19 g111",
+     "compare label inj3 g116 g20 g111"
+    ]
+   }
+  },
+  {
+   "id": "4.4",
+   "changes": [
+    "addContent",
+    "extract",
+    "addContent",
+    "renameClass",
+    "removeOld"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 30,
+   "flagged": {
+    "rule-count": [],
+    "selector": [],
+    "html-hash": [
+     "overview button-name old4-25 g155 g18 g111",
+     "overview button-name old4-25 g162 g18 g111",
+     "overview button-name old4-25 g169 g18 g111",
+     "overview button-name old4-25 g179 g18 g111"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "4.5",
+   "changes": [
+    "addContent",
+    "extract",
+    "extract",
+    "remove",
+    "retag",
+    "remove",
+    "wrap",
+    "extract",
+    "retag",
+    "addContent",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [
+    "badRole",
+    "dropLabel"
+   ],
+   "truth": [
+    "overview aria-roles g145 g155 g18 g111",
+    "overview aria-roles g145 g162 g18 g111",
+    "overview aria-roles g145 g169 g18 g111",
+    "overview aria-roles g145 g179 g18 g111"
+   ],
+   "old": 25,
+   "flagged": {
+    "rule-count": [
+     "overview aria-roles g145 g155 g18 g111",
+     "overview aria-roles g145 g162 g18 g111",
+     "overview aria-roles g145 g169 g18 g111",
+     "overview aria-roles g145 g179 g18 g111"
+    ],
+    "selector": [
+     "overview aria-roles g145 g155 g18 g111",
+     "overview aria-roles g145 g162 g18 g111",
+     "overview aria-roles g145 g169 g18 g111",
+     "overview aria-roles g145 g179 g18 g111"
+    ],
+    "html-hash": [
+     "start link-name old4-44 g15 g111",
+     "overview aria-roles g145 g155 g18 g111",
+     "overview aria-roles g145 g162 g18 g111",
+     "overview aria-roles g145 g169 g18 g111",
+     "overview aria-roles g145 g179 g18 g111",
+     "compare link-name old4-44 g116 g20 g111"
+    ],
+    "dom-similarity": [
+     "overview aria-roles g145 g155 g18 g111",
+     "overview aria-roles g145 g162 g18 g111",
+     "overview aria-roles g145 g169 g18 g111",
+     "overview aria-roles g145 g179 g18 g111"
+    ],
+    "dom-similarity-strict": [
+     "overview aria-roles g145 g155 g18 g111",
+     "overview aria-roles g145 g162 g18 g111",
+     "overview aria-roles g145 g169 g18 g111",
+     "overview aria-roles g145 g179 g18 g111"
+    ],
+    "source": [
+     "overview aria-roles g145 g155 g18 g111",
+     "overview aria-roles g145 g162 g18 g111",
+     "overview aria-roles g145 g169 g18 g111",
+     "overview aria-roles g145 g179 g18 g111"
+    ]
+   }
+  },
+  {
+   "id": "4.6",
+   "changes": [
+    "reword",
+    "reorder",
+    "extract",
+    "remove",
+    "reorder",
+    "remove",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 28,
+   "flagged": {
+    "rule-count": [],
+    "selector": [],
+    "html-hash": [],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "4.7",
+   "changes": [
+    "reorder",
+    "retag",
+    "reorder",
+    "addContent",
+    "reword",
+    "addContent",
+    "addContent",
+    "remove",
+    "renameClass",
+    "reorder",
+    "removeOld",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [
+    "lowContrast"
+   ],
+   "truth": [
+    "trace color-contrast g49 g196 g19 g111"
+   ],
+   "old": 29,
+   "flagged": {
+    "rule-count": [
+     "trace color-contrast g49 g196 g19 g111"
+    ],
+    "selector": [
+     "overview button-name old4-25 g179 g18 g111",
+     "trace color-contrast g49 g196 g19 g111"
+    ],
+    "html-hash": [
+     "start link-name old4-44 g15 g111",
+     "trace button-name old4-17 g196 g19 g111",
+     "trace color-contrast g49 g196 g19 g111",
+     "compare link-name old4-44 g116 g20 g111"
+    ],
+    "dom-similarity": [
+     "trace color-contrast g49 g196 g19 g111"
+    ],
+    "dom-similarity-strict": [
+     "trace color-contrast g49 g196 g19 g111"
+    ],
+    "source": [
+     "trace color-contrast g49 g196 g19 g111"
+    ]
+   }
+  },
+  {
+   "id": "4.8",
+   "changes": [
+    "renameClass",
+    "reorder",
+    "wrap",
+    "retag",
+    "removeOld"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 30,
+   "flagged": {
+    "rule-count": [],
+    "selector": [],
+    "html-hash": [
+     "start link-name old4-44 g15 g111",
+     "compare link-name old4-44 g116 g20 g111"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "4.9",
+   "changes": [
+    "remove",
+    "wrap",
+    "remove",
+    "retag",
+    "removeOld",
+    "removeOld",
+    "removeOld",
+    "reformat"
+   ],
+   "defects": [
+    "badElement"
+   ],
+   "truth": [
+    "start link-name inj4 g15 g111",
+    "compare link-name inj4 g116 g20 g111"
+   ],
+   "old": 29,
+   "flagged": {
+    "rule-count": [
+     "start link-name old4-44 g15 g111",
+     "compare link-name old4-44 g116 g20 g111"
+    ],
+    "selector": [
+     "start link-name inj4 g15 g111",
+     "start link-name old4-44 g15 g111",
+     "compare link-name inj4 g116 g20 g111",
+     "compare link-name old4-44 g116 g20 g111"
+    ],
+    "html-hash": [
+     "start link-name inj4 g15 g111",
+     "overview link-name old4-12 g18 g111",
+     "trace button-name old4-17 g196 g19 g111",
+     "compare link-name inj4 g116 g20 g111"
+    ],
+    "dom-similarity": [
+     "start link-name inj4 g15 g111",
+     "compare link-name inj4 g116 g20 g111"
+    ],
+    "dom-similarity-strict": [
+     "start link-name inj4 g15 g111",
+     "compare link-name inj4 g116 g20 g111"
+    ],
+    "source": [
+     "start link-name inj4 g15 g111",
+     "compare link-name inj4 g116 g20 g111"
+    ]
+   }
+  },
+  {
+   "id": "5.0",
+   "changes": [
+    "renameClass",
+    "wrap",
+    "reorder",
+    "extract",
+    "remove",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 33,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "start image-alt old5-16 g15 g111",
+     "compare image-alt old5-16 g116 g20 g111"
+    ],
+    "html-hash": [
+     "start image-alt old5-16 g15 g111",
+     "compare image-alt old5-16 g116 g20 g111"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "5.1",
+   "changes": [
+    "reorder",
+    "wrap",
+    "extract",
+    "renameClass",
+    "reorder",
+    "removeOld",
+    "removeOld",
+    "reformat"
+   ],
+   "defects": [
+    "dropLabel"
+   ],
+   "truth": [],
+   "old": 36,
+   "flagged": {
+    "rule-count": [],
+    "selector": [],
+    "html-hash": [],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "5.2",
+   "changes": [
+    "addContent",
+    "addContent",
+    "remove",
+    "reword",
+    "reorder",
+    "wrap",
+    "retag",
+    "removeOld"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 43,
+   "flagged": {
+    "rule-count": [
+     "traces color-contrast g89 g195 g19 g111",
+     "trace color-contrast g89 g195 g19 g111",
+     "trace color-contrast g98 g58 g196 g19 g111"
+    ],
+    "selector": [
+     "overview color-contrast g21 g29 g25 g148 g18 g111",
+     "overview color-contrast g21 g32 g25 g148 g18 g111",
+     "overview select-name g22 g30 g25 g148 g18 g111",
+     "traces color-contrast g21 g29 g25 g189 g19 g111",
+     "traces color-contrast g21 g32 g25 g189 g19 g111",
+     "traces color-contrast g89 g195 g19 g111",
+     "traces select-name g22 g30 g25 g189 g19 g111",
+     "trace color-contrast g21 g29 g25 g189 g19 g111",
+     "trace color-contrast g21 g32 g25 g189 g19 g111",
+     "trace color-contrast g89 g195 g19 g111",
+     "trace select-name g22 g30 g25 g189 g19 g111"
+    ],
+    "html-hash": [
+     "traces color-contrast g89 g195 g19 g111",
+     "trace color-contrast g89 g195 g19 g111"
+    ],
+    "dom-similarity": [
+     "traces color-contrast g89 g195 g19 g111",
+     "trace color-contrast g89 g195 g19 g111"
+    ],
+    "dom-similarity-strict": [
+     "traces color-contrast g89 g195 g19 g111",
+     "trace color-contrast g89 g195 g19 g111"
+    ],
+    "source": []
+   }
+  },
+  {
+   "id": "5.3",
+   "changes": [
+    "remove",
+    "reword",
+    "reword",
+    "reorder",
+    "addContent",
+    "reword",
+    "renameClass",
+    "remove",
+    "retag",
+    "removeOld"
+   ],
+   "defects": [
+    "lowContrast",
+    "badRole"
+   ],
+   "truth": [
+    "overview color-contrast g149 g18 g111",
+    "compare aria-roles g114 g20 g111"
+   ],
+   "old": 37,
+   "flagged": {
+    "rule-count": [
+     "overview color-contrast g21 g32 g25 g148 g18 g111",
+     "compare aria-roles g41 g116 g20 g111"
+    ],
+    "selector": [
+     "overview color-contrast g149 g18 g111",
+     "trace color-contrast g98 g58 g196 g19 g111",
+     "compare aria-roles g114 g20 g111"
+    ],
+    "html-hash": [
+     "overview color-contrast g149 g18 g111",
+     "trace color-contrast g98 g58 g196 g19 g111",
+     "compare aria-roles g114 g20 g111",
+     "compare color-contrast g114 g20 g111"
+    ],
+    "dom-similarity": [
+     "overview color-contrast g149 g18 g111",
+     "compare aria-roles g114 g20 g111"
+    ],
+    "dom-similarity-strict": [
+     "overview color-contrast g149 g18 g111",
+     "trace color-contrast g98 g58 g196 g19 g111",
+     "compare aria-roles g114 g20 g111"
+    ],
+    "source": [
+     "overview color-contrast g149 g18 g111",
+     "compare aria-roles g114 g20 g111"
+    ]
+   }
+  },
+  {
+   "id": "5.4",
+   "changes": [
+    "renameClass",
+    "addContent",
+    "addContent",
+    "remove",
+    "wrap",
+    "extract",
+    "addContent",
+    "removeOld",
+    "reformat"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 38,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "start image-alt old5-16 g15 g111",
+     "trace color-contrast g98 g58 g196 g19 g111",
+     "compare image-alt old5-16 g116 g20 g111"
+    ],
+    "html-hash": [
+     "start image-alt old5-16 g15 g111",
+     "compare image-alt old5-16 g116 g20 g111"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "5.5",
+   "changes": [
+    "wrap",
+    "retag",
+    "renameClass",
+    "renameClass",
+    "reorder",
+    "extract",
+    "removeOld",
+    "reformat"
+   ],
+   "defects": [
+    "dropLabel"
+   ],
+   "truth": [],
+   "old": 43,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "overview color-contrast g21 g31 g25 g148 g18 g111",
+     "overview select-name g22 g30 g25 g148 g18 g111",
+     "traces color-contrast g21 g31 g25 g189 g19 g111",
+     "traces select-name g22 g30 g25 g189 g19 g111",
+     "trace color-contrast g21 g31 g25 g189 g19 g111",
+     "trace select-name g22 g30 g25 g189 g19 g111"
+    ],
+    "html-hash": [
+     "start aria-roles g40 g15 g111",
+     "compare aria-roles g40 g116 g20 g111",
+     "compare color-contrast g114 g20 g111"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "5.6",
+   "changes": [
+    "addContent",
+    "wrap",
+    "retag",
+    "renameClass",
+    "renameClass",
+    "reorder",
+    "wrap",
+    "extract",
+    "renameClass",
+    "renameClass",
+    "removeOld",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 35,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "overview aria-roles g145 g155 g18 g111",
+     "overview color-contrast g21 g29 g25 g148 g18 g111",
+     "overview color-contrast g21 g32 g25 g148 g18 g111",
+     "overview select-name g22 g30 g25 g148 g18 g111",
+     "traces color-contrast g21 g29 g25 g189 g19 g111",
+     "traces color-contrast g21 g32 g25 g189 g19 g111",
+     "traces select-name g22 g30 g25 g189 g19 g111",
+     "trace color-contrast g21 g29 g25 g189 g19 g111",
+     "trace color-contrast g21 g32 g25 g189 g19 g111",
+     "trace color-contrast g98 g58 g196 g19 g111",
+     "trace select-name g22 g30 g25 g189 g19 g111"
+    ],
+    "html-hash": [
+     "start aria-roles g41 g15 g111",
+     "overview aria-roles g145 g155 g18 g111",
+     "trace color-contrast g98 g58 g196 g19 g111",
+     "compare aria-roles g41 g116 g20 g111"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "5.7",
+   "changes": [
+    "reword",
+    "retag",
+    "wrap",
+    "reword",
+    "reorder",
+    "removeOld",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [
+    "lowContrast"
+   ],
+   "truth": [
+    "overview color-contrast g27 g25 g148 g18 g111",
+    "traces color-contrast g27 g25 g189 g19 g111",
+    "trace color-contrast g27 g25 g189 g19 g111"
+   ],
+   "old": 40,
+   "flagged": {
+    "rule-count": [
+     "overview color-contrast g21 g32 g25 g148 g18 g111",
+     "traces color-contrast g89 g195 g19 g111",
+     "trace color-contrast g98 g58 g196 g19 g111"
+    ],
+    "selector": [
+     "start image-alt old5-24 g111",
+     "overview color-contrast g27 g25 g148 g18 g111",
+     "traces color-contrast g27 g25 g189 g19 g111",
+     "trace color-contrast g27 g25 g189 g19 g111",
+     "compare image-alt old5-24 g111"
+    ],
+    "html-hash": [
+     "start image-alt old5-24 g111",
+     "overview color-contrast g27 g25 g148 g18 g111",
+     "traces color-contrast g27 g25 g189 g19 g111",
+     "trace color-contrast g27 g25 g189 g19 g111",
+     "compare image-alt old5-24 g111"
+    ],
+    "dom-similarity": [
+     "overview color-contrast g27 g25 g148 g18 g111",
+     "traces color-contrast g27 g25 g189 g19 g111",
+     "trace color-contrast g27 g25 g189 g19 g111"
+    ],
+    "dom-similarity-strict": [
+     "overview color-contrast g27 g25 g148 g18 g111",
+     "traces color-contrast g27 g25 g189 g19 g111",
+     "trace color-contrast g27 g25 g189 g19 g111"
+    ],
+    "source": [
+     "overview color-contrast g27 g25 g148 g18 g111",
+     "traces color-contrast g27 g25 g189 g19 g111",
+     "trace color-contrast g27 g25 g189 g19 g111"
+    ]
+   }
+  },
+  {
+   "id": "5.8",
+   "changes": [
+    "reorder",
+    "reword",
+    "addContent",
+    "renameClass",
+    "extract",
+    "extract",
+    "addContent",
+    "extract",
+    "wrap",
+    "removeOld",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 36,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "start image-alt old5-24 g111",
+     "overview color-contrast g21 g29 g25 g148 g18 g111",
+     "traces color-contrast g21 g29 g25 g189 g19 g111",
+     "trace color-contrast g21 g29 g25 g189 g19 g111",
+     "compare image-alt old5-24 g111"
+    ],
+    "html-hash": [
+     "start image-alt old5-24 g111",
+     "overview color-contrast g21 g29 g25 g148 g18 g111",
+     "traces color-contrast g21 g29 g25 g189 g19 g111",
+     "trace color-contrast g21 g29 g25 g189 g19 g111",
+     "compare image-alt old5-24 g111"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "5.9",
+   "changes": [
+    "retag",
+    "renameClass",
+    "remove",
+    "addContent",
+    "removeOld",
+    "removeOld",
+    "reformat"
+   ],
+   "defects": [
+    "lowContrast",
+    "lowContrast"
+   ],
+   "truth": [
+    "trace color-contrast g50 g196 g19 g111"
+   ],
+   "old": 43,
+   "flagged": {
+    "rule-count": [
+     "trace color-contrast g98 g58 g196 g19 g111"
+    ],
+    "selector": [
+     "trace color-contrast g50 g196 g19 g111",
+     "trace color-contrast g98 g58 g196 g19 g111"
+    ],
+    "html-hash": [
+     "overview button-name old5-1 g18 g111",
+     "trace color-contrast g50 g196 g19 g111",
+     "trace color-contrast g98 g58 g196 g19 g111"
+    ],
+    "dom-similarity": [
+     "trace color-contrast g50 g196 g19 g111"
+    ],
+    "dom-similarity-strict": [
+     "trace color-contrast g50 g196 g19 g111",
+     "trace color-contrast g98 g58 g196 g19 g111"
+    ],
+    "source": [
+     "trace color-contrast g50 g196 g19 g111"
+    ]
+   }
+  },
+  {
+   "id": "6.0",
+   "changes": [
+    "retag",
+    "extract",
+    "remove",
+    "reorder",
+    "reorder",
+    "addContent",
+    "removeOld"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 20,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "start label g44 g15 g111",
+     "trace color-contrast g48 g196 g19 g111",
+     "compare label g44 g116 g20 g111"
+    ],
+    "html-hash": [
+     "start label g44 g15 g111",
+     "compare label g44 g116 g20 g111"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "6.1",
+   "changes": [
+    "retag",
+    "retag",
+    "reorder",
+    "remove",
+    "retag",
+    "remove",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [
+    "dropLabel"
+   ],
+   "truth": [],
+   "old": 21,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "trace color-contrast g48 g196 g19 g111",
+     "trace color-contrast g95 g58 g196 g19 g111"
+    ],
+    "html-hash": [],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "6.2",
+   "changes": [
+    "renameClass",
+    "addContent",
+    "remove",
+    "renameClass",
+    "extract",
+    "extract",
+    "addContent",
+    "reword",
+    "removeOld"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 22,
+   "flagged": {
+    "rule-count": [],
+    "selector": [],
+    "html-hash": [
+     "trace button-name old6-17 g196 g19 g111"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "6.3",
+   "changes": [
+    "addContent",
+    "wrap",
+    "wrap",
+    "reword",
+    "remove",
+    "wrap",
+    "renameClass",
+    "retag",
+    "removeOld",
+    "reformat"
+   ],
+   "defects": [
+    "dropLabel",
+    "lowContrast"
+   ],
+   "truth": [],
+   "old": 20,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "start label g44 g15 g111",
+     "compare label g44 g116 g20 g111"
+    ],
+    "html-hash": [
+     "start label g44 g15 g111",
+     "compare label g44 g116 g20 g111"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "6.4",
+   "changes": [
+    "reword",
+    "wrap",
+    "reword",
+    "extract",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 19,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "start label g44 g15 g111",
+     "compare label g44 g116 g20 g111"
+    ],
+    "html-hash": [
+     "start label g44 g15 g111",
+     "compare label g44 g116 g20 g111"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "6.5",
+   "changes": [
+    "remove",
+    "wrap",
+    "reword",
+    "extract",
+    "wrap",
+    "reorder",
+    "removeOld",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [
+    "badRole",
+    "badElement"
+   ],
+   "truth": [
+    "overview link-name inj4 g25 g148 g18 g111",
+    "traces link-name inj4 g25 g189 g19 g111",
+    "trace link-name inj4 g25 g189 g19 g111"
+   ],
+   "old": 18,
+   "flagged": {
+    "rule-count": [
+     "overview link-name inj4 g25 g148 g18 g111",
+     "traces link-name inj4 g25 g189 g19 g111",
+     "trace link-name inj4 g25 g189 g19 g111"
+    ],
+    "selector": [
+     "start label g44 g15 g111",
+     "overview color-contrast g35 g25 g148 g18 g111",
+     "overview link-name inj4 g25 g148 g18 g111",
+     "traces color-contrast g35 g25 g189 g19 g111",
+     "traces link-name inj4 g25 g189 g19 g111",
+     "trace color-contrast g35 g25 g189 g19 g111",
+     "trace link-name inj4 g25 g189 g19 g111",
+     "compare label g44 g116 g20 g111"
+    ],
+    "html-hash": [
+     "start label g44 g15 g111",
+     "overview color-contrast g35 g25 g148 g18 g111",
+     "overview link-name inj4 g25 g148 g18 g111",
+     "traces color-contrast g35 g25 g189 g19 g111",
+     "traces link-name inj4 g25 g189 g19 g111",
+     "trace color-contrast g35 g25 g189 g19 g111",
+     "trace link-name inj4 g25 g189 g19 g111",
+     "compare label g44 g116 g20 g111"
+    ],
+    "dom-similarity": [
+     "overview link-name inj4 g25 g148 g18 g111",
+     "traces link-name inj4 g25 g189 g19 g111",
+     "trace link-name inj4 g25 g189 g19 g111"
+    ],
+    "dom-similarity-strict": [
+     "overview link-name inj4 g25 g148 g18 g111",
+     "traces link-name inj4 g25 g189 g19 g111",
+     "trace link-name inj4 g25 g189 g19 g111"
+    ],
+    "source": [
+     "overview link-name inj4 g25 g148 g18 g111",
+     "traces link-name inj4 g25 g189 g19 g111",
+     "trace link-name inj4 g25 g189 g19 g111"
+    ]
+   }
+  },
+  {
+   "id": "6.6",
+   "changes": [
+    "remove",
+    "reword",
+    "retag",
+    "wrap",
+    "removeOld",
+    "removeOld",
+    "removeOld",
+    "reformat"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 20,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "start label g44 g15 g111",
+     "overview aria-roles g145 g155 g18 g111",
+     "overview aria-roles g145 g179 g18 g111",
+     "compare label g44 g116 g20 g111"
+    ],
+    "html-hash": [
+     "start button-name old6-1 g15 g111",
+     "start label g44 g15 g111",
+     "overview aria-roles g145 g155 g18 g111",
+     "overview aria-roles g145 g179 g18 g111",
+     "trace button-name old6-17 g196 g19 g111",
+     "compare button-name old6-1 g116 g20 g111",
+     "compare label g44 g116 g20 g111"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "6.7",
+   "changes": [
+    "renameClass",
+    "extract",
+    "retag",
+    "wrap",
+    "addContent",
+    "addContent",
+    "removeOld"
+   ],
+   "defects": [
+    "dropLabel",
+    "badRole"
+   ],
+   "truth": [
+    "start aria-roles g38 g15 g111",
+    "trace button-name g100 g58 g196 g19 g111",
+    "compare aria-roles g38 g116 g20 g111"
+   ],
+   "old": 22,
+   "flagged": {
+    "rule-count": [
+     "start aria-roles g38 g15 g111",
+     "trace button-name g100 g58 g196 g19 g111",
+     "compare aria-roles g38 g116 g20 g111"
+    ],
+    "selector": [
+     "start aria-roles g38 g15 g111",
+     "overview aria-roles g145 g179 g18 g111",
+     "overview color-contrast g35 g25 g148 g18 g111",
+     "traces color-contrast g35 g25 g189 g19 g111",
+     "trace button-name old6-17 g196 g19 g111",
+     "trace button-name g100 g58 g196 g19 g111",
+     "trace color-contrast g35 g25 g189 g19 g111",
+     "trace color-contrast g48 g196 g19 g111",
+     "trace target-size g100 g58 g196 g19 g111",
+     "compare aria-roles g112 g20 g111",
+     "compare aria-roles g38 g116 g20 g111"
+    ],
+    "html-hash": [
+     "start aria-roles g38 g15 g111",
+     "trace button-name old6-17 g196 g19 g111",
+     "trace button-name g100 g58 g196 g19 g111",
+     "trace color-contrast g48 g196 g19 g111",
+     "trace target-size g100 g58 g196 g19 g111",
+     "compare aria-roles g112 g20 g111",
+     "compare aria-roles g38 g116 g20 g111"
+    ],
+    "dom-similarity": [
+     "start aria-roles g38 g15 g111",
+     "trace button-name g100 g58 g196 g19 g111",
+     "compare aria-roles g38 g116 g20 g111"
+    ],
+    "dom-similarity-strict": [
+     "start aria-roles g38 g15 g111",
+     "trace button-name g100 g58 g196 g19 g111",
+     "compare aria-roles g38 g116 g20 g111"
+    ],
+    "source": [
+     "start aria-roles g38 g15 g111",
+     "trace button-name g100 g58 g196 g19 g111",
+     "compare aria-roles g38 g116 g20 g111"
+    ]
+   }
+  },
+  {
+   "id": "6.8",
+   "changes": [
+    "remove",
+    "reword",
+    "renameClass",
+    "reword",
+    "addContent",
+    "retag",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 21,
+   "flagged": {
+    "rule-count": [],
+    "selector": [],
+    "html-hash": [
+     "start button-name old6-1 g15 g111",
+     "compare button-name old6-1 g116 g20 g111"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "6.9",
+   "changes": [
+    "reorder",
+    "remove",
+    "wrap",
+    "remove",
+    "extract",
+    "extract",
+    "wrap",
+    "retag",
+    "reorder",
+    "retag",
+    "removeOld"
+   ],
+   "defects": [
+    "lowContrast"
+   ],
+   "truth": [
+    "trace color-contrast g49 g196 g19 g111"
+   ],
+   "old": 21,
+   "flagged": {
+    "rule-count": [
+     "trace color-contrast g95 g58 g196 g19 g111"
+    ],
+    "selector": [
+     "overview aria-roles g145 g155 g18 g111",
+     "trace color-contrast g48 g196 g19 g111",
+     "trace color-contrast g49 g196 g19 g111",
+     "trace color-contrast g95 g58 g196 g19 g111"
+    ],
+    "html-hash": [
+     "overview aria-roles g145 g155 g18 g111",
+     "trace color-contrast g49 g196 g19 g111"
+    ],
+    "dom-similarity": [
+     "trace color-contrast g49 g196 g19 g111"
+    ],
+    "dom-similarity-strict": [
+     "trace color-contrast g49 g196 g19 g111"
+    ],
+    "source": [
+     "trace color-contrast g49 g196 g19 g111"
+    ]
+   }
+  },
+  {
+   "id": "7.0",
+   "changes": [
+    "reword",
+    "remove",
+    "renameClass",
+    "addContent",
+    "remove",
+    "reorder",
+    "remove",
+    "extract",
+    "retag",
+    "retag",
+    "removeOld",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 23,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "compare color-contrast g114 g20 g111"
+    ],
+    "html-hash": [
+     "trace link-name old7-20 g196 g19 g111",
+     "compare color-contrast g114 g20 g111"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "7.1",
+   "changes": [
+    "addContent",
+    "wrap",
+    "retag",
+    "reorder",
+    "reword",
+    "renameClass",
+    "remove",
+    "removeOld"
+   ],
+   "defects": [
+    "badElement",
+    "badElement"
+   ],
+   "truth": [
+    "start select-name inj6 g15 g111",
+    "trace image-alt inj8 g196 g19 g111",
+    "compare select-name inj6 g116 g20 g111"
+   ],
+   "old": 23,
+   "flagged": {
+    "rule-count": [
+     "start select-name inj6 g15 g111",
+     "trace image-alt inj8 g196 g19 g111",
+     "compare select-name inj6 g116 g20 g111"
+    ],
+    "selector": [
+     "start select-name inj6 g15 g111",
+     "overview color-contrast g35 g25 g148 g18 g111",
+     "traces color-contrast g35 g25 g189 g19 g111",
+     "trace color-contrast g35 g25 g189 g19 g111",
+     "trace image-alt old7-0 g196 g19 g111",
+     "trace image-alt inj8 g196 g19 g111",
+     "compare select-name inj6 g116 g20 g111"
+    ],
+    "html-hash": [
+     "start select-name inj6 g15 g111",
+     "trace image-alt old7-0 g196 g19 g111",
+     "trace image-alt inj8 g196 g19 g111",
+     "compare select-name inj6 g116 g20 g111"
+    ],
+    "dom-similarity": [
+     "start select-name inj6 g15 g111",
+     "trace image-alt inj8 g196 g19 g111",
+     "compare select-name inj6 g116 g20 g111"
+    ],
+    "dom-similarity-strict": [
+     "start select-name inj6 g15 g111",
+     "trace image-alt inj8 g196 g19 g111",
+     "compare select-name inj6 g116 g20 g111"
+    ],
+    "source": [
+     "start select-name inj6 g15 g111",
+     "trace image-alt inj8 g196 g19 g111",
+     "compare select-name inj6 g116 g20 g111"
+    ]
+   }
+  },
+  {
+   "id": "7.2",
+   "changes": [
+    "extract",
+    "addContent",
+    "extract",
+    "reword",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 23,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "start aria-roles g40 g15 g111",
+     "overview color-contrast g35 g25 g148 g18 g111",
+     "overview select-name g22 g30 g25 g148 g18 g111",
+     "traces color-contrast g35 g25 g189 g19 g111",
+     "traces select-name g22 g30 g25 g189 g19 g111",
+     "trace color-contrast g35 g25 g189 g19 g111",
+     "trace select-name g22 g30 g25 g189 g19 g111",
+     "compare color-contrast g114 g20 g111"
+    ],
+    "html-hash": [
+     "start aria-roles g40 g15 g111",
+     "trace button-name old7-25 g196 g19 g111",
+     "compare color-contrast g114 g20 g111"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "7.3",
+   "changes": [
+    "extract",
+    "extract",
+    "retag",
+    "reorder",
+    "remove",
+    "retag",
+    "wrap",
+    "removeOld",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [
+    "lowContrast",
+    "badRole"
+   ],
+   "truth": [
+    "traces color-contrast g89 g195 g19 g111",
+    "trace color-contrast g89 g195 g19 g111",
+    "trace target-size g100 g58 g196 g19 g111"
+   ],
+   "old": 19,
+   "flagged": {
+    "rule-count": [
+     "traces color-contrast g89 g195 g19 g111",
+     "trace color-contrast g89 g195 g19 g111",
+     "trace target-size g100 g58 g196 g19 g111"
+    ],
+    "selector": [
+     "overview color-contrast g35 g25 g148 g18 g111",
+     "overview select-name g22 g30 g25 g148 g18 g111",
+     "traces color-contrast g35 g25 g189 g19 g111",
+     "traces color-contrast g89 g195 g19 g111",
+     "traces select-name g22 g30 g25 g189 g19 g111",
+     "trace button-name old7-25 g196 g19 g111",
+     "trace color-contrast g35 g25 g189 g19 g111",
+     "trace color-contrast g89 g195 g19 g111",
+     "trace link-name old7-20 g196 g19 g111",
+     "trace select-name g22 g30 g25 g189 g19 g111",
+     "trace target-size g100 g58 g196 g19 g111"
+    ],
+    "html-hash": [
+     "traces color-contrast g89 g195 g19 g111",
+     "trace button-name old7-25 g196 g19 g111",
+     "trace color-contrast g89 g195 g19 g111",
+     "trace link-name old7-20 g196 g19 g111",
+     "trace target-size g100 g58 g196 g19 g111"
+    ],
+    "dom-similarity": [
+     "traces color-contrast g89 g195 g19 g111",
+     "trace color-contrast g89 g195 g19 g111",
+     "trace target-size g100 g58 g196 g19 g111"
+    ],
+    "dom-similarity-strict": [
+     "traces color-contrast g89 g195 g19 g111",
+     "trace color-contrast g89 g195 g19 g111",
+     "trace target-size g100 g58 g196 g19 g111"
+    ],
+    "source": [
+     "traces color-contrast g89 g195 g19 g111",
+     "trace color-contrast g89 g195 g19 g111",
+     "trace target-size g100 g58 g196 g19 g111"
+    ]
+   }
+  },
+  {
+   "id": "7.4",
+   "changes": [
+    "reword",
+    "renameClass",
+    "reword",
+    "extract",
+    "reorder",
+    "retag",
+    "renameClass",
+    "extract",
+    "wrap",
+    "wrap",
+    "removeOld"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 26,
+   "flagged": {
+    "rule-count": [],
+    "selector": [],
+    "html-hash": [
+     "compare link-name old7-36 g20 g111"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "7.5",
+   "changes": [
+    "wrap",
+    "reword",
+    "reword",
+    "reword",
+    "reorder",
+    "renameClass",
+    "remove",
+    "removeOld",
+    "reformat"
+   ],
+   "defects": [
+    "badElement"
+   ],
+   "truth": [
+    "start link-name inj4 g111",
+    "overview link-name inj4 g111",
+    "traces link-name inj4 g111",
+    "trace link-name inj4 g111",
+    "compare link-name inj4 g111"
+   ],
+   "old": 25,
+   "flagged": {
+    "rule-count": [
+     "start link-name inj4 g111",
+     "overview link-name inj4 g111",
+     "traces link-name old7-12 g19 g111",
+     "compare link-name old7-36 g20 g111"
+    ],
+    "selector": [
+     "start link-name inj4 g111",
+     "overview link-name inj4 g111",
+     "traces link-name inj4 g111",
+     "trace link-name inj4 g111",
+     "trace link-name old7-12 g19 g111",
+     "compare link-name inj4 g111"
+    ],
+    "html-hash": [
+     "start link-name inj4 g111",
+     "overview aria-roles g151 g18 g111",
+     "overview link-name inj4 g111",
+     "traces link-name inj4 g111",
+     "trace link-name inj4 g111",
+     "trace link-name old7-12 g19 g111",
+     "compare link-name inj4 g111"
+    ],
+    "dom-similarity": [
+     "start link-name inj4 g111",
+     "overview link-name inj4 g111",
+     "traces link-name inj4 g111",
+     "trace link-name inj4 g111",
+     "compare link-name inj4 g111"
+    ],
+    "dom-similarity-strict": [
+     "start link-name inj4 g111",
+     "overview link-name inj4 g111",
+     "traces link-name inj4 g111",
+     "trace link-name inj4 g111",
+     "compare link-name inj4 g111"
+    ],
+    "source": [
+     "start link-name inj4 g111",
+     "overview link-name inj4 g111",
+     "traces link-name inj4 g111",
+     "trace link-name inj4 g111",
+     "compare link-name inj4 g111"
+    ]
+   }
+  },
+  {
+   "id": "7.6",
+   "changes": [
+    "extract",
+    "wrap",
+    "renameClass",
+    "retag",
+    "renameClass",
+    "retag",
+    "extract",
+    "retag",
+    "removeOld",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 24,
+   "flagged": {
+    "rule-count": [],
+    "selector": [],
+    "html-hash": [
+     "overview select-name old7-62 g25 g148 g18 g111",
+     "traces select-name old7-62 g25 g189 g19 g111",
+     "trace select-name old7-62 g25 g189 g19 g111"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "7.7",
+   "changes": [
+    "addContent",
+    "renameClass",
+    "remove",
+    "remove",
+    "addContent",
+    "reorder",
+    "retag",
+    "removeOld",
+    "reformat"
+   ],
+   "defects": [
+    "badRole"
+   ],
+   "truth": [
+    "overview aria-roles g149 g18 g111"
+   ],
+   "old": 22,
+   "flagged": {
+    "rule-count": [
+     "overview aria-roles g151 g18 g111"
+    ],
+    "selector": [
+     "overview aria-roles g149 g18 g111",
+     "overview color-contrast g35 g25 g148 g18 g111",
+     "traces color-contrast g35 g25 g189 g19 g111",
+     "trace color-contrast g35 g25 g189 g19 g111"
+    ],
+    "html-hash": [
+     "overview aria-roles g149 g18 g111",
+     "overview color-contrast g35 g25 g148 g18 g111",
+     "traces color-contrast g35 g25 g189 g19 g111",
+     "trace color-contrast g35 g25 g189 g19 g111"
+    ],
+    "dom-similarity": [
+     "overview aria-roles g149 g18 g111"
+    ],
+    "dom-similarity-strict": [
+     "overview aria-roles g149 g18 g111"
+    ],
+    "source": [
+     "overview aria-roles g149 g18 g111"
+    ]
+   }
+  },
+  {
+   "id": "7.8",
+   "changes": [
+    "addContent",
+    "renameClass",
+    "retag",
+    "remove",
+    "reword",
+    "removeOld",
+    "removeOld",
+    "reformat"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 22,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "overview color-contrast g35 g25 g148 g18 g111",
+     "traces color-contrast g35 g25 g189 g19 g111",
+     "trace color-contrast g35 g25 g189 g19 g111"
+    ],
+    "html-hash": [
+     "trace button-name old7-25 g196 g19 g111"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "7.9",
+   "changes": [
+    "reword",
+    "reword",
+    "addContent",
+    "remove",
+    "extract",
+    "retag",
+    "removeOld"
+   ],
+   "defects": [
+    "dropLabel"
+   ],
+   "truth": [
+    "trace target-size g100 g58 g196 g19 g111"
+   ],
+   "old": 24,
+   "flagged": {
+    "rule-count": [
+     "trace target-size g100 g58 g196 g19 g111"
+    ],
+    "selector": [
+     "trace label old7-51 g25 g189 g19 g111",
+     "trace target-size g100 g58 g196 g19 g111"
+    ],
+    "html-hash": [
+     "trace label old7-51 g25 g189 g19 g111",
+     "trace target-size g100 g58 g196 g19 g111"
+    ],
+    "dom-similarity": [
+     "trace target-size g100 g58 g196 g19 g111"
+    ],
+    "dom-similarity-strict": [
+     "trace target-size g100 g58 g196 g19 g111"
+    ],
+    "source": [
+     "trace target-size g100 g58 g196 g19 g111"
+    ]
+   }
+  },
+  {
+   "id": "8.0",
+   "changes": [
+    "remove",
+    "reword",
+    "reword",
+    "renameClass",
+    "extract",
+    "reorder",
+    "reorder",
+    "addContent",
+    "wrap",
+    "removeOld",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 37,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "overview color-contrast g27 g25 g148 g18 g111",
+     "overview color-contrast g21 g29 g25 g148 g18 g111",
+     "traces color-contrast g27 g25 g189 g19 g111",
+     "traces color-contrast g21 g29 g25 g189 g19 g111",
+     "trace aria-roles g109 g58 g196 g19 g111",
+     "trace aria-roles g79 g196 g19 g111",
+     "trace color-contrast g27 g25 g189 g19 g111",
+     "trace color-contrast g21 g29 g25 g189 g19 g111"
+    ],
+    "html-hash": [
+     "overview color-contrast g27 g25 g148 g18 g111",
+     "overview color-contrast g21 g29 g25 g148 g18 g111",
+     "traces color-contrast g27 g25 g189 g19 g111",
+     "traces color-contrast g21 g29 g25 g189 g19 g111",
+     "trace aria-roles g109 g58 g196 g19 g111",
+     "trace aria-roles g79 g196 g19 g111",
+     "trace color-contrast g27 g25 g189 g19 g111",
+     "trace color-contrast g21 g29 g25 g189 g19 g111"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "8.1",
+   "changes": [
+    "wrap",
+    "wrap",
+    "retag",
+    "extract",
+    "extract",
+    "reorder",
+    "renameClass",
+    "retag",
+    "remove",
+    "renameClass",
+    "removeOld",
+    "removeOld",
+    "removeOld",
+    "reformat"
+   ],
+   "defects": [
+    "badRole"
+   ],
+   "truth": [],
+   "old": 38,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "overview color-contrast g27 g25 g148 g18 g111",
+     "overview color-contrast g35 g25 g148 g18 g111",
+     "traces aria-roles g188 g19 g111",
+     "traces color-contrast g27 g25 g189 g19 g111",
+     "traces color-contrast g35 g25 g189 g19 g111",
+     "trace aria-roles g188 g19 g111",
+     "trace color-contrast g27 g25 g189 g19 g111",
+     "trace color-contrast g35 g25 g189 g19 g111"
+    ],
+    "html-hash": [
+     "overview color-contrast g27 g25 g148 g18 g111",
+     "overview color-contrast g35 g25 g148 g18 g111",
+     "traces aria-roles g188 g19 g111",
+     "traces color-contrast g27 g25 g189 g19 g111",
+     "traces color-contrast g35 g25 g189 g19 g111",
+     "trace aria-roles g188 g19 g111",
+     "trace color-contrast g27 g25 g189 g19 g111",
+     "trace color-contrast g35 g25 g189 g19 g111"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "8.2",
+   "changes": [
+    "reword",
+    "reword",
+    "reword",
+    "wrap",
+    "renameClass",
+    "addContent",
+    "reorder",
+    "renameClass",
+    "reorder",
+    "renameClass",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 42,
+   "flagged": {
+    "rule-count": [],
+    "selector": [],
+    "html-hash": [
+     "start label g44 g15 g111",
+     "traces aria-roles g190 g19 g111",
+     "trace aria-roles g190 g19 g111",
+     "compare label g44 g116 g20 g111"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "8.3",
+   "changes": [
+    "extract",
+    "extract",
+    "extract",
+    "retag",
+    "reorder",
+    "removeOld",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [
+    "badElement"
+   ],
+   "truth": [
+    "traces label inj3 g195 g19 g111",
+    "trace label inj3 g195 g19 g111"
+   ],
+   "old": 39,
+   "flagged": {
+    "rule-count": [
+     "traces label inj3 g195 g19 g111"
+    ],
+    "selector": [
+     "traces label inj3 g195 g19 g111",
+     "trace label inj3 g195 g19 g111"
+    ],
+    "html-hash": [
+     "overview color-contrast g149 g18 g111",
+     "traces label inj3 g195 g19 g111",
+     "trace label inj3 g195 g19 g111"
+    ],
+    "dom-similarity": [
+     "traces label inj3 g195 g19 g111"
+    ],
+    "dom-similarity-strict": [
+     "traces label inj3 g195 g19 g111"
+    ],
+    "source": [
+     "traces label inj3 g195 g19 g111",
+     "trace label inj3 g195 g19 g111"
+    ]
+   }
+  },
+  {
+   "id": "8.4",
+   "changes": [
+    "extract",
+    "renameClass",
+    "wrap",
+    "wrap",
+    "reorder",
+    "remove",
+    "wrap",
+    "removeOld"
+   ],
+   "defects": [],
+   "truth": [
+    "overview definition-list g150 g18 g111",
+    "overview dlitem g153 g18 g111"
+   ],
+   "old": 41,
+   "flagged": {
+    "rule-count": [
+     "overview definition-list g150 g18 g111",
+     "overview dlitem g153 g18 g111"
+    ],
+    "selector": [
+     "overview definition-list g150 g18 g111",
+     "overview dlitem g153 g18 g111"
+    ],
+    "html-hash": [
+     "overview definition-list g150 g18 g111",
+     "overview dlitem g153 g18 g111"
+    ],
+    "dom-similarity": [
+     "overview definition-list g150 g18 g111",
+     "overview dlitem g153 g18 g111"
+    ],
+    "dom-similarity-strict": [
+     "overview definition-list g150 g18 g111",
+     "overview dlitem g153 g18 g111"
+    ],
+    "source": [
+     "overview definition-list g150 g18 g111",
+     "overview dlitem g153 g18 g111"
+    ]
+   }
+  },
+  {
+   "id": "8.5",
+   "changes": [
+    "wrap",
+    "remove",
+    "extract",
+    "extract",
+    "reorder",
+    "wrap",
+    "retag",
+    "reword",
+    "remove",
+    "removeOld",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [
+    "dropLabel",
+    "badRole"
+   ],
+   "truth": [
+    "overview aria-roles r3 g18 g111"
+   ],
+   "old": 40,
+   "flagged": {
+    "rule-count": [
+     "overview aria-roles r3 g18 g111"
+    ],
+    "selector": [
+     "overview aria-roles r3 g18 g111"
+    ],
+    "html-hash": [
+     "overview aria-roles r3 g18 g111",
+     "overview button-name old8-9 g25 g148 g18 g111",
+     "traces aria-roles g190 g19 g111",
+     "traces button-name old8-9 g25 g189 g19 g111",
+     "trace aria-roles g190 g19 g111",
+     "trace button-name old8-9 g25 g189 g19 g111"
+    ],
+    "dom-similarity": [
+     "overview aria-roles r3 g18 g111"
+    ],
+    "dom-similarity-strict": [
+     "overview aria-roles r3 g18 g111"
+    ],
+    "source": [
+     "overview aria-roles r3 g18 g111"
+    ]
+   }
+  },
+  {
+   "id": "8.6",
+   "changes": [
+    "addContent",
+    "reorder",
+    "extract",
+    "reorder",
+    "removeOld",
+    "reformat"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 44,
+   "flagged": {
+    "rule-count": [],
+    "selector": [],
+    "html-hash": [],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "8.7",
+   "changes": [
+    "wrap",
+    "extract",
+    "wrap",
+    "extract",
+    "reword",
+    "remove",
+    "wrap",
+    "removeOld",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [
+    "dropLabel",
+    "lowContrast"
+   ],
+   "truth": [
+    "trace color-contrast g50 g196 g19 g111"
+   ],
+   "old": 37,
+   "flagged": {
+    "rule-count": [
+     "trace color-contrast g50 g196 g19 g111"
+    ],
+    "selector": [
+     "trace color-contrast g50 g196 g19 g111"
+    ],
+    "html-hash": [
+     "trace color-contrast g50 g196 g19 g111"
+    ],
+    "dom-similarity": [
+     "trace color-contrast g50 g196 g19 g111"
+    ],
+    "dom-similarity-strict": [
+     "trace color-contrast g50 g196 g19 g111"
+    ],
+    "source": [
+     "trace color-contrast g50 g196 g19 g111"
+    ]
+   }
+  },
+  {
+   "id": "8.8",
+   "changes": [
+    "reword",
+    "reorder",
+    "renameClass",
+    "addContent",
+    "wrap",
+    "reorder",
+    "removeOld"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 45,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "overview color-contrast g35 g25 g148 g18 g111",
+     "traces color-contrast g35 g25 g189 g19 g111",
+     "trace color-contrast g35 g25 g189 g19 g111"
+    ],
+    "html-hash": [
+     "overview button-name old8-9 g25 g148 g18 g111",
+     "traces button-name old8-9 g25 g189 g19 g111",
+     "trace button-name old8-9 g25 g189 g19 g111"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "8.9",
+   "changes": [
+    "reorder",
+    "renameClass",
+    "remove",
+    "reword",
+    "retag",
+    "remove",
+    "addContent",
+    "addContent",
+    "renameClass",
+    "renameClass",
+    "removeOld",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [
+    "lowContrast"
+   ],
+   "truth": [
+    "overview definition-list g150 g18 g111"
+   ],
+   "old": 35,
+   "flagged": {
+    "rule-count": [
+     "overview definition-list g150 g18 g111"
+    ],
+    "selector": [
+     "overview definition-list g150 g18 g111",
+     "trace aria-roles g109 g58 g196 g19 g111",
+     "trace aria-roles g79 g196 g19 g111"
+    ],
+    "html-hash": [
+     "overview definition-list g150 g18 g111",
+     "traces aria-roles g190 g19 g111",
+     "trace aria-roles g190 g19 g111",
+     "trace aria-roles g46 g196 g19 g111",
+     "trace aria-roles g109 g58 g196 g19 g111",
+     "trace aria-roles g79 g196 g19 g111"
+    ],
+    "dom-similarity": [
+     "overview definition-list g150 g18 g111"
+    ],
+    "dom-similarity-strict": [
+     "overview definition-list g150 g18 g111"
+    ],
+    "source": [
+     "overview definition-list g150 g18 g111"
+    ]
+   }
+  },
+  {
+   "id": "9.0",
+   "changes": [
+    "reword",
+    "extract",
+    "renameClass",
+    "renameClass",
+    "renameClass",
+    "reorder",
+    "renameClass",
+    "retag",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 25,
+   "flagged": {
+    "rule-count": [],
+    "selector": [],
+    "html-hash": [
+     "traces button-name old9-1 g19 g111",
+     "trace button-name old9-1 g19 g111"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "9.1",
+   "changes": [
+    "addContent",
+    "reword",
+    "remove",
+    "renameClass",
+    "extract",
+    "remove",
+    "reword",
+    "removeOld",
+    "removeOld",
+    "reformat"
+   ],
+   "defects": [
+    "badElement"
+   ],
+   "truth": [
+    "compare label inj3 g20 g111"
+   ],
+   "old": 25,
+   "flagged": {
+    "rule-count": [
+     "compare label inj3 g20 g111"
+    ],
+    "selector": [
+     "trace button-name g100 g58 g196 g19 g111",
+     "trace target-size g100 g58 g196 g19 g111",
+     "compare label inj3 g20 g111"
+    ],
+    "html-hash": [
+     "traces button-name old9-1 g19 g111",
+     "trace aria-roles g46 g196 g19 g111",
+     "trace button-name old9-1 g19 g111",
+     "compare label inj3 g20 g111"
+    ],
+    "dom-similarity": [
+     "compare label inj3 g20 g111"
+    ],
+    "dom-similarity-strict": [
+     "compare label inj3 g20 g111"
+    ],
+    "source": [
+     "compare label inj3 g20 g111"
+    ]
+   }
+  },
+  {
+   "id": "9.2",
+   "changes": [
+    "reword",
+    "retag",
+    "renameClass",
+    "reword",
+    "renameClass",
+    "retag",
+    "addContent",
+    "retag",
+    "reorder",
+    "extract",
+    "removeOld"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 25,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "overview aria-roles g145 g179 g18 g111",
+     "overview select-name old9-14 g18 g111"
+    ],
+    "html-hash": [
+     "overview color-contrast g33 g25 g148 g18 g111",
+     "overview select-name old9-14 g18 g111",
+     "traces color-contrast g33 g25 g189 g19 g111",
+     "trace button-name g100 g58 g196 g19 g111",
+     "trace color-contrast g33 g25 g189 g19 g111",
+     "trace target-size g100 g58 g196 g19 g111"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "9.3",
+   "changes": [
+    "addContent",
+    "wrap",
+    "extract",
+    "renameClass",
+    "removeOld"
+   ],
+   "defects": [
+    "badElement",
+    "badRole"
+   ],
+   "truth": [
+    "overview aria-roles r4 g25 g148 g18 g111",
+    "traces aria-roles r4 g25 g189 g19 g111",
+    "trace aria-roles r4 g25 g189 g19 g111",
+    "compare select-name inj6 g20 g111"
+   ],
+   "old": 25,
+   "flagged": {
+    "rule-count": [
+     "overview aria-roles g145 g179 g18 g111",
+     "traces aria-roles r4 g25 g189 g19 g111",
+     "trace aria-roles g46 g196 g19 g111",
+     "compare select-name inj6 g20 g111"
+    ],
+    "selector": [
+     "overview aria-roles r4 g25 g148 g18 g111",
+     "traces aria-roles g188 g19 g111",
+     "traces aria-roles r4 g25 g189 g19 g111",
+     "traces button-name old9-1 g19 g111",
+     "trace aria-roles g188 g19 g111",
+     "trace aria-roles r4 g25 g189 g19 g111",
+     "trace button-name old9-1 g19 g111",
+     "trace color-contrast g109 g58 g196 g19 g111",
+     "compare select-name inj6 g20 g111"
+    ],
+    "html-hash": [
+     "overview aria-roles r4 g25 g148 g18 g111",
+     "overview select-name old9-14 g18 g111",
+     "traces aria-roles g188 g19 g111",
+     "traces aria-roles r4 g25 g189 g19 g111",
+     "traces button-name old9-1 g19 g111",
+     "trace aria-roles g188 g19 g111",
+     "trace aria-roles r4 g25 g189 g19 g111",
+     "trace button-name old9-1 g19 g111",
+     "trace color-contrast g109 g58 g196 g19 g111",
+     "compare select-name inj6 g20 g111"
+    ],
+    "dom-similarity": [
+     "overview aria-roles r4 g25 g148 g18 g111",
+     "traces aria-roles r4 g25 g189 g19 g111",
+     "trace aria-roles r4 g25 g189 g19 g111",
+     "compare select-name inj6 g20 g111"
+    ],
+    "dom-similarity-strict": [
+     "overview aria-roles r4 g25 g148 g18 g111",
+     "traces aria-roles r4 g25 g189 g19 g111",
+     "trace aria-roles r4 g25 g189 g19 g111",
+     "compare select-name inj6 g20 g111"
+    ],
+    "source": [
+     "overview aria-roles r4 g25 g148 g18 g111",
+     "traces aria-roles r4 g25 g189 g19 g111",
+     "trace aria-roles r4 g25 g189 g19 g111",
+     "compare select-name inj6 g20 g111"
+    ]
+   }
+  },
+  {
+   "id": "9.4",
+   "changes": [
+    "addContent",
+    "extract",
+    "reorder",
+    "retag",
+    "removeOld",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 24,
+   "flagged": {
+    "rule-count": [],
+    "selector": [],
+    "html-hash": [
+     "traces button-name old9-1 g19 g111",
+     "trace button-name old9-1 g19 g111"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "9.5",
+   "changes": [
+    "wrap",
+    "remove",
+    "reorder",
+    "retag",
+    "remove",
+    "renameClass",
+    "renameClass",
+    "removeOld",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [
+    "lowContrast"
+   ],
+   "truth": [
+    "trace color-contrast g98 g58 g196 g19 g111",
+    "trace color-contrast g99 g58 g196 g19 g111"
+   ],
+   "old": 20,
+   "flagged": {
+    "rule-count": [
+     "trace color-contrast g99 g58 g196 g19 g111",
+     "trace color-contrast g109 g58 g196 g19 g111"
+    ],
+    "selector": [
+     "trace aria-roles g46 g196 g19 g111",
+     "trace color-contrast g98 g58 g196 g19 g111",
+     "trace color-contrast g99 g58 g196 g19 g111"
+    ],
+    "html-hash": [
+     "trace aria-hidden-focus g94 g58 g196 g19 g111",
+     "trace aria-roles g46 g196 g19 g111",
+     "trace color-contrast g98 g58 g196 g19 g111",
+     "trace color-contrast g99 g58 g196 g19 g111"
+    ],
+    "dom-similarity": [
+     "trace color-contrast g98 g58 g196 g19 g111",
+     "trace color-contrast g99 g58 g196 g19 g111"
+    ],
+    "dom-similarity-strict": [
+     "trace color-contrast g98 g58 g196 g19 g111",
+     "trace color-contrast g99 g58 g196 g19 g111"
+    ],
+    "source": [
+     "trace color-contrast g98 g58 g196 g19 g111",
+     "trace color-contrast g99 g58 g196 g19 g111"
+    ]
+   }
+  },
+  {
+   "id": "9.6",
+   "changes": [
+    "extract",
+    "reorder",
+    "wrap",
+    "addContent",
+    "remove",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 24,
+   "flagged": {
+    "rule-count": [],
+    "selector": [],
+    "html-hash": [],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "9.7",
+   "changes": [
+    "remove",
+    "addContent",
+    "reword",
+    "remove",
+    "reword",
+    "removeOld",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [
+    "badRole",
+    "badElement"
+   ],
+   "truth": [
+    "overview aria-roles g151 g18 g111",
+    "overview image-alt inj0 g25 g148 g18 g111",
+    "traces image-alt inj0 g25 g189 g19 g111",
+    "trace image-alt inj0 g25 g189 g19 g111"
+   ],
+   "old": 20,
+   "flagged": {
+    "rule-count": [
+     "overview aria-roles g151 g18 g111",
+     "overview aria-roles g145 g155 g18 g111",
+     "overview aria-roles g145 g162 g18 g111",
+     "overview aria-roles g145 g169 g18 g111",
+     "overview aria-roles g145 g179 g18 g111",
+     "overview image-alt inj0 g25 g148 g18 g111",
+     "traces image-alt inj0 g25 g189 g19 g111",
+     "trace image-alt inj0 g25 g189 g19 g111"
+    ],
+    "selector": [
+     "overview aria-roles g151 g18 g111",
+     "overview color-contrast g33 g25 g148 g18 g111",
+     "overview image-alt inj0 g25 g148 g18 g111",
+     "traces color-contrast g33 g25 g189 g19 g111",
+     "traces image-alt inj0 g25 g189 g19 g111",
+     "trace color-contrast g33 g25 g189 g19 g111",
+     "trace image-alt inj0 g25 g189 g19 g111"
+    ],
+    "html-hash": [
+     "overview aria-roles g151 g18 g111",
+     "overview image-alt inj0 g25 g148 g18 g111",
+     "traces image-alt inj0 g25 g189 g19 g111",
+     "trace image-alt inj0 g25 g189 g19 g111"
+    ],
+    "dom-similarity": [
+     "overview aria-roles g151 g18 g111",
+     "overview image-alt inj0 g25 g148 g18 g111",
+     "traces image-alt inj0 g25 g189 g19 g111",
+     "trace image-alt inj0 g25 g189 g19 g111"
+    ],
+    "dom-similarity-strict": [
+     "overview aria-roles g151 g18 g111",
+     "overview image-alt inj0 g25 g148 g18 g111",
+     "traces image-alt inj0 g25 g189 g19 g111",
+     "trace image-alt inj0 g25 g189 g19 g111"
+    ],
+    "source": [
+     "overview aria-roles g151 g18 g111",
+     "overview image-alt inj0 g25 g148 g18 g111",
+     "traces image-alt inj0 g25 g189 g19 g111",
+     "trace image-alt inj0 g25 g189 g19 g111"
+    ]
+   }
+  },
+  {
+   "id": "9.8",
+   "changes": [
+    "addContent",
+    "extract",
+    "retag",
+    "wrap",
+    "addContent",
+    "addContent",
+    "removeOld",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [],
+   "truth": [
+    "overview dlitem g153 g18 g111"
+   ],
+   "old": 24,
+   "flagged": {
+    "rule-count": [
+     "overview dlitem g153 g18 g111"
+    ],
+    "selector": [
+     "overview dlitem g153 g18 g111",
+     "overview select-name old9-14 g18 g111"
+    ],
+    "html-hash": [
+     "overview dlitem g153 g18 g111",
+     "traces button-name old9-1 g19 g111",
+     "trace button-name old9-1 g19 g111"
+    ],
+    "dom-similarity": [
+     "overview dlitem g153 g18 g111"
+    ],
+    "dom-similarity-strict": [
+     "overview dlitem g153 g18 g111"
+    ],
+    "source": [
+     "overview dlitem g153 g18 g111"
+    ]
+   }
+  },
+  {
+   "id": "9.9",
+   "changes": [
+    "reorder",
+    "extract",
+    "wrap",
+    "wrap",
+    "wrap",
+    "extract",
+    "removeOld",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [
+    "badElement",
+    "dropLabel"
+   ],
+   "truth": [
+    "traces button-name inj1 g19 g111",
+    "trace button-name inj1 g19 g111"
+   ],
+   "old": 25,
+   "flagged": {
+    "rule-count": [
+     "traces button-name old9-1 g19 g111",
+     "trace button-name g100 g58 g196 g19 g111"
+    ],
+    "selector": [
+     "traces button-name inj1 g19 g111",
+     "traces button-name old9-1 g19 g111",
+     "trace button-name inj1 g19 g111",
+     "trace button-name old9-1 g19 g111"
+    ],
+    "html-hash": [
+     "overview select-name old9-38 g18 g111",
+     "traces button-name inj1 g19 g111",
+     "traces button-name old9-1 g19 g111",
+     "trace button-name old9-1 g19 g111"
+    ],
+    "dom-similarity": [
+     "traces button-name old9-1 g19 g111",
+     "trace button-name old9-1 g19 g111"
+    ],
+    "dom-similarity-strict": [
+     "traces button-name old9-1 g19 g111",
+     "trace button-name old9-1 g19 g111"
+    ],
+    "source": [
+     "traces button-name old9-1 g19 g111",
+     "trace button-name old9-1 g19 g111"
+    ]
+   }
+  }
+ ],
+ "failures": []
+}

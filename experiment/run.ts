@@ -18,7 +18,10 @@ const seed = Number(seedArg);
 const WORKERS = 6;
 const PER_BASE = 10;
 // Hard mode: more old defects, larger refactors, and pull requests that fix old defects as they add new ones.
-const SIZE = mode === 'hard' ? { old: [15, 30], changes: [4, 10], fixes: [1, 3] } : { old: [4, 10], changes: [1, 4], fixes: [0, 0] };
+const SIZE =
+  mode === 'hard'
+    ? { old: [15, 30], changes: [4, 10], fixes: [1, 3] }
+    : { old: [4, 10], changes: [1, 4], fixes: [0, 0] };
 
 interface Revision {
   clean: Files;
@@ -35,12 +38,16 @@ const started = Date.now();
 async function reformat(files: Files, rng: Rng): Promise<void> {
   const width = [70, 90, 120][range(rng, 0, 2)]!;
   for (const [file, code] of files) {
-    if (file.endsWith('.tsx') && rng() < 0.7) files.set(file, await format(code, { parser: 'typescript', printWidth: width, singleQuote: true }));
+    if (file.endsWith('.tsx') && rng() < 0.7)
+      files.set(file, await format(code, { parser: 'typescript', printWidth: width, singleQuote: true }));
   }
 }
 
 async function evaluate(files: Files, ids: Ids, worker: number): Promise<Revision> {
-  return { clean: files, violations: await scan(app, browser, await bundle(app, files, ids, path.join(work, String(worker)))) };
+  return {
+    clean: files,
+    violations: await scan(app, browser, await bundle(app, files, ids, path.join(work, String(worker)))),
+  };
 }
 
 // A group is one starting revision, with old defects in it, and several pull requests against it.
@@ -61,7 +68,8 @@ async function group(g: number, worker: number): Promise<void> {
   for (let i = 0; i < PER_BASE && g * PER_BASE + i < Number(prs); i++) {
     const files = new Map(start);
     const changes = apply(files, HARMLESS, range(rng, SIZE.changes[0]!, SIZE.changes[1]!), rng, 'r');
-    if (mode === 'hard') changes.push(...apply(files, FIXES, range(rng, SIZE.fixes[0]!, SIZE.fixes[1]!), rng, 'fix'));
+    if (mode === 'hard')
+      changes.push(...apply(files, FIXES, range(rng, SIZE.fixes[0]!, SIZE.fixes[1]!), rng, 'fix'));
     const defects = i % 2 ? apply(files, DEFECTS, range(rng, 1, 2), rng, 'inj') : [];
     const h = strip(files);
     if (rng() < 0.25) {
@@ -78,7 +86,16 @@ async function group(g: number, worker: number): Promise<void> {
         truth: [...truth],
         old: new Set(head.violations.map(truthKey).filter((k) => known.has(k))).size,
         flagged: Object.fromEntries(
-          MATCHERS.map((m) => [m.name, [...new Set(m.findNew(base.violations, head.violations, { base: base.clean, head: head.clean }).map((v) => truthKey(v as RawViolation)))]]),
+          MATCHERS.map((m) => [
+            m.name,
+            [
+              ...new Set(
+                m
+                  .findNew(base.violations, head.violations, { base: base.clean, head: head.clean })
+                  .map((v) => truthKey(v as RawViolation)),
+              ),
+            ],
+          ]),
         ),
       });
     } catch (e) {

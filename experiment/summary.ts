@@ -48,13 +48,23 @@ export function summarise(app: string, seed: number, trials: Trial[], failures: 
       reported += t.flagged[m]!.length;
       hit += t.flagged[m]!.filter((k) => t.truth.includes(k)).length;
     }
-    lines.push(`| ${m} | ${rate(fails, clean.length)} | ${rate(total - hit, total)} | ${rate(hit, reported)} |`);
+    lines.push(
+      `| ${m} | ${rate(fails, clean.length)} | ${rate(total - hit, total)} | ${rate(hit, reported)} |`,
+    );
   }
 
-  lines.push('', 'Harmless PRs that fail, by change they contain:', '', `| Change | PRs | ${names.join(' | ')} |`, `|---|---|${names.map(() => '---').join('|')}|`);
+  lines.push(
+    '',
+    'Harmless PRs that fail, by change they contain:',
+    '',
+    `| Change | PRs | ${names.join(' | ')} |`,
+    `|---|---|${names.map(() => '---').join('|')}|`,
+  );
   for (const c of [...new Set(clean.flatMap((t) => t.changes))].sort()) {
     const with_ = clean.filter((t) => t.changes.includes(c));
-    lines.push(`| ${c} | ${with_.length} | ${names.map((m) => with_.filter((t) => t.flagged[m]!.length).length).join(' | ')} |`);
+    lines.push(
+      `| ${c} | ${with_.length} | ${names.map((m) => with_.filter((t) => t.flagged[m]!.length).length).join(' | ')} |`,
+    );
   }
   if (failures.length) lines.push('', 'Left out:', '', ...failures.map((f) => '- ' + f));
   return lines.join('\n') + '\n';

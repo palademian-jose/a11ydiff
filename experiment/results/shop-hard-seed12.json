@@ -1,0 +1,7598 @@
+{
+ "app": "shop",
+ "mode": "hard",
+ "seed": 12,
+ "trials": [
+  {
+   "id": "0.0",
+   "changes": [
+    "renameClass",
+    "addContent",
+    "wrap",
+    "wrap",
+    "extract",
+    "addContent",
+    "wrap",
+    "reorder",
+    "reword",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 36,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "catalog button-name g30 g28 g1 g44",
+     "catalog color-contrast g37 g70 g5 g44",
+     "catalog image-alt g34 g70 g5 g44",
+     "catalog select-name g66 g5 g44",
+     "checkout color-contrast g8 g76 g4 g44",
+     "checkout color-contrast g8 g80 g4 g44"
+    ],
+    "html-hash": [
+     "catalog button-name g30 g28 g1 g44",
+     "catalog color-contrast g37 g70 g5 g44",
+     "catalog image-alt g34 g70 g5 g44",
+     "catalog select-name g66 g5 g44",
+     "checkout color-contrast g8 g80 g4 g44",
+     "checkout color-contrast g8 g81 g4 g44"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "0.1",
+   "changes": [
+    "reword",
+    "extract",
+    "wrap",
+    "renameClass",
+    "remove",
+    "retag",
+    "removeOld",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [
+    "dropLabel"
+   ],
+   "truth": [],
+   "old": 9,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "catalog button-name g30 g28 g1 g44",
+     "catalog color-contrast g13 g6 g44",
+     "cart label old0-43 g6 g44",
+     "checkout color-contrast g13 g6 g44"
+    ],
+    "html-hash": [
+     "catalog button-name g30 g28 g1 g44",
+     "catalog color-contrast g13 g6 g44",
+     "cart label old0-43 g6 g44",
+     "checkout color-contrast g13 g6 g44"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "0.2",
+   "changes": [
+    "wrap",
+    "extract",
+    "reorder",
+    "remove",
+    "wrap",
+    "removeOld",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 33,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "catalog color-contrast g13 g6 g44",
+     "catalog select-name g66 g5 g44",
+     "cart button-name g30 g53 g3 g44",
+     "cart color-contrast g59 g3 g44",
+     "cart color-contrast g13 g6 g44",
+     "checkout aria-roles g82 g4 g44",
+     "checkout color-contrast g8 g81 g4 g44",
+     "checkout color-contrast g13 g6 g44"
+    ],
+    "html-hash": [
+     "catalog select-name g66 g5 g44",
+     "cart button-name g30 g53 g3 g44",
+     "cart color-contrast g59 g3 g44",
+     "checkout aria-roles g82 g4 g44",
+     "checkout color-contrast g8 g81 g4 g44"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "0.3",
+   "changes": [
+    "extract",
+    "extract",
+    "reorder",
+    "addContent",
+    "addContent",
+    "reorder",
+    "retag",
+    "retag",
+    "remove",
+    "addContent",
+    "removeOld"
+   ],
+   "defects": [
+    "badRole"
+   ],
+   "truth": [
+    "catalog aria-roles g16 g6 g44",
+    "cart aria-roles g16 g6 g44",
+    "checkout aria-roles g16 g6 g44"
+   ],
+   "old": 37,
+   "flagged": {
+    "rule-count": [
+     "catalog aria-roles g16 g6 g44",
+     "cart aria-roles g16 g6 g44",
+     "checkout aria-roles g16 g6 g44"
+    ],
+    "selector": [
+     "catalog aria-roles g16 g6 g44",
+     "catalog color-contrast g13 g6 g44",
+     "cart aria-roles g16 g6 g44",
+     "cart color-contrast g59 g3 g44",
+     "cart color-contrast g13 g6 g44",
+     "checkout aria-roles g82 g4 g44",
+     "checkout aria-roles g16 g6 g44",
+     "checkout color-contrast g13 g6 g44"
+    ],
+    "html-hash": [
+     "catalog aria-roles g16 g6 g44",
+     "cart aria-roles g16 g6 g44",
+     "cart color-contrast g59 g3 g44",
+     "checkout aria-roles g82 g4 g44",
+     "checkout aria-roles g16 g6 g44"
+    ],
+    "dom-similarity": [
+     "catalog aria-roles g16 g6 g44",
+     "cart aria-roles g16 g6 g44",
+     "checkout aria-roles g16 g6 g44"
+    ],
+    "dom-similarity-strict": [
+     "catalog aria-roles g16 g6 g44",
+     "cart aria-roles g16 g6 g44",
+     "checkout aria-roles g16 g6 g44"
+    ],
+    "source": [
+     "catalog aria-roles g16 g6 g44",
+     "cart aria-roles g16 g6 g44",
+     "checkout aria-roles g16 g6 g44"
+    ]
+   }
+  },
+  {
+   "id": "0.4",
+   "changes": [
+    "extract",
+    "reword",
+    "extract",
+    "reword",
+    "retag",
+    "addContent",
+    "renameClass",
+    "removeOld",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 37,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "checkout image-alt g89 g4 g44",
+     "checkout image-alt g90 g4 g44"
+    ],
+    "html-hash": [
+     "checkout image-alt g89 g4 g44",
+     "checkout image-alt g90 g4 g44"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "0.5",
+   "changes": [
+    "wrap",
+    "extract",
+    "reword",
+    "renameClass",
+    "retag",
+    "extract",
+    "reorder",
+    "remove",
+    "reorder",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [
+    "dropLabel",
+    "badRole"
+   ],
+   "truth": [
+    "checkout aria-roles r0 g4 g44"
+   ],
+   "old": 34,
+   "flagged": {
+    "rule-count": [
+     "checkout aria-roles r0 g4 g44"
+    ],
+    "selector": [
+     "catalog select-name g66 g5 g44",
+     "checkout aria-roles g82 g4 g44",
+     "checkout aria-roles r0 g4 g44",
+     "checkout color-contrast g8 g80 g4 g44"
+    ],
+    "html-hash": [
+     "catalog select-name g66 g5 g44",
+     "checkout aria-roles g82 g4 g44",
+     "checkout aria-roles r0 g4 g44",
+     "checkout color-contrast g8 g81 g4 g44"
+    ],
+    "dom-similarity": [
+     "checkout aria-roles r0 g4 g44"
+    ],
+    "dom-similarity-strict": [
+     "checkout aria-roles r0 g4 g44"
+    ],
+    "source": [
+     "checkout aria-roles r0 g4 g44"
+    ]
+   }
+  },
+  {
+   "id": "0.6",
+   "changes": [
+    "retag",
+    "reorder",
+    "wrap",
+    "remove",
+    "addContent",
+    "renameClass",
+    "removeOld",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 38,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "catalog label old0-27 g5 g44",
+     "cart aria-roles g45 g3 g44",
+     "cart button-name g30 g28 g1 g44",
+     "cart button-name g30 g53 g3 g44",
+     "cart color-contrast g59 g3 g44",
+     "checkout aria-roles g82 g4 g44",
+     "checkout color-contrast g8 g81 g4 g44"
+    ],
+    "html-hash": [
+     "catalog label old0-27 g5 g44",
+     "catalog select-name old0-14 g44",
+     "cart aria-roles g45 g3 g44",
+     "cart button-name g30 g28 g1 g44",
+     "cart button-name g30 g53 g3 g44",
+     "cart color-contrast g59 g3 g44",
+     "cart select-name old0-14 g44",
+     "checkout aria-roles g82 g4 g44",
+     "checkout color-contrast g8 g81 g4 g44",
+     "checkout select-name old0-14 g44"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "0.7",
+   "changes": [
+    "renameClass",
+    "addContent",
+    "reorder",
+    "extract",
+    "wrap",
+    "reorder",
+    "reword",
+    "addContent",
+    "reword",
+    "removeOld"
+   ],
+   "defects": [
+    "badElement"
+   ],
+   "truth": [
+    "cart button-name inj1 g3 g44"
+   ],
+   "old": 39,
+   "flagged": {
+    "rule-count": [
+     "cart button-name inj1 g3 g44",
+     "cart button-name g30 g53 g3 g44",
+     "cart button-name g30 g28 g1 g44"
+    ],
+    "selector": [
+     "catalog color-contrast g13 g6 g44",
+     "cart button-name inj1 g3 g44",
+     "cart color-contrast g13 g6 g44",
+     "checkout color-contrast g13 g6 g44"
+    ],
+    "html-hash": [
+     "cart button-name inj1 g3 g44"
+    ],
+    "dom-similarity": [
+     "cart button-name inj1 g3 g44"
+    ],
+    "dom-similarity-strict": [
+     "cart button-name inj1 g3 g44"
+    ],
+    "source": [
+     "cart button-name inj1 g3 g44"
+    ]
+   }
+  },
+  {
+   "id": "0.8",
+   "changes": [
+    "extract",
+    "retag",
+    "wrap",
+    "reword",
+    "renameClass",
+    "extract",
+    "renameClass",
+    "extract",
+    "removeOld"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 39,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "cart color-contrast g59 g3 g44",
+     "checkout color-contrast g8 g80 g4 g44",
+     "checkout color-contrast g8 g81 g4 g44",
+     "checkout image-alt g89 g4 g44",
+     "checkout image-alt g90 g4 g44"
+    ],
+    "html-hash": [
+     "cart color-contrast g59 g3 g44",
+     "checkout color-contrast g8 g81 g4 g44",
+     "checkout image-alt g89 g4 g44",
+     "checkout image-alt g90 g4 g44"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "0.9",
+   "changes": [
+    "wrap",
+    "retag",
+    "reword",
+    "reorder",
+    "retag",
+    "renameClass",
+    "reword",
+    "removeOld",
+    "reformat"
+   ],
+   "defects": [
+    "dropLabel"
+   ],
+   "truth": [],
+   "old": 36,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "catalog image-alt g34 g70 g5 g44",
+     "catalog select-name g66 g5 g44",
+     "cart color-contrast g52 g3 g44"
+    ],
+    "html-hash": [
+     "catalog image-alt g34 g70 g5 g44",
+     "catalog label old0-27 g5 g44",
+     "catalog select-name g66 g5 g44",
+     "cart color-contrast g52 g3 g44",
+     "cart color-contrast g59 g3 g44"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "1.0",
+   "changes": [
+    "remove",
+    "addContent",
+    "addContent",
+    "addContent",
+    "renameClass",
+    "reword",
+    "extract",
+    "reword",
+    "renameClass",
+    "removeOld",
+    "reformat"
+   ],
+   "defects": [],
+   "truth": [
+    "catalog target-size r3 g70 g5 g44"
+   ],
+   "old": 38,
+   "flagged": {
+    "rule-count": [
+     "catalog target-size r3 g70 g5 g44"
+    ],
+    "selector": [
+     "catalog target-size r3 g70 g5 g44",
+     "checkout color-contrast g8 g81 g4 g44"
+    ],
+    "html-hash": [
+     "catalog aria-roles g35 g70 g5 g44",
+     "catalog select-name old1-38 g70 g5 g44",
+     "catalog target-size r3 g70 g5 g44"
+    ],
+    "dom-similarity": [
+     "catalog target-size r3 g70 g5 g44"
+    ],
+    "dom-similarity-strict": [
+     "catalog target-size r3 g70 g5 g44"
+    ],
+    "source": [
+     "catalog target-size r3 g70 g5 g44"
+    ]
+   }
+  },
+  {
+   "id": "1.1",
+   "changes": [
+    "wrap",
+    "reorder",
+    "addContent",
+    "retag",
+    "remove",
+    "wrap",
+    "reorder",
+    "wrap",
+    "reorder",
+    "removeOld",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [
+    "badRole",
+    "lowContrast"
+   ],
+   "truth": [
+    "catalog aria-roles g26 g1 g44",
+    "catalog color-contrast g13 g6 g44",
+    "cart aria-roles g26 g1 g44",
+    "cart color-contrast g13 g6 g44",
+    "checkout aria-roles g26 g1 g44",
+    "checkout color-contrast g13 g6 g44"
+   ],
+   "old": 37,
+   "flagged": {
+    "rule-count": [
+     "catalog aria-roles g26 g1 g44",
+     "catalog color-contrast g13 g6 g44",
+     "cart aria-roles g26 g1 g44",
+     "cart color-contrast g13 g6 g44",
+     "checkout aria-roles g26 g1 g44",
+     "checkout color-contrast g13 g6 g44"
+    ],
+    "selector": [
+     "catalog aria-roles g26 g1 g44",
+     "catalog button-name g30 g27 g1 g44",
+     "catalog button-name g30 g28 g1 g44",
+     "catalog color-contrast g13 g6 g44",
+     "cart aria-roles g26 g1 g44",
+     "cart color-contrast g13 g6 g44",
+     "checkout aria-roles g26 g1 g44",
+     "checkout color-contrast g8 g81 g4 g44",
+     "checkout color-contrast g13 g6 g44"
+    ],
+    "html-hash": [
+     "catalog aria-roles g35 g70 g5 g44",
+     "catalog aria-roles g26 g1 g44",
+     "catalog button-name g30 g27 g1 g44",
+     "catalog button-name g30 g28 g1 g44",
+     "catalog color-contrast g13 g6 g44",
+     "catalog select-name old1-30 g6 g44",
+     "cart aria-roles g26 g1 g44",
+     "cart color-contrast g13 g6 g44",
+     "cart select-name old1-30 g6 g44",
+     "checkout aria-roles g26 g1 g44",
+     "checkout color-contrast g13 g6 g44",
+     "checkout select-name old1-30 g6 g44"
+    ],
+    "dom-similarity": [
+     "catalog aria-roles g26 g1 g44",
+     "catalog color-contrast g13 g6 g44",
+     "cart aria-roles g26 g1 g44",
+     "cart color-contrast g13 g6 g44",
+     "checkout aria-roles g26 g1 g44",
+     "checkout color-contrast g13 g6 g44"
+    ],
+    "dom-similarity-strict": [
+     "catalog aria-roles g26 g1 g44",
+     "catalog color-contrast g13 g6 g44",
+     "cart aria-roles g26 g1 g44",
+     "cart color-contrast g13 g6 g44",
+     "checkout aria-roles g26 g1 g44",
+     "checkout color-contrast g13 g6 g44"
+    ],
+    "source": [
+     "catalog aria-roles g26 g1 g44",
+     "catalog color-contrast g13 g6 g44",
+     "cart aria-roles g26 g1 g44",
+     "cart color-contrast g13 g6 g44",
+     "checkout aria-roles g26 g1 g44",
+     "checkout color-contrast g13 g6 g44"
+    ]
+   }
+  },
+  {
+   "id": "1.2",
+   "changes": [
+    "renameClass",
+    "retag",
+    "reword",
+    "remove",
+    "reword",
+    "extract",
+    "reword",
+    "extract",
+    "extract",
+    "removeOld",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 38,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "cart aria-roles g48 g3 g44",
+     "cart button-name g30 g53 g3 g44",
+     "cart image-alt g49 g3 g44",
+     "cart label g51 g3 g44"
+    ],
+    "html-hash": [
+     "catalog aria-roles g35 g70 g5 g44",
+     "catalog select-name old1-38 g70 g5 g44",
+     "catalog select-name old1-30 g6 g44",
+     "cart aria-roles g48 g3 g44",
+     "cart button-name g30 g53 g3 g44",
+     "cart image-alt g49 g3 g44",
+     "cart label g51 g3 g44",
+     "cart select-name old1-30 g6 g44",
+     "checkout select-name old1-30 g6 g44"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "1.3",
+   "changes": [
+    "reorder",
+    "extract",
+    "reorder",
+    "renameClass",
+    "remove",
+    "renameClass",
+    "remove",
+    "reword",
+    "wrap",
+    "removeOld",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [
+    "badRole",
+    "badRole"
+   ],
+   "truth": [],
+   "old": 9,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "catalog button-name g30 g28 g1 g44",
+     "catalog select-name old1-30 g6 g44"
+    ],
+    "html-hash": [
+     "catalog button-name g30 g28 g1 g44",
+     "catalog select-name old1-30 g6 g44",
+     "cart select-name old1-30 g6 g44",
+     "checkout select-name old1-30 g6 g44"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [
+     "catalog select-name old1-30 g6 g44"
+    ],
+    "source": []
+   }
+  },
+  {
+   "id": "1.4",
+   "changes": [
+    "wrap",
+    "remove",
+    "addContent",
+    "reword",
+    "extract",
+    "wrap",
+    "removeOld",
+    "removeOld",
+    "removeOld",
+    "reformat"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 38,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "checkout color-contrast g8 g81 g4 g44"
+    ],
+    "html-hash": [
+     "catalog aria-roles g35 g70 g5 g44",
+     "catalog select-name old1-38 g70 g5 g44",
+     "cart link-name old1-4 g3 g44",
+     "checkout color-contrast g8 g91 g4 g44"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "1.5",
+   "changes": [
+    "reorder",
+    "extract",
+    "addContent",
+    "addContent",
+    "reorder",
+    "reword",
+    "addContent",
+    "removeOld",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [
+    "badRole",
+    "dropLabel"
+   ],
+   "truth": [
+    "cart aria-roles r1 g3 g44"
+   ],
+   "old": 34,
+   "flagged": {
+    "rule-count": [
+     "cart aria-roles r1 g3 g44"
+    ],
+    "selector": [
+     "catalog select-name old1-38 g70 g5 g44",
+     "cart aria-roles r1 g3 g44",
+     "checkout color-contrast g8 g81 g4 g44"
+    ],
+    "html-hash": [
+     "catalog select-name old1-38 g70 g5 g44",
+     "cart aria-roles r1 g3 g44"
+    ],
+    "dom-similarity": [
+     "cart aria-roles r1 g3 g44"
+    ],
+    "dom-similarity-strict": [
+     "cart aria-roles r1 g3 g44"
+    ],
+    "source": [
+     "cart aria-roles r1 g3 g44"
+    ]
+   }
+  },
+  {
+   "id": "1.6",
+   "changes": [
+    "extract",
+    "wrap",
+    "remove",
+    "extract",
+    "addContent",
+    "extract",
+    "removeOld",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 38,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "cart button-name g30 g27 g1 g44",
+     "cart button-name g30 g28 g1 g44",
+     "cart button-name g30 g53 g3 g44",
+     "cart label g51 g3 g44",
+     "checkout color-contrast g8 g81 g4 g44",
+     "checkout image-alt g89 g4 g44",
+     "checkout image-alt g90 g4 g44"
+    ],
+    "html-hash": [
+     "catalog select-name old1-30 g6 g44",
+     "cart button-name g30 g27 g1 g44",
+     "cart button-name g30 g28 g1 g44",
+     "cart button-name g30 g53 g3 g44",
+     "cart label g51 g3 g44",
+     "cart link-name old1-4 g3 g44",
+     "cart select-name old1-30 g6 g44",
+     "checkout image-alt g89 g4 g44",
+     "checkout image-alt g90 g4 g44",
+     "checkout select-name old1-30 g6 g44"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "1.7",
+   "changes": [
+    "reword",
+    "remove",
+    "addContent",
+    "retag",
+    "remove",
+    "reword",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [
+    "lowContrast",
+    "lowContrast"
+   ],
+   "truth": [
+    "cart color-contrast g55 g3 g44",
+    "checkout color-contrast g87 g4 g44"
+   ],
+   "old": 35,
+   "flagged": {
+    "rule-count": [
+     "cart color-contrast g59 g3 g44",
+     "checkout color-contrast g8 g91 g4 g44"
+    ],
+    "selector": [
+     "catalog select-name old1-38 g70 g5 g44",
+     "cart color-contrast g55 g3 g44",
+     "cart label g51 g3 g44",
+     "checkout color-contrast g87 g4 g44"
+    ],
+    "html-hash": [
+     "catalog select-name old1-38 g70 g5 g44",
+     "cart color-contrast g55 g3 g44",
+     "cart label g51 g3 g44",
+     "cart link-name old1-4 g3 g44",
+     "checkout color-contrast g87 g4 g44"
+    ],
+    "dom-similarity": [
+     "cart color-contrast g55 g3 g44",
+     "checkout color-contrast g87 g4 g44"
+    ],
+    "dom-similarity-strict": [
+     "cart color-contrast g55 g3 g44",
+     "checkout color-contrast g87 g4 g44"
+    ],
+    "source": [
+     "cart color-contrast g55 g3 g44",
+     "checkout color-contrast g87 g4 g44"
+    ]
+   }
+  },
+  {
+   "id": "1.8",
+   "changes": [
+    "reword",
+    "reorder",
+    "renameClass",
+    "reword",
+    "extract",
+    "retag",
+    "reword",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 38,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "cart color-contrast g57 g3 g44"
+    ],
+    "html-hash": [
+     "catalog aria-roles g35 g70 g5 g44",
+     "cart color-contrast g57 g3 g44",
+     "cart link-name old1-4 g3 g44"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [
+     "cart color-contrast g57 g3 g44"
+    ],
+    "source": []
+   }
+  },
+  {
+   "id": "1.9",
+   "changes": [
+    "addContent",
+    "addContent",
+    "reorder",
+    "remove",
+    "wrap",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [
+    "badElement",
+    "badRole"
+   ],
+   "truth": [
+    "catalog aria-roles g39 g70 g5 g44",
+    "catalog image-alt inj0 g6 g44",
+    "cart image-alt inj0 g6 g44",
+    "checkout image-alt inj0 g6 g44"
+   ],
+   "old": 38,
+   "flagged": {
+    "rule-count": [
+     "catalog aria-roles g35 g70 g5 g44",
+     "catalog image-alt inj0 g6 g44",
+     "cart image-alt inj0 g6 g44"
+    ],
+    "selector": [
+     "catalog aria-roles g39 g70 g5 g44",
+     "catalog button-name g30 g42 g70 g5 g44",
+     "catalog image-alt g34 g70 g5 g44",
+     "catalog image-alt inj0 g6 g44",
+     "cart image-alt inj0 g6 g44",
+     "checkout color-contrast g8 g81 g4 g44",
+     "checkout image-alt g89 g4 g44",
+     "checkout image-alt g90 g4 g44",
+     "checkout image-alt inj0 g6 g44"
+    ],
+    "html-hash": [
+     "catalog aria-roles g35 g70 g5 g44",
+     "catalog aria-roles g39 g70 g5 g44",
+     "catalog button-name g30 g42 g70 g5 g44",
+     "catalog color-contrast g39 g70 g5 g44",
+     "catalog image-alt g34 g70 g5 g44",
+     "catalog image-alt inj0 g6 g44",
+     "catalog select-name old1-38 g70 g5 g44",
+     "cart image-alt inj0 g6 g44",
+     "checkout image-alt g89 g4 g44",
+     "checkout image-alt g90 g4 g44",
+     "checkout image-alt inj0 g6 g44"
+    ],
+    "dom-similarity": [
+     "catalog aria-roles g39 g70 g5 g44",
+     "catalog image-alt inj0 g6 g44",
+     "cart image-alt inj0 g6 g44",
+     "checkout image-alt inj0 g6 g44"
+    ],
+    "dom-similarity-strict": [
+     "catalog aria-roles g39 g70 g5 g44",
+     "catalog image-alt inj0 g6 g44",
+     "cart image-alt inj0 g6 g44",
+     "checkout image-alt inj0 g6 g44"
+    ],
+    "source": [
+     "catalog aria-roles g39 g70 g5 g44",
+     "catalog image-alt inj0 g6 g44",
+     "cart image-alt inj0 g6 g44",
+     "checkout image-alt inj0 g6 g44"
+    ]
+   }
+  },
+  {
+   "id": "2.0",
+   "changes": [
+    "reword",
+    "addContent",
+    "extract",
+    "renameClass",
+    "addContent",
+    "remove",
+    "addContent",
+    "remove",
+    "wrap",
+    "retag",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 43,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "cart button-name g30 g27 g1 g44",
+     "cart button-name g30 g53 g3 g44",
+     "checkout aria-roles g7 g76 g4 g44",
+     "checkout aria-roles g7 g80 g4 g44",
+     "checkout aria-roles g7 g81 g4 g44",
+     "checkout aria-roles g7 g91 g4 g44",
+     "checkout button-name old2-17 g76 g4 g44",
+     "checkout button-name old2-17 g80 g4 g44",
+     "checkout button-name old2-17 g81 g4 g44",
+     "checkout button-name old2-17 g91 g4 g44"
+    ],
+    "html-hash": [
+     "catalog aria-roles g12 g6 g44",
+     "cart aria-roles g12 g6 g44",
+     "cart button-name g30 g27 g1 g44",
+     "cart button-name g30 g53 g3 g44",
+     "checkout aria-roles g7 g80 g4 g44",
+     "checkout aria-roles g7 g81 g4 g44",
+     "checkout aria-roles g12 g6 g44",
+     "checkout button-name old2-17 g81 g4 g44",
+     "checkout button-name old2-17 g91 g4 g44"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "2.1",
+   "changes": [
+    "renameClass",
+    "reword",
+    "renameClass",
+    "reword",
+    "reorder",
+    "reword",
+    "remove",
+    "renameClass",
+    "wrap",
+    "addContent",
+    "removeOld",
+    "reformat"
+   ],
+   "defects": [
+    "lowContrast"
+   ],
+   "truth": [
+    "catalog color-contrast g38 g70 g5 g44"
+   ],
+   "old": 45,
+   "flagged": {
+    "rule-count": [
+     "catalog color-contrast g38 g70 g5 g44",
+     "catalog color-contrast g37 g70 g5 g44",
+     "catalog color-contrast g17 g6 g44"
+    ],
+    "selector": [
+     "catalog color-contrast g37 g70 g5 g44",
+     "catalog color-contrast g38 g70 g5 g44",
+     "cart label g51 g3 g44",
+     "checkout aria-roles g7 g80 g4 g44",
+     "checkout aria-roles g7 g91 g4 g44",
+     "checkout button-name old2-17 g80 g4 g44",
+     "checkout button-name old2-17 g91 g4 g44",
+     "checkout label old2-3 g4 g44"
+    ],
+    "html-hash": [
+     "catalog aria-roles g16 g6 g44",
+     "catalog color-contrast g37 g70 g5 g44",
+     "catalog color-contrast g38 g70 g5 g44",
+     "cart aria-roles g16 g6 g44",
+     "cart label g51 g3 g44",
+     "checkout aria-roles g7 g76 g4 g44",
+     "checkout aria-roles g7 g80 g4 g44",
+     "checkout aria-roles g7 g81 g4 g44",
+     "checkout aria-roles g7 g91 g4 g44",
+     "checkout aria-roles g16 g6 g44"
+    ],
+    "dom-similarity": [
+     "catalog color-contrast g38 g70 g5 g44"
+    ],
+    "dom-similarity-strict": [
+     "catalog color-contrast g38 g70 g5 g44"
+    ],
+    "source": [
+     "catalog color-contrast g38 g70 g5 g44"
+    ]
+   }
+  },
+  {
+   "id": "2.2",
+   "changes": [
+    "wrap",
+    "wrap",
+    "reword",
+    "addContent",
+    "wrap",
+    "removeOld",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [],
+   "truth": [
+    "checkout target-size old2-17 g76 g4 g44",
+    "checkout target-size g9 g76 g4 g44",
+    "checkout target-size old2-17 g77 g4 g44",
+    "checkout target-size g9 g80 g4 g44",
+    "checkout target-size old2-17 g81 g4 g44"
+   ],
+   "old": 45,
+   "flagged": {
+    "rule-count": [
+     "checkout target-size old2-17 g76 g4 g44",
+     "checkout target-size g9 g76 g4 g44",
+     "checkout target-size old2-17 g77 g4 g44",
+     "checkout target-size g9 g80 g4 g44",
+     "checkout target-size old2-17 g81 g4 g44"
+    ],
+    "selector": [
+     "checkout aria-roles g7 g80 g4 g44",
+     "checkout aria-roles g7 g81 g4 g44",
+     "checkout button-name old2-17 g80 g4 g44",
+     "checkout button-name old2-17 g81 g4 g44",
+     "checkout target-size old2-17 g76 g4 g44",
+     "checkout target-size g9 g76 g4 g44",
+     "checkout target-size old2-17 g77 g4 g44",
+     "checkout target-size g9 g80 g4 g44",
+     "checkout target-size old2-17 g81 g4 g44"
+    ],
+    "html-hash": [
+     "catalog aria-roles g12 g6 g44",
+     "cart aria-roles g12 g6 g44",
+     "checkout aria-roles g7 g76 g4 g44",
+     "checkout aria-roles g7 g77 g4 g44",
+     "checkout aria-roles g7 g80 g4 g44",
+     "checkout aria-roles g7 g81 g4 g44",
+     "checkout aria-roles g7 g91 g4 g44",
+     "checkout aria-roles g12 g6 g44",
+     "checkout button-name old2-17 g76 g4 g44",
+     "checkout button-name old2-17 g77 g4 g44",
+     "checkout button-name old2-17 g80 g4 g44",
+     "checkout button-name old2-17 g81 g4 g44",
+     "checkout button-name old2-17 g91 g4 g44",
+     "checkout target-size old2-17 g76 g4 g44",
+     "checkout target-size g9 g76 g4 g44",
+     "checkout target-size old2-17 g77 g4 g44",
+     "checkout target-size g9 g80 g4 g44",
+     "checkout target-size old2-17 g81 g4 g44"
+    ],
+    "dom-similarity": [
+     "checkout target-size old2-17 g76 g4 g44",
+     "checkout target-size g9 g76 g4 g44",
+     "checkout target-size old2-17 g77 g4 g44",
+     "checkout target-size g9 g80 g4 g44",
+     "checkout target-size old2-17 g81 g4 g44"
+    ],
+    "dom-similarity-strict": [
+     "checkout target-size old2-17 g76 g4 g44",
+     "checkout target-size g9 g76 g4 g44",
+     "checkout target-size old2-17 g77 g4 g44",
+     "checkout target-size g9 g80 g4 g44",
+     "checkout target-size old2-17 g81 g4 g44"
+    ],
+    "source": [
+     "checkout target-size old2-17 g76 g4 g44",
+     "checkout target-size g9 g76 g4 g44",
+     "checkout target-size old2-17 g77 g4 g44",
+     "checkout target-size g9 g80 g4 g44",
+     "checkout target-size old2-17 g81 g4 g44"
+    ]
+   }
+  },
+  {
+   "id": "2.3",
+   "changes": [
+    "wrap",
+    "extract",
+    "reorder",
+    "extract",
+    "renameClass",
+    "reorder",
+    "extract",
+    "removeOld",
+    "reformat"
+   ],
+   "defects": [
+    "badElement"
+   ],
+   "truth": [
+    "cart link-name inj4 g3 g44",
+    "checkout target-size old2-17 g76 g4 g44",
+    "checkout target-size g9 g76 g4 g44",
+    "checkout target-size old2-17 g77 g4 g44"
+   ],
+   "old": 46,
+   "flagged": {
+    "rule-count": [
+     "cart link-name inj4 g3 g44",
+     "checkout target-size old2-17 g76 g4 g44",
+     "checkout target-size g9 g76 g4 g44",
+     "checkout target-size old2-17 g77 g4 g44"
+    ],
+    "selector": [
+     "cart label g51 g3 g44",
+     "cart link-name inj4 g3 g44",
+     "checkout aria-roles g7 g76 g4 g44",
+     "checkout aria-roles g7 g80 g4 g44",
+     "checkout button-name old2-17 g76 g4 g44",
+     "checkout button-name old2-17 g80 g4 g44",
+     "checkout label old2-3 g4 g44",
+     "checkout target-size old2-17 g76 g4 g44",
+     "checkout target-size g9 g76 g4 g44",
+     "checkout target-size old2-17 g77 g4 g44"
+    ],
+    "html-hash": [
+     "cart label g51 g3 g44",
+     "cart link-name inj4 g3 g44",
+     "checkout aria-roles g7 g76 g4 g44",
+     "checkout aria-roles g7 g77 g4 g44",
+     "checkout aria-roles g7 g80 g4 g44",
+     "checkout aria-roles g7 g81 g4 g44",
+     "checkout aria-roles g7 g91 g4 g44",
+     "checkout button-name old2-17 g76 g4 g44",
+     "checkout button-name old2-17 g77 g4 g44",
+     "checkout button-name old2-17 g80 g4 g44",
+     "checkout button-name old2-17 g81 g4 g44",
+     "checkout button-name old2-17 g91 g4 g44",
+     "checkout label old2-3 g4 g44",
+     "checkout target-size old2-17 g76 g4 g44",
+     "checkout target-size g9 g76 g4 g44",
+     "checkout target-size old2-17 g77 g4 g44"
+    ],
+    "dom-similarity": [
+     "cart link-name inj4 g3 g44",
+     "checkout target-size old2-17 g76 g4 g44",
+     "checkout target-size g9 g76 g4 g44",
+     "checkout target-size old2-17 g77 g4 g44"
+    ],
+    "dom-similarity-strict": [
+     "cart link-name inj4 g3 g44",
+     "checkout target-size old2-17 g76 g4 g44",
+     "checkout target-size g9 g76 g4 g44",
+     "checkout target-size old2-17 g77 g4 g44"
+    ],
+    "source": [
+     "cart link-name inj4 g3 g44",
+     "checkout target-size old2-17 g76 g4 g44",
+     "checkout target-size g9 g76 g4 g44",
+     "checkout target-size old2-17 g77 g4 g44"
+    ]
+   }
+  },
+  {
+   "id": "2.4",
+   "changes": [
+    "reorder",
+    "extract",
+    "extract",
+    "reorder",
+    "remove",
+    "remove",
+    "reword",
+    "removeOld",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 38,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "checkout aria-roles g7 g80 g4 g44",
+     "checkout image-alt g90 g4 g44"
+    ],
+    "html-hash": [
+     "checkout aria-roles g7 g76 g4 g44",
+     "checkout aria-roles g7 g77 g4 g44",
+     "checkout aria-roles g7 g80 g4 g44",
+     "checkout aria-roles g7 g81 g4 g44",
+     "checkout aria-roles g7 g91 g4 g44",
+     "checkout select-name old2-14 g4 g44"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": [
+     "checkout select-name old2-14 g4 g44"
+    ]
+   }
+  },
+  {
+   "id": "2.5",
+   "changes": [
+    "remove",
+    "remove",
+    "remove",
+    "addContent",
+    "removeOld"
+   ],
+   "defects": [
+    "badElement"
+   ],
+   "truth": [
+    "catalog link-name inj4 g6 g44",
+    "cart link-name inj4 g6 g44",
+    "checkout link-name inj4 g6 g44"
+   ],
+   "old": 42,
+   "flagged": {
+    "rule-count": [
+     "catalog link-name inj4 g6 g44",
+     "cart link-name inj4 g6 g44",
+     "checkout link-name inj4 g6 g44"
+    ],
+    "selector": [
+     "catalog button-name g30 g28 g1 g44",
+     "catalog link-name inj4 g6 g44",
+     "cart link-name inj4 g6 g44",
+     "checkout aria-roles g7 g80 g4 g44",
+     "checkout aria-roles g7 g91 g4 g44",
+     "checkout button-name old2-17 g80 g4 g44",
+     "checkout button-name old2-17 g91 g4 g44",
+     "checkout link-name inj4 g6 g44"
+    ],
+    "html-hash": [
+     "catalog button-name g30 g28 g1 g44",
+     "catalog link-name inj4 g6 g44",
+     "cart link-name inj4 g6 g44",
+     "checkout link-name inj4 g6 g44"
+    ],
+    "dom-similarity": [
+     "catalog link-name inj4 g6 g44",
+     "cart link-name inj4 g6 g44",
+     "checkout link-name inj4 g6 g44"
+    ],
+    "dom-similarity-strict": [
+     "catalog link-name inj4 g6 g44",
+     "cart link-name inj4 g6 g44",
+     "checkout link-name inj4 g6 g44"
+    ],
+    "source": [
+     "catalog link-name inj4 g6 g44",
+     "cart link-name inj4 g6 g44",
+     "checkout link-name inj4 g6 g44"
+    ]
+   }
+  },
+  {
+   "id": "2.6",
+   "changes": [
+    "reorder",
+    "addContent",
+    "remove",
+    "retag",
+    "renameClass",
+    "reword",
+    "extract",
+    "retag",
+    "extract",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [],
+   "truth": [
+    "checkout target-size old2-17 g76 g4 g44",
+    "checkout target-size g9 g76 g4 g44",
+    "checkout target-size old2-17 g77 g4 g44",
+    "checkout target-size g9 g80 g4 g44",
+    "checkout target-size old2-17 g81 g4 g44"
+   ],
+   "old": 44,
+   "flagged": {
+    "rule-count": [
+     "checkout target-size old2-17 g76 g4 g44",
+     "checkout target-size g9 g76 g4 g44",
+     "checkout target-size old2-17 g77 g4 g44",
+     "checkout target-size g9 g80 g4 g44",
+     "checkout target-size old2-17 g81 g4 g44"
+    ],
+    "selector": [
+     "catalog aria-roles g16 g6 g44",
+     "catalog button-name g30 g28 g1 g44",
+     "catalog color-contrast g17 g6 g44",
+     "cart aria-roles g16 g6 g44",
+     "cart color-contrast g17 g6 g44",
+     "checkout aria-roles g7 g80 g4 g44",
+     "checkout aria-roles g7 g91 g4 g44",
+     "checkout aria-roles g16 g6 g44",
+     "checkout button-name old2-17 g80 g4 g44",
+     "checkout button-name old2-17 g91 g4 g44",
+     "checkout color-contrast g17 g6 g44",
+     "checkout label old2-3 g4 g44",
+     "checkout target-size old2-17 g76 g4 g44",
+     "checkout target-size g9 g76 g4 g44",
+     "checkout target-size old2-17 g77 g4 g44",
+     "checkout target-size g9 g80 g4 g44",
+     "checkout target-size old2-17 g81 g4 g44"
+    ],
+    "html-hash": [
+     "catalog button-name g30 g28 g1 g44",
+     "checkout aria-roles g7 g76 g4 g44",
+     "checkout aria-roles g7 g77 g4 g44",
+     "checkout aria-roles g7 g80 g4 g44",
+     "checkout aria-roles g7 g81 g4 g44",
+     "checkout aria-roles g7 g91 g4 g44",
+     "checkout button-name old2-17 g76 g4 g44",
+     "checkout button-name old2-17 g77 g4 g44",
+     "checkout button-name old2-17 g80 g4 g44",
+     "checkout button-name old2-17 g81 g4 g44",
+     "checkout button-name old2-17 g91 g4 g44",
+     "checkout target-size old2-17 g76 g4 g44",
+     "checkout target-size g9 g76 g4 g44",
+     "checkout target-size old2-17 g77 g4 g44",
+     "checkout target-size g9 g80 g4 g44",
+     "checkout target-size old2-17 g81 g4 g44"
+    ],
+    "dom-similarity": [
+     "checkout target-size old2-17 g76 g4 g44",
+     "checkout target-size g9 g76 g4 g44",
+     "checkout target-size old2-17 g77 g4 g44",
+     "checkout target-size g9 g80 g4 g44",
+     "checkout target-size old2-17 g81 g4 g44"
+    ],
+    "dom-similarity-strict": [
+     "checkout target-size old2-17 g76 g4 g44",
+     "checkout target-size g9 g76 g4 g44",
+     "checkout target-size old2-17 g77 g4 g44",
+     "checkout target-size g9 g80 g4 g44",
+     "checkout target-size old2-17 g81 g4 g44"
+    ],
+    "source": [
+     "checkout target-size old2-17 g76 g4 g44",
+     "checkout target-size g9 g76 g4 g44",
+     "checkout target-size old2-17 g77 g4 g44",
+     "checkout target-size g9 g80 g4 g44",
+     "checkout target-size old2-17 g81 g4 g44"
+    ]
+   }
+  },
+  {
+   "id": "2.7",
+   "changes": [
+    "wrap",
+    "renameClass",
+    "reword",
+    "remove",
+    "extract",
+    "reorder",
+    "wrap",
+    "renameClass",
+    "renameClass",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [
+    "lowContrast",
+    "dropLabel"
+   ],
+   "truth": [
+    "catalog button-name g30 g42 g70 g5 g44",
+    "catalog color-contrast g68 g5 g44"
+   ],
+   "old": 45,
+   "flagged": {
+    "rule-count": [
+     "catalog button-name g30 g42 g70 g5 g44",
+     "catalog color-contrast g17 g6 g44"
+    ],
+    "selector": [
+     "catalog button-name g30 g27 g1 g44",
+     "catalog button-name g30 g28 g1 g44",
+     "catalog button-name g30 g42 g70 g5 g44",
+     "catalog color-contrast g68 g5 g44",
+     "catalog color-contrast g37 g70 g5 g44",
+     "cart button-name g30 g27 g1 g44",
+     "cart button-name g30 g28 g1 g44",
+     "cart button-name g30 g53 g3 g44",
+     "checkout aria-roles g7 g80 g4 g44",
+     "checkout aria-roles g7 g91 g4 g44",
+     "checkout button-name g30 g27 g1 g44",
+     "checkout button-name g30 g28 g1 g44",
+     "checkout button-name old2-17 g80 g4 g44",
+     "checkout button-name old2-17 g91 g4 g44",
+     "checkout image-alt g89 g4 g44",
+     "checkout image-alt g90 g4 g44"
+    ],
+    "html-hash": [
+     "catalog button-name g30 g27 g1 g44",
+     "catalog button-name g30 g28 g1 g44",
+     "catalog button-name g30 g42 g70 g5 g44",
+     "catalog color-contrast g68 g5 g44",
+     "catalog color-contrast g37 g70 g5 g44",
+     "cart button-name g30 g27 g1 g44",
+     "cart button-name g30 g28 g1 g44",
+     "cart button-name g30 g53 g3 g44",
+     "checkout button-name g30 g27 g1 g44",
+     "checkout button-name g30 g28 g1 g44",
+     "checkout image-alt g89 g4 g44",
+     "checkout image-alt g90 g4 g44",
+     "checkout select-name old2-14 g4 g44"
+    ],
+    "dom-similarity": [
+     "catalog button-name g30 g42 g70 g5 g44",
+     "catalog color-contrast g68 g5 g44"
+    ],
+    "dom-similarity-strict": [
+     "catalog button-name g30 g42 g70 g5 g44",
+     "catalog color-contrast g68 g5 g44"
+    ],
+    "source": [
+     "catalog button-name g30 g42 g70 g5 g44",
+     "catalog color-contrast g68 g5 g44"
+    ]
+   }
+  },
+  {
+   "id": "2.8",
+   "changes": [
+    "wrap",
+    "retag",
+    "reword",
+    "wrap",
+    "addContent",
+    "remove",
+    "addContent",
+    "retag",
+    "remove",
+    "remove",
+    "removeOld"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 40,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "cart label g51 g3 g44"
+    ],
+    "html-hash": [
+     "cart label g51 g3 g44",
+     "checkout aria-roles g7 g76 g4 g44",
+     "checkout aria-roles g7 g77 g4 g44",
+     "checkout aria-roles g7 g80 g4 g44",
+     "checkout aria-roles g7 g81 g4 g44",
+     "checkout aria-roles g7 g91 g4 g44"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "2.9",
+   "changes": [
+    "remove",
+    "reword",
+    "addContent",
+    "remove",
+    "renameClass",
+    "wrap",
+    "retag",
+    "wrap",
+    "reorder",
+    "removeOld"
+   ],
+   "defects": [
+    "badElement",
+    "lowContrast"
+   ],
+   "truth": [
+    "checkout color-contrast g79 g4 g44",
+    "checkout select-name inj6 g4 g44",
+    "checkout target-size old2-14 g4 g44",
+    "checkout target-size inj6 g4 g44"
+   ],
+   "old": 38,
+   "flagged": {
+    "rule-count": [
+     "checkout color-contrast g17 g6 g44",
+     "checkout select-name inj6 g4 g44",
+     "checkout target-size old2-14 g4 g44",
+     "checkout target-size inj6 g4 g44"
+    ],
+    "selector": [
+     "catalog aria-roles g16 g6 g44",
+     "catalog color-contrast g17 g6 g44",
+     "catalog image-alt g34 g70 g5 g44",
+     "cart aria-roles g16 g6 g44",
+     "cart color-contrast g17 g6 g44",
+     "checkout aria-roles g7 g76 g4 g44",
+     "checkout aria-roles g7 g77 g4 g44",
+     "checkout aria-roles g7 g80 g4 g44",
+     "checkout aria-roles g7 g81 g4 g44",
+     "checkout aria-roles g7 g91 g4 g44",
+     "checkout aria-roles g16 g6 g44",
+     "checkout color-contrast g79 g4 g44",
+     "checkout color-contrast g17 g6 g44",
+     "checkout label old2-3 g4 g44",
+     "checkout select-name old2-14 g4 g44",
+     "checkout select-name inj6 g4 g44",
+     "checkout target-size old2-14 g4 g44",
+     "checkout target-size inj6 g4 g44"
+    ],
+    "html-hash": [
+     "catalog aria-roles g16 g6 g44",
+     "catalog color-contrast g17 g6 g44",
+     "catalog image-alt g34 g70 g5 g44",
+     "checkout aria-roles g7 g76 g4 g44",
+     "checkout aria-roles g7 g77 g4 g44",
+     "checkout aria-roles g7 g80 g4 g44",
+     "checkout aria-roles g7 g81 g4 g44",
+     "checkout aria-roles g7 g91 g4 g44",
+     "checkout color-contrast g79 g4 g44",
+     "checkout label old2-3 g4 g44",
+     "checkout select-name old2-14 g4 g44",
+     "checkout select-name inj6 g4 g44",
+     "checkout target-size old2-14 g4 g44",
+     "checkout target-size inj6 g4 g44"
+    ],
+    "dom-similarity": [
+     "checkout color-contrast g79 g4 g44",
+     "checkout select-name inj6 g4 g44",
+     "checkout target-size old2-14 g4 g44",
+     "checkout target-size inj6 g4 g44"
+    ],
+    "dom-similarity-strict": [
+     "checkout color-contrast g79 g4 g44",
+     "checkout select-name inj6 g4 g44",
+     "checkout target-size old2-14 g4 g44",
+     "checkout target-size inj6 g4 g44"
+    ],
+    "source": [
+     "checkout color-contrast g79 g4 g44",
+     "checkout select-name inj6 g4 g44",
+     "checkout target-size old2-14 g4 g44",
+     "checkout target-size inj6 g4 g44"
+    ]
+   }
+  },
+  {
+   "id": "3.0",
+   "changes": [
+    "reword",
+    "reword",
+    "wrap",
+    "retag",
+    "extract",
+    "reorder",
+    "reword",
+    "removeOld",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 42,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "catalog button-name g30 g28 g1 g44",
+     "cart color-contrast g13 g6 g44",
+     "cart color-contrast g17 g6 g44",
+     "checkout button-name old3-9 g91 g4 g44"
+    ],
+    "html-hash": [
+     "catalog button-name g30 g28 g1 g44",
+     "cart color-contrast g13 g6 g44",
+     "cart color-contrast g17 g6 g44",
+     "cart select-name old3-30 g3 g44"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "3.1",
+   "changes": [
+    "wrap",
+    "addContent",
+    "reword",
+    "remove",
+    "extract",
+    "extract",
+    "addContent",
+    "extract",
+    "wrap",
+    "removeOld"
+   ],
+   "defects": [
+    "badRole",
+    "lowContrast"
+   ],
+   "truth": [
+    "checkout aria-roles g78 g4 g44",
+    "checkout color-contrast r1 g76 g4 g44",
+    "checkout color-contrast r1 g77 g4 g44",
+    "checkout color-contrast r1 g80 g4 g44",
+    "checkout color-contrast r1 g81 g4 g44",
+    "checkout color-contrast r1 g91 g4 g44"
+   ],
+   "old": 43,
+   "flagged": {
+    "rule-count": [
+     "checkout aria-roles g82 g4 g44",
+     "checkout color-contrast g84 g4 g44",
+     "checkout color-contrast r1 g91 g4 g44",
+     "checkout color-contrast g8 g91 g4 g44",
+     "checkout color-contrast g13 g6 g44",
+     "checkout color-contrast g17 g6 g44"
+    ],
+    "selector": [
+     "checkout aria-roles g78 g4 g44",
+     "checkout button-name old3-9 g76 g4 g44",
+     "checkout button-name old3-9 g77 g4 g44",
+     "checkout button-name old3-9 g80 g4 g44",
+     "checkout button-name old3-9 g81 g4 g44",
+     "checkout color-contrast g75 g4 g44",
+     "checkout color-contrast r1 g76 g4 g44",
+     "checkout color-contrast r1 g77 g4 g44",
+     "checkout color-contrast r1 g80 g4 g44",
+     "checkout color-contrast r1 g81 g4 g44",
+     "checkout color-contrast g84 g4 g44",
+     "checkout color-contrast r1 g91 g4 g44"
+    ],
+    "html-hash": [
+     "catalog link-name old3-4 g70 g5 g44",
+     "checkout aria-roles g78 g4 g44",
+     "checkout aria-roles g82 g4 g44",
+     "checkout button-name old3-9 g76 g4 g44",
+     "checkout button-name old3-9 g77 g4 g44",
+     "checkout button-name old3-9 g80 g4 g44",
+     "checkout button-name old3-9 g81 g4 g44",
+     "checkout color-contrast g75 g4 g44",
+     "checkout color-contrast r1 g76 g4 g44",
+     "checkout color-contrast r1 g77 g4 g44",
+     "checkout color-contrast r1 g80 g4 g44",
+     "checkout color-contrast r1 g81 g4 g44",
+     "checkout color-contrast g84 g4 g44",
+     "checkout color-contrast r1 g91 g4 g44"
+    ],
+    "dom-similarity": [
+     "checkout aria-roles g78 g4 g44",
+     "checkout color-contrast r1 g76 g4 g44",
+     "checkout color-contrast r1 g77 g4 g44",
+     "checkout color-contrast r1 g80 g4 g44",
+     "checkout color-contrast r1 g81 g4 g44",
+     "checkout color-contrast r1 g91 g4 g44"
+    ],
+    "dom-similarity-strict": [
+     "checkout aria-roles g78 g4 g44",
+     "checkout color-contrast r1 g76 g4 g44",
+     "checkout color-contrast r1 g77 g4 g44",
+     "checkout color-contrast r1 g80 g4 g44",
+     "checkout color-contrast r1 g81 g4 g44",
+     "checkout color-contrast r1 g91 g4 g44"
+    ],
+    "source": [
+     "checkout aria-roles g78 g4 g44",
+     "checkout color-contrast r1 g76 g4 g44",
+     "checkout color-contrast r1 g77 g4 g44",
+     "checkout color-contrast r1 g80 g4 g44",
+     "checkout color-contrast r1 g81 g4 g44",
+     "checkout color-contrast r1 g91 g4 g44"
+    ]
+   }
+  },
+  {
+   "id": "3.2",
+   "changes": [
+    "extract",
+    "retag",
+    "addContent",
+    "wrap",
+    "reorder",
+    "removeOld",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [],
+   "truth": [
+    "checkout target-size old3-9 g77 g4 g44",
+    "checkout target-size g9 g77 g4 g44",
+    "checkout target-size old3-9 g76 g4 g44",
+    "checkout target-size g9 g76 g4 g44",
+    "checkout target-size old3-9 g80 g4 g44",
+    "checkout target-size g9 g80 g4 g44",
+    "checkout target-size old3-9 g81 g4 g44",
+    "checkout target-size g9 g81 g4 g44",
+    "checkout target-size old3-9 g91 g4 g44",
+    "checkout target-size g9 g91 g4 g44"
+   ],
+   "old": 42,
+   "flagged": {
+    "rule-count": [
+     "checkout target-size old3-9 g77 g4 g44",
+     "checkout target-size g9 g77 g4 g44",
+     "checkout target-size old3-9 g76 g4 g44",
+     "checkout target-size g9 g76 g4 g44",
+     "checkout target-size old3-9 g80 g4 g44",
+     "checkout target-size g9 g80 g4 g44",
+     "checkout target-size old3-9 g81 g4 g44",
+     "checkout target-size g9 g81 g4 g44",
+     "checkout target-size old3-9 g91 g4 g44",
+     "checkout target-size g9 g91 g4 g44"
+    ],
+    "selector": [
+     "catalog button-name g30 g28 g1 g44",
+     "catalog color-contrast g36 g70 g5 g44",
+     "checkout target-size old3-9 g77 g4 g44",
+     "checkout target-size g9 g77 g4 g44",
+     "checkout target-size old3-9 g76 g4 g44",
+     "checkout target-size g9 g76 g4 g44",
+     "checkout target-size old3-9 g80 g4 g44",
+     "checkout target-size g9 g80 g4 g44",
+     "checkout target-size old3-9 g81 g4 g44",
+     "checkout target-size g9 g81 g4 g44",
+     "checkout target-size old3-9 g91 g4 g44",
+     "checkout target-size g9 g91 g4 g44"
+    ],
+    "html-hash": [
+     "catalog button-name g30 g28 g1 g44",
+     "catalog color-contrast g36 g70 g5 g44",
+     "checkout button-name old3-9 g77 g4 g44",
+     "checkout button-name old3-9 g76 g4 g44",
+     "checkout button-name old3-9 g80 g4 g44",
+     "checkout button-name old3-9 g81 g4 g44",
+     "checkout button-name old3-9 g91 g4 g44",
+     "checkout target-size old3-9 g77 g4 g44",
+     "checkout target-size g9 g77 g4 g44",
+     "checkout target-size old3-9 g76 g4 g44",
+     "checkout target-size g9 g76 g4 g44",
+     "checkout target-size old3-9 g80 g4 g44",
+     "checkout target-size g9 g80 g4 g44",
+     "checkout target-size old3-9 g81 g4 g44",
+     "checkout target-size g9 g81 g4 g44",
+     "checkout target-size old3-9 g91 g4 g44",
+     "checkout target-size g9 g91 g4 g44"
+    ],
+    "dom-similarity": [
+     "checkout target-size old3-9 g77 g4 g44",
+     "checkout target-size g9 g77 g4 g44",
+     "checkout target-size old3-9 g76 g4 g44",
+     "checkout target-size g9 g76 g4 g44",
+     "checkout target-size old3-9 g80 g4 g44",
+     "checkout target-size g9 g80 g4 g44",
+     "checkout target-size old3-9 g81 g4 g44",
+     "checkout target-size g9 g81 g4 g44",
+     "checkout target-size old3-9 g91 g4 g44",
+     "checkout target-size g9 g91 g4 g44"
+    ],
+    "dom-similarity-strict": [
+     "checkout target-size old3-9 g77 g4 g44",
+     "checkout target-size g9 g77 g4 g44",
+     "checkout target-size old3-9 g76 g4 g44",
+     "checkout target-size g9 g76 g4 g44",
+     "checkout target-size old3-9 g80 g4 g44",
+     "checkout target-size g9 g80 g4 g44",
+     "checkout target-size old3-9 g81 g4 g44",
+     "checkout target-size g9 g81 g4 g44",
+     "checkout target-size old3-9 g91 g4 g44",
+     "checkout target-size g9 g91 g4 g44"
+    ],
+    "source": [
+     "checkout target-size old3-9 g77 g4 g44",
+     "checkout target-size g9 g77 g4 g44",
+     "checkout target-size old3-9 g76 g4 g44",
+     "checkout target-size g9 g76 g4 g44",
+     "checkout target-size old3-9 g80 g4 g44",
+     "checkout target-size g9 g80 g4 g44",
+     "checkout target-size old3-9 g81 g4 g44",
+     "checkout target-size g9 g81 g4 g44",
+     "checkout target-size old3-9 g91 g4 g44",
+     "checkout target-size g9 g91 g4 g44"
+    ]
+   }
+  },
+  {
+   "id": "3.3",
+   "changes": [
+    "reword",
+    "retag",
+    "renameClass",
+    "reword",
+    "extract",
+    "remove",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [
+    "badRole"
+   ],
+   "truth": [
+    "catalog aria-roles g39 g70 g5 g44"
+   ],
+   "old": 42,
+   "flagged": {
+    "rule-count": [
+     "catalog aria-roles g38 g70 g5 g44"
+    ],
+    "selector": [
+     "catalog aria-roles g39 g70 g5 g44",
+     "catalog button-name g30 g28 g1 g44",
+     "cart color-contrast g13 g6 g44",
+     "cart color-contrast g17 g6 g44",
+     "checkout aria-roles g82 g4 g44",
+     "checkout button-name old3-9 g91 g4 g44",
+     "checkout color-contrast g84 g4 g44"
+    ],
+    "html-hash": [
+     "catalog aria-roles g39 g70 g5 g44",
+     "catalog button-name g30 g28 g1 g44",
+     "cart color-contrast g13 g6 g44",
+     "cart color-contrast g17 g6 g44",
+     "cart select-name old3-30 g3 g44",
+     "checkout aria-roles g82 g4 g44",
+     "checkout color-contrast g84 g4 g44"
+    ],
+    "dom-similarity": [
+     "catalog aria-roles g39 g70 g5 g44"
+    ],
+    "dom-similarity-strict": [
+     "catalog aria-roles g39 g70 g5 g44"
+    ],
+    "source": [
+     "catalog aria-roles g39 g70 g5 g44"
+    ]
+   }
+  },
+  {
+   "id": "3.4",
+   "changes": [
+    "retag",
+    "extract",
+    "reword",
+    "reword",
+    "wrap",
+    "retag",
+    "removeOld"
+   ],
+   "defects": [],
+   "truth": [
+    "checkout target-size old3-9 g76 g4 g44",
+    "checkout target-size g9 g76 g4 g44",
+    "checkout target-size old3-9 g77 g4 g44",
+    "checkout target-size g9 g77 g4 g44",
+    "checkout target-size old3-9 g80 g4 g44",
+    "checkout target-size g9 g80 g4 g44",
+    "checkout target-size old3-9 g81 g4 g44",
+    "checkout target-size g9 g81 g4 g44",
+    "checkout target-size old3-9 g91 g4 g44",
+    "checkout target-size g9 g91 g4 g44"
+   ],
+   "old": 44,
+   "flagged": {
+    "rule-count": [
+     "checkout target-size old3-9 g76 g4 g44",
+     "checkout target-size g9 g76 g4 g44",
+     "checkout target-size old3-9 g77 g4 g44",
+     "checkout target-size g9 g77 g4 g44",
+     "checkout target-size old3-9 g80 g4 g44",
+     "checkout target-size g9 g80 g4 g44",
+     "checkout target-size old3-9 g81 g4 g44",
+     "checkout target-size g9 g81 g4 g44",
+     "checkout target-size old3-9 g91 g4 g44",
+     "checkout target-size g9 g91 g4 g44"
+    ],
+    "selector": [
+     "checkout button-name old3-9 g76 g4 g44",
+     "checkout button-name old3-9 g77 g4 g44",
+     "checkout button-name old3-9 g80 g4 g44",
+     "checkout button-name old3-9 g81 g4 g44",
+     "checkout color-contrast g75 g4 g44",
+     "checkout target-size old3-9 g76 g4 g44",
+     "checkout target-size g9 g76 g4 g44",
+     "checkout target-size old3-9 g77 g4 g44",
+     "checkout target-size g9 g77 g4 g44",
+     "checkout target-size old3-9 g80 g4 g44",
+     "checkout target-size g9 g80 g4 g44",
+     "checkout target-size old3-9 g81 g4 g44",
+     "checkout target-size g9 g81 g4 g44",
+     "checkout target-size old3-9 g91 g4 g44",
+     "checkout target-size g9 g91 g4 g44"
+    ],
+    "html-hash": [
+     "checkout button-name old3-9 g76 g4 g44",
+     "checkout button-name old3-9 g77 g4 g44",
+     "checkout button-name old3-9 g80 g4 g44",
+     "checkout button-name old3-9 g81 g4 g44",
+     "checkout button-name old3-9 g91 g4 g44",
+     "checkout color-contrast g75 g4 g44",
+     "checkout target-size old3-9 g76 g4 g44",
+     "checkout target-size g9 g76 g4 g44",
+     "checkout target-size old3-9 g77 g4 g44",
+     "checkout target-size g9 g77 g4 g44",
+     "checkout target-size old3-9 g80 g4 g44",
+     "checkout target-size g9 g80 g4 g44",
+     "checkout target-size old3-9 g81 g4 g44",
+     "checkout target-size g9 g81 g4 g44",
+     "checkout target-size old3-9 g91 g4 g44",
+     "checkout target-size g9 g91 g4 g44"
+    ],
+    "dom-similarity": [
+     "checkout target-size old3-9 g76 g4 g44",
+     "checkout target-size g9 g76 g4 g44",
+     "checkout target-size old3-9 g77 g4 g44",
+     "checkout target-size g9 g77 g4 g44",
+     "checkout target-size old3-9 g80 g4 g44",
+     "checkout target-size g9 g80 g4 g44",
+     "checkout target-size old3-9 g81 g4 g44",
+     "checkout target-size g9 g81 g4 g44",
+     "checkout target-size old3-9 g91 g4 g44",
+     "checkout target-size g9 g91 g4 g44"
+    ],
+    "dom-similarity-strict": [
+     "checkout target-size old3-9 g76 g4 g44",
+     "checkout target-size g9 g76 g4 g44",
+     "checkout target-size old3-9 g77 g4 g44",
+     "checkout target-size g9 g77 g4 g44",
+     "checkout target-size old3-9 g80 g4 g44",
+     "checkout target-size g9 g80 g4 g44",
+     "checkout target-size old3-9 g81 g4 g44",
+     "checkout target-size g9 g81 g4 g44",
+     "checkout target-size old3-9 g91 g4 g44",
+     "checkout target-size g9 g91 g4 g44"
+    ],
+    "source": [
+     "checkout target-size old3-9 g76 g4 g44",
+     "checkout target-size g9 g76 g4 g44",
+     "checkout target-size old3-9 g77 g4 g44",
+     "checkout target-size g9 g77 g4 g44",
+     "checkout target-size old3-9 g80 g4 g44",
+     "checkout target-size g9 g80 g4 g44",
+     "checkout target-size old3-9 g81 g4 g44",
+     "checkout target-size g9 g81 g4 g44",
+     "checkout target-size old3-9 g91 g4 g44",
+     "checkout target-size g9 g91 g4 g44"
+    ]
+   }
+  },
+  {
+   "id": "3.5",
+   "changes": [
+    "renameClass",
+    "retag",
+    "reorder",
+    "extract",
+    "removeOld",
+    "removeOld",
+    "removeOld",
+    "reformat"
+   ],
+   "defects": [
+    "dropLabel"
+   ],
+   "truth": [
+    "checkout target-size old3-9 g76 g4 g44",
+    "checkout target-size g9 g76 g4 g44",
+    "checkout target-size old3-9 g77 g4 g44",
+    "checkout target-size g9 g77 g4 g44",
+    "checkout target-size old3-9 g80 g4 g44",
+    "checkout target-size g9 g80 g4 g44",
+    "checkout target-size old3-9 g81 g4 g44",
+    "checkout target-size g9 g81 g4 g44",
+    "checkout target-size old3-9 g91 g4 g44",
+    "checkout target-size g9 g91 g4 g44"
+   ],
+   "old": 42,
+   "flagged": {
+    "rule-count": [
+     "checkout target-size old3-9 g76 g4 g44",
+     "checkout target-size g9 g76 g4 g44",
+     "checkout target-size old3-9 g77 g4 g44",
+     "checkout target-size g9 g77 g4 g44",
+     "checkout target-size old3-9 g80 g4 g44",
+     "checkout target-size g9 g80 g4 g44",
+     "checkout target-size old3-9 g81 g4 g44",
+     "checkout target-size g9 g81 g4 g44",
+     "checkout target-size old3-9 g91 g4 g44",
+     "checkout target-size g9 g91 g4 g44"
+    ],
+    "selector": [
+     "checkout button-name old3-9 g76 g4 g44",
+     "checkout button-name old3-9 g80 g4 g44",
+     "checkout target-size old3-9 g76 g4 g44",
+     "checkout target-size g9 g76 g4 g44",
+     "checkout target-size old3-9 g77 g4 g44",
+     "checkout target-size g9 g77 g4 g44",
+     "checkout target-size old3-9 g80 g4 g44",
+     "checkout target-size g9 g80 g4 g44",
+     "checkout target-size old3-9 g81 g4 g44",
+     "checkout target-size g9 g81 g4 g44",
+     "checkout target-size old3-9 g91 g4 g44",
+     "checkout target-size g9 g91 g4 g44"
+    ],
+    "html-hash": [
+     "catalog link-name old3-4 g70 g5 g44",
+     "checkout button-name old3-9 g76 g4 g44",
+     "checkout button-name old3-9 g77 g4 g44",
+     "checkout button-name old3-9 g80 g4 g44",
+     "checkout button-name old3-9 g81 g4 g44",
+     "checkout button-name old3-9 g91 g4 g44",
+     "checkout target-size old3-9 g76 g4 g44",
+     "checkout target-size g9 g76 g4 g44",
+     "checkout target-size old3-9 g77 g4 g44",
+     "checkout target-size g9 g77 g4 g44",
+     "checkout target-size old3-9 g80 g4 g44",
+     "checkout target-size g9 g80 g4 g44",
+     "checkout target-size old3-9 g81 g4 g44",
+     "checkout target-size g9 g81 g4 g44",
+     "checkout target-size old3-9 g91 g4 g44",
+     "checkout target-size g9 g91 g4 g44"
+    ],
+    "dom-similarity": [
+     "checkout target-size old3-9 g76 g4 g44",
+     "checkout target-size g9 g76 g4 g44",
+     "checkout target-size old3-9 g77 g4 g44",
+     "checkout target-size g9 g77 g4 g44",
+     "checkout target-size old3-9 g80 g4 g44",
+     "checkout target-size g9 g80 g4 g44",
+     "checkout target-size old3-9 g81 g4 g44",
+     "checkout target-size g9 g81 g4 g44",
+     "checkout target-size old3-9 g91 g4 g44",
+     "checkout target-size g9 g91 g4 g44"
+    ],
+    "dom-similarity-strict": [
+     "checkout target-size old3-9 g76 g4 g44",
+     "checkout target-size g9 g76 g4 g44",
+     "checkout target-size old3-9 g77 g4 g44",
+     "checkout target-size g9 g77 g4 g44",
+     "checkout target-size old3-9 g80 g4 g44",
+     "checkout target-size g9 g80 g4 g44",
+     "checkout target-size old3-9 g81 g4 g44",
+     "checkout target-size g9 g81 g4 g44",
+     "checkout target-size old3-9 g91 g4 g44",
+     "checkout target-size g9 g91 g4 g44"
+    ],
+    "source": [
+     "checkout target-size old3-9 g76 g4 g44",
+     "checkout target-size g9 g76 g4 g44",
+     "checkout target-size old3-9 g77 g4 g44",
+     "checkout target-size g9 g77 g4 g44",
+     "checkout target-size old3-9 g80 g4 g44",
+     "checkout target-size g9 g80 g4 g44",
+     "checkout target-size old3-9 g81 g4 g44",
+     "checkout target-size g9 g81 g4 g44",
+     "checkout target-size old3-9 g91 g4 g44",
+     "checkout target-size g9 g91 g4 g44"
+    ]
+   }
+  },
+  {
+   "id": "3.6",
+   "changes": [
+    "wrap",
+    "wrap",
+    "renameClass",
+    "wrap",
+    "extract",
+    "reword",
+    "extract",
+    "removeOld"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 43,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "catalog button-name g30 g28 g1 g44",
+     "checkout button-name old3-9 g76 g4 g44",
+     "checkout button-name old3-9 g77 g4 g44"
+    ],
+    "html-hash": [
+     "catalog button-name g30 g28 g1 g44",
+     "checkout button-name old3-9 g77 g4 g44"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "3.7",
+   "changes": [
+    "addContent",
+    "retag",
+    "wrap",
+    "remove",
+    "extract",
+    "wrap",
+    "extract",
+    "removeOld",
+    "removeOld",
+    "removeOld",
+    "reformat"
+   ],
+   "defects": [
+    "badElement"
+   ],
+   "truth": [
+    "catalog select-name inj6 g5 g44"
+   ],
+   "old": 37,
+   "flagged": {
+    "rule-count": [
+     "catalog select-name g66 g5 g44"
+    ],
+    "selector": [
+     "catalog aria-roles g26 g1 g44",
+     "catalog button-name g30 g28 g1 g44",
+     "catalog button-name g30 g42 g70 g5 g44",
+     "catalog select-name inj6 g5 g44",
+     "catalog select-name g66 g5 g44"
+    ],
+    "html-hash": [
+     "catalog aria-roles g26 g1 g44",
+     "catalog button-name g30 g28 g1 g44",
+     "catalog button-name g30 g42 g70 g5 g44",
+     "catalog select-name inj6 g5 g44",
+     "catalog select-name g66 g5 g44"
+    ],
+    "dom-similarity": [
+     "catalog select-name inj6 g5 g44"
+    ],
+    "dom-similarity-strict": [
+     "catalog select-name inj6 g5 g44"
+    ],
+    "source": [
+     "catalog select-name inj6 g5 g44"
+    ]
+   }
+  },
+  {
+   "id": "3.8",
+   "changes": [
+    "reorder",
+    "reword",
+    "extract",
+    "reword",
+    "reorder",
+    "renameClass",
+    "removeOld",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 37,
+   "flagged": {
+    "rule-count": [],
+    "selector": [],
+    "html-hash": [],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "3.9",
+   "changes": [
+    "retag",
+    "wrap",
+    "reorder",
+    "addContent",
+    "removeOld",
+    "reformat"
+   ],
+   "defects": [
+    "lowContrast"
+   ],
+   "truth": [
+    "catalog color-contrast r3 g1 g44",
+    "cart color-contrast r3 g1 g44",
+    "checkout color-contrast r3 g1 g44"
+   ],
+   "old": 43,
+   "flagged": {
+    "rule-count": [
+     "catalog color-contrast g17 g6 g44",
+     "cart color-contrast g17 g6 g44",
+     "checkout color-contrast g17 g6 g44"
+    ],
+    "selector": [
+     "catalog color-contrast r3 g1 g44",
+     "cart color-contrast r3 g1 g44",
+     "checkout button-name old3-9 g76 g4 g44",
+     "checkout button-name old3-9 g77 g4 g44",
+     "checkout button-name old3-9 g80 g4 g44",
+     "checkout button-name old3-9 g81 g4 g44",
+     "checkout button-name old3-9 g91 g4 g44",
+     "checkout color-contrast r3 g1 g44"
+    ],
+    "html-hash": [
+     "catalog color-contrast r3 g1 g44",
+     "cart color-contrast r3 g1 g44",
+     "checkout button-name old3-9 g76 g4 g44",
+     "checkout button-name old3-9 g77 g4 g44",
+     "checkout button-name old3-9 g80 g4 g44",
+     "checkout button-name old3-9 g81 g4 g44",
+     "checkout button-name old3-9 g91 g4 g44",
+     "checkout color-contrast r3 g1 g44"
+    ],
+    "dom-similarity": [
+     "catalog color-contrast r3 g1 g44",
+     "cart color-contrast r3 g1 g44",
+     "checkout color-contrast r3 g1 g44"
+    ],
+    "dom-similarity-strict": [
+     "catalog color-contrast r3 g1 g44",
+     "cart color-contrast r3 g1 g44",
+     "checkout color-contrast r3 g1 g44"
+    ],
+    "source": [
+     "catalog color-contrast r3 g1 g44",
+     "cart color-contrast r3 g1 g44",
+     "checkout color-contrast r3 g1 g44"
+    ]
+   }
+  },
+  {
+   "id": "4.0",
+   "changes": [
+    "reorder",
+    "renameClass",
+    "addContent",
+    "renameClass",
+    "retag",
+    "renameClass",
+    "wrap",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 46,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "catalog button-name g30 g28 g1 g44",
+     "catalog button-name old4-17 g70 g5 g44",
+     "cart color-contrast g57 g3 g44",
+     "checkout color-contrast g87 g4 g44"
+    ],
+    "html-hash": [
+     "catalog button-name g30 g28 g1 g44",
+     "catalog button-name old4-17 g70 g5 g44",
+     "cart color-contrast g57 g3 g44"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [
+     "cart color-contrast g57 g3 g44"
+    ],
+    "source": []
+   }
+  },
+  {
+   "id": "4.1",
+   "changes": [
+    "wrap",
+    "addContent",
+    "extract",
+    "reorder",
+    "renameClass",
+    "retag",
+    "wrap",
+    "removeOld"
+   ],
+   "defects": [
+    "badElement",
+    "badRole"
+   ],
+   "truth": [
+    "checkout aria-roles g86 g4 g44",
+    "checkout select-name inj6 g4 g44"
+   ],
+   "old": 48,
+   "flagged": {
+    "rule-count": [
+     "checkout aria-roles g12 g6 g44",
+     "checkout select-name inj6 g4 g44"
+    ],
+    "selector": [
+     "cart color-contrast g57 g3 g44",
+     "checkout aria-roles g74 g4 g44",
+     "checkout aria-roles g86 g4 g44",
+     "checkout color-contrast g87 g4 g44",
+     "checkout select-name inj6 g4 g44"
+    ],
+    "html-hash": [
+     "catalog button-name old4-17 g70 g5 g44",
+     "cart color-contrast g57 g3 g44",
+     "checkout aria-roles g74 g4 g44",
+     "checkout aria-roles g86 g4 g44",
+     "checkout color-contrast g87 g4 g44",
+     "checkout select-name inj6 g4 g44"
+    ],
+    "dom-similarity": [
+     "checkout aria-roles g86 g4 g44",
+     "checkout select-name inj6 g4 g44"
+    ],
+    "dom-similarity-strict": [
+     "cart color-contrast g57 g3 g44",
+     "checkout aria-roles g86 g4 g44",
+     "checkout select-name inj6 g4 g44"
+    ],
+    "source": [
+     "checkout aria-roles g86 g4 g44",
+     "checkout select-name inj6 g4 g44"
+    ]
+   }
+  },
+  {
+   "id": "4.2",
+   "changes": [
+    "remove",
+    "extract",
+    "reorder",
+    "retag",
+    "wrap",
+    "removeOld",
+    "reformat"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 44,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "catalog color-contrast g29 g1 g44",
+     "cart color-contrast g29 g1 g44",
+     "checkout color-contrast g29 g1 g44"
+    ],
+    "html-hash": [
+     "catalog color-contrast g29 g1 g44",
+     "cart color-contrast g29 g1 g44",
+     "checkout color-contrast g29 g1 g44"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "4.3",
+   "changes": [
+    "remove",
+    "addContent",
+    "renameClass",
+    "retag",
+    "wrap",
+    "wrap",
+    "remove",
+    "addContent",
+    "addContent",
+    "removeOld",
+    "removeOld",
+    "removeOld",
+    "reformat"
+   ],
+   "defects": [
+    "badElement",
+    "badRole"
+   ],
+   "truth": [
+    "catalog label inj3 g6 g44",
+    "cart label inj3 g6 g44",
+    "checkout aria-roles r5 g4 g44",
+    "checkout label inj3 g6 g44"
+   ],
+   "old": 41,
+   "flagged": {
+    "rule-count": [
+     "catalog label inj3 g6 g44",
+     "cart label inj3 g6 g44",
+     "checkout aria-roles g12 g6 g44",
+     "checkout label inj3 g6 g44"
+    ],
+    "selector": [
+     "catalog button-name g30 g27 g1 g44",
+     "catalog button-name g30 g28 g1 g44",
+     "catalog color-contrast g68 g5 g44",
+     "catalog color-contrast g17 g6 g44",
+     "catalog label inj3 g6 g44",
+     "cart button-name g30 g27 g1 g44",
+     "cart button-name g30 g28 g1 g44",
+     "cart color-contrast g17 g6 g44",
+     "cart label inj3 g6 g44",
+     "checkout aria-roles r5 g4 g44",
+     "checkout aria-roles g12 g6 g44",
+     "checkout button-name g30 g27 g1 g44",
+     "checkout button-name g30 g28 g1 g44",
+     "checkout color-contrast g87 g4 g44",
+     "checkout color-contrast g13 g6 g44",
+     "checkout color-contrast g17 g6 g44",
+     "checkout image-alt g89 g4 g44",
+     "checkout image-alt g90 g4 g44",
+     "checkout label inj3 g6 g44"
+    ],
+    "html-hash": [
+     "catalog button-name g30 g27 g1 g44",
+     "catalog button-name g30 g28 g1 g44",
+     "catalog color-contrast g68 g5 g44",
+     "catalog label inj3 g6 g44",
+     "cart button-name g30 g27 g1 g44",
+     "cart button-name g30 g28 g1 g44",
+     "cart label inj3 g6 g44",
+     "cart select-name old4-38 g3 g44",
+     "checkout aria-roles r5 g4 g44",
+     "checkout aria-roles g12 g6 g44",
+     "checkout button-name g30 g27 g1 g44",
+     "checkout button-name g30 g28 g1 g44",
+     "checkout color-contrast g13 g6 g44",
+     "checkout image-alt g89 g4 g44",
+     "checkout image-alt g90 g4 g44",
+     "checkout label inj3 g6 g44"
+    ],
+    "dom-similarity": [
+     "catalog label inj3 g6 g44",
+     "cart label inj3 g6 g44",
+     "checkout aria-roles r5 g4 g44",
+     "checkout label inj3 g6 g44"
+    ],
+    "dom-similarity-strict": [
+     "catalog label inj3 g6 g44",
+     "cart label inj3 g6 g44",
+     "checkout aria-roles r5 g4 g44",
+     "checkout label inj3 g6 g44"
+    ],
+    "source": [
+     "catalog label inj3 g6 g44",
+     "cart label inj3 g6 g44",
+     "checkout aria-roles r5 g4 g44",
+     "checkout label inj3 g6 g44"
+    ]
+   }
+  },
+  {
+   "id": "4.4",
+   "changes": [
+    "addContent",
+    "extract",
+    "addContent",
+    "renameClass",
+    "removeOld"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 48,
+   "flagged": {
+    "rule-count": [],
+    "selector": [],
+    "html-hash": [
+     "checkout button-name old4-25 g4 g44"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "4.5",
+   "changes": [
+    "addContent",
+    "extract",
+    "wrap",
+    "reorder",
+    "remove",
+    "retag",
+    "remove",
+    "wrap",
+    "extract",
+    "retag",
+    "removeOld",
+    "removeOld",
+    "reformat"
+   ],
+   "defects": [
+    "dropLabel"
+   ],
+   "truth": [
+    "catalog button-name g30 g42 g70 g5 g44"
+   ],
+   "old": 42,
+   "flagged": {
+    "rule-count": [
+     "catalog button-name old4-17 g70 g5 g44",
+     "catalog button-name g30 g42 g70 g5 g44"
+    ],
+    "selector": [
+     "catalog button-name g30 g42 g70 g5 g44",
+     "checkout color-contrast g87 g4 g44"
+    ],
+    "html-hash": [
+     "catalog button-name g30 g42 g70 g5 g44",
+     "catalog link-name old4-4 g5 g44"
+    ],
+    "dom-similarity": [
+     "catalog button-name g30 g42 g70 g5 g44"
+    ],
+    "dom-similarity-strict": [
+     "catalog button-name g30 g42 g70 g5 g44"
+    ],
+    "source": [
+     "catalog button-name g30 g42 g70 g5 g44"
+    ]
+   }
+  },
+  {
+   "id": "4.6",
+   "changes": [
+    "extract",
+    "remove",
+    "reorder",
+    "remove",
+    "retag",
+    "retag",
+    "removeOld"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 47,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "cart color-contrast g17 g6 g44"
+    ],
+    "html-hash": [
+     "catalog button-name g30 g28 g1 g44",
+     "catalog button-name g30 g27 g1 g44",
+     "cart color-contrast g17 g6 g44",
+     "checkout link-name old4-12 g4 g44"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "4.7",
+   "changes": [
+    "retag",
+    "reorder",
+    "addContent",
+    "reword",
+    "addContent",
+    "addContent",
+    "removeOld",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [
+    "badRole"
+   ],
+   "truth": [
+    "checkout aria-roles g86 g4 g44"
+   ],
+   "old": 46,
+   "flagged": {
+    "rule-count": [
+     "checkout aria-roles g12 g6 g44"
+    ],
+    "selector": [
+     "checkout aria-roles g74 g4 g44",
+     "checkout aria-roles g86 g4 g44",
+     "checkout color-contrast g87 g4 g44"
+    ],
+    "html-hash": [
+     "cart select-name old4-38 g3 g44",
+     "checkout aria-roles g74 g4 g44",
+     "checkout aria-roles g86 g4 g44",
+     "checkout color-contrast g87 g4 g44"
+    ],
+    "dom-similarity": [
+     "checkout aria-roles g86 g4 g44"
+    ],
+    "dom-similarity-strict": [
+     "checkout aria-roles g86 g4 g44"
+    ],
+    "source": [
+     "checkout aria-roles g86 g4 g44"
+    ]
+   }
+  },
+  {
+   "id": "4.8",
+   "changes": [
+    "wrap",
+    "addContent",
+    "renameClass",
+    "reorder",
+    "wrap",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 48,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "catalog button-name g30 g27 g1 g44",
+     "catalog button-name g30 g28 g1 g44",
+     "catalog button-name old4-17 g70 g5 g44",
+     "cart button-name g30 g27 g1 g44",
+     "cart button-name g30 g28 g1 g44",
+     "checkout button-name g30 g27 g1 g44",
+     "checkout button-name g30 g28 g1 g44"
+    ],
+    "html-hash": [
+     "catalog button-name g30 g27 g1 g44",
+     "catalog button-name g30 g28 g1 g44",
+     "catalog button-name old4-17 g70 g5 g44",
+     "catalog link-name old4-44 g1 g44",
+     "cart button-name g30 g27 g1 g44",
+     "cart button-name g30 g28 g1 g44",
+     "cart link-name old4-44 g1 g44",
+     "checkout button-name g30 g27 g1 g44",
+     "checkout button-name g30 g28 g1 g44",
+     "checkout link-name old4-44 g1 g44"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "4.9",
+   "changes": [
+    "remove",
+    "wrap",
+    "remove",
+    "retag",
+    "removeOld",
+    "removeOld",
+    "removeOld",
+    "reformat"
+   ],
+   "defects": [
+    "badElement"
+   ],
+   "truth": [
+    "catalog link-name inj4 g1 g44",
+    "cart link-name inj4 g1 g44",
+    "checkout link-name inj4 g1 g44"
+   ],
+   "old": 45,
+   "flagged": {
+    "rule-count": [
+     "cart link-name old4-44 g1 g44",
+     "checkout link-name old4-12 g4 g44"
+    ],
+    "selector": [
+     "catalog link-name inj4 g1 g44",
+     "catalog link-name old4-44 g1 g44",
+     "cart link-name inj4 g1 g44",
+     "cart link-name old4-44 g1 g44",
+     "checkout link-name inj4 g1 g44",
+     "checkout link-name old4-44 g1 g44"
+    ],
+    "html-hash": [
+     "catalog link-name inj4 g1 g44",
+     "cart link-name inj4 g1 g44",
+     "cart select-name old4-38 g3 g44",
+     "checkout link-name inj4 g1 g44",
+     "checkout link-name old4-12 g4 g44"
+    ],
+    "dom-similarity": [
+     "catalog link-name inj4 g1 g44",
+     "cart link-name inj4 g1 g44",
+     "checkout link-name inj4 g1 g44"
+    ],
+    "dom-similarity-strict": [
+     "catalog link-name inj4 g1 g44",
+     "cart link-name inj4 g1 g44",
+     "checkout link-name inj4 g1 g44"
+    ],
+    "source": [
+     "catalog link-name inj4 g1 g44",
+     "cart link-name inj4 g1 g44",
+     "checkout link-name inj4 g1 g44"
+    ]
+   }
+  },
+  {
+   "id": "5.0",
+   "changes": [
+    "renameClass",
+    "wrap",
+    "reorder",
+    "extract",
+    "remove",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 52,
+   "flagged": {
+    "rule-count": [],
+    "selector": [],
+    "html-hash": [
+     "catalog aria-roles g12 g6 g44",
+     "cart aria-roles g12 g6 g44",
+     "checkout aria-roles g12 g6 g44"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "5.1",
+   "changes": [
+    "reorder",
+    "wrap",
+    "extract",
+    "renameClass",
+    "reorder",
+    "removeOld",
+    "removeOld",
+    "reformat"
+   ],
+   "defects": [
+    "dropLabel"
+   ],
+   "truth": [],
+   "old": 53,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "catalog aria-roles g61 g5 g44",
+     "catalog image-alt g34 g70 g5 g44",
+     "cart image-alt g49 g3 g44",
+     "checkout image-alt g89 g4 g44",
+     "checkout image-alt g90 g4 g44"
+    ],
+    "html-hash": [
+     "catalog aria-roles g61 g5 g44",
+     "catalog aria-roles g62 g5 g44",
+     "catalog button-name g30 g28 g1 g44",
+     "catalog button-name g30 g27 g1 g44",
+     "catalog image-alt g34 g70 g5 g44",
+     "cart image-alt g49 g3 g44",
+     "checkout image-alt g89 g4 g44",
+     "checkout image-alt g90 g4 g44"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "5.2",
+   "changes": [
+    "addContent",
+    "addContent",
+    "remove",
+    "reword",
+    "reorder",
+    "wrap",
+    "retag",
+    "removeOld"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 60,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "checkout color-contrast g75 g4 g44",
+     "checkout color-contrast g8 g77 g4 g44",
+     "checkout color-contrast g84 g4 g44",
+     "checkout label old5-11 g77 g4 g44"
+    ],
+    "html-hash": [
+     "cart link-name old5-36 g3 g44",
+     "checkout color-contrast g75 g4 g44",
+     "checkout color-contrast g8 g77 g4 g44",
+     "checkout color-contrast g84 g4 g44",
+     "checkout label old5-11 g77 g4 g44"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "5.3",
+   "changes": [
+    "remove",
+    "reword",
+    "reword",
+    "reorder",
+    "addContent",
+    "reword",
+    "renameClass",
+    "remove",
+    "retag",
+    "removeOld"
+   ],
+   "defects": [
+    "lowContrast",
+    "badRole"
+   ],
+   "truth": [
+    "cart aria-roles g59 g3 g44",
+    "checkout color-contrast g72 g4 g44"
+   ],
+   "old": 54,
+   "flagged": {
+    "rule-count": [
+     "cart aria-roles g14 g6 g44"
+    ],
+    "selector": [
+     "catalog image-alt g34 g70 g5 g44",
+     "cart aria-roles g59 g3 g44",
+     "cart aria-roles g14 g6 g44",
+     "checkout color-contrast g8 g76 g4 g44",
+     "checkout color-contrast g72 g4 g44"
+    ],
+    "html-hash": [
+     "catalog image-alt g34 g70 g5 g44",
+     "cart aria-roles g59 g3 g44",
+     "cart aria-roles g14 g6 g44",
+     "cart color-contrast g59 g3 g44",
+     "checkout color-contrast g8 g91 g4 g44",
+     "checkout color-contrast g72 g4 g44"
+    ],
+    "dom-similarity": [
+     "cart aria-roles g59 g3 g44"
+    ],
+    "dom-similarity-strict": [
+     "cart aria-roles g59 g3 g44",
+     "checkout color-contrast g72 g4 g44"
+    ],
+    "source": [
+     "cart aria-roles g59 g3 g44",
+     "checkout color-contrast g72 g4 g44"
+    ]
+   }
+  },
+  {
+   "id": "5.4",
+   "changes": [
+    "renameClass",
+    "addContent",
+    "addContent",
+    "remove",
+    "wrap",
+    "extract",
+    "addContent",
+    "removeOld",
+    "reformat"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 54,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "cart image-alt old5-16 g1 g44",
+     "checkout color-contrast g84 g4 g44"
+    ],
+    "html-hash": [
+     "cart image-alt old5-16 g1 g44",
+     "checkout color-contrast g84 g4 g44"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "5.5",
+   "changes": [
+    "reorder",
+    "remove",
+    "addContent",
+    "wrap",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [
+    "badRole",
+    "badElement"
+   ],
+   "truth": [
+    "catalog aria-roles g38 g70 g5 g44",
+    "catalog button-name inj1 g1 g44",
+    "cart button-name inj1 g1 g44",
+    "checkout button-name inj1 g1 g44",
+    "checkout target-size old5-1 g4 g44"
+   ],
+   "old": 56,
+   "flagged": {
+    "rule-count": [
+     "catalog aria-roles g38 g70 g5 g44",
+     "catalog aria-roles g12 g6 g44",
+     "catalog aria-roles g14 g6 g44",
+     "catalog button-name g30 g28 g1 g44",
+     "cart button-name g30 g53 g3 g44",
+     "checkout button-name old5-1 g4 g44",
+     "checkout target-size old5-1 g4 g44"
+    ],
+    "selector": [
+     "catalog aria-roles g38 g70 g5 g44",
+     "catalog aria-roles g12 g6 g44",
+     "catalog aria-roles g14 g6 g44",
+     "catalog button-name inj1 g1 g44",
+     "catalog color-contrast g13 g6 g44",
+     "cart button-name inj1 g1 g44",
+     "checkout aria-roles g14 g6 g44",
+     "checkout button-name inj1 g1 g44",
+     "checkout image-alt g89 g4 g44",
+     "checkout image-alt g90 g4 g44",
+     "checkout target-size old5-1 g4 g44"
+    ],
+    "html-hash": [
+     "catalog aria-roles g38 g70 g5 g44",
+     "catalog aria-roles g12 g6 g44",
+     "catalog aria-roles g14 g6 g44",
+     "catalog button-name inj1 g1 g44",
+     "catalog color-contrast g13 g6 g44",
+     "cart aria-roles g12 g6 g44",
+     "cart button-name inj1 g1 g44",
+     "checkout aria-roles g12 g6 g44",
+     "checkout aria-roles g14 g6 g44",
+     "checkout button-name inj1 g1 g44",
+     "checkout button-name old5-1 g4 g44",
+     "checkout image-alt g89 g4 g44",
+     "checkout image-alt g90 g4 g44",
+     "checkout target-size old5-1 g4 g44"
+    ],
+    "dom-similarity": [
+     "catalog aria-roles g38 g70 g5 g44",
+     "catalog button-name inj1 g1 g44",
+     "cart button-name inj1 g1 g44",
+     "checkout button-name inj1 g1 g44",
+     "checkout target-size old5-1 g4 g44"
+    ],
+    "dom-similarity-strict": [
+     "catalog aria-roles g38 g70 g5 g44",
+     "catalog button-name inj1 g1 g44",
+     "cart button-name inj1 g1 g44",
+     "checkout button-name inj1 g1 g44",
+     "checkout target-size old5-1 g4 g44"
+    ],
+    "source": [
+     "catalog aria-roles g38 g70 g5 g44",
+     "catalog button-name inj1 g1 g44",
+     "cart button-name inj1 g1 g44",
+     "checkout button-name inj1 g1 g44",
+     "checkout target-size old5-1 g4 g44"
+    ]
+   }
+  },
+  {
+   "id": "5.6",
+   "changes": [
+    "retag",
+    "wrap",
+    "renameClass",
+    "wrap",
+    "renameClass",
+    "renameClass",
+    "reorder",
+    "wrap",
+    "extract",
+    "renameClass",
+    "removeOld"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 57,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "checkout button-name old5-1 g4 g44",
+     "checkout color-contrast g8 g76 g4 g44",
+     "checkout color-contrast g8 g80 g4 g44",
+     "checkout color-contrast g84 g4 g44",
+     "checkout label old5-11 g76 g4 g44",
+     "checkout label old5-11 g80 g4 g44",
+     "checkout label old5-11 g81 g4 g44"
+    ],
+    "html-hash": [
+     "checkout button-name old5-1 g4 g44",
+     "checkout color-contrast g84 g4 g44",
+     "checkout color-contrast g8 g91 g4 g44",
+     "checkout label old5-11 g81 g4 g44",
+     "checkout label old5-11 g91 g4 g44"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "5.7",
+   "changes": [
+    "reorder",
+    "reword",
+    "reorder",
+    "renameClass",
+    "addContent",
+    "wrap",
+    "reword",
+    "extract",
+    "retag",
+    "removeOld",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [
+    "dropLabel",
+    "badElement"
+   ],
+   "truth": [
+    "catalog button-name g30 g42 g70 g5 g44",
+    "cart link-name inj4 g3 g44"
+   ],
+   "old": 56,
+   "flagged": {
+    "rule-count": [
+     "catalog button-name g30 g42 g70 g5 g44",
+     "cart link-name inj4 g3 g44"
+    ],
+    "selector": [
+     "catalog aria-roles g61 g5 g44",
+     "catalog button-name g30 g42 g70 g5 g44",
+     "cart link-name inj4 g3 g44",
+     "checkout color-contrast g8 g76 g4 g44",
+     "checkout color-contrast g8 g80 g4 g44",
+     "checkout color-contrast g87 g4 g44",
+     "checkout color-contrast g8 g91 g4 g44",
+     "checkout image-alt g89 g4 g44",
+     "checkout image-alt g90 g4 g44",
+     "checkout label old5-11 g76 g4 g44",
+     "checkout label old5-11 g80 g4 g44",
+     "checkout label old5-11 g91 g4 g44"
+    ],
+    "html-hash": [
+     "catalog aria-roles g61 g5 g44",
+     "catalog aria-roles g12 g6 g44",
+     "catalog button-name g30 g42 g70 g5 g44",
+     "cart aria-roles g12 g6 g44",
+     "cart link-name old5-36 g3 g44",
+     "cart link-name inj4 g3 g44",
+     "checkout aria-roles g12 g6 g44",
+     "checkout color-contrast g8 g91 g4 g44",
+     "checkout image-alt g89 g4 g44",
+     "checkout image-alt g90 g4 g44",
+     "checkout label old5-11 g81 g4 g44",
+     "checkout label old5-11 g91 g4 g44"
+    ],
+    "dom-similarity": [
+     "catalog button-name g30 g42 g70 g5 g44",
+     "cart link-name inj4 g3 g44"
+    ],
+    "dom-similarity-strict": [
+     "catalog aria-roles g61 g5 g44",
+     "catalog button-name g30 g42 g70 g5 g44",
+     "cart link-name inj4 g3 g44"
+    ],
+    "source": [
+     "catalog button-name g30 g42 g70 g5 g44",
+     "cart link-name inj4 g3 g44"
+    ]
+   }
+  },
+  {
+   "id": "5.8",
+   "changes": [
+    "extract",
+    "reorder",
+    "renameClass",
+    "renameClass",
+    "wrap",
+    "reword",
+    "removeOld"
+   ],
+   "defects": [],
+   "truth": [
+    "checkout target-size old5-1 g4 g44"
+   ],
+   "old": 60,
+   "flagged": {
+    "rule-count": [
+     "checkout target-size old5-1 g4 g44"
+    ],
+    "selector": [
+     "checkout target-size old5-1 g4 g44"
+    ],
+    "html-hash": [
+     "checkout button-name old5-1 g4 g44",
+     "checkout target-size old5-1 g4 g44"
+    ],
+    "dom-similarity": [
+     "checkout target-size old5-1 g4 g44"
+    ],
+    "dom-similarity-strict": [
+     "checkout target-size old5-1 g4 g44"
+    ],
+    "source": [
+     "checkout target-size old5-1 g4 g44"
+    ]
+   }
+  },
+  {
+   "id": "5.9",
+   "changes": [
+    "wrap",
+    "retag",
+    "renameClass",
+    "renameClass",
+    "remove",
+    "remove",
+    "reword",
+    "reword",
+    "renameClass",
+    "retag",
+    "removeOld",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [
+    "dropLabel"
+   ],
+   "truth": [
+    "catalog button-name g30 g42 g70 g5 g44"
+   ],
+   "old": 39,
+   "flagged": {
+    "rule-count": [
+     "catalog button-name g30 g42 g70 g5 g44"
+    ],
+    "selector": [
+     "catalog button-name g30 g42 g70 g5 g44",
+     "catalog color-contrast g37 g70 g5 g44",
+     "catalog image-alt g34 g70 g5 g44",
+     "cart color-contrast g57 g3 g44",
+     "cart image-alt g49 g3 g44",
+     "checkout aria-roles g14 g6 g44",
+     "checkout color-contrast g8 g76 g4 g44",
+     "checkout color-contrast g8 g80 g4 g44",
+     "checkout color-contrast g84 g4 g44",
+     "checkout image-alt g89 g4 g44",
+     "checkout image-alt g90 g4 g44"
+    ],
+    "html-hash": [
+     "catalog button-name g30 g42 g70 g5 g44",
+     "catalog color-contrast g37 g70 g5 g44",
+     "catalog image-alt g34 g70 g5 g44",
+     "cart color-contrast g57 g3 g44",
+     "cart image-alt g49 g3 g44",
+     "checkout aria-roles g14 g6 g44",
+     "checkout color-contrast g84 g4 g44",
+     "checkout color-contrast g8 g91 g4 g44",
+     "checkout image-alt g89 g4 g44",
+     "checkout image-alt g90 g4 g44"
+    ],
+    "dom-similarity": [
+     "catalog button-name g30 g42 g70 g5 g44"
+    ],
+    "dom-similarity-strict": [
+     "catalog button-name g30 g42 g70 g5 g44",
+     "checkout color-contrast g84 g4 g44"
+    ],
+    "source": [
+     "catalog button-name g30 g42 g70 g5 g44"
+    ]
+   }
+  },
+  {
+   "id": "6.0",
+   "changes": [
+    "retag",
+    "extract",
+    "remove",
+    "reorder",
+    "reorder",
+    "addContent",
+    "removeOld"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 36,
+   "flagged": {
+    "rule-count": [],
+    "selector": [],
+    "html-hash": [
+     "cart aria-roles g56 g3 g44"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "6.1",
+   "changes": [
+    "retag",
+    "retag",
+    "reorder",
+    "remove",
+    "retag",
+    "remove",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [
+    "dropLabel"
+   ],
+   "truth": [
+    "checkout label g9 g76 g4 g44"
+   ],
+   "old": 37,
+   "flagged": {
+    "rule-count": [
+     "checkout label g83 g4 g44"
+    ],
+    "selector": [
+     "catalog button-name g30 g28 g1 g44",
+     "checkout label g9 g76 g4 g44"
+    ],
+    "html-hash": [
+     "catalog button-name g30 g28 g1 g44",
+     "checkout aria-roles g74 g4 g44",
+     "checkout label g9 g81 g4 g44"
+    ],
+    "dom-similarity": [
+     "checkout label g9 g76 g4 g44"
+    ],
+    "dom-similarity-strict": [
+     "checkout label g9 g76 g4 g44"
+    ],
+    "source": [
+     "checkout label g9 g76 g4 g44"
+    ]
+   }
+  },
+  {
+   "id": "6.2",
+   "changes": [
+    "renameClass",
+    "addContent",
+    "remove",
+    "renameClass",
+    "extract",
+    "extract",
+    "addContent",
+    "reword",
+    "removeOld"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 38,
+   "flagged": {
+    "rule-count": [],
+    "selector": [],
+    "html-hash": [
+     "catalog button-name old6-17 g70 g5 g44"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "6.3",
+   "changes": [
+    "addContent",
+    "wrap",
+    "wrap",
+    "reword",
+    "remove",
+    "wrap",
+    "renameClass",
+    "retag",
+    "removeOld",
+    "reformat"
+   ],
+   "defects": [
+    "dropLabel",
+    "lowContrast"
+   ],
+   "truth": [
+    "catalog color-contrast g64 g5 g44"
+   ],
+   "old": 35,
+   "flagged": {
+    "rule-count": [
+     "catalog color-contrast g38 g70 g5 g44"
+    ],
+    "selector": [
+     "catalog color-contrast g64 g5 g44",
+     "cart label g51 g3 g44"
+    ],
+    "html-hash": [
+     "catalog aria-roles g62 g5 g44",
+     "catalog color-contrast g64 g5 g44",
+     "cart aria-roles g56 g3 g44",
+     "cart label g51 g3 g44"
+    ],
+    "dom-similarity": [
+     "catalog color-contrast g64 g5 g44"
+    ],
+    "dom-similarity-strict": [
+     "catalog color-contrast g64 g5 g44"
+    ],
+    "source": [
+     "catalog color-contrast g64 g5 g44"
+    ]
+   }
+  },
+  {
+   "id": "6.4",
+   "changes": [
+    "reword",
+    "wrap",
+    "reword",
+    "extract",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 35,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "catalog button-name g30 g28 g1 g44"
+    ],
+    "html-hash": [
+     "catalog button-name g30 g28 g1 g44"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "6.5",
+   "changes": [
+    "remove",
+    "wrap",
+    "reword",
+    "extract",
+    "wrap",
+    "reorder",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [
+    "badElement"
+   ],
+   "truth": [
+    "checkout label inj3 g4 g44"
+   ],
+   "old": 32,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "catalog button-name g30 g28 g1 g44",
+     "checkout label inj3 g4 g44"
+    ],
+    "html-hash": [
+     "catalog button-name g30 g28 g1 g44",
+     "checkout label inj3 g4 g44"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": [
+     "checkout label inj3 g4 g44"
+    ]
+   }
+  },
+  {
+   "id": "6.6",
+   "changes": [
+    "wrap",
+    "remove",
+    "retag",
+    "wrap",
+    "removeOld",
+    "reformat"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 39,
+   "flagged": {
+    "rule-count": [],
+    "selector": [],
+    "html-hash": [
+     "catalog button-name old6-17 g70 g5 g44"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "6.7",
+   "changes": [
+    "addContent",
+    "renameClass",
+    "wrap",
+    "addContent",
+    "addContent",
+    "addContent",
+    "renameClass",
+    "remove",
+    "remove",
+    "reword",
+    "removeOld"
+   ],
+   "defects": [
+    "dropLabel"
+   ],
+   "truth": [],
+   "old": 38,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "catalog button-name g30 g28 g1 g44",
+     "cart aria-roles g56 g3 g44",
+     "cart button-name g30 g28 g1 g44",
+     "checkout button-name g30 g28 g1 g44",
+     "checkout color-contrast g29 g1 g44"
+    ],
+    "html-hash": [
+     "catalog button-name g30 g28 g1 g44",
+     "cart aria-roles g56 g3 g44",
+     "checkout aria-roles g74 g4 g44",
+     "checkout color-contrast g29 g1 g44"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "6.8",
+   "changes": [
+    "addContent",
+    "retag",
+    "reword",
+    "addContent",
+    "reorder",
+    "remove",
+    "wrap",
+    "remove",
+    "extract",
+    "removeOld",
+    "removeOld",
+    "removeOld",
+    "reformat"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 33,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "checkout color-contrast g29 g1 g44"
+    ],
+    "html-hash": [
+     "catalog aria-roles g62 g5 g44",
+     "catalog button-name old6-17 g70 g5 g44",
+     "checkout aria-roles g74 g4 g44",
+     "checkout color-contrast g29 g1 g44"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "6.9",
+   "changes": [
+    "addContent",
+    "wrap",
+    "extract",
+    "wrap",
+    "retag",
+    "renameClass",
+    "reorder",
+    "reword",
+    "removeOld",
+    "removeOld",
+    "reformat"
+   ],
+   "defects": [
+    "badRole"
+   ],
+   "truth": [
+    "catalog aria-roles g38 g70 g5 g44"
+   ],
+   "old": 35,
+   "flagged": {
+    "rule-count": [
+     "catalog aria-roles g38 g70 g5 g44",
+     "catalog aria-roles g40 g70 g5 g44"
+    ],
+    "selector": [
+     "catalog aria-roles g38 g70 g5 g44",
+     "catalog button-name g30 g28 g1 g44",
+     "catalog color-contrast g38 g70 g5 g44",
+     "cart button-name g30 g28 g1 g44",
+     "checkout button-name g30 g28 g1 g44"
+    ],
+    "html-hash": [
+     "catalog aria-roles g38 g70 g5 g44",
+     "catalog color-contrast g38 g70 g5 g44"
+    ],
+    "dom-similarity": [
+     "catalog aria-roles g38 g70 g5 g44"
+    ],
+    "dom-similarity-strict": [
+     "catalog aria-roles g38 g70 g5 g44",
+     "catalog color-contrast g38 g70 g5 g44"
+    ],
+    "source": [
+     "catalog aria-roles g38 g70 g5 g44"
+    ]
+   }
+  },
+  {
+   "id": "7.0",
+   "changes": [
+    "reword",
+    "remove",
+    "renameClass",
+    "addContent",
+    "remove",
+    "reorder",
+    "remove",
+    "extract",
+    "retag",
+    "retag",
+    "removeOld",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 43,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "catalog link-name old7-20 g1 g44",
+     "catalog select-name old7-62 g6 g44",
+     "cart image-alt old7-0 g3 g44",
+     "checkout color-contrast g8 g80 g4 g44",
+     "checkout color-contrast g75 g4 g44",
+     "checkout color-contrast g8 g76 g4 g44",
+     "checkout color-contrast g8 g77 g4 g44"
+    ],
+    "html-hash": [
+     "catalog link-name old7-20 g1 g44",
+     "catalog select-name old7-62 g6 g44",
+     "cart image-alt old7-0 g3 g44",
+     "checkout color-contrast g8 g80 g4 g44",
+     "checkout color-contrast g8 g77 g4 g44",
+     "checkout link-name old7-12 g4 g44"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "7.1",
+   "changes": [
+    "addContent",
+    "wrap",
+    "retag",
+    "reorder",
+    "reword",
+    "renameClass",
+    "remove",
+    "removeOld"
+   ],
+   "defects": [
+    "badElement",
+    "badElement"
+   ],
+   "truth": [
+    "catalog select-name inj6 g1 g44",
+    "cart image-alt inj8 g3 g44",
+    "cart select-name inj6 g1 g44",
+    "checkout select-name inj6 g1 g44"
+   ],
+   "old": 48,
+   "flagged": {
+    "rule-count": [
+     "cart image-alt g49 g3 g44"
+    ],
+    "selector": [
+     "catalog select-name inj6 g1 g44",
+     "cart image-alt old7-0 g3 g44",
+     "cart image-alt inj8 g3 g44",
+     "cart image-alt g49 g3 g44",
+     "checkout image-alt g90 g4 g44"
+    ],
+    "html-hash": [
+     "catalog select-name inj6 g1 g44",
+     "cart image-alt old7-0 g3 g44",
+     "cart image-alt inj8 g3 g44",
+     "cart image-alt g49 g3 g44",
+     "cart select-name inj6 g1 g44",
+     "checkout link-name old7-12 g4 g44",
+     "checkout select-name inj6 g1 g44"
+    ],
+    "dom-similarity": [
+     "catalog select-name inj6 g1 g44",
+     "cart image-alt inj8 g3 g44"
+    ],
+    "dom-similarity-strict": [
+     "catalog select-name inj6 g1 g44",
+     "cart image-alt inj8 g3 g44",
+     "cart select-name inj6 g1 g44",
+     "checkout select-name inj6 g1 g44"
+    ],
+    "source": [
+     "catalog select-name inj6 g1 g44",
+     "cart image-alt inj8 g3 g44",
+     "cart select-name inj6 g1 g44",
+     "checkout select-name inj6 g1 g44"
+    ]
+   }
+  },
+  {
+   "id": "7.2",
+   "changes": [
+    "extract",
+    "addContent",
+    "extract",
+    "reword",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 46,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "catalog button-name g30 g27 g1 g44",
+     "catalog button-name g30 g28 g1 g44",
+     "cart button-name g30 g27 g1 g44",
+     "cart button-name g30 g28 g1 g44",
+     "checkout button-name g30 g27 g1 g44",
+     "checkout button-name g30 g28 g1 g44"
+    ],
+    "html-hash": [
+     "catalog button-name g30 g27 g1 g44",
+     "cart button-name old7-25 g3 g44"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "7.3",
+   "changes": [
+    "extract",
+    "extract",
+    "retag",
+    "reorder",
+    "remove",
+    "retag",
+    "wrap",
+    "removeOld",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [
+    "lowContrast",
+    "badRole"
+   ],
+   "truth": [
+    "checkout aria-roles g88 g4 g44",
+    "checkout color-contrast g87 g4 g44"
+   ],
+   "old": 45,
+   "flagged": {
+    "rule-count": [
+     "checkout aria-roles g12 g6 g44",
+     "checkout color-contrast g17 g6 g44"
+    ],
+    "selector": [
+     "cart button-name old7-25 g3 g44",
+     "cart image-alt g49 g3 g44",
+     "checkout aria-roles g88 g4 g44",
+     "checkout color-contrast g87 g4 g44"
+    ],
+    "html-hash": [
+     "cart image-alt g49 g3 g44",
+     "checkout aria-roles g88 g4 g44",
+     "checkout color-contrast g87 g4 g44",
+     "checkout link-name old7-12 g4 g44"
+    ],
+    "dom-similarity": [
+     "checkout aria-roles g88 g4 g44",
+     "checkout color-contrast g87 g4 g44"
+    ],
+    "dom-similarity-strict": [
+     "checkout aria-roles g88 g4 g44",
+     "checkout color-contrast g87 g4 g44"
+    ],
+    "source": [
+     "checkout aria-roles g88 g4 g44",
+     "checkout color-contrast g87 g4 g44"
+    ]
+   }
+  },
+  {
+   "id": "7.4",
+   "changes": [
+    "reword",
+    "renameClass",
+    "reword",
+    "extract",
+    "reorder",
+    "retag",
+    "renameClass",
+    "extract",
+    "wrap",
+    "wrap",
+    "removeOld"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 51,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "cart label g51 g3 g44",
+     "checkout color-contrast g8 g76 g4 g44",
+     "checkout color-contrast g8 g77 g4 g44",
+     "checkout color-contrast g8 g80 g4 g44",
+     "checkout label old7-51 g76 g4 g44",
+     "checkout label old7-51 g77 g4 g44",
+     "checkout label old7-51 g80 g4 g44",
+     "checkout label old7-51 g81 g4 g44",
+     "checkout label old7-51 g91 g4 g44"
+    ],
+    "html-hash": [
+     "catalog link-name old7-36 g5 g44",
+     "cart label g51 g3 g44",
+     "checkout color-contrast g8 g76 g4 g44",
+     "checkout color-contrast g8 g77 g4 g44",
+     "checkout color-contrast g8 g80 g4 g44",
+     "checkout label old7-51 g76 g4 g44",
+     "checkout label old7-51 g77 g4 g44",
+     "checkout label old7-51 g80 g4 g44",
+     "checkout label old7-51 g81 g4 g44",
+     "checkout label old7-51 g91 g4 g44"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "7.5",
+   "changes": [
+    "wrap",
+    "reword",
+    "reword",
+    "reword",
+    "reorder",
+    "renameClass",
+    "remove",
+    "removeOld",
+    "reformat"
+   ],
+   "defects": [
+    "badElement"
+   ],
+   "truth": [
+    "catalog link-name inj4 g44",
+    "cart link-name inj4 g44",
+    "checkout link-name inj4 g44"
+   ],
+   "old": 47,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "catalog button-name g30 g28 g1 g44",
+     "catalog link-name inj4 g44",
+     "cart button-name g30 g28 g1 g44",
+     "cart label g51 g3 g44",
+     "cart link-name inj4 g44",
+     "checkout button-name g30 g28 g1 g44",
+     "checkout link-name inj4 g44",
+     "checkout link-name old7-12 g4 g44"
+    ],
+    "html-hash": [
+     "catalog button-name g30 g28 g1 g44",
+     "catalog link-name inj4 g44",
+     "cart label g51 g3 g44",
+     "cart link-name inj4 g44",
+     "checkout link-name inj4 g44",
+     "checkout link-name old7-12 g4 g44"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [
+     "catalog link-name inj4 g44",
+     "cart link-name inj4 g44",
+     "checkout link-name inj4 g44"
+    ],
+    "source": [
+     "catalog link-name inj4 g44",
+     "cart link-name inj4 g44",
+     "checkout link-name inj4 g44"
+    ]
+   }
+  },
+  {
+   "id": "7.6",
+   "changes": [
+    "extract",
+    "renameClass",
+    "renameClass",
+    "retag",
+    "renameClass",
+    "retag",
+    "extract",
+    "retag",
+    "removeOld",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 47,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "catalog aria-roles g38 g70 g5 g44",
+     "catalog button-name g30 g28 g1 g44",
+     "catalog color-contrast g36 g70 g5 g44",
+     "catalog color-contrast g37 g70 g5 g44",
+     "cart button-name g30 g28 g1 g44",
+     "checkout button-name g30 g28 g1 g44",
+     "checkout label old7-51 g91 g4 g44"
+    ],
+    "html-hash": [
+     "catalog aria-roles g38 g70 g5 g44",
+     "catalog button-name g30 g28 g1 g44",
+     "catalog color-contrast g36 g70 g5 g44",
+     "catalog color-contrast g37 g70 g5 g44",
+     "catalog select-name old7-62 g6 g44",
+     "cart select-name old7-62 g6 g44",
+     "checkout label old7-51 g91 g4 g44",
+     "checkout select-name old7-62 g6 g44"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "7.7",
+   "changes": [
+    "addContent",
+    "renameClass",
+    "remove",
+    "remove",
+    "addContent",
+    "reorder",
+    "retag",
+    "removeOld",
+    "reformat"
+   ],
+   "defects": [
+    "badRole"
+   ],
+   "truth": [
+    "catalog aria-roles g69 g5 g44"
+   ],
+   "old": 44,
+   "flagged": {
+    "rule-count": [
+     "catalog aria-roles g12 g6 g44"
+    ],
+    "selector": [
+     "catalog aria-roles g69 g5 g44",
+     "catalog select-name g66 g5 g44"
+    ],
+    "html-hash": [
+     "catalog aria-roles g69 g5 g44",
+     "catalog select-name g66 g5 g44"
+    ],
+    "dom-similarity": [
+     "catalog aria-roles g69 g5 g44"
+    ],
+    "dom-similarity-strict": [
+     "catalog aria-roles g69 g5 g44"
+    ],
+    "source": [
+     "catalog aria-roles g69 g5 g44"
+    ]
+   }
+  },
+  {
+   "id": "7.8",
+   "changes": [
+    "addContent",
+    "renameClass",
+    "retag",
+    "remove",
+    "reword",
+    "removeOld",
+    "removeOld",
+    "reformat"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 49,
+   "flagged": {
+    "rule-count": [],
+    "selector": [],
+    "html-hash": [
+     "catalog aria-roles g12 g6 g44",
+     "cart aria-roles g12 g6 g44",
+     "checkout aria-roles g12 g6 g44"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "7.9",
+   "changes": [
+    "reword",
+    "reword",
+    "addContent",
+    "remove",
+    "extract",
+    "retag",
+    "removeOld"
+   ],
+   "defects": [
+    "dropLabel"
+   ],
+   "truth": [],
+   "old": 48,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "catalog select-name old7-62 g6 g44"
+    ],
+    "html-hash": [
+     "catalog select-name old7-62 g6 g44"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "8.0",
+   "changes": [
+    "remove",
+    "reword",
+    "reword",
+    "renameClass",
+    "extract",
+    "reorder",
+    "reorder",
+    "addContent",
+    "wrap",
+    "removeOld",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 47,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "catalog button-name g30 g28 g1 g44",
+     "cart button-name g30 g27 g1 g44",
+     "cart button-name g30 g28 g1 g44",
+     "cart button-name g30 g53 g3 g44"
+    ],
+    "html-hash": [
+     "catalog button-name g30 g28 g1 g44",
+     "cart button-name g30 g27 g1 g44",
+     "cart button-name g30 g28 g1 g44",
+     "cart button-name g30 g53 g3 g44"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "8.1",
+   "changes": [
+    "wrap",
+    "wrap",
+    "retag",
+    "extract",
+    "extract",
+    "reorder",
+    "renameClass",
+    "retag",
+    "remove",
+    "renameClass",
+    "removeOld",
+    "removeOld",
+    "removeOld",
+    "reformat"
+   ],
+   "defects": [
+    "badRole"
+   ],
+   "truth": [
+    "catalog aria-roles g62 g5 g44"
+   ],
+   "old": 48,
+   "flagged": {
+    "rule-count": [
+     "catalog aria-roles g21 g6 g44"
+    ],
+    "selector": [
+     "catalog aria-roles g62 g5 g44"
+    ],
+    "html-hash": [
+     "catalog aria-roles g62 g5 g44"
+    ],
+    "dom-similarity": [
+     "catalog aria-roles g62 g5 g44"
+    ],
+    "dom-similarity-strict": [
+     "catalog aria-roles g62 g5 g44"
+    ],
+    "source": [
+     "catalog aria-roles g62 g5 g44"
+    ]
+   }
+  },
+  {
+   "id": "8.2",
+   "changes": [
+    "reword",
+    "reword",
+    "reword",
+    "wrap",
+    "renameClass",
+    "addContent",
+    "reorder",
+    "renameClass",
+    "reorder",
+    "renameClass",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 49,
+   "flagged": {
+    "rule-count": [],
+    "selector": [],
+    "html-hash": [],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "8.3",
+   "changes": [
+    "extract",
+    "extract",
+    "extract",
+    "retag",
+    "reorder",
+    "removeOld",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [
+    "badElement"
+   ],
+   "truth": [
+    "catalog label inj3 g5 g44"
+   ],
+   "old": 47,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "catalog button-name g30 g28 g1 g44",
+     "catalog label inj3 g5 g44"
+    ],
+    "html-hash": [
+     "catalog button-name g30 g28 g1 g44",
+     "catalog label inj3 g5 g44"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [
+     "catalog label inj3 g5 g44"
+    ],
+    "source": [
+     "catalog label inj3 g5 g44"
+    ]
+   }
+  },
+  {
+   "id": "8.4",
+   "changes": [
+    "extract",
+    "renameClass",
+    "wrap",
+    "wrap",
+    "reorder",
+    "remove",
+    "wrap",
+    "removeOld"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 51,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "cart color-contrast g57 g3 g44",
+     "checkout color-contrast g75 g4 g44",
+     "checkout color-contrast g79 g4 g44"
+    ],
+    "html-hash": [
+     "cart color-contrast g57 g3 g44",
+     "checkout color-contrast g75 g4 g44",
+     "checkout color-contrast g79 g4 g44"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "8.5",
+   "changes": [
+    "wrap",
+    "remove",
+    "extract",
+    "extract",
+    "reorder",
+    "wrap",
+    "retag",
+    "reword",
+    "remove",
+    "removeOld",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [
+    "dropLabel",
+    "badRole"
+   ],
+   "truth": [
+    "checkout aria-roles g78 g4 g44"
+   ],
+   "old": 49,
+   "flagged": {
+    "rule-count": [
+     "checkout aria-roles g21 g6 g44"
+    ],
+    "selector": [
+     "catalog button-name g30 g28 g1 g44",
+     "checkout aria-roles g78 g4 g44",
+     "checkout color-contrast g75 g4 g44",
+     "checkout color-contrast g79 g4 g44"
+    ],
+    "html-hash": [
+     "catalog button-name g30 g28 g1 g44",
+     "catalog button-name old8-9 g6 g44",
+     "cart button-name old8-9 g6 g44",
+     "checkout aria-roles g78 g4 g44",
+     "checkout button-name old8-9 g6 g44",
+     "checkout color-contrast g75 g4 g44",
+     "checkout color-contrast g79 g4 g44"
+    ],
+    "dom-similarity": [
+     "checkout aria-roles g78 g4 g44"
+    ],
+    "dom-similarity-strict": [
+     "checkout aria-roles g78 g4 g44"
+    ],
+    "source": [
+     "checkout aria-roles g78 g4 g44"
+    ]
+   }
+  },
+  {
+   "id": "8.6",
+   "changes": [
+    "addContent",
+    "reorder",
+    "extract",
+    "reorder",
+    "removeOld",
+    "reformat"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 51,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "catalog button-name g30 g28 g1 g44"
+    ],
+    "html-hash": [
+     "catalog button-name g30 g28 g1 g44"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "8.7",
+   "changes": [
+    "wrap",
+    "extract",
+    "wrap",
+    "extract",
+    "reword",
+    "remove",
+    "wrap",
+    "removeOld",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [
+    "dropLabel",
+    "lowContrast"
+   ],
+   "truth": [
+    "catalog color-contrast g39 g70 g5 g44"
+   ],
+   "old": 47,
+   "flagged": {
+    "rule-count": [
+     "catalog color-contrast g21 g6 g44"
+    ],
+    "selector": [
+     "catalog button-name g30 g27 g1 g44",
+     "catalog button-name g30 g28 g1 g44",
+     "catalog color-contrast g39 g70 g5 g44",
+     "cart button-name g30 g27 g1 g44",
+     "cart button-name g30 g28 g1 g44",
+     "cart button-name g30 g53 g3 g44",
+     "checkout button-name g30 g27 g1 g44",
+     "checkout button-name g30 g28 g1 g44"
+    ],
+    "html-hash": [
+     "catalog aria-roles g39 g70 g5 g44",
+     "catalog button-name g30 g27 g1 g44",
+     "catalog button-name g30 g28 g1 g44",
+     "catalog color-contrast g39 g70 g5 g44",
+     "cart button-name g30 g27 g1 g44",
+     "cart button-name g30 g28 g1 g44",
+     "cart button-name g30 g53 g3 g44",
+     "checkout button-name g30 g27 g1 g44",
+     "checkout button-name g30 g28 g1 g44"
+    ],
+    "dom-similarity": [
+     "catalog color-contrast g39 g70 g5 g44"
+    ],
+    "dom-similarity-strict": [
+     "catalog color-contrast g39 g70 g5 g44"
+    ],
+    "source": [
+     "catalog color-contrast g39 g70 g5 g44"
+    ]
+   }
+  },
+  {
+   "id": "8.8",
+   "changes": [
+    "reword",
+    "reorder",
+    "renameClass",
+    "addContent",
+    "wrap",
+    "reorder",
+    "removeOld"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 52,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "cart button-name g30 g27 g1 g44",
+     "cart button-name g30 g53 g3 g44"
+    ],
+    "html-hash": [
+     "catalog button-name old8-9 g6 g44",
+     "cart button-name g30 g27 g1 g44",
+     "cart button-name g30 g53 g3 g44",
+     "cart button-name old8-9 g6 g44",
+     "checkout button-name old8-9 g6 g44"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "8.9",
+   "changes": [
+    "reorder",
+    "renameClass",
+    "remove",
+    "reword",
+    "retag",
+    "remove",
+    "addContent",
+    "addContent",
+    "renameClass",
+    "renameClass",
+    "removeOld",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [
+    "lowContrast"
+   ],
+   "truth": [
+    "cart color-contrast r4 g3 g44"
+   ],
+   "old": 45,
+   "flagged": {
+    "rule-count": [
+     "cart color-contrast g57 g3 g44",
+     "cart color-contrast g59 g3 g44",
+     "cart color-contrast g21 g6 g44"
+    ],
+    "selector": [
+     "catalog button-name g30 g28 g1 g44",
+     "cart color-contrast r4 g3 g44",
+     "cart color-contrast g59 g3 g44",
+     "checkout aria-roles g21 g6 g44",
+     "checkout color-contrast g21 g6 g44"
+    ],
+    "html-hash": [
+     "catalog button-name g30 g28 g1 g44",
+     "cart color-contrast r4 g3 g44",
+     "cart color-contrast g59 g3 g44",
+     "checkout aria-roles g21 g6 g44",
+     "checkout color-contrast g21 g6 g44"
+    ],
+    "dom-similarity": [
+     "cart color-contrast r4 g3 g44"
+    ],
+    "dom-similarity-strict": [
+     "cart color-contrast r4 g3 g44",
+     "cart color-contrast g59 g3 g44"
+    ],
+    "source": [
+     "cart color-contrast r4 g3 g44"
+    ]
+   }
+  },
+  {
+   "id": "9.0",
+   "changes": [
+    "reword",
+    "extract",
+    "renameClass",
+    "retag",
+    "wrap",
+    "wrap",
+    "renameClass",
+    "retag",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 41,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "catalog aria-roles g35 g70 g5 g44",
+     "catalog color-contrast g29 g1 g44",
+     "catalog color-contrast g37 g70 g5 g44",
+     "cart color-contrast g29 g1 g44",
+     "checkout button-name old9-1 g4 g44",
+     "checkout color-contrast g29 g1 g44",
+     "checkout color-contrast g79 g4 g44",
+     "checkout color-contrast g84 g4 g44"
+    ],
+    "html-hash": [
+     "catalog aria-roles g35 g70 g5 g44",
+     "catalog color-contrast g29 g1 g44",
+     "catalog color-contrast g37 g70 g5 g44",
+     "cart color-contrast g29 g1 g44",
+     "checkout button-name old9-1 g4 g44",
+     "checkout color-contrast g29 g1 g44",
+     "checkout color-contrast g84 g4 g44"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "9.1",
+   "changes": [
+    "addContent",
+    "reword",
+    "remove",
+    "renameClass",
+    "extract",
+    "remove",
+    "reword",
+    "removeOld",
+    "removeOld",
+    "reformat"
+   ],
+   "defects": [
+    "badElement"
+   ],
+   "truth": [
+    "catalog label inj3 g5 g44"
+   ],
+   "old": 41,
+   "flagged": {
+    "rule-count": [
+     "catalog label inj3 g5 g44"
+    ],
+    "selector": [
+     "catalog label inj3 g5 g44",
+     "cart label g51 g3 g44",
+     "checkout button-name old9-1 g4 g44",
+     "checkout color-contrast g79 g4 g44"
+    ],
+    "html-hash": [
+     "catalog aria-roles g35 g70 g5 g44",
+     "catalog label inj3 g5 g44",
+     "cart label g51 g3 g44",
+     "checkout select-name old9-14 g4 g44"
+    ],
+    "dom-similarity": [
+     "catalog label inj3 g5 g44"
+    ],
+    "dom-similarity-strict": [
+     "catalog label inj3 g5 g44"
+    ],
+    "source": [
+     "catalog label inj3 g5 g44"
+    ]
+   }
+  },
+  {
+   "id": "9.2",
+   "changes": [
+    "reword",
+    "retag",
+    "renameClass",
+    "reword",
+    "renameClass",
+    "retag",
+    "addContent",
+    "retag",
+    "reorder",
+    "extract",
+    "removeOld"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 41,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "cart color-contrast g17 g6 g44",
+     "checkout button-name old9-1 g4 g44",
+     "checkout color-contrast g79 g4 g44",
+     "checkout select-name old9-14 g4 g44"
+    ],
+    "html-hash": [
+     "catalog image-alt g34 g70 g5 g44",
+     "cart color-contrast g59 g3 g44",
+     "checkout aria-roles g82 g4 g44",
+     "checkout select-name old9-14 g4 g44"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "9.3",
+   "changes": [
+    "addContent",
+    "wrap",
+    "extract",
+    "renameClass",
+    "removeOld"
+   ],
+   "defects": [
+    "badElement",
+    "badRole"
+   ],
+   "truth": [
+    "catalog select-name inj6 g5 g44",
+    "checkout aria-roles g7 g76 g4 g44",
+    "checkout aria-roles g7 g77 g4 g44",
+    "checkout aria-roles g7 g80 g4 g44",
+    "checkout aria-roles g7 g81 g4 g44",
+    "checkout aria-roles g7 g91 g4 g44"
+   ],
+   "old": 43,
+   "flagged": {
+    "rule-count": [
+     "catalog select-name g66 g5 g44",
+     "checkout aria-roles g7 g80 g4 g44",
+     "checkout aria-roles g7 g81 g4 g44",
+     "checkout aria-roles g82 g4 g44",
+     "checkout aria-roles g7 g91 g4 g44",
+     "checkout aria-roles g21 g6 g44"
+    ],
+    "selector": [
+     "catalog color-contrast g17 g6 g44",
+     "catalog select-name inj6 g5 g44",
+     "catalog select-name g66 g5 g44",
+     "cart color-contrast g17 g6 g44",
+     "checkout aria-roles g7 g76 g4 g44",
+     "checkout aria-roles g7 g77 g4 g44",
+     "checkout aria-roles g7 g80 g4 g44",
+     "checkout aria-roles g7 g81 g4 g44",
+     "checkout aria-roles g7 g91 g4 g44",
+     "checkout color-contrast g17 g6 g44"
+    ],
+    "html-hash": [
+     "catalog color-contrast g17 g6 g44",
+     "catalog select-name inj6 g5 g44",
+     "catalog select-name g66 g5 g44",
+     "cart color-contrast g17 g6 g44",
+     "checkout aria-roles g7 g76 g4 g44",
+     "checkout aria-roles g7 g77 g4 g44",
+     "checkout aria-roles g7 g80 g4 g44",
+     "checkout aria-roles g7 g81 g4 g44",
+     "checkout aria-roles g7 g91 g4 g44",
+     "checkout button-name old9-1 g4 g44",
+     "checkout color-contrast g17 g6 g44"
+    ],
+    "dom-similarity": [
+     "catalog select-name inj6 g5 g44",
+     "checkout aria-roles g7 g76 g4 g44",
+     "checkout aria-roles g7 g77 g4 g44",
+     "checkout aria-roles g7 g80 g4 g44",
+     "checkout aria-roles g7 g81 g4 g44",
+     "checkout aria-roles g7 g91 g4 g44"
+    ],
+    "dom-similarity-strict": [
+     "catalog select-name inj6 g5 g44",
+     "checkout aria-roles g7 g76 g4 g44",
+     "checkout aria-roles g7 g77 g4 g44",
+     "checkout aria-roles g7 g80 g4 g44",
+     "checkout aria-roles g7 g81 g4 g44",
+     "checkout aria-roles g7 g91 g4 g44"
+    ],
+    "source": [
+     "catalog select-name inj6 g5 g44",
+     "checkout aria-roles g7 g76 g4 g44",
+     "checkout aria-roles g7 g77 g4 g44",
+     "checkout aria-roles g7 g80 g4 g44",
+     "checkout aria-roles g7 g81 g4 g44",
+     "checkout aria-roles g7 g91 g4 g44",
+     "checkout button-name old9-1 g4 g44"
+    ]
+   }
+  },
+  {
+   "id": "9.4",
+   "changes": [
+    "addContent",
+    "extract",
+    "renameClass",
+    "remove",
+    "removeOld",
+    "removeOld",
+    "removeOld",
+    "reformat"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 41,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "catalog aria-roles g35 g70 g5 g44",
+     "catalog color-contrast g37 g70 g5 g44"
+    ],
+    "html-hash": [
+     "catalog aria-roles g35 g70 g5 g44",
+     "catalog color-contrast g37 g70 g5 g44",
+     "checkout aria-roles g82 g4 g44",
+     "checkout select-name old9-14 g4 g44",
+     "checkout select-name old9-38 g4 g44",
+     "checkout target-size old9-38 g4 g44"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "9.5",
+   "changes": [
+    "extract",
+    "wrap",
+    "reorder",
+    "addContent",
+    "reword",
+    "renameClass",
+    "removeOld",
+    "removeOld",
+    "removeOld",
+    "reformat"
+   ],
+   "defects": [
+    "badElement",
+    "badElement"
+   ],
+   "truth": [
+    "catalog link-name inj12 g70 g5 g44",
+    "catalog select-name inj6 g1 g44",
+    "cart select-name inj6 g1 g44",
+    "checkout select-name inj6 g1 g44"
+   ],
+   "old": 39,
+   "flagged": {
+    "rule-count": [
+     "catalog link-name inj12 g70 g5 g44",
+     "catalog select-name g66 g5 g44",
+     "cart select-name inj6 g1 g44"
+    ],
+    "selector": [
+     "catalog link-name inj12 g70 g5 g44",
+     "catalog select-name inj6 g1 g44",
+     "catalog select-name g66 g5 g44",
+     "cart select-name inj6 g1 g44",
+     "checkout button-name old9-1 g4 g44",
+     "checkout color-contrast g79 g4 g44",
+     "checkout color-contrast g87 g4 g44",
+     "checkout select-name inj6 g1 g44",
+     "checkout select-name old9-14 g4 g44"
+    ],
+    "html-hash": [
+     "catalog aria-roles g35 g70 g5 g44",
+     "catalog link-name inj12 g70 g5 g44",
+     "catalog select-name inj6 g1 g44",
+     "catalog select-name g66 g5 g44",
+     "cart select-name inj6 g1 g44",
+     "checkout aria-roles g82 g4 g44",
+     "checkout button-name old9-1 g4 g44",
+     "checkout color-contrast g79 g4 g44",
+     "checkout color-contrast g87 g4 g44",
+     "checkout select-name inj6 g1 g44",
+     "checkout select-name old9-14 g4 g44"
+    ],
+    "dom-similarity": [
+     "catalog link-name inj12 g70 g5 g44",
+     "catalog select-name inj6 g1 g44",
+     "cart select-name inj6 g1 g44",
+     "checkout select-name inj6 g1 g44"
+    ],
+    "dom-similarity-strict": [
+     "catalog link-name inj12 g70 g5 g44",
+     "catalog select-name inj6 g1 g44",
+     "cart select-name inj6 g1 g44",
+     "checkout select-name inj6 g1 g44"
+    ],
+    "source": [
+     "catalog link-name inj12 g70 g5 g44",
+     "catalog select-name inj6 g1 g44",
+     "cart select-name inj6 g1 g44",
+     "checkout select-name inj6 g1 g44"
+    ]
+   }
+  },
+  {
+   "id": "9.6",
+   "changes": [
+    "reword",
+    "addContent",
+    "retag",
+    "extract",
+    "removeOld",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 40,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "checkout button-name old9-1 g4 g44",
+     "checkout color-contrast g79 g4 g44"
+    ],
+    "html-hash": [
+     "checkout select-name old9-38 g4 g44"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "9.7",
+   "changes": [
+    "remove",
+    "reword",
+    "reorder",
+    "addContent",
+    "removeOld",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [
+    "badElement",
+    "badElement"
+   ],
+   "truth": [
+    "catalog button-name inj9 g6 g44",
+    "catalog image-alt inj0 g70 g5 g44",
+    "cart button-name inj9 g6 g44",
+    "checkout button-name inj9 g6 g44"
+   ],
+   "old": 39,
+   "flagged": {
+    "rule-count": [
+     "catalog button-name inj9 g6 g44",
+     "catalog image-alt g34 g70 g5 g44",
+     "catalog image-alt inj0 g70 g5 g44",
+     "cart button-name inj9 g6 g44",
+     "checkout button-name inj9 g6 g44"
+    ],
+    "selector": [
+     "catalog button-name inj9 g6 g44",
+     "catalog image-alt g34 g70 g5 g44",
+     "catalog image-alt inj0 g70 g5 g44",
+     "cart button-name inj9 g6 g44",
+     "checkout aria-roles g82 g4 g44",
+     "checkout button-name old9-1 g4 g44",
+     "checkout button-name inj9 g6 g44",
+     "checkout color-contrast g79 g4 g44",
+     "checkout color-contrast g84 g4 g44"
+    ],
+    "html-hash": [
+     "catalog button-name inj9 g6 g44",
+     "catalog image-alt g34 g70 g5 g44",
+     "catalog image-alt inj0 g70 g5 g44",
+     "cart button-name inj9 g6 g44",
+     "checkout aria-roles g82 g4 g44",
+     "checkout button-name old9-1 g4 g44",
+     "checkout button-name inj9 g6 g44",
+     "checkout color-contrast g84 g4 g44"
+    ],
+    "dom-similarity": [
+     "catalog button-name inj9 g6 g44",
+     "catalog image-alt inj0 g70 g5 g44",
+     "cart button-name inj9 g6 g44",
+     "checkout button-name inj9 g6 g44"
+    ],
+    "dom-similarity-strict": [
+     "catalog button-name inj9 g6 g44",
+     "catalog image-alt inj0 g70 g5 g44",
+     "cart button-name inj9 g6 g44",
+     "checkout button-name inj9 g6 g44"
+    ],
+    "source": [
+     "catalog button-name inj9 g6 g44",
+     "catalog image-alt inj0 g70 g5 g44",
+     "cart button-name inj9 g6 g44",
+     "checkout button-name inj9 g6 g44"
+    ]
+   }
+  },
+  {
+   "id": "9.8",
+   "changes": [
+    "wrap",
+    "addContent",
+    "reword",
+    "wrap",
+    "addContent",
+    "renameClass",
+    "reword",
+    "addContent",
+    "removeOld",
+    "removeOld",
+    "removeOld",
+    "reformat"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 40,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "cart color-contrast g50 g3 g44",
+     "checkout button-name old9-1 g4 g44",
+     "checkout color-contrast g79 g4 g44",
+     "checkout select-name old9-14 g4 g44"
+    ],
+    "html-hash": [
+     "cart color-contrast g50 g3 g44",
+     "checkout button-name old9-1 g4 g44",
+     "checkout select-name old9-14 g4 g44"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "9.9",
+   "changes": [
+    "wrap",
+    "extract",
+    "remove",
+    "reword",
+    "retag",
+    "extract",
+    "reword",
+    "extract",
+    "extract",
+    "removeOld"
+   ],
+   "defects": [
+    "badElement",
+    "badElement"
+   ],
+   "truth": [
+    "catalog label inj11 g6 g44",
+    "cart button-name inj1 g3 g44",
+    "cart label inj11 g6 g44",
+    "checkout label inj11 g6 g44"
+   ],
+   "old": 40,
+   "flagged": {
+    "rule-count": [
+     "catalog label inj11 g6 g44",
+     "cart button-name g30 g53 g3 g44",
+     "cart label inj11 g6 g44",
+     "checkout label inj11 g6 g44"
+    ],
+    "selector": [
+     "catalog button-name g30 g27 g1 g44",
+     "catalog button-name g30 g28 g1 g44",
+     "catalog label inj11 g6 g44",
+     "cart button-name g30 g27 g1 g44",
+     "cart button-name g30 g28 g1 g44",
+     "cart button-name inj1 g3 g44",
+     "cart label inj11 g6 g44",
+     "checkout button-name g30 g27 g1 g44",
+     "checkout button-name g30 g28 g1 g44",
+     "checkout button-name old9-1 g4 g44",
+     "checkout color-contrast g79 g4 g44",
+     "checkout label inj11 g6 g44",
+     "checkout select-name old9-14 g4 g44"
+    ],
+    "html-hash": [
+     "catalog button-name g30 g27 g1 g44",
+     "catalog button-name g30 g28 g1 g44",
+     "catalog label inj11 g6 g44",
+     "cart button-name g30 g27 g1 g44",
+     "cart button-name g30 g28 g1 g44",
+     "cart button-name inj1 g3 g44",
+     "cart label inj11 g6 g44",
+     "checkout button-name g30 g27 g1 g44",
+     "checkout button-name g30 g28 g1 g44",
+     "checkout label inj11 g6 g44",
+     "checkout select-name old9-14 g4 g44"
+    ],
+    "dom-similarity": [
+     "catalog label inj11 g6 g44",
+     "cart button-name inj1 g3 g44",
+     "cart label inj11 g6 g44",
+     "checkout label inj11 g6 g44"
+    ],
+    "dom-similarity-strict": [
+     "catalog label inj11 g6 g44",
+     "cart button-name inj1 g3 g44",
+     "cart label inj11 g6 g44",
+     "checkout label inj11 g6 g44"
+    ],
+    "source": [
+     "catalog label inj11 g6 g44",
+     "cart button-name inj1 g3 g44",
+     "cart label inj11 g6 g44",
+     "checkout label inj11 g6 g44"
+    ]
+   }
+  },
+  {
+   "id": "10.0",
+   "changes": [
+    "retag",
+    "retag",
+    "addContent",
+    "addContent",
+    "reorder",
+    "renameClass",
+    "remove",
+    "addContent",
+    "remove",
+    "retag",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 36,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "catalog button-name g30 g27 g1 g44",
+     "catalog button-name g30 g28 g1 g44",
+     "catalog button-name old10-25 g5 g44",
+     "catalog label old10-19 g6 g44",
+     "cart button-name g30 g27 g1 g44",
+     "cart button-name g30 g28 g1 g44",
+     "cart label old10-19 g6 g44",
+     "cart link-name old10-44 g1 g44",
+     "checkout button-name g30 g27 g1 g44",
+     "checkout button-name g30 g28 g1 g44",
+     "checkout link-name old10-44 g1 g44"
+    ],
+    "html-hash": [
+     "catalog button-name g30 g27 g1 g44",
+     "catalog button-name old10-25 g5 g44",
+     "catalog label old10-19 g6 g44",
+     "cart label old10-19 g6 g44",
+     "cart link-name old10-44 g1 g44",
+     "checkout link-name old10-44 g1 g44"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "10.1",
+   "changes": [
+    "extract",
+    "addContent",
+    "wrap",
+    "addContent",
+    "remove",
+    "extract",
+    "renameClass",
+    "retag",
+    "removeOld",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [
+    "dropLabel",
+    "badRole"
+   ],
+   "truth": [
+    "catalog target-size old10-25 g5 g44",
+    "cart aria-roles g48 g3 g44"
+   ],
+   "old": 36,
+   "flagged": {
+    "rule-count": [
+     "catalog target-size old10-25 g5 g44",
+     "cart aria-roles g48 g3 g44",
+     "cart aria-roles g59 g3 g44"
+    ],
+    "selector": [
+     "catalog button-name g30 g28 g1 g44",
+     "catalog label old10-11 g5 g44",
+     "catalog target-size old10-25 g5 g44",
+     "cart aria-roles g48 g3 g44",
+     "cart button-name g30 g28 g1 g44",
+     "cart button-name g30 g53 g3 g44",
+     "cart image-alt g49 g3 g44",
+     "cart label old10-35 g1 g44",
+     "cart label g51 g3 g44",
+     "checkout button-name g30 g28 g1 g44",
+     "checkout label old10-35 g1 g44"
+    ],
+    "html-hash": [
+     "catalog button-name g30 g28 g1 g44",
+     "catalog button-name old10-25 g5 g44",
+     "catalog label old10-11 g5 g44",
+     "catalog target-size old10-25 g5 g44",
+     "cart aria-roles g48 g3 g44",
+     "cart button-name g30 g53 g3 g44",
+     "cart image-alt g49 g3 g44",
+     "cart label old10-35 g1 g44",
+     "cart label g51 g3 g44",
+     "checkout label old10-35 g1 g44"
+    ],
+    "dom-similarity": [
+     "catalog target-size old10-25 g5 g44",
+     "cart aria-roles g48 g3 g44"
+    ],
+    "dom-similarity-strict": [
+     "catalog target-size old10-25 g5 g44",
+     "cart aria-roles g48 g3 g44"
+    ],
+    "source": [
+     "catalog target-size old10-25 g5 g44",
+     "cart aria-roles g48 g3 g44"
+    ]
+   }
+  },
+  {
+   "id": "10.2",
+   "changes": [
+    "reword",
+    "reword",
+    "reword",
+    "reorder",
+    "reorder",
+    "retag",
+    "renameClass",
+    "extract",
+    "retag",
+    "removeOld",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 36,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "catalog button-name g30 g27 g1 g44",
+     "catalog button-name g30 g28 g1 g44",
+     "catalog label old10-11 g5 g44",
+     "cart button-name g30 g28 g1 g44",
+     "cart label old10-35 g1 g44",
+     "checkout button-name g30 g28 g1 g44",
+     "checkout label old10-35 g1 g44"
+    ],
+    "html-hash": [
+     "catalog button-name g30 g27 g1 g44",
+     "catalog label old10-11 g5 g44",
+     "cart label old10-35 g1 g44",
+     "checkout label old10-35 g1 g44"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "10.3",
+   "changes": [
+    "remove",
+    "renameClass",
+    "wrap",
+    "reword",
+    "extract",
+    "renameClass",
+    "removeOld",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [
+    "lowContrast",
+    "badElement"
+   ],
+   "truth": [
+    "catalog color-contrast g64 g5 g44",
+    "catalog link-name inj4 g6 g44",
+    "cart link-name inj4 g6 g44",
+    "checkout link-name inj4 g6 g44"
+   ],
+   "old": 39,
+   "flagged": {
+    "rule-count": [
+     "catalog color-contrast g37 g70 g5 g44",
+     "catalog link-name inj4 g6 g44",
+     "cart link-name inj4 g6 g44",
+     "checkout link-name inj4 g6 g44"
+    ],
+    "selector": [
+     "catalog color-contrast g64 g5 g44",
+     "catalog link-name inj4 g6 g44",
+     "cart link-name inj4 g6 g44",
+     "checkout link-name inj4 g6 g44"
+    ],
+    "html-hash": [
+     "catalog aria-roles g64 g5 g44",
+     "catalog color-contrast g64 g5 g44",
+     "catalog link-name old10-44 g1 g44",
+     "catalog link-name inj4 g6 g44",
+     "cart link-name old10-44 g1 g44",
+     "cart link-name inj4 g6 g44",
+     "checkout link-name old10-44 g1 g44",
+     "checkout link-name inj4 g6 g44"
+    ],
+    "dom-similarity": [
+     "catalog color-contrast g64 g5 g44",
+     "catalog link-name inj4 g6 g44",
+     "cart link-name inj4 g6 g44",
+     "checkout link-name inj4 g6 g44"
+    ],
+    "dom-similarity-strict": [
+     "catalog color-contrast g64 g5 g44",
+     "catalog link-name inj4 g6 g44",
+     "cart link-name inj4 g6 g44",
+     "checkout link-name inj4 g6 g44"
+    ],
+    "source": [
+     "catalog color-contrast g64 g5 g44",
+     "catalog link-name inj4 g6 g44",
+     "cart link-name inj4 g6 g44",
+     "checkout link-name inj4 g6 g44"
+    ]
+   }
+  },
+  {
+   "id": "10.4",
+   "changes": [
+    "retag",
+    "reorder",
+    "reorder",
+    "retag",
+    "extract",
+    "retag",
+    "addContent",
+    "removeOld"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 40,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "catalog button-name g30 g28 g1 g44",
+     "cart button-name g30 g28 g1 g44",
+     "checkout button-name g30 g28 g1 g44"
+    ],
+    "html-hash": [
+     "catalog button-name g30 g28 g1 g44",
+     "catalog button-name old10-25 g5 g44"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "10.5",
+   "changes": [
+    "retag",
+    "reword",
+    "reword",
+    "extract",
+    "extract",
+    "wrap",
+    "extract",
+    "wrap",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [
+    "dropLabel",
+    "dropLabel"
+   ],
+   "truth": [],
+   "old": 36,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "catalog label old10-35 g1 g44",
+     "cart label old10-35 g1 g44",
+     "cart label g51 g3 g44"
+    ],
+    "html-hash": [
+     "catalog label old10-35 g1 g44",
+     "cart label old10-35 g1 g44",
+     "cart label g51 g3 g44"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "10.6",
+   "changes": [
+    "addContent",
+    "renameClass",
+    "retag",
+    "retag",
+    "reorder",
+    "wrap",
+    "renameClass",
+    "extract",
+    "remove",
+    "removeOld"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 37,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "catalog button-name g30 g27 g1 g44",
+     "catalog button-name g30 g28 g1 g44",
+     "cart button-name g30 g28 g1 g44",
+     "cart label old10-35 g1 g44",
+     "checkout button-name g30 g28 g1 g44",
+     "checkout image-alt g90 g4 g44",
+     "checkout label old10-35 g1 g44"
+    ],
+    "html-hash": [
+     "catalog button-name g30 g27 g1 g44",
+     "cart label old10-35 g1 g44",
+     "checkout label old10-35 g1 g44"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "10.7",
+   "changes": [
+    "extract",
+    "addContent",
+    "reorder",
+    "reorder",
+    "remove",
+    "renameClass",
+    "reorder",
+    "removeOld",
+    "removeOld",
+    "reformat"
+   ],
+   "defects": [
+    "lowContrast",
+    "lowContrast"
+   ],
+   "truth": [
+    "catalog color-contrast g13 g6 g44",
+    "catalog target-size old10-25 g5 g44",
+    "cart color-contrast g13 g6 g44",
+    "checkout color-contrast g79 g4 g44",
+    "checkout color-contrast g13 g6 g44"
+   ],
+   "old": 39,
+   "flagged": {
+    "rule-count": [
+     "catalog color-contrast g13 g6 g44",
+     "catalog target-size old10-25 g5 g44",
+     "cart color-contrast g13 g6 g44",
+     "checkout color-contrast g84 g4 g44",
+     "checkout color-contrast g13 g6 g44"
+    ],
+    "selector": [
+     "catalog button-name g30 g27 g1 g44",
+     "catalog button-name g30 g28 g1 g44",
+     "catalog color-contrast g13 g6 g44",
+     "catalog target-size old10-25 g5 g44",
+     "cart button-name g30 g27 g1 g44",
+     "cart button-name g30 g28 g1 g44",
+     "cart button-name g30 g53 g3 g44",
+     "cart color-contrast g13 g6 g44",
+     "checkout button-name g30 g27 g1 g44",
+     "checkout button-name g30 g28 g1 g44",
+     "checkout color-contrast g79 g4 g44",
+     "checkout color-contrast g13 g6 g44",
+     "checkout image-alt g90 g4 g44"
+    ],
+    "html-hash": [
+     "catalog button-name g30 g27 g1 g44",
+     "catalog button-name g30 g28 g1 g44",
+     "catalog button-name old10-25 g5 g44",
+     "catalog color-contrast g13 g6 g44",
+     "catalog link-name old10-44 g1 g44",
+     "catalog target-size old10-25 g5 g44",
+     "cart button-name g30 g27 g1 g44",
+     "cart button-name g30 g28 g1 g44",
+     "cart button-name g30 g53 g3 g44",
+     "cart color-contrast g13 g6 g44",
+     "cart link-name old10-44 g1 g44",
+     "checkout button-name g30 g27 g1 g44",
+     "checkout button-name g30 g28 g1 g44",
+     "checkout color-contrast g79 g4 g44",
+     "checkout color-contrast g13 g6 g44",
+     "checkout link-name old10-44 g1 g44"
+    ],
+    "dom-similarity": [
+     "catalog color-contrast g13 g6 g44",
+     "catalog target-size old10-25 g5 g44",
+     "cart color-contrast g13 g6 g44",
+     "checkout color-contrast g79 g4 g44",
+     "checkout color-contrast g13 g6 g44"
+    ],
+    "dom-similarity-strict": [
+     "catalog color-contrast g13 g6 g44",
+     "catalog target-size old10-25 g5 g44",
+     "cart color-contrast g13 g6 g44",
+     "checkout color-contrast g79 g4 g44",
+     "checkout color-contrast g13 g6 g44"
+    ],
+    "source": [
+     "catalog color-contrast g13 g6 g44",
+     "catalog target-size old10-25 g5 g44",
+     "cart color-contrast g13 g6 g44",
+     "checkout color-contrast g79 g4 g44",
+     "checkout color-contrast g13 g6 g44"
+    ]
+   }
+  },
+  {
+   "id": "10.8",
+   "changes": [
+    "wrap",
+    "reword",
+    "reword",
+    "retag",
+    "removeOld",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 36,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "catalog label old10-35 g1 g44",
+     "cart image-alt g49 g3 g44",
+     "cart label old10-35 g1 g44"
+    ],
+    "html-hash": [
+     "catalog button-name old10-1 g70 g5 g44",
+     "catalog label old10-35 g1 g44",
+     "cart image-alt g49 g3 g44",
+     "cart label old10-35 g1 g44"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "10.9",
+   "changes": [
+    "reword",
+    "remove",
+    "extract",
+    "wrap",
+    "reorder",
+    "extract",
+    "extract",
+    "retag",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [
+    "dropLabel",
+    "lowContrast"
+   ],
+   "truth": [
+    "catalog button-name g30 g42 g70 g5 g44",
+    "catalog color-contrast g36 g70 g5 g44"
+   ],
+   "old": 34,
+   "flagged": {
+    "rule-count": [
+     "catalog button-name old10-1 g70 g5 g44",
+     "catalog button-name g30 g42 g70 g5 g44",
+     "catalog color-contrast g36 g70 g5 g44",
+     "catalog color-contrast g37 g70 g5 g44"
+    ],
+    "selector": [
+     "catalog button-name g30 g28 g1 g44",
+     "catalog button-name g30 g42 g70 g5 g44",
+     "catalog color-contrast g36 g70 g5 g44",
+     "cart button-name g30 g28 g1 g44",
+     "cart label old10-35 g1 g44",
+     "checkout button-name g30 g28 g1 g44",
+     "checkout label old10-35 g1 g44"
+    ],
+    "html-hash": [
+     "catalog button-name g30 g28 g1 g44",
+     "catalog button-name g30 g42 g70 g5 g44",
+     "catalog color-contrast g36 g70 g5 g44",
+     "cart label old10-35 g1 g44",
+     "checkout label old10-35 g1 g44"
+    ],
+    "dom-similarity": [
+     "catalog button-name g30 g42 g70 g5 g44",
+     "catalog color-contrast g36 g70 g5 g44"
+    ],
+    "dom-similarity-strict": [
+     "catalog button-name g30 g42 g70 g5 g44",
+     "catalog color-contrast g36 g70 g5 g44"
+    ],
+    "source": [
+     "catalog button-name g30 g42 g70 g5 g44",
+     "catalog color-contrast g36 g70 g5 g44"
+    ]
+   }
+  },
+  {
+   "id": "11.0",
+   "changes": [
+    "reorder",
+    "extract",
+    "reword",
+    "extract",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 33,
+   "flagged": {
+    "rule-count": [],
+    "selector": [],
+    "html-hash": [
+     "catalog aria-roles g35 g70 g5 g44",
+     "checkout link-name old11-12 g4 g44"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "11.1",
+   "changes": [
+    "addContent",
+    "reorder",
+    "extract",
+    "reorder",
+    "removeOld",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [
+    "badRole",
+    "dropLabel"
+   ],
+   "truth": [
+    "catalog aria-roles g16 g6 g44",
+    "cart aria-roles g16 g6 g44",
+    "checkout aria-roles g16 g6 g44"
+   ],
+   "old": 32,
+   "flagged": {
+    "rule-count": [
+     "catalog aria-roles g21 g6 g44",
+     "cart aria-roles g21 g6 g44",
+     "checkout aria-roles g21 g6 g44"
+    ],
+    "selector": [
+     "catalog aria-roles g16 g6 g44",
+     "cart aria-roles g16 g6 g44",
+     "checkout aria-roles g16 g6 g44"
+    ],
+    "html-hash": [
+     "catalog aria-roles g35 g70 g5 g44",
+     "catalog aria-roles g16 g6 g44",
+     "cart aria-roles g16 g6 g44",
+     "checkout aria-roles g16 g6 g44"
+    ],
+    "dom-similarity": [
+     "catalog aria-roles g16 g6 g44",
+     "cart aria-roles g16 g6 g44",
+     "checkout aria-roles g16 g6 g44"
+    ],
+    "dom-similarity-strict": [
+     "catalog aria-roles g16 g6 g44",
+     "cart aria-roles g16 g6 g44",
+     "checkout aria-roles g16 g6 g44"
+    ],
+    "source": [
+     "catalog aria-roles g16 g6 g44",
+     "cart aria-roles g16 g6 g44",
+     "checkout aria-roles g16 g6 g44"
+    ]
+   }
+  },
+  {
+   "id": "11.2",
+   "changes": [
+    "extract",
+    "retag",
+    "retag",
+    "renameClass",
+    "wrap",
+    "renameClass",
+    "addContent",
+    "wrap",
+    "wrap",
+    "retag",
+    "removeOld",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 32,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "catalog aria-roles g38 g70 g5 g44",
+     "catalog button-name g30 g27 g1 g44",
+     "catalog button-name g30 g28 g1 g44",
+     "catalog button-name g30 g42 g70 g5 g44",
+     "catalog color-contrast g14 g6 g44",
+     "cart button-name g30 g27 g1 g44",
+     "cart button-name g30 g28 g1 g44",
+     "cart color-contrast g14 g6 g44",
+     "checkout button-name g30 g27 g1 g44",
+     "checkout button-name g30 g28 g1 g44",
+     "checkout color-contrast g14 g6 g44"
+    ],
+    "html-hash": [
+     "catalog aria-roles g35 g70 g5 g44",
+     "catalog aria-roles g38 g70 g5 g44",
+     "catalog button-name g30 g27 g1 g44",
+     "catalog button-name g30 g28 g1 g44",
+     "catalog button-name g30 g42 g70 g5 g44",
+     "catalog color-contrast g37 g70 g5 g44",
+     "catalog color-contrast g14 g6 g44",
+     "cart button-name g30 g27 g1 g44",
+     "cart button-name g30 g28 g1 g44",
+     "cart color-contrast g14 g6 g44",
+     "checkout button-name g30 g27 g1 g44",
+     "checkout button-name g30 g28 g1 g44",
+     "checkout color-contrast g14 g6 g44"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "11.3",
+   "changes": [
+    "addContent",
+    "wrap",
+    "reorder",
+    "extract",
+    "addContent",
+    "reorder",
+    "addContent",
+    "wrap",
+    "reorder",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [
+    "dropLabel",
+    "dropLabel"
+   ],
+   "truth": [
+    "checkout label g9 g81 g4 g44"
+   ],
+   "old": 32,
+   "flagged": {
+    "rule-count": [
+     "checkout label g83 g4 g44"
+    ],
+    "selector": [
+     "checkout color-contrast g87 g4 g44",
+     "checkout label g9 g81 g4 g44"
+    ],
+    "html-hash": [
+     "catalog aria-roles g35 g70 g5 g44",
+     "checkout label g9 g81 g4 g44"
+    ],
+    "dom-similarity": [
+     "checkout label g9 g81 g4 g44"
+    ],
+    "dom-similarity-strict": [
+     "checkout label g9 g81 g4 g44"
+    ],
+    "source": [
+     "checkout label g9 g81 g4 g44"
+    ]
+   }
+  },
+  {
+   "id": "11.4",
+   "changes": [
+    "remove",
+    "wrap",
+    "reword",
+    "remove",
+    "remove",
+    "reorder",
+    "renameClass",
+    "removeOld",
+    "removeOld",
+    "removeOld",
+    "reformat"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 31,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "cart image-alt g49 g3 g44"
+    ],
+    "html-hash": [
+     "catalog aria-roles g62 g5 g44",
+     "catalog aria-roles g35 g70 g5 g44",
+     "catalog image-alt g34 g70 g5 g44",
+     "cart image-alt g49 g3 g44"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "11.5",
+   "changes": [
+    "retag",
+    "extract",
+    "wrap",
+    "remove",
+    "reorder",
+    "retag",
+    "retag",
+    "reorder",
+    "retag",
+    "extract",
+    "removeOld",
+    "removeOld",
+    "reformat"
+   ],
+   "defects": [
+    "dropLabel",
+    "dropLabel"
+   ],
+   "truth": [
+    "checkout label g9 g76 g4 g44",
+    "checkout label g9 g77 g4 g44",
+    "checkout label g9 g80 g4 g44",
+    "checkout label g9 g81 g4 g44"
+   ],
+   "old": 33,
+   "flagged": {
+    "rule-count": [
+     "checkout label g9 g77 g4 g44",
+     "checkout label g9 g80 g4 g44",
+     "checkout label g9 g81 g4 g44",
+     "checkout label g83 g4 g44"
+    ],
+    "selector": [
+     "cart button-name g30 g27 g1 g44",
+     "cart button-name g30 g28 g1 g44",
+     "cart button-name g30 g53 g3 g44",
+     "cart color-contrast g14 g6 g44",
+     "checkout label g9 g76 g4 g44",
+     "checkout label g9 g77 g4 g44",
+     "checkout label g9 g80 g4 g44",
+     "checkout label g9 g81 g4 g44"
+    ],
+    "html-hash": [
+     "catalog aria-roles g35 g70 g5 g44",
+     "cart button-name g30 g27 g1 g44",
+     "cart button-name g30 g28 g1 g44",
+     "cart button-name g30 g53 g3 g44",
+     "cart color-contrast g14 g6 g44",
+     "checkout aria-roles g78 g4 g44",
+     "checkout label g9 g76 g4 g44",
+     "checkout label g9 g77 g4 g44",
+     "checkout label g9 g80 g4 g44",
+     "checkout label g9 g81 g4 g44"
+    ],
+    "dom-similarity": [
+     "checkout label g9 g76 g4 g44",
+     "checkout label g9 g77 g4 g44",
+     "checkout label g9 g80 g4 g44",
+     "checkout label g9 g81 g4 g44"
+    ],
+    "dom-similarity-strict": [
+     "checkout label g9 g76 g4 g44",
+     "checkout label g9 g77 g4 g44",
+     "checkout label g9 g80 g4 g44",
+     "checkout label g9 g81 g4 g44"
+    ],
+    "source": [
+     "checkout label g9 g76 g4 g44",
+     "checkout label g9 g77 g4 g44",
+     "checkout label g9 g80 g4 g44",
+     "checkout label g9 g81 g4 g44"
+    ]
+   }
+  },
+  {
+   "id": "11.6",
+   "changes": [
+    "reword",
+    "extract",
+    "extract",
+    "retag",
+    "renameClass",
+    "addContent",
+    "reword",
+    "extract",
+    "removeOld"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 33,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "cart color-contrast g50 g3 g44"
+    ],
+    "html-hash": [
+     "cart color-contrast g50 g3 g44"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "11.7",
+   "changes": [
+    "reword",
+    "wrap",
+    "retag",
+    "extract",
+    "removeOld"
+   ],
+   "defects": [
+    "badElement"
+   ],
+   "truth": [
+    "cart button-name inj1 g3 g44"
+   ],
+   "old": 33,
+   "flagged": {
+    "rule-count": [
+     "cart button-name inj1 g3 g44"
+    ],
+    "selector": [
+     "cart button-name inj1 g3 g44"
+    ],
+    "html-hash": [
+     "catalog aria-roles g35 g70 g5 g44",
+     "cart button-name inj1 g3 g44"
+    ],
+    "dom-similarity": [
+     "cart button-name inj1 g3 g44"
+    ],
+    "dom-similarity-strict": [
+     "cart button-name inj1 g3 g44"
+    ],
+    "source": [
+     "cart button-name inj1 g3 g44"
+    ]
+   }
+  },
+  {
+   "id": "11.8",
+   "changes": [
+    "reword",
+    "renameClass",
+    "retag",
+    "extract",
+    "reorder",
+    "reorder",
+    "reorder",
+    "removeOld"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 33,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "cart color-contrast g14 g6 g44"
+    ],
+    "html-hash": [
+     "catalog aria-roles g35 g70 g5 g44",
+     "cart color-contrast g14 g6 g44"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "11.9",
+   "changes": [
+    "wrap",
+    "reword",
+    "wrap",
+    "extract",
+    "extract",
+    "addContent",
+    "retag",
+    "removeOld",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [
+    "badElement"
+   ],
+   "truth": [
+    "catalog button-name inj1 g1 g44",
+    "cart button-name inj1 g1 g44",
+    "checkout button-name inj1 g1 g44"
+   ],
+   "old": 32,
+   "flagged": {
+    "rule-count": [
+     "catalog button-name g30 g42 g70 g5 g44",
+     "cart button-name g30 g53 g3 g44",
+     "checkout button-name g30 g28 g1 g44"
+    ],
+    "selector": [
+     "catalog button-name inj1 g1 g44",
+     "catalog button-name g30 g28 g1 g44",
+     "catalog color-contrast g37 g70 g5 g44",
+     "cart button-name inj1 g1 g44",
+     "cart button-name g30 g28 g1 g44",
+     "checkout button-name inj1 g1 g44",
+     "checkout button-name g30 g28 g1 g44"
+    ],
+    "html-hash": [
+     "catalog aria-roles g35 g70 g5 g44",
+     "catalog button-name inj1 g1 g44",
+     "catalog button-name g30 g28 g1 g44",
+     "catalog color-contrast g37 g70 g5 g44",
+     "cart button-name inj1 g1 g44",
+     "checkout button-name inj1 g1 g44"
+    ],
+    "dom-similarity": [
+     "catalog button-name inj1 g1 g44",
+     "cart button-name inj1 g1 g44",
+     "checkout button-name inj1 g1 g44"
+    ],
+    "dom-similarity-strict": [
+     "catalog button-name inj1 g1 g44",
+     "cart button-name inj1 g1 g44",
+     "checkout button-name inj1 g1 g44"
+    ],
+    "source": [
+     "catalog button-name inj1 g1 g44",
+     "cart button-name inj1 g1 g44",
+     "checkout button-name inj1 g1 g44"
+    ]
+   }
+  },
+  {
+   "id": "12.0",
+   "changes": [
+    "addContent",
+    "addContent",
+    "reword",
+    "addContent",
+    "extract",
+    "removeOld",
+    "removeOld",
+    "removeOld",
+    "reformat"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 50,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "checkout aria-roles g78 g4 g44",
+     "checkout button-name old12-25 g4 g44",
+     "checkout color-contrast g87 g4 g44",
+     "checkout image-alt old12-8 g44",
+     "checkout label old12-51 g4 g44"
+    ],
+    "html-hash": [
+     "checkout button-name old12-25 g4 g44",
+     "checkout image-alt old12-8 g44"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "12.1",
+   "changes": [
+    "reword",
+    "wrap",
+    "retag",
+    "reorder",
+    "removeOld",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [
+    "badRole",
+    "badRole"
+   ],
+   "truth": [
+    "catalog aria-roles g38 g70 g5 g44",
+    "checkout aria-roles g86 g4 g44"
+   ],
+   "old": 49,
+   "flagged": {
+    "rule-count": [
+     "catalog aria-roles g38 g70 g5 g44",
+     "catalog aria-roles g39 g70 g5 g44",
+     "catalog aria-roles g21 g6 g44",
+     "checkout aria-roles g21 g6 g44"
+    ],
+    "selector": [
+     "catalog aria-roles g38 g70 g5 g44",
+     "cart color-contrast g13 g6 g44",
+     "cart color-contrast g17 g6 g44",
+     "checkout aria-roles g86 g4 g44",
+     "checkout color-contrast g87 g4 g44",
+     "checkout label old12-51 g4 g44"
+    ],
+    "html-hash": [
+     "catalog aria-roles g38 g70 g5 g44",
+     "cart color-contrast g13 g6 g44",
+     "cart color-contrast g17 g6 g44",
+     "checkout aria-roles g86 g4 g44",
+     "checkout color-contrast g87 g4 g44",
+     "checkout label old12-51 g4 g44"
+    ],
+    "dom-similarity": [
+     "catalog aria-roles g38 g70 g5 g44",
+     "checkout aria-roles g86 g4 g44"
+    ],
+    "dom-similarity-strict": [
+     "catalog aria-roles g38 g70 g5 g44",
+     "checkout aria-roles g86 g4 g44"
+    ],
+    "source": [
+     "catalog aria-roles g38 g70 g5 g44",
+     "checkout aria-roles g86 g4 g44"
+    ]
+   }
+  },
+  {
+   "id": "12.2",
+   "changes": [
+    "renameClass",
+    "retag",
+    "extract",
+    "wrap",
+    "reword",
+    "renameClass",
+    "reword",
+    "wrap",
+    "extract",
+    "addContent",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 50,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "catalog aria-roles g39 g70 g5 g44",
+     "cart image-alt g49 g3 g44",
+     "checkout button-name old12-25 g4 g44",
+     "checkout color-contrast g29 g1 g44"
+    ],
+    "html-hash": [
+     "catalog aria-roles g39 g70 g5 g44",
+     "cart image-alt g49 g3 g44",
+     "checkout aria-roles g78 g4 g44",
+     "checkout button-name old12-25 g4 g44",
+     "checkout color-contrast g29 g1 g44"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [
+     "catalog aria-roles g39 g70 g5 g44"
+    ],
+    "source": []
+   }
+  },
+  {
+   "id": "12.3",
+   "changes": [
+    "reword",
+    "wrap",
+    "addContent",
+    "reorder",
+    "remove",
+    "reword",
+    "remove",
+    "retag",
+    "remove",
+    "remove",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [
+    "lowContrast",
+    "badElement"
+   ],
+   "truth": [
+    "catalog image-alt inj0 g70 g5 g44",
+    "cart color-contrast g50 g3 g44"
+   ],
+   "old": 49,
+   "flagged": {
+    "rule-count": [
+     "catalog image-alt g34 g70 g5 g44",
+     "catalog image-alt inj0 g70 g5 g44",
+     "cart color-contrast g13 g6 g44",
+     "cart color-contrast g17 g6 g44",
+     "cart color-contrast g21 g6 g44"
+    ],
+    "selector": [
+     "catalog button-name g30 g27 g1 g44",
+     "catalog button-name g30 g28 g1 g44",
+     "catalog button-name g30 g42 g70 g5 g44",
+     "catalog color-contrast g29 g1 g44",
+     "catalog image-alt inj0 g70 g5 g44",
+     "cart color-contrast g29 g1 g44",
+     "cart color-contrast g50 g3 g44",
+     "checkout color-contrast g29 g1 g44"
+    ],
+    "html-hash": [
+     "catalog button-name g30 g27 g1 g44",
+     "catalog button-name g30 g28 g1 g44",
+     "catalog button-name g30 g42 g70 g5 g44",
+     "catalog color-contrast g29 g1 g44",
+     "catalog image-alt inj0 g70 g5 g44",
+     "cart color-contrast g29 g1 g44",
+     "cart color-contrast g50 g3 g44",
+     "checkout color-contrast g29 g1 g44"
+    ],
+    "dom-similarity": [
+     "catalog image-alt inj0 g70 g5 g44",
+     "cart color-contrast g50 g3 g44"
+    ],
+    "dom-similarity-strict": [
+     "catalog image-alt inj0 g70 g5 g44",
+     "cart color-contrast g50 g3 g44"
+    ],
+    "source": [
+     "catalog image-alt inj0 g70 g5 g44",
+     "cart color-contrast g50 g3 g44"
+    ]
+   }
+  },
+  {
+   "id": "12.4",
+   "changes": [
+    "wrap",
+    "wrap",
+    "remove",
+    "remove",
+    "renameClass",
+    "reword",
+    "remove",
+    "addContent",
+    "wrap",
+    "wrap",
+    "removeOld",
+    "removeOld",
+    "reformat"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 50,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "checkout image-alt g89 g4 g44",
+     "checkout image-alt g90 g4 g44"
+    ],
+    "html-hash": [
+     "cart link-name old12-4 g3 g44",
+     "checkout aria-roles g74 g4 g44",
+     "checkout aria-roles g78 g4 g44",
+     "checkout image-alt g89 g4 g44",
+     "checkout image-alt g90 g4 g44"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "12.5",
+   "changes": [
+    "wrap",
+    "renameClass",
+    "extract",
+    "reorder",
+    "wrap",
+    "extract",
+    "retag",
+    "reorder",
+    "remove",
+    "removeOld",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [
+    "lowContrast"
+   ],
+   "truth": [],
+   "old": 48,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "catalog aria-roles g39 g70 g5 g44",
+     "catalog image-alt g34 g70 g5 g44",
+     "cart image-alt g49 g3 g44",
+     "cart link-name old12-4 g3 g44",
+     "checkout image-alt g90 g4 g44",
+     "checkout image-alt g89 g4 g44"
+    ],
+    "html-hash": [
+     "catalog aria-roles g39 g70 g5 g44",
+     "catalog color-contrast g37 g70 g5 g44",
+     "catalog image-alt g34 g70 g5 g44",
+     "cart image-alt g49 g3 g44",
+     "cart link-name old12-4 g3 g44",
+     "checkout button-name old12-25 g4 g44",
+     "checkout image-alt g90 g4 g44",
+     "checkout image-alt g89 g4 g44"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "12.6",
+   "changes": [
+    "reorder",
+    "remove",
+    "remove",
+    "renameClass",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 48,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "checkout image-alt g89 g4 g44"
+    ],
+    "html-hash": [
+     "checkout image-alt g89 g4 g44"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "12.7",
+   "changes": [
+    "renameClass",
+    "extract",
+    "addContent",
+    "extract",
+    "wrap",
+    "wrap",
+    "reword",
+    "remove",
+    "reorder",
+    "remove",
+    "removeOld"
+   ],
+   "defects": [
+    "badRole"
+   ],
+   "truth": [
+    "catalog aria-roles g38 g70 g5 g44"
+   ],
+   "old": 50,
+   "flagged": {
+    "rule-count": [
+     "catalog aria-roles g38 g70 g5 g44",
+     "catalog aria-roles g39 g70 g5 g44",
+     "catalog aria-roles g21 g6 g44"
+    ],
+    "selector": [
+     "catalog aria-roles g38 g70 g5 g44",
+     "catalog button-name g30 g42 g70 g5 g44",
+     "catalog color-contrast g17 g6 g44",
+     "cart button-name g30 g27 g1 g44",
+     "cart button-name g30 g28 g1 g44",
+     "cart button-name g30 g53 g3 g44",
+     "cart color-contrast g17 g6 g44",
+     "checkout color-contrast g17 g6 g44",
+     "checkout image-alt g89 g4 g44"
+    ],
+    "html-hash": [
+     "catalog aria-roles g38 g70 g5 g44",
+     "catalog button-name g30 g42 g70 g5 g44",
+     "catalog color-contrast g17 g6 g44",
+     "cart button-name g30 g27 g1 g44",
+     "cart button-name g30 g28 g1 g44",
+     "cart button-name g30 g53 g3 g44",
+     "cart color-contrast g17 g6 g44",
+     "checkout color-contrast g17 g6 g44",
+     "checkout image-alt g89 g4 g44"
+    ],
+    "dom-similarity": [
+     "catalog aria-roles g38 g70 g5 g44"
+    ],
+    "dom-similarity-strict": [
+     "catalog aria-roles g38 g70 g5 g44"
+    ],
+    "source": [
+     "catalog aria-roles g38 g70 g5 g44"
+    ]
+   }
+  },
+  {
+   "id": "12.8",
+   "changes": [
+    "reorder",
+    "reorder",
+    "reorder",
+    "reword",
+    "wrap",
+    "retag",
+    "remove",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 50,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "checkout aria-roles g78 g4 g44",
+     "checkout color-contrast g87 g4 g44",
+     "checkout image-alt old12-8 g44",
+     "checkout image-alt g89 g4 g44",
+     "checkout image-alt g90 g4 g44",
+     "checkout label old12-51 g4 g44",
+     "checkout label g9 g81 g4 g44"
+    ],
+    "html-hash": [
+     "checkout aria-roles g78 g4 g44",
+     "checkout image-alt old12-8 g44",
+     "checkout image-alt g89 g4 g44",
+     "checkout image-alt g90 g4 g44"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "12.9",
+   "changes": [
+    "extract",
+    "wrap",
+    "retag",
+    "reorder",
+    "addContent",
+    "remove",
+    "addContent",
+    "removeOld"
+   ],
+   "defects": [
+    "badElement"
+   ],
+   "truth": [
+    "cart label inj3 g3 g44"
+   ],
+   "old": 51,
+   "flagged": {
+    "rule-count": [
+     "cart label inj3 g3 g44"
+    ],
+    "selector": [
+     "cart label inj3 g3 g44",
+     "checkout image-alt g89 g4 g44",
+     "checkout image-alt g90 g4 g44"
+    ],
+    "html-hash": [
+     "cart label inj3 g3 g44",
+     "cart link-name old12-4 g3 g44",
+     "checkout image-alt g89 g4 g44",
+     "checkout image-alt g90 g4 g44"
+    ],
+    "dom-similarity": [
+     "cart label inj3 g3 g44"
+    ],
+    "dom-similarity-strict": [
+     "cart label inj3 g3 g44"
+    ],
+    "source": [
+     "cart label inj3 g3 g44"
+    ]
+   }
+  },
+  {
+   "id": "13.0",
+   "changes": [
+    "extract",
+    "renameClass",
+    "reorder",
+    "reword",
+    "remove",
+    "remove",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 42,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "catalog button-name g30 g27 g1 g44",
+     "catalog button-name g30 g28 g1 g44",
+     "catalog button-name g30 g42 g70 g5 g44",
+     "catalog image-alt g34 g70 g5 g44",
+     "cart button-name g30 g27 g1 g44",
+     "cart button-name g30 g28 g1 g44",
+     "cart button-name g30 g53 g3 g44",
+     "checkout button-name g30 g27 g1 g44",
+     "checkout button-name g30 g28 g1 g44"
+    ],
+    "html-hash": [
+     "catalog button-name g30 g27 g1 g44",
+     "catalog button-name g30 g28 g1 g44",
+     "catalog button-name g30 g42 g70 g5 g44",
+     "catalog image-alt g34 g70 g5 g44",
+     "cart button-name g30 g27 g1 g44",
+     "cart button-name g30 g28 g1 g44",
+     "cart button-name g30 g53 g3 g44",
+     "checkout button-name g30 g27 g1 g44",
+     "checkout button-name g30 g28 g1 g44",
+     "checkout button-name old13-41 g4 g44"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "13.1",
+   "changes": [
+    "extract",
+    "retag",
+    "retag",
+    "extract",
+    "remove",
+    "removeOld"
+   ],
+   "defects": [
+    "badElement"
+   ],
+   "truth": [
+    "catalog label inj3 g5 g44",
+    "catalog target-size old13-25 g6 g44",
+    "cart target-size old13-25 g6 g44",
+    "checkout target-size old13-25 g6 g44"
+   ],
+   "old": 48,
+   "flagged": {
+    "rule-count": [
+     "catalog label inj3 g5 g44",
+     "catalog target-size old13-25 g6 g44",
+     "cart target-size old13-25 g6 g44",
+     "checkout target-size old13-25 g6 g44"
+    ],
+    "selector": [
+     "catalog label inj3 g5 g44",
+     "catalog target-size old13-25 g6 g44",
+     "cart target-size old13-25 g6 g44",
+     "checkout target-size old13-25 g6 g44"
+    ],
+    "html-hash": [
+     "catalog button-name old13-25 g6 g44",
+     "catalog label inj3 g5 g44",
+     "catalog target-size old13-25 g6 g44",
+     "cart button-name old13-25 g6 g44",
+     "cart target-size old13-25 g6 g44",
+     "checkout button-name old13-25 g6 g44",
+     "checkout target-size old13-25 g6 g44"
+    ],
+    "dom-similarity": [
+     "catalog label inj3 g5 g44",
+     "catalog target-size old13-25 g6 g44",
+     "cart target-size old13-25 g6 g44",
+     "checkout target-size old13-25 g6 g44"
+    ],
+    "dom-similarity-strict": [
+     "catalog label inj3 g5 g44",
+     "catalog target-size old13-25 g6 g44",
+     "cart target-size old13-25 g6 g44",
+     "checkout target-size old13-25 g6 g44"
+    ],
+    "source": [
+     "catalog label inj3 g5 g44",
+     "catalog target-size old13-25 g6 g44",
+     "cart target-size old13-25 g6 g44",
+     "checkout target-size old13-25 g6 g44"
+    ]
+   }
+  },
+  {
+   "id": "13.2",
+   "changes": [
+    "retag",
+    "extract",
+    "retag",
+    "remove",
+    "removeOld",
+    "removeOld",
+    "reformat"
+   ],
+   "defects": [],
+   "truth": [
+    "catalog target-size old13-25 g6 g44",
+    "cart target-size old13-25 g6 g44",
+    "checkout target-size old13-25 g6 g44"
+   ],
+   "old": 48,
+   "flagged": {
+    "rule-count": [
+     "catalog target-size old13-25 g6 g44",
+     "cart target-size old13-25 g6 g44",
+     "checkout target-size old13-25 g6 g44"
+    ],
+    "selector": [
+     "catalog target-size old13-25 g6 g44",
+     "cart target-size old13-25 g6 g44",
+     "checkout target-size old13-25 g6 g44"
+    ],
+    "html-hash": [
+     "catalog button-name old13-25 g6 g44",
+     "catalog target-size old13-25 g6 g44",
+     "cart button-name old13-25 g6 g44",
+     "cart target-size old13-25 g6 g44",
+     "checkout button-name old13-25 g6 g44",
+     "checkout target-size old13-25 g6 g44"
+    ],
+    "dom-similarity": [
+     "catalog target-size old13-25 g6 g44",
+     "cart target-size old13-25 g6 g44",
+     "checkout target-size old13-25 g6 g44"
+    ],
+    "dom-similarity-strict": [
+     "catalog target-size old13-25 g6 g44",
+     "cart target-size old13-25 g6 g44",
+     "checkout target-size old13-25 g6 g44"
+    ],
+    "source": [
+     "catalog target-size old13-25 g6 g44",
+     "cart target-size old13-25 g6 g44",
+     "checkout target-size old13-25 g6 g44"
+    ]
+   }
+  },
+  {
+   "id": "13.3",
+   "changes": [
+    "extract",
+    "retag",
+    "reword",
+    "extract",
+    "removeOld",
+    "reformat"
+   ],
+   "defects": [
+    "lowContrast",
+    "lowContrast"
+   ],
+   "truth": [
+    "catalog color-contrast g21 g6 g44",
+    "cart color-contrast g21 g6 g44",
+    "checkout color-contrast g75 g4 g44",
+    "checkout color-contrast g21 g6 g44"
+   ],
+   "old": 49,
+   "flagged": {
+    "rule-count": [
+     "catalog color-contrast g21 g6 g44",
+     "cart color-contrast g21 g6 g44",
+     "checkout color-contrast g14 g6 g44",
+     "checkout color-contrast g21 g6 g44"
+    ],
+    "selector": [
+     "catalog color-contrast g21 g6 g44",
+     "cart color-contrast g21 g6 g44",
+     "checkout color-contrast g75 g4 g44",
+     "checkout color-contrast g21 g6 g44"
+    ],
+    "html-hash": [
+     "catalog color-contrast g21 g6 g44",
+     "catalog link-name old13-4 g6 g44",
+     "cart color-contrast g21 g6 g44",
+     "cart link-name old13-4 g6 g44",
+     "checkout color-contrast g75 g4 g44",
+     "checkout color-contrast g21 g6 g44",
+     "checkout link-name old13-4 g6 g44"
+    ],
+    "dom-similarity": [
+     "catalog color-contrast g21 g6 g44",
+     "cart color-contrast g21 g6 g44",
+     "checkout color-contrast g75 g4 g44",
+     "checkout color-contrast g21 g6 g44"
+    ],
+    "dom-similarity-strict": [
+     "catalog color-contrast g21 g6 g44",
+     "cart color-contrast g21 g6 g44",
+     "checkout color-contrast g75 g4 g44",
+     "checkout color-contrast g21 g6 g44"
+    ],
+    "source": [
+     "catalog color-contrast g21 g6 g44",
+     "cart color-contrast g21 g6 g44",
+     "checkout color-contrast g75 g4 g44",
+     "checkout color-contrast g21 g6 g44"
+    ]
+   }
+  },
+  {
+   "id": "13.4",
+   "changes": [
+    "renameClass",
+    "reorder",
+    "reorder",
+    "extract",
+    "remove",
+    "reword",
+    "remove",
+    "reword",
+    "wrap",
+    "removeOld",
+    "removeOld",
+    "removeOld",
+    "reformat"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 47,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "catalog image-alt g34 g70 g5 g44",
+     "checkout image-alt g89 g4 g44"
+    ],
+    "html-hash": [
+     "catalog image-alt g34 g70 g5 g44",
+     "catalog link-name old13-4 g6 g44",
+     "cart button-name old13-33 g3 g44",
+     "cart link-name old13-4 g6 g44",
+     "checkout link-name old13-4 g6 g44"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "13.5",
+   "changes": [
+    "renameClass",
+    "addContent",
+    "retag",
+    "renameClass",
+    "reorder",
+    "reorder",
+    "addContent",
+    "remove",
+    "wrap",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [
+    "badElement"
+   ],
+   "truth": [
+    "catalog target-size old13-25 g6 g44",
+    "cart target-size old13-25 g6 g44",
+    "checkout label inj3 g4 g44",
+    "checkout target-size old13-25 g6 g44"
+   ],
+   "old": 47,
+   "flagged": {
+    "rule-count": [
+     "catalog target-size old13-25 g6 g44",
+     "cart target-size old13-25 g6 g44",
+     "checkout label g83 g4 g44",
+     "checkout target-size old13-25 g6 g44"
+    ],
+    "selector": [
+     "catalog aria-roles g14 g6 g44",
+     "catalog button-name g30 g42 g70 g5 g44",
+     "catalog button-name old13-25 g6 g44",
+     "catalog color-contrast g14 g6 g44",
+     "catalog target-size old13-25 g6 g44",
+     "cart target-size old13-25 g6 g44",
+     "checkout image-alt g90 g4 g44",
+     "checkout label inj3 g4 g44",
+     "checkout target-size old13-25 g6 g44"
+    ],
+    "html-hash": [
+     "catalog aria-roles g65 g5 g44",
+     "catalog aria-roles g14 g6 g44",
+     "catalog button-name g30 g42 g70 g5 g44",
+     "catalog button-name old13-25 g6 g44",
+     "catalog color-contrast g14 g6 g44",
+     "catalog target-size old13-25 g6 g44",
+     "cart button-name old13-25 g6 g44",
+     "cart target-size old13-25 g6 g44",
+     "checkout button-name old13-25 g6 g44",
+     "checkout label inj3 g4 g44",
+     "checkout target-size old13-25 g6 g44"
+    ],
+    "dom-similarity": [
+     "catalog target-size old13-25 g6 g44",
+     "cart target-size old13-25 g6 g44",
+     "checkout label inj3 g4 g44",
+     "checkout target-size old13-25 g6 g44"
+    ],
+    "dom-similarity-strict": [
+     "catalog target-size old13-25 g6 g44",
+     "cart target-size old13-25 g6 g44",
+     "checkout label inj3 g4 g44",
+     "checkout target-size old13-25 g6 g44"
+    ],
+    "source": [
+     "catalog target-size old13-25 g6 g44",
+     "cart target-size old13-25 g6 g44",
+     "checkout label inj3 g4 g44",
+     "checkout target-size old13-25 g6 g44"
+    ]
+   }
+  },
+  {
+   "id": "13.6",
+   "changes": [
+    "wrap",
+    "extract",
+    "wrap",
+    "renameClass",
+    "reorder",
+    "retag",
+    "reword",
+    "addContent",
+    "retag",
+    "removeOld",
+    "reformat"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 49,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "catalog color-contrast g68 g5 g44"
+    ],
+    "html-hash": [
+     "catalog aria-roles g65 g5 g44",
+     "catalog color-contrast g68 g5 g44",
+     "catalog link-name old13-4 g6 g44",
+     "cart link-name old13-4 g6 g44",
+     "checkout link-name old13-4 g6 g44"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "13.7",
+   "changes": [
+    "reword",
+    "reorder",
+    "reorder",
+    "reword",
+    "reword",
+    "reword",
+    "remove",
+    "remove",
+    "renameClass",
+    "reword",
+    "removeOld",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [
+    "badRole",
+    "lowContrast"
+   ],
+   "truth": [
+    "catalog aria-roles g12 g6 g44",
+    "cart aria-roles g12 g6 g44",
+    "cart color-contrast g57 g3 g44",
+    "checkout aria-roles g12 g6 g44"
+   ],
+   "old": 46,
+   "flagged": {
+    "rule-count": [
+     "catalog aria-roles g14 g6 g44",
+     "cart aria-roles g14 g6 g44",
+     "cart color-contrast g14 g6 g44",
+     "checkout aria-roles g14 g6 g44"
+    ],
+    "selector": [
+     "catalog aria-roles g12 g6 g44",
+     "catalog aria-roles g14 g6 g44",
+     "catalog button-name g30 g28 g1 g44",
+     "catalog button-name old13-25 g6 g44",
+     "catalog color-contrast g14 g6 g44",
+     "cart aria-roles g12 g6 g44",
+     "cart color-contrast g57 g3 g44",
+     "checkout aria-roles g12 g6 g44"
+    ],
+    "html-hash": [
+     "catalog aria-roles g12 g6 g44",
+     "catalog aria-roles g14 g6 g44",
+     "catalog button-name g30 g28 g1 g44",
+     "catalog button-name old13-25 g6 g44",
+     "catalog color-contrast g14 g6 g44",
+     "catalog link-name old13-4 g6 g44",
+     "cart aria-roles g56 g3 g44",
+     "cart aria-roles g12 g6 g44",
+     "cart color-contrast g57 g3 g44",
+     "cart link-name old13-4 g6 g44",
+     "checkout aria-roles g12 g6 g44",
+     "checkout link-name old13-4 g6 g44"
+    ],
+    "dom-similarity": [
+     "catalog aria-roles g12 g6 g44",
+     "cart aria-roles g12 g6 g44",
+     "cart color-contrast g57 g3 g44",
+     "checkout aria-roles g12 g6 g44"
+    ],
+    "dom-similarity-strict": [
+     "catalog aria-roles g12 g6 g44",
+     "cart aria-roles g12 g6 g44",
+     "cart color-contrast g57 g3 g44",
+     "checkout aria-roles g12 g6 g44"
+    ],
+    "source": [
+     "catalog aria-roles g12 g6 g44",
+     "cart aria-roles g12 g6 g44",
+     "cart color-contrast g57 g3 g44",
+     "checkout aria-roles g12 g6 g44"
+    ]
+   }
+  },
+  {
+   "id": "13.8",
+   "changes": [
+    "remove",
+    "retag",
+    "addContent",
+    "wrap",
+    "wrap",
+    "extract",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 47,
+   "flagged": {
+    "rule-count": [],
+    "selector": [],
+    "html-hash": [
+     "cart button-name old13-33 g3 g44"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "13.9",
+   "changes": [
+    "remove",
+    "renameClass",
+    "retag",
+    "retag",
+    "reword",
+    "wrap",
+    "removeOld"
+   ],
+   "defects": [
+    "badRole"
+   ],
+   "truth": [
+    "checkout aria-roles g86 g4 g44"
+   ],
+   "old": 49,
+   "flagged": {
+    "rule-count": [
+     "checkout aria-roles g14 g6 g44"
+    ],
+    "selector": [
+     "catalog color-contrast g68 g5 g44",
+     "checkout aria-roles g86 g4 g44"
+    ],
+    "html-hash": [
+     "catalog aria-roles g65 g5 g44",
+     "catalog color-contrast g68 g5 g44",
+     "cart button-name old13-33 g3 g44",
+     "checkout aria-roles g86 g4 g44"
+    ],
+    "dom-similarity": [
+     "checkout aria-roles g86 g4 g44"
+    ],
+    "dom-similarity-strict": [
+     "checkout aria-roles g86 g4 g44"
+    ],
+    "source": [
+     "checkout aria-roles g86 g4 g44"
+    ]
+   }
+  },
+  {
+   "id": "14.0",
+   "changes": [
+    "wrap",
+    "wrap",
+    "renameClass",
+    "wrap",
+    "addContent",
+    "reword",
+    "addContent",
+    "removeOld"
+   ],
+   "defects": [],
+   "truth": [
+    "catalog target-size r10 g70 g5 g44"
+   ],
+   "old": 37,
+   "flagged": {
+    "rule-count": [
+     "catalog target-size r10 g70 g5 g44"
+    ],
+    "selector": [
+     "catalog target-size r10 g70 g5 g44",
+     "cart button-name old14-9 g3 g44"
+    ],
+    "html-hash": [
+     "catalog target-size r10 g70 g5 g44",
+     "cart button-name old14-9 g3 g44"
+    ],
+    "dom-similarity": [
+     "catalog target-size r10 g70 g5 g44"
+    ],
+    "dom-similarity-strict": [
+     "catalog target-size r10 g70 g5 g44"
+    ],
+    "source": [
+     "catalog target-size r10 g70 g5 g44"
+    ]
+   }
+  },
+  {
+   "id": "14.1",
+   "changes": [
+    "retag",
+    "reorder",
+    "renameClass",
+    "reword",
+    "retag",
+    "renameClass",
+    "wrap",
+    "reword",
+    "extract",
+    "removeOld",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [
+    "badRole",
+    "dropLabel"
+   ],
+   "truth": [
+    "catalog aria-roles g39 g70 g5 g44"
+   ],
+   "old": 36,
+   "flagged": {
+    "rule-count": [
+     "catalog aria-roles g21 g6 g44"
+    ],
+    "selector": [
+     "catalog aria-roles g39 g70 g5 g44",
+     "catalog aria-roles g12 g6 g44",
+     "catalog button-name old14-25 g6 g44"
+    ],
+    "html-hash": [
+     "catalog aria-roles g35 g70 g5 g44",
+     "catalog aria-roles g39 g70 g5 g44",
+     "catalog aria-roles g12 g6 g44",
+     "catalog button-name old14-25 g6 g44",
+     "catalog color-contrast g38 g70 g5 g44"
+    ],
+    "dom-similarity": [
+     "catalog aria-roles g39 g70 g5 g44"
+    ],
+    "dom-similarity-strict": [
+     "catalog aria-roles g39 g70 g5 g44"
+    ],
+    "source": [
+     "catalog aria-roles g39 g70 g5 g44"
+    ]
+   }
+  },
+  {
+   "id": "14.2",
+   "changes": [
+    "reword",
+    "reorder",
+    "wrap",
+    "renameClass",
+    "addContent",
+    "renameClass",
+    "reword",
+    "wrap",
+    "removeOld"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 38,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "cart label g51 g3 g44",
+     "checkout image-alt g89 g4 g44",
+     "checkout image-alt g90 g4 g44"
+    ],
+    "html-hash": [
+     "catalog aria-roles g12 g6 g44",
+     "catalog button-name old14-25 g6 g44",
+     "cart aria-roles g12 g6 g44",
+     "cart button-name old14-25 g6 g44",
+     "cart label g51 g3 g44",
+     "checkout aria-roles g12 g6 g44",
+     "checkout button-name old14-25 g6 g44",
+     "checkout image-alt g89 g4 g44",
+     "checkout image-alt g90 g4 g44"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "14.3",
+   "changes": [
+    "wrap",
+    "reorder",
+    "extract",
+    "reword",
+    "reorder",
+    "wrap",
+    "addContent",
+    "addContent",
+    "wrap",
+    "removeOld",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [
+    "dropLabel",
+    "dropLabel"
+   ],
+   "truth": [
+    "catalog button-name g30 g42 g70 g5 g44",
+    "checkout label g9 g76 g4 g44"
+   ],
+   "old": 31,
+   "flagged": {
+    "rule-count": [
+     "catalog button-name g30 g42 g70 g5 g44",
+     "catalog button-name old14-25 g6 g44",
+     "checkout label g83 g4 g44"
+    ],
+    "selector": [
+     "catalog button-name g30 g28 g1 g44",
+     "catalog button-name g30 g42 g70 g5 g44",
+     "cart button-name g30 g28 g1 g44",
+     "checkout button-name g30 g28 g1 g44",
+     "checkout label g9 g76 g4 g44"
+    ],
+    "html-hash": [
+     "catalog aria-roles g35 g70 g5 g44",
+     "catalog button-name g30 g28 g1 g44",
+     "catalog button-name g30 g42 g70 g5 g44",
+     "checkout label g9 g81 g4 g44"
+    ],
+    "dom-similarity": [
+     "catalog button-name g30 g42 g70 g5 g44",
+     "checkout label g9 g76 g4 g44"
+    ],
+    "dom-similarity-strict": [
+     "catalog button-name g30 g42 g70 g5 g44",
+     "checkout label g9 g76 g4 g44"
+    ],
+    "source": [
+     "catalog button-name g30 g42 g70 g5 g44",
+     "checkout label g9 g76 g4 g44"
+    ]
+   }
+  },
+  {
+   "id": "14.4",
+   "changes": [
+    "extract",
+    "remove",
+    "renameClass",
+    "wrap",
+    "reword",
+    "retag",
+    "reword",
+    "reword",
+    "retag",
+    "removeOld"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 37,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "catalog aria-roles g21 g6 g44",
+     "cart aria-roles g21 g6 g44",
+     "checkout aria-roles g21 g6 g44"
+    ],
+    "html-hash": [
+     "catalog aria-roles g12 g6 g44",
+     "catalog aria-roles g21 g6 g44",
+     "catalog button-name old14-25 g6 g44",
+     "cart aria-roles g12 g6 g44",
+     "cart aria-roles g21 g6 g44",
+     "cart button-name old14-25 g6 g44",
+     "checkout aria-roles g12 g6 g44",
+     "checkout aria-roles g21 g6 g44",
+     "checkout button-name old14-25 g6 g44"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "14.5",
+   "changes": [
+    "renameClass",
+    "retag",
+    "reorder",
+    "wrap",
+    "wrap",
+    "renameClass",
+    "reorder",
+    "addContent",
+    "removeOld",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [
+    "badRole",
+    "badElement"
+   ],
+   "truth": [
+    "catalog button-name inj1 g1 g44",
+    "cart aria-roles g59 g3 g44",
+    "cart button-name inj1 g1 g44",
+    "checkout button-name inj1 g1 g44",
+    "checkout target-size old14-1 g76 g4 g44",
+    "checkout target-size g9 g76 g4 g44",
+    "checkout target-size old14-1 g77 g4 g44",
+    "checkout target-size g9 g77 g4 g44",
+    "checkout target-size old14-1 g80 g4 g44",
+    "checkout target-size g9 g80 g4 g44",
+    "checkout target-size old14-1 g81 g4 g44",
+    "checkout target-size g9 g81 g4 g44",
+    "checkout target-size old14-1 g91 g4 g44",
+    "checkout target-size g9 g91 g4 g44"
+   ],
+   "old": 37,
+   "flagged": {
+    "rule-count": [
+     "catalog button-name old14-25 g6 g44",
+     "cart aria-roles g21 g6 g44",
+     "checkout button-name old14-25 g6 g44",
+     "checkout target-size old14-1 g76 g4 g44",
+     "checkout target-size g9 g76 g4 g44",
+     "checkout target-size old14-1 g77 g4 g44",
+     "checkout target-size g9 g77 g4 g44",
+     "checkout target-size old14-1 g80 g4 g44",
+     "checkout target-size g9 g80 g4 g44",
+     "checkout target-size old14-1 g81 g4 g44",
+     "checkout target-size g9 g81 g4 g44",
+     "checkout target-size old14-1 g91 g4 g44",
+     "checkout target-size g9 g91 g4 g44"
+    ],
+    "selector": [
+     "catalog button-name inj1 g1 g44",
+     "catalog color-contrast g38 g70 g5 g44",
+     "cart aria-roles g59 g3 g44",
+     "cart button-name inj1 g1 g44",
+     "checkout button-name inj1 g1 g44",
+     "checkout button-name old14-1 g76 g4 g44",
+     "checkout button-name old14-1 g77 g4 g44",
+     "checkout button-name old14-1 g91 g4 g44",
+     "checkout target-size old14-1 g76 g4 g44",
+     "checkout target-size g9 g76 g4 g44",
+     "checkout target-size old14-1 g77 g4 g44",
+     "checkout target-size g9 g77 g4 g44",
+     "checkout target-size old14-1 g80 g4 g44",
+     "checkout target-size g9 g80 g4 g44",
+     "checkout target-size old14-1 g81 g4 g44",
+     "checkout target-size g9 g81 g4 g44",
+     "checkout target-size old14-1 g91 g4 g44",
+     "checkout target-size g9 g91 g4 g44"
+    ],
+    "html-hash": [
+     "catalog aria-roles g35 g70 g5 g44",
+     "catalog aria-roles g12 g6 g44",
+     "catalog button-name inj1 g1 g44",
+     "catalog button-name old14-25 g6 g44",
+     "catalog color-contrast g38 g70 g5 g44",
+     "cart aria-roles g59 g3 g44",
+     "cart aria-roles g12 g6 g44",
+     "cart button-name inj1 g1 g44",
+     "cart button-name old14-25 g6 g44",
+     "cart color-contrast g59 g3 g44",
+     "checkout aria-roles g12 g6 g44",
+     "checkout button-name inj1 g1 g44",
+     "checkout button-name old14-1 g76 g4 g44",
+     "checkout button-name old14-1 g77 g4 g44",
+     "checkout button-name old14-1 g80 g4 g44",
+     "checkout button-name old14-1 g81 g4 g44",
+     "checkout button-name old14-1 g91 g4 g44",
+     "checkout button-name old14-25 g6 g44",
+     "checkout target-size old14-1 g76 g4 g44",
+     "checkout target-size g9 g76 g4 g44",
+     "checkout target-size old14-1 g77 g4 g44",
+     "checkout target-size g9 g77 g4 g44",
+     "checkout target-size old14-1 g80 g4 g44",
+     "checkout target-size g9 g80 g4 g44",
+     "checkout target-size old14-1 g81 g4 g44",
+     "checkout target-size g9 g81 g4 g44",
+     "checkout target-size old14-1 g91 g4 g44",
+     "checkout target-size g9 g91 g4 g44"
+    ],
+    "dom-similarity": [
+     "catalog button-name inj1 g1 g44",
+     "cart aria-roles g59 g3 g44",
+     "checkout button-name inj1 g1 g44",
+     "checkout target-size old14-1 g76 g4 g44",
+     "checkout target-size g9 g76 g4 g44",
+     "checkout target-size old14-1 g77 g4 g44",
+     "checkout target-size g9 g77 g4 g44",
+     "checkout target-size old14-1 g80 g4 g44",
+     "checkout target-size g9 g80 g4 g44",
+     "checkout target-size old14-1 g81 g4 g44",
+     "checkout target-size g9 g81 g4 g44",
+     "checkout target-size old14-1 g91 g4 g44",
+     "checkout target-size g9 g91 g4 g44"
+    ],
+    "dom-similarity-strict": [
+     "catalog button-name inj1 g1 g44",
+     "cart aria-roles g59 g3 g44",
+     "cart button-name inj1 g1 g44",
+     "checkout button-name inj1 g1 g44",
+     "checkout target-size old14-1 g76 g4 g44",
+     "checkout target-size g9 g76 g4 g44",
+     "checkout target-size old14-1 g77 g4 g44",
+     "checkout target-size g9 g77 g4 g44",
+     "checkout target-size old14-1 g80 g4 g44",
+     "checkout target-size g9 g80 g4 g44",
+     "checkout target-size old14-1 g81 g4 g44",
+     "checkout target-size g9 g81 g4 g44",
+     "checkout target-size old14-1 g91 g4 g44",
+     "checkout target-size g9 g91 g4 g44"
+    ],
+    "source": [
+     "catalog button-name inj1 g1 g44",
+     "cart aria-roles g59 g3 g44",
+     "cart button-name inj1 g1 g44",
+     "checkout button-name inj1 g1 g44",
+     "checkout target-size old14-1 g76 g4 g44",
+     "checkout target-size g9 g76 g4 g44",
+     "checkout target-size old14-1 g77 g4 g44",
+     "checkout target-size g9 g77 g4 g44",
+     "checkout target-size old14-1 g80 g4 g44",
+     "checkout target-size g9 g80 g4 g44",
+     "checkout target-size old14-1 g81 g4 g44",
+     "checkout target-size g9 g81 g4 g44",
+     "checkout target-size old14-1 g91 g4 g44",
+     "checkout target-size g9 g91 g4 g44"
+    ]
+   }
+  },
+  {
+   "id": "14.6",
+   "changes": [
+    "reorder",
+    "retag",
+    "renameClass",
+    "retag",
+    "reword",
+    "renameClass",
+    "addContent",
+    "extract",
+    "addContent",
+    "reword",
+    "removeOld",
+    "reformat"
+   ],
+   "defects": [],
+   "truth": [],
+   "old": 37,
+   "flagged": {
+    "rule-count": [],
+    "selector": [
+     "catalog button-name g30 g28 g1 g44",
+     "catalog color-contrast g38 g70 g5 g44",
+     "cart button-name g30 g28 g1 g44",
+     "cart button-name g30 g53 g3 g44",
+     "checkout button-name g30 g28 g1 g44",
+     "checkout button-name old14-1 g91 g4 g44"
+    ],
+    "html-hash": [
+     "catalog aria-roles g35 g70 g5 g44",
+     "catalog aria-roles g12 g6 g44",
+     "catalog button-name g30 g28 g1 g44",
+     "catalog color-contrast g38 g70 g5 g44",
+     "cart aria-roles g12 g6 g44",
+     "cart button-name g30 g28 g1 g44",
+     "cart button-name g30 g53 g3 g44",
+     "checkout aria-roles g12 g6 g44",
+     "checkout button-name g30 g28 g1 g44"
+    ],
+    "dom-similarity": [],
+    "dom-similarity-strict": [],
+    "source": []
+   }
+  },
+  {
+   "id": "14.7",
+   "changes": [
+    "extract",
+    "retag",
+    "remove",
+    "reword",
+    "wrap",
+    "retag",
+    "removeOld",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [
+    "dropLabel"
+   ],
+   "truth": [
+    "checkout label g9 g76 g4 g44",
+    "checkout target-size old14-1 g76 g4 g44",
+    "checkout target-size g9 g76 g4 g44",
+    "checkout target-size old14-1 g77 g4 g44",
+    "checkout target-size g9 g77 g4 g44",
+    "checkout target-size old14-1 g80 g4 g44",
+    "checkout target-size g9 g80 g4 g44",
+    "checkout target-size old14-1 g81 g4 g44",
+    "checkout target-size g9 g81 g4 g44",
+    "checkout target-size old14-1 g91 g4 g44",
+    "checkout target-size g9 g91 g4 g44"
+   ],
+   "old": 34,
+   "flagged": {
+    "rule-count": [
+     "checkout label g83 g4 g44",
+     "checkout target-size old14-1 g76 g4 g44",
+     "checkout target-size g9 g76 g4 g44",
+     "checkout target-size old14-1 g77 g4 g44",
+     "checkout target-size g9 g77 g4 g44",
+     "checkout target-size old14-1 g80 g4 g44",
+     "checkout target-size g9 g80 g4 g44",
+     "checkout target-size old14-1 g81 g4 g44",
+     "checkout target-size g9 g81 g4 g44",
+     "checkout target-size old14-1 g91 g4 g44",
+     "checkout target-size g9 g91 g4 g44"
+    ],
+    "selector": [
+     "cart label g51 g3 g44",
+     "checkout label g9 g76 g4 g44",
+     "checkout target-size old14-1 g76 g4 g44",
+     "checkout target-size g9 g76 g4 g44",
+     "checkout target-size old14-1 g77 g4 g44",
+     "checkout target-size g9 g77 g4 g44",
+     "checkout target-size old14-1 g80 g4 g44",
+     "checkout target-size g9 g80 g4 g44",
+     "checkout target-size old14-1 g81 g4 g44",
+     "checkout target-size g9 g81 g4 g44",
+     "checkout target-size old14-1 g91 g4 g44",
+     "checkout target-size g9 g91 g4 g44"
+    ],
+    "html-hash": [
+     "catalog aria-roles g12 g6 g44",
+     "cart aria-roles g12 g6 g44",
+     "cart label g51 g3 g44",
+     "checkout aria-roles g12 g6 g44",
+     "checkout button-name old14-1 g76 g4 g44",
+     "checkout button-name old14-1 g77 g4 g44",
+     "checkout button-name old14-1 g80 g4 g44",
+     "checkout button-name old14-1 g81 g4 g44",
+     "checkout button-name old14-1 g91 g4 g44",
+     "checkout label g9 g81 g4 g44",
+     "checkout target-size old14-1 g76 g4 g44",
+     "checkout target-size g9 g76 g4 g44",
+     "checkout target-size old14-1 g77 g4 g44",
+     "checkout target-size g9 g77 g4 g44",
+     "checkout target-size old14-1 g80 g4 g44",
+     "checkout target-size g9 g80 g4 g44",
+     "checkout target-size old14-1 g81 g4 g44",
+     "checkout target-size g9 g81 g4 g44",
+     "checkout target-size old14-1 g91 g4 g44",
+     "checkout target-size g9 g91 g4 g44"
+    ],
+    "dom-similarity": [
+     "checkout label g9 g76 g4 g44",
+     "checkout target-size old14-1 g76 g4 g44",
+     "checkout target-size g9 g76 g4 g44",
+     "checkout target-size old14-1 g77 g4 g44",
+     "checkout target-size g9 g77 g4 g44",
+     "checkout target-size old14-1 g80 g4 g44",
+     "checkout target-size g9 g80 g4 g44",
+     "checkout target-size old14-1 g81 g4 g44",
+     "checkout target-size g9 g81 g4 g44",
+     "checkout target-size old14-1 g91 g4 g44",
+     "checkout target-size g9 g91 g4 g44"
+    ],
+    "dom-similarity-strict": [
+     "checkout label g9 g76 g4 g44",
+     "checkout target-size old14-1 g76 g4 g44",
+     "checkout target-size g9 g76 g4 g44",
+     "checkout target-size old14-1 g77 g4 g44",
+     "checkout target-size g9 g77 g4 g44",
+     "checkout target-size old14-1 g80 g4 g44",
+     "checkout target-size g9 g80 g4 g44",
+     "checkout target-size old14-1 g81 g4 g44",
+     "checkout target-size g9 g81 g4 g44",
+     "checkout target-size old14-1 g91 g4 g44",
+     "checkout target-size g9 g91 g4 g44"
+    ],
+    "source": [
+     "checkout label g9 g76 g4 g44",
+     "checkout target-size old14-1 g76 g4 g44",
+     "checkout target-size g9 g76 g4 g44",
+     "checkout target-size old14-1 g77 g4 g44",
+     "checkout target-size g9 g77 g4 g44",
+     "checkout target-size old14-1 g80 g4 g44",
+     "checkout target-size g9 g80 g4 g44",
+     "checkout target-size old14-1 g81 g4 g44",
+     "checkout target-size g9 g81 g4 g44",
+     "checkout target-size old14-1 g91 g4 g44",
+     "checkout target-size g9 g91 g4 g44"
+    ]
+   }
+  },
+  {
+   "id": "14.8",
+   "changes": [
+    "reword",
+    "extract",
+    "renameClass",
+    "addContent",
+    "removeOld",
+    "removeOld"
+   ],
+   "defects": [],
+   "truth": [
+    "checkout target-size old14-1 g76 g4 g44",
+    "checkout target-size g9 g76 g4 g44",
+    "checkout target-size old14-1 g77 g4 g44",
+    "checkout target-size g9 g77 g4 g44",
+    "checkout target-size old14-1 g80 g4 g44",
+    "checkout target-size g9 g80 g4 g44",
+    "checkout target-size old14-1 g81 g4 g44",
+    "checkout target-size g9 g81 g4 g44",
+    "checkout target-size old14-1 g91 g4 g44",
+    "checkout target-size g9 g91 g4 g44"
+   ],
+   "old": 38,
+   "flagged": {
+    "rule-count": [
+     "checkout target-size old14-1 g76 g4 g44",
+     "checkout target-size g9 g76 g4 g44",
+     "checkout target-size old14-1 g77 g4 g44",
+     "checkout target-size g9 g77 g4 g44",
+     "checkout target-size old14-1 g80 g4 g44",
+     "checkout target-size g9 g80 g4 g44",
+     "checkout target-size old14-1 g81 g4 g44",
+     "checkout target-size g9 g81 g4 g44",
+     "checkout target-size old14-1 g91 g4 g44",
+     "checkout target-size g9 g91 g4 g44"
+    ],
+    "selector": [
+     "checkout target-size old14-1 g76 g4 g44",
+     "checkout target-size g9 g76 g4 g44",
+     "checkout target-size old14-1 g77 g4 g44",
+     "checkout target-size g9 g77 g4 g44",
+     "checkout target-size old14-1 g80 g4 g44",
+     "checkout target-size g9 g80 g4 g44",
+     "checkout target-size old14-1 g81 g4 g44",
+     "checkout target-size g9 g81 g4 g44",
+     "checkout target-size old14-1 g91 g4 g44",
+     "checkout target-size g9 g91 g4 g44"
+    ],
+    "html-hash": [
+     "cart button-name old14-9 g3 g44",
+     "checkout button-name old14-1 g76 g4 g44",
+     "checkout button-name old14-1 g77 g4 g44",
+     "checkout button-name old14-1 g80 g4 g44",
+     "checkout button-name old14-1 g81 g4 g44",
+     "checkout button-name old14-1 g91 g4 g44",
+     "checkout target-size old14-1 g76 g4 g44",
+     "checkout target-size g9 g76 g4 g44",
+     "checkout target-size old14-1 g77 g4 g44",
+     "checkout target-size g9 g77 g4 g44",
+     "checkout target-size old14-1 g80 g4 g44",
+     "checkout target-size g9 g80 g4 g44",
+     "checkout target-size old14-1 g81 g4 g44",
+     "checkout target-size g9 g81 g4 g44",
+     "checkout target-size old14-1 g91 g4 g44",
+     "checkout target-size g9 g91 g4 g44"
+    ],
+    "dom-similarity": [
+     "checkout target-size old14-1 g76 g4 g44",
+     "checkout target-size g9 g76 g4 g44",
+     "checkout target-size old14-1 g77 g4 g44",
+     "checkout target-size g9 g77 g4 g44",
+     "checkout target-size old14-1 g80 g4 g44",
+     "checkout target-size g9 g80 g4 g44",
+     "checkout target-size old14-1 g81 g4 g44",
+     "checkout target-size g9 g81 g4 g44",
+     "checkout target-size old14-1 g91 g4 g44",
+     "checkout target-size g9 g91 g4 g44"
+    ],
+    "dom-similarity-strict": [
+     "checkout target-size old14-1 g76 g4 g44",
+     "checkout target-size g9 g76 g4 g44",
+     "checkout target-size old14-1 g77 g4 g44",
+     "checkout target-size g9 g77 g4 g44",
+     "checkout target-size old14-1 g80 g4 g44",
+     "checkout target-size g9 g80 g4 g44",
+     "checkout target-size old14-1 g81 g4 g44",
+     "checkout target-size g9 g81 g4 g44",
+     "checkout target-size old14-1 g91 g4 g44",
+     "checkout target-size g9 g91 g4 g44"
+    ],
+    "source": [
+     "checkout target-size old14-1 g76 g4 g44",
+     "checkout target-size g9 g76 g4 g44",
+     "checkout target-size old14-1 g77 g4 g44",
+     "checkout target-size g9 g77 g4 g44",
+     "checkout target-size old14-1 g80 g4 g44",
+     "checkout target-size g9 g80 g4 g44",
+     "checkout target-size old14-1 g81 g4 g44",
+     "checkout target-size g9 g81 g4 g44",
+     "checkout target-size old14-1 g91 g4 g44",
+     "checkout target-size g9 g91 g4 g44"
+    ]
+   }
+  },
+  {
+   "id": "14.9",
+   "changes": [
+    "addContent",
+    "addContent",
+    "reword",
+    "extract",
+    "removeOld"
+   ],
+   "defects": [
+    "dropLabel",
+    "badElement"
+   ],
+   "truth": [
+    "cart image-alt g49 g3 g44",
+    "checkout link-name inj4 g4 g44"
+   ],
+   "old": 33,
+   "flagged": {
+    "rule-count": [
+     "cart image-alt g49 g3 g44",
+     "checkout link-name inj4 g4 g44"
+    ],
+    "selector": [
+     "cart image-alt g49 g3 g44",
+     "checkout link-name inj4 g4 g44"
+    ],
+    "html-hash": [
+     "catalog aria-roles g35 g70 g5 g44",
+     "cart image-alt g49 g3 g44",
+     "checkout link-name inj4 g4 g44"
+    ],
+    "dom-similarity": [
+     "cart image-alt g49 g3 g44",
+     "checkout link-name inj4 g4 g44"
+    ],
+    "dom-similarity-strict": [
+     "cart image-alt g49 g3 g44",
+     "checkout link-name inj4 g4 g44"
+    ],
+    "source": [
+     "cart image-alt g49 g3 g44",
+     "checkout link-name inj4 g4 g44"
+    ]
+   }
+  }
+ ],
+ "failures": []
+}

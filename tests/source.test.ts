@@ -21,9 +21,23 @@ export function Card({ name }) {
 }
 `;
 
-function violation(src: string | null, chain: Violation['chain'] = [], rule = 'image-alt', tag = 'img'): Violation {
+function violation(
+  src: string | null,
+  chain: Violation['chain'] = [],
+  rule = 'image-alt',
+  tag = 'img',
+): Violation {
   return {
-    state: 's', rule, impact: 'critical', help: '', helpUrl: '', summary: '', selector: tag, html: `<${tag}>`, src, chain,
+    state: 's',
+    rule,
+    impact: 'critical',
+    help: '',
+    helpUrl: '',
+    summary: '',
+    selector: tag,
+    html: `<${tag}>`,
+    src,
+    chain,
     dom: { tag, id: '', classes: [], attrs: {}, text: '', path: [], order: 0 },
   };
 }
@@ -35,14 +49,20 @@ describe('annotate', () => {
   });
 
   it('handles self-closing tags, type arguments and member names, and skips fragments', () => {
-    const { code } = annotate('const A = () => <><Fragment key="1"><List<string> a="b"/><UI.Box /></Fragment></>;', 'a.tsx');
+    const { code } = annotate(
+      'const A = () => <><Fragment key="1"><List<string> a="b"/><UI.Box /></Fragment></>;',
+      'a.tsx',
+    );
     expect(code).toContain('<List<string> a="b" data-a11y-src="a.tsx:1:37|A"/>');
     expect(code).toContain('<UI.Box  data-a11y-src=');
     expect(code).toContain('<Fragment key="1">');
   });
 
   it('names the component through memo and forwardRef', () => {
-    const els = listJsx('const Row = memo(forwardRef((p, ref) => <li ref={ref}>{p.items.map((i) => <b>{i}</b>)}</li>));', 'a.tsx');
+    const els = listJsx(
+      'const Row = memo(forwardRef((p, ref) => <li ref={ref}>{p.items.map((i) => <b>{i}</b>)}</li>));',
+      'a.tsx',
+    );
     expect(els.map((e) => e.component)).toEqual(['Row', 'Row']);
   });
 });
@@ -52,7 +72,7 @@ describe('mapElements', () => {
   const img = locOf(BASE, 'Card.tsx', 'img');
 
   it('follows an element through added lines, a wrapper and new formatting', () => {
-    const head = BASE.replace("import", "// note\n\nimport").replace(
+    const head = BASE.replace('import', '// note\n\nimport').replace(
       '<img className="thumb" src="a.png" />',
       '<div className="frame">\n        <img\n          className="thumb"\n          src="a.png"\n        />\n      </div>',
     );
@@ -66,7 +86,10 @@ describe('mapElements', () => {
   });
 
   it('follows an element whose class and tag neighbours changed', () => {
-    const head = BASE.replace('className="thumb"', 'className="photo"').replace('className="card"', 'className="tile"');
+    const head = BASE.replace('className="thumb"', 'className="photo"').replace(
+      'className="card"',
+      'className="tile"',
+    );
     expect(map({ 'Card.tsx': head }).get(img)).toBe(locOf(head, 'Card.tsx', 'img'));
   });
 
@@ -87,7 +110,9 @@ describe('source matcher', () => {
 
   it('reports a new rule on an old element', () => {
     const src = locOf(BASE, 'Card.tsx', 'h3');
-    expect(run(BASE, [violation(src, [], 'other', 'h3')], [violation(src, [], 'color-contrast', 'h3')])).toHaveLength(1);
+    expect(
+      run(BASE, [violation(src, [], 'other', 'h3')], [violation(src, [], 'color-contrast', 'h3')]),
+    ).toHaveLength(1);
   });
 
   it('reports a second use of a component that already had the violation elsewhere', () => {

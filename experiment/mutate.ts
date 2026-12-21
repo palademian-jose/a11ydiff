@@ -86,7 +86,8 @@ const renameClass: Mutation = (files, rng) => {
   if (names.includes(next)) return false;
   const word = new RegExp(`(?<![\\w-])${old}(?![\\w-])`, 'g');
   for (const [file, code] of files) {
-    if (file.endsWith('.css')) files.set(file, code.replace(new RegExp(`\\.${old}(?![\\w-])`, 'g'), '.' + next));
+    if (file.endsWith('.css'))
+      files.set(file, code.replace(new RegExp(`\\.${old}(?![\\w-])`, 'g'), '.' + next));
     if (!file.endsWith('.tsx')) continue;
     let out = code;
     for (const el of listJsx(code, file).toReversed()) {
@@ -123,12 +124,20 @@ const reorder: Mutation = (files, rng) => {
   const a = pick(rng, list);
   const b = nextSibling(a)!;
   const { code } = a;
-  splice(files, a, a.start, b.end, code.slice(b.start, b.end) + code.slice(a.end, b.start) + code.slice(a.start, a.end));
+  splice(
+    files,
+    a,
+    a.start,
+    b.end,
+    code.slice(b.start, b.end) + code.slice(a.end, b.start) + code.slice(a.start, a.end),
+  );
   return true;
 };
 
 const nextSibling = (s: Spot) => {
-  const next = parentOf(s)?.children.map((i) => s.all[i]!).find((c) => c.start >= s.end);
+  const next = parentOf(s)
+    ?.children.map((i) => s.all[i]!)
+    .find((c) => c.start >= s.end);
   return next?.direct ? next : undefined;
 };
 
@@ -145,7 +154,11 @@ const retag: Mutation = (files, rng) => {
 };
 
 const reword: Mutation = (files, rng) => {
-  const list = spots(files, (s) => s.host && /\w{3}/.test(s.text) && !s.code.slice(s.openEnd, s.end).includes('{') && !s.children.length);
+  const list = spots(
+    files,
+    (s) =>
+      s.host && /\w{3}/.test(s.text) && !s.code.slice(s.openEnd, s.end).includes('{') && !s.children.length,
+  );
   if (!list.length) return false;
   const s = pick(rng, list);
   const body = s.code.slice(s.openEnd, s.end);
@@ -162,10 +175,17 @@ const remove: Mutation = (files, rng) => {
   return true;
 };
 
-
 /** Moves an element into a new component, in the same file or a new one. */
 const extract: Mutation = (files, rng, id) => {
-  const list = spots(files, (s) => s.host && s.children.length > 0 && !attr(s, 'key') && s.component !== '(module)' && s.end - s.start < 2500);
+  const list = spots(
+    files,
+    (s) =>
+      s.host &&
+      s.children.length > 0 &&
+      !attr(s, 'key') &&
+      s.component !== '(module)' &&
+      s.end - s.start < 2500,
+  );
   for (let tries = 0; tries < 8 && list.length; tries++) {
     const s = pick(rng, list);
     const free = freeNames(s);
@@ -195,28 +215,48 @@ function freeNames(s: Spot) {
   const moduleLocal = new Set<string>();
   const imports = new Set<string>();
   let ok = true;
-  traverse(ast as never, {
-    'Identifier|JSXIdentifier'(path: any) {
-      const { node } = path;
-      if (node.start < s.start || node.end > s.end) return;
-      if (path.isJSXIdentifier() ? path.parentPath.isJSXAttribute() || path.parentPath.isJSXClosingElement() : !path.isReferencedIdentifier()) return;
-      const binding = path.scope.getBinding(node.name);
-      if (!binding || (binding.identifier.start >= s.start && binding.identifier.end <= s.end)) return;
-      if (binding.kind === 'module') {
-        const spec = binding.path.node;
-        const from = binding.path.parent.source.value;
-        const what = spec.type === 'ImportDefaultSpecifier' ? node.name : spec.type === 'ImportNamespaceSpecifier' ? `* as ${node.name}` : `{ ${spec.imported.name === node.name ? node.name : `${spec.imported.name} as ${node.name}`} }`;
-        imports.add(`import ${what} from '${from}';`);
-      } else if (binding.scope.path.isProgram()) moduleLocal.add(node.name);
-      else if (path.isJSXIdentifier() || ['key', 'ref', 'children'].includes(node.name)) ok = false;
-      else local.add(node.name);
-    },
-  } as never);
+  traverse(
+    ast as never,
+    {
+      'Identifier|JSXIdentifier'(path: any) {
+        const { node } = path;
+        if (node.start < s.start || node.end > s.end) return;
+        if (
+          path.isJSXIdentifier()
+            ? path.parentPath.isJSXAttribute() || path.parentPath.isJSXClosingElement()
+            : !path.isReferencedIdentifier()
+        )
+          return;
+        const binding = path.scope.getBinding(node.name);
+        if (!binding || (binding.identifier.start >= s.start && binding.identifier.end <= s.end)) return;
+        if (binding.kind === 'module') {
+          const spec = binding.path.node;
+          const from = binding.path.parent.source.value;
+          const what =
+            spec.type === 'ImportDefaultSpecifier'
+              ? node.name
+              : spec.type === 'ImportNamespaceSpecifier'
+                ? `* as ${node.name}`
+                : `{ ${spec.imported.name === node.name ? node.name : `${spec.imported.name} as ${node.name}`} }`;
+          imports.add(`import ${what} from '${from}';`);
+        } else if (binding.scope.path.isProgram()) moduleLocal.add(node.name);
+        else if (path.isJSXIdentifier() || ['key', 'ref', 'children'].includes(node.name)) ok = false;
+        else local.add(node.name);
+      },
+    } as never,
+  );
   return ok ? { local: [...local], moduleLocal: [...moduleLocal], imports: [...imports] } : null;
 }
 
 export const HARMLESS: Record<string, Mutation> = {
-  wrap, renameClass, addContent, reorder, retag, reword, remove, extract,
+  wrap,
+  renameClass,
+  addContent,
+  reorder,
+  retag,
+  reword,
+  remove,
+  extract,
 };
 
 // ---------------------------------------------------------------- accessibility defects
@@ -226,7 +266,10 @@ const dropLabel: Mutation = (files, rng) => {
   const list = spots(files, (s) => names.some((n) => attr(s, n)));
   if (!list.length) return false;
   const s = pick(rng, list);
-  const a = attr(s, names.find((n) => attr(s, n))!)!;
+  const a = attr(
+    s,
+    names.find((n) => attr(s, n))!,
+  )!;
   splice(files, s, a.start, a.end, '');
   return true;
 };
@@ -252,10 +295,22 @@ const badElement: Mutation = (files, rng, id) => {
 };
 
 const lowContrast: Mutation = (files, rng) => {
-  const list = spots(files, (s) => s.host && ['p', 'span', 'h1', 'h2', 'h3', 'strong', 'label', 'summary'].includes(s.tag) && !attr(s, 'style'));
+  const list = spots(
+    files,
+    (s) =>
+      s.host &&
+      ['p', 'span', 'h1', 'h2', 'h3', 'strong', 'label', 'summary'].includes(s.tag) &&
+      !attr(s, 'style'),
+  );
   if (!list.length) return false;
   const s = pick(rng, list);
-  splice(files, s, s.nameEnd, s.nameEnd, ` style={{ color: '#${pick(rng, ['b5b5b5', 'c2c2c2', 'aebbb0'])}', background: '#fff' }}`);
+  splice(
+    files,
+    s,
+    s.nameEnd,
+    s.nameEnd,
+    ` style={{ color: '#${pick(rng, ['b5b5b5', 'c2c2c2', 'aebbb0'])}', background: '#fff' }}`,
+  );
   return true;
 };
 
@@ -281,7 +336,13 @@ export const FIXES: Record<string, Mutation> = {
 };
 
 /** Applies `count` random mutations of the given set and returns their names. */
-export function apply(files: Files, set: Record<string, Mutation>, count: number, rng: Rng, prefix: string): string[] {
+export function apply(
+  files: Files,
+  set: Record<string, Mutation>,
+  count: number,
+  rng: Rng,
+  prefix: string,
+): string[] {
   const done: string[] = [];
   let n = 0;
   for (let tries = 0; done.length < count && tries < count * 5; tries++) {

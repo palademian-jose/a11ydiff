@@ -1,4 +1,14 @@
-import { cpSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, statSync, symlinkSync, writeFileSync } from 'node:fs';
+import {
+  cpSync,
+  existsSync,
+  mkdirSync,
+  readdirSync,
+  readFileSync,
+  rmSync,
+  statSync,
+  symlinkSync,
+  writeFileSync,
+} from 'node:fs';
 import path from 'node:path';
 import react from '@vitejs/plugin-react';
 import type { Browser } from 'playwright';
@@ -23,13 +33,22 @@ export function readSources(app: App): Files {
 }
 
 /** Builds one revision in memory and returns its files by URL path. */
-export async function bundle(app: App, files: Files, ids: Ids, workdir: string): Promise<Map<string, Uint8Array | string>> {
+export async function bundle(
+  app: App,
+  files: Files,
+  ids: Ids,
+  workdir: string,
+): Promise<Map<string, Uint8Array | string>> {
   rmSync(path.join(workdir, 'src'), { recursive: true, force: true });
   if (!existsSync(path.join(workdir, 'index.html'))) {
     mkdirSync(workdir, { recursive: true });
     cpSync(path.join(app.dir, 'index.html'), path.join(workdir, 'index.html'));
     const modules = path.join(app.dir, 'node_modules');
-    symlinkSync(existsSync(modules) ? modules : path.join(import.meta.dirname, '../node_modules'), path.join(workdir, 'node_modules'), 'junction');
+    symlinkSync(
+      existsSync(modules) ? modules : path.join(import.meta.dirname, '../node_modules'),
+      path.join(workdir, 'node_modules'),
+      'junction',
+    );
   }
   for (const [file, code] of files) {
     mkdirSync(path.dirname(path.join(workdir, file)), { recursive: true });
@@ -46,7 +65,9 @@ export async function bundle(app: App, files: Files, ids: Ids, workdir: string):
     build: { write: false, minify: false, reportCompressedSize: false },
   });
   const out = new Map<string, Uint8Array | string>();
-  for (const f of (result as { output: { fileName: string; type: string; code?: string; source?: string | Uint8Array }[] }).output) {
+  for (const f of (
+    result as { output: { fileName: string; type: string; code?: string; source?: string | Uint8Array }[] }
+  ).output) {
     out.set(f.fileName, f.type === 'chunk' ? f.code! : f.source!);
   }
   return out;
@@ -55,8 +76,15 @@ export async function bundle(app: App, files: Files, ids: Ids, workdir: string):
 const TYPES: Record<string, string> = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css' };
 
 /** Opens the build and scans every state. Throws when a state cannot be reached. */
-export async function scan(app: App, browser: Browser, files: Map<string, Uint8Array | string>): Promise<RawViolation[]> {
-  const context = await browser.newContext({ viewport: { width: 1280, height: 900 }, reducedMotion: 'reduce' });
+export async function scan(
+  app: App,
+  browser: Browser,
+  files: Map<string, Uint8Array | string>,
+): Promise<RawViolation[]> {
+  const context = await browser.newContext({
+    viewport: { width: 1280, height: 900 },
+    reducedMotion: 'reduce',
+  });
   try {
     const page = await context.newPage();
     page.setDefaultTimeout(4000);
@@ -65,7 +93,11 @@ export async function scan(app: App, browser: Browser, files: Map<string, Uint8A
     await page.route(ORIGIN + '**', (route) => {
       const name = new URL(route.request().url()).pathname.slice(1) || 'index.html';
       const body = files.get(name);
-      if (body !== undefined) return route.fulfill({ body: typeof body === 'string' ? body : Buffer.from(body), contentType: TYPES[path.extname(name)] ?? 'application/octet-stream' });
+      if (body !== undefined)
+        return route.fulfill({
+          body: typeof body === 'string' ? body : Buffer.from(body),
+          contentType: TYPES[path.extname(name)] ?? 'application/octet-stream',
+        });
       const asset = path.join(app.dir, 'public', name);
       return existsSync(asset) ? route.fulfill({ path: asset }) : route.fulfill({ status: 404 });
     });
