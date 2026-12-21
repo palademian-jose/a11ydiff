@@ -1,0 +1,112 @@
+import { describe, expect, it } from 'vitest';
+import type { Violation } from '../src/collect.ts';
+import { listJsx } from '../src/jsx.ts';
+import { mapElements } from '../src/match/elements.ts';
+import { source } from '../src/match/matchers.ts';
+import { annotate } from '../src/plugin.ts';
+
+const files = (o: Record<string, string>) => new Map(Object.entries(o));
+const locOf = (code: string, file: string, tag: string, nth = 0) =>
+  listJsx(code, file).filter((e) => e.tag === tag)[nth]!.loc;
+
+const BASE = `import { Icon } from './Icon';
+export function Card({ name }) {
+  return (
+    <div className="card">
+      <img className="thumb" src="a.png" />
+      <h3>{name}</h3>
+      <Icon kind="heart" />
+    </div>
+  );
+}
+`;
+
+function violation(src: string | null, chain: Violation['chain'] = [], rule = 'image-alt', tag = 'img'): Violation {
+  return {
+    state: 's', rule, impact: 'critical', help: '', helpUrl: '', summary: '', selector: tag, html: `<${tag}>`, src, chain,
+    dom: { tag, id: '', classes: [], attrs: {}, text: '', path: [], order: 0 },
+  };
+}
+
+describe('annotate', () => {
+  it('adds the location last, so spread props cannot replace it', () => {
+    const { code } = annotate('const A = (p) => <button {...p}>x</button>;', 'a.tsx');
+    expect(code).toContain('<button {...p} data-a11y-src="a.tsx:1:18|A">');
+  });
+
+  it('handles self-closing tags, type arguments and member names, and skips fragments', () => {
+    const { code } = annotate('const A = () => <><Fragment key="1"><List<string> a="b"/><UI.Box /></Fragment></>;', 'a.tsx');
+    expect(code).toContain('<List<string> a="b" data-a11y-src="a.tsx:1:37|A"/>');
+    expect(code).toContain('<UI.Box  data-a11y-src=');
+    expect(code).toContain('<Fragment key="1">');
+  });
+
+  it('names the component through memo and forwardRef', () => {
+    const els = listJsx('const Row = memo(forwardRef((p, ref) => <li ref={ref}>{p.items.map((i) => <b>{i}</b>)}</li>));', 'a.tsx');
+    expect(els.map((e) => e.component)).toEqual(['Row', 'Row']);
+  });
+});
+
+describe('mapElements', () => {
+  const map = (head: Record<string, string>) => mapElements(files({ 'Card.tsx': BASE }), files(head)).toHead;
+  const img = locOf(BASE, 'Card.tsx', 'img');
+
+  it('follows an element through added lines, a wrapper and new formatting', () => {
+    const head = BASE.replace("import", "// note\n\nimport").replace(
+      '<img className="thumb" src="a.png" />',
+      '<div className="frame">\n        <img\n          className="thumb"\n          src="a.png"\n        />\n      </div>',
+    );
+    expect(map({ 'Card.tsx': head }).get(img)).toBe(locOf(head, 'Card.tsx', 'img'));
+  });
+
+  it('follows an element into another file', () => {
+    const thumb = 'export function Thumb() {\n  return <img className="thumb" src="a.png" />;\n}\n';
+    const head = BASE.replace('<img className="thumb" src="a.png" />', '<Thumb />');
+    expect(map({ 'Card.tsx': head, 'Thumb.tsx': thumb }).get(img)).toBe(locOf(thumb, 'Thumb.tsx', 'img'));
+  });
+
+  it('follows an element whose class and tag neighbours changed', () => {
+    const head = BASE.replace('className="thumb"', 'className="photo"').replace('className="card"', 'className="tile"');
+    expect(map({ 'Card.tsx': head }).get(img)).toBe(locOf(head, 'Card.tsx', 'img'));
+  });
+
+  it('does not map a removed element to an unrelated one', () => {
+    const head = BASE.replace('<img className="thumb" src="a.png" />', '<p>Sale</p>');
+    expect(map({ 'Card.tsx': head }).has(img)).toBe(false);
+  });
+});
+
+describe('source matcher', () => {
+  const run = (head: string, baseV: Violation[], headV: Violation[]) =>
+    source.findNew(baseV, headV, { base: files({ 'Card.tsx': BASE }), head: files({ 'Card.tsx': head }) });
+
+  it('keeps an old violation old when the list grows', () => {
+    const v = violation(locOf(BASE, 'Card.tsx', 'img'));
+    expect(run(BASE, [v], [v, v, v])).toEqual([]);
+  });
+
+  it('reports a new rule on an old element', () => {
+    const src = locOf(BASE, 'Card.tsx', 'h3');
+    expect(run(BASE, [violation(src, [], 'other', 'h3')], [violation(src, [], 'color-contrast', 'h3')])).toHaveLength(1);
+  });
+
+  it('reports a second use of a component that already had the violation elsewhere', () => {
+    const head = BASE.replace('<Icon kind="heart" />', '<Icon kind="heart" />\n      <Icon kind="trash" />');
+    const icon = 'Icon.tsx:2:3';
+    const at = (code: string, n: number) => [{ src: locOf(code, 'Card.tsx', 'Icon', n), name: 'Icon' }];
+    const old = violation(icon, at(BASE, 0), 'button-name', 'button');
+    const both = [0, 1].map((n) => violation(icon, at(head, n), 'button-name', 'button'));
+    const icons = { 'Icon.tsx': 'export const Icon = () =>\n  <button className="i" />;\n' };
+    const found = source.findNew([old], both, {
+      base: files({ 'Card.tsx': BASE, ...icons }),
+      head: files({ 'Card.tsx': head, ...icons }),
+    });
+    expect(found).toEqual([both[1]]);
+  });
+
+  it('falls back to the DOM for elements without a source', () => {
+    const v = violation(null);
+    expect(run(BASE, [v], [v])).toEqual([]);
+    expect(run(BASE, [], [v])).toHaveLength(1);
+  });
+});

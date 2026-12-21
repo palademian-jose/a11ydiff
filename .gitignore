@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.a11ydiff/
+.work/
+test-results/
+*.tsbuildinfo

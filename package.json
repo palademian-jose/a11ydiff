@@ -1,0 +1,38 @@
+{
+  "name": "a11ydiff",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Finds the accessibility violations a change introduced, and matches old ones by source location so refactoring does not raise false alarms.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "experiment": "node experiment/run.ts"
+  },
+  "dependencies": {
+    "@babel/parser": "^8.1.9",
+    "axe-core": "^4.14.1",
+    "diff": "^9.0.0",
+    "magic-string": "^1.5.2",
+    "playwright": "^1.65.0"
+  },
+  "devDependencies": {
+    "@babel/traverse": "^8.1.8",
+    "@babel/types": "^8.1.8",
+    "@types/babel__traverse": "^7.28.0",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "prettier": "^3.10.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.5",
+    "vitest": "^5.1.2"
+  }
+}
