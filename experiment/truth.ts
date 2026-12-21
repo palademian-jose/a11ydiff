@@ -1,6 +1,6 @@
 import MagicString from 'magic-string';
 import type { RawViolation } from '../src/collect.ts';
-import { acceptsProps, attrInsertPoint, listJsx } from '../src/jsx.ts';
+import { acceptsProps, listJsx } from '../src/jsx.ts';
 import type { Files } from '../src/match/elements.ts';
 
 // Ground truth. Every JSX element of the original app gets an id. Mutations edit the source with the
@@ -54,7 +54,7 @@ export function truthPlugin(ids: Ids, relative: (id: string) => string) {
       const elements = listJsx(code, relative(id));
       if (elements.length !== list.length) throw new Error('ids out of step in ' + id);
       elements.forEach((el, i) => {
-        if (acceptsProps(el.tag)) s.appendLeft(attrInsertPoint(el), ` ${GT}="${list[i]}"`);
+        if (acceptsProps(el.tag)) s.appendLeft(el.insertAt, ` ${GT}="${list[i]}"`);
       });
       return { code: s.toString(), map: null };
     },

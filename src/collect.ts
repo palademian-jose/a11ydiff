@@ -77,11 +77,17 @@ async function collectInPage(arg: { state: string; attr: string; tags: string[];
     const key = Object.keys(el).find((k) => k.startsWith('__reactFiber$'));
     return key ? ((el as any)[key] as Fiber) : null;
   };
-  const nameOf = (type: any): string =>
-    (type?.displayName ?? type?.name ?? type?.type?.name ?? type?.render?.name ?? '').replace(/\$\d+$/, '');
+  /** Every name a component goes by at run time. Inline `memo` and `forwardRef` components have none. */
+  const namesOf = (type: any): string[] => {
+    const names: string[] = [];
+    for (let t = type, i = 0; t && i < 5; t = t.type ?? t.render, i++) {
+      for (const n of [t.displayName, t.name]) if (typeof n === 'string') names.push(n.replace(/\$\d+$/, ''));
+    }
+    return names;
+  };
   const split = (value: string) => {
-    const bar = value.lastIndexOf('|');
-    return { src: value.slice(0, bar), component: value.slice(bar + 1) };
+    const [src, component, tag] = value.split('|') as [string, string, string];
+    return { src, component, name: tag.split('.').at(-1)! };
   };
 
   // The attributes are removed below, so later states of the same page read them from here.
@@ -99,21 +105,40 @@ async function collectInPage(arg: { state: string; attr: string; tags: string[];
     }
   }
 
-  /** Follows owners, not parents: a component passed as `children` belongs to where it is written. */
+  /**
+   * Follows owners, not parents: a component passed as `children` belongs to where it is written.
+   * The owner is the nearest component with the wanted name, in the source or at run time. When the
+   * name is lost, as with an anonymous default export, it is the nearest component of any name.
+   */
   const ownersOf = (el: Element) => {
     const own = read(el, attr);
     let want = own ? split(own).component : null;
     const chain: { src: string; name: string }[] = [];
     const extra: string[] = [];
-    for (let f = fiberOf(el)?.return ?? null; f; f = f.return) {
-      if (!f.type || typeof f.type === 'string') continue;
-      const site = f.memoizedProps?.[attr];
-      const name = nameOf(f.type);
-      if (typeof site !== 'string' || (want !== null && name !== want)) continue;
-      const at = split(site);
-      chain.push({ src: at.src, name });
-      if (extraAttr) extra.push(String(f.memoizedProps?.[extraAttr] ?? ''));
-      want = at.component;
+    let from = fiberOf(el)?.return ?? null;
+    while (from) {
+      let nearest: Fiber | null = null;
+      let owner: Fiber | null = null;
+      let end = false;
+      for (let f: Fiber | null = from; f && !owner && !end; f = f.return) {
+        if (!f.type || typeof f.type === 'string') continue;
+        const site = f.memoizedProps?.[attr];
+        const named = want === null || namesOf(f.type).includes(want);
+        if (typeof site === 'string') {
+          nearest ??= f;
+          if (named || split(site).name === want) owner = f;
+        } else if (named && want !== null) {
+          // The owner itself was created without JSX, so nothing further out is known.
+          end = true;
+        }
+      }
+      const found: Fiber | null = owner ?? (end ? null : nearest);
+      if (!found) break;
+      const site = split(found.memoizedProps![attr] as string);
+      chain.push({ src: site.src, name: owner && want ? want : site.name });
+      if (extraAttr) extra.push(String(found.memoizedProps![extraAttr] ?? ''));
+      want = site.component;
+      from = found.return;
     }
     return { src: own ? split(own).src : null, chain, extra };
   };

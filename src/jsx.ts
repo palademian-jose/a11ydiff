@@ -15,6 +15,8 @@ export interface JsxElement {
   /** Offsets of the opening tag. */
   openStart: number;
   openEnd: number;
+  /** Offset at which a new last attribute can be inserted. */
+  insertAt: number;
   selfClosing: boolean;
   tag: string;
   /** True for DOM tags such as `div`, false for components. */
@@ -85,7 +87,8 @@ export function listJsx(code: string, file: string): JsxElement[] {
     switch (node.type) {
       case 'FunctionDeclaration':
       case 'FunctionExpression':
-      case 'ClassDeclaration': {
+      case 'ClassDeclaration':
+      case 'ClassExpression': {
         const id = (node.id as Node | null)?.name;
         if (isComponentName(id)) comp = id;
         else if (isComponentName(nameHint)) comp = nameHint;
@@ -120,6 +123,8 @@ export function listJsx(code: string, file: string): JsxElement[] {
           nameEnd: typeArgs?.end ?? (open.name as Node).end,
           openStart: open.start,
           openEnd: open.end,
+          // The slash is not always next to the bracket: `<img / >` is valid.
+          insertAt: open.selfClosing ? code.lastIndexOf('/', open.end - 1) : open.end - 1,
           selfClosing: open.selfClosing as boolean,
           tag,
           host: /^[a-z]/.test(tag) && !tag.includes('.'),
@@ -171,9 +176,4 @@ export function listJsx(code: string, file: string): JsxElement[] {
   };
   visit(ast, -1, MODULE, null);
   return out;
-}
-
-/** Offset at which a new last attribute can be inserted into the opening tag. */
-export function attrInsertPoint(el: Pick<JsxElement, 'openEnd' | 'selfClosing'>): number {
-  return el.openEnd - (el.selfClosing ? 2 : 1);
 }

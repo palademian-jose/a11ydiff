@@ -45,7 +45,7 @@ function violation(
 describe('annotate', () => {
   it('adds the location last, so spread props cannot replace it', () => {
     const { code } = annotate('const A = (p) => <button {...p}>x</button>;', 'a.tsx');
-    expect(code).toContain('<button {...p} data-a11y-src="a.tsx:1:18|A">');
+    expect(code).toContain('<button {...p} data-a11y-src="a.tsx:1:18|A|button">');
   });
 
   it('handles self-closing tags, type arguments and member names, and skips fragments', () => {
@@ -53,9 +53,15 @@ describe('annotate', () => {
       'const A = () => <><Fragment key="1"><List<string> a="b"/><UI.Box /></Fragment></>;',
       'a.tsx',
     );
-    expect(code).toContain('<List<string> a="b" data-a11y-src="a.tsx:1:37|A"/>');
+    expect(code).toContain('<List<string> a="b" data-a11y-src="a.tsx:1:37|A|List"/>');
     expect(code).toContain('<UI.Box  data-a11y-src=');
     expect(code).toContain('<Fragment key="1">');
+  });
+
+  it('accepts a space inside the closing bracket', () => {
+    expect(annotate('const A = () => <img / >;', 'a.tsx').code).toContain(
+      '<img  data-a11y-src="a.tsx:1:17|A|img"/ >',
+    );
   });
 
   it('names the component through memo and forwardRef', () => {

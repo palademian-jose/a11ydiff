@@ -16,10 +16,13 @@ const cli = (...args: string[]) =>
     ),
   );
 
+const byName = (a: { name: string }, b: { name: string }) => a.name.localeCompare(b.name);
+
 /** Serves a copy of the shop after some edits, scans it and returns the snapshot file. */
 async function scanShop(
   name: string,
   edits: [file: string, from: string, to: string][] = [],
+  files: Record<string, string> = {},
 ): Promise<string> {
   const root = path.join(dir, name);
   cpSync(path.join(repo, 'examples/shop'), root, { recursive: true });
@@ -29,6 +32,7 @@ async function scanShop(
     if (!code.includes(from)) throw new Error(`${file} does not contain ${from}`);
     writeFileSync(full, code.replace(from, to));
   }
+  for (const [file, code] of Object.entries(files)) writeFileSync(path.join(root, file), code);
   const config = path.join(root, 'a11ydiff.config.ts');
   writeFileSync(config, readFileSync(config, 'utf8').replace('../../src/index.ts', '../../../src/index.ts'));
   const server = await createServer({
@@ -124,6 +128,35 @@ describe('scan and compare on the shop', () => {
     ]);
     expect(fail.stdout).toContain('(https://example.test/blob/abc/src/components/Header.tsx#L23)');
     writeFileSync(path.join(repo, '.work/sample-report.md'), fail.stdout);
+  });
+
+  it('reports a new use of a component that has no name at run time', { timeout: 60_000 }, async () => {
+    const parts = `import { forwardRef, memo } from 'react';
+export const Memo = memo(() => <button />);
+export const Ref = forwardRef<HTMLInputElement>((_, ref) => <input ref={ref} />);
+export const Both = memo(forwardRef<HTMLSelectElement>((_, ref) => <select ref={ref}><option>a</option></select>));
+export default () => <textarea />;
+`;
+    const page = (body: string) => `import Anon, { Both, Memo, Ref } from '../parts';
+export function CatalogPage() {
+  return <div>${body}</div>;
+}
+`;
+    const uses = '<Memo /><Ref /><Both /><Anon />';
+    const scan = (name: string, body: string) =>
+      scanShop(name, [], { 'src/parts.tsx': parts, 'src/pages/CatalogPage.tsx': page(body) });
+    const [one, two] = await Promise.all([scan('once', uses), scan('twice', uses + '\n    ' + uses)]);
+
+    expect((await cli('compare', one, one)).code).toBe(0);
+    await cli('compare', one, two, '--json', 'names.json');
+    const { added } = JSON.parse(readFileSync(path.join(dir, 'names.json'), 'utf8'));
+    const named = added.filter((d: { rule: string }) => d.rule !== 'target-size');
+    expect(named.map((d: { chain: { name: string; src: string }[] }) => d.chain[0]).sort(byName)).toEqual([
+      { name: 'Anon', src: 'src/pages/CatalogPage.tsx:4:28' },
+      { name: 'Both', src: 'src/pages/CatalogPage.tsx:4:20' },
+      { name: 'Memo', src: 'src/pages/CatalogPage.tsx:4:5' },
+      { name: 'Ref', src: 'src/pages/CatalogPage.tsx:4:13' },
+    ]);
   });
 
   it('explains wrong input and exits with 2', async () => {
