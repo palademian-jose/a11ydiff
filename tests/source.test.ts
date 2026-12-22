@@ -1,9 +1,12 @@
+import { mkdtempSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import path from 'node:path';
 import { describe, expect, it } from 'vitest';
 import type { Violation } from '../src/collect.ts';
 import { listJsx } from '../src/jsx.ts';
 import { mapElements } from '../src/match/elements.ts';
 import { source } from '../src/match/matchers.ts';
-import { annotate } from '../src/plugin.ts';
+import { a11yDiffSource, annotate } from '../src/plugin.ts';
 
 const files = (o: Record<string, string>) => new Map(Object.entries(o));
 const locOf = (code: string, file: string, tag: string, nth = 0) =>
@@ -42,6 +45,12 @@ function violation(
   };
 }
 
+describe('listJsx', () => {
+  it('returns nothing for a file that cannot be parsed', () => {
+    expect(listJsx('const A = () => (\n  <div>\n);\n};\n', 'Broken.tsx')).toEqual([]);
+  });
+});
+
 describe('annotate', () => {
   it('adds the location last, so spread props cannot replace it', () => {
     const { code } = annotate('const A = (p) => <button {...p}>x</button>;', 'a.tsx');
@@ -62,6 +71,19 @@ describe('annotate', () => {
     expect(annotate('const A = () => <img / >;', 'a.tsx').code).toContain(
       '<img  data-a11y-src="a.tsx:1:17|A|img"/ >',
     );
+  });
+
+  // Only a file system that ignores case finds the file under the other spelling.
+  it.skipIf(process.platform === 'linux')('spells the file as the disk does, not as the import did', () => {
+    const root = mkdtempSync(path.join(tmpdir(), 'a11ydiff-'));
+    writeFileSync(path.join(root, 'Herosection.tsx'), '');
+    const plugin = a11yDiffSource();
+    plugin.configResolved({ root });
+    const out = plugin.transform(
+      'export const A = () => <a href="#" />;',
+      path.join(root, 'HeroSection.tsx'),
+    );
+    expect(out?.code).toContain('data-a11y-src="Herosection.tsx:1:24|A|a"');
   });
 
   it('names the component through memo and forwardRef', () => {
@@ -97,6 +119,15 @@ describe('mapElements', () => {
       'className="tile"',
     );
     expect(map({ 'Card.tsx': head }).get(img)).toBe(locOf(head, 'Card.tsx', 'img'));
+  });
+
+  it('follows a component call whose import was renamed in a reformatted file', () => {
+    const app = (name: string, from: string, indent: string) =>
+      `import ${name} from "${from}";\nexport default function App() {\n${indent}return (\n${indent}${indent}<main>\n${indent}${indent}${indent}<Nav />\n${indent}${indent}${indent}<${name} />\n${indent}${indent}</main>\n${indent});\n}\n`;
+    const base = app('HeroSection', './HeroSection/HeroSection', '  ');
+    const head = app('Herosection', './HeroSection/Herosection.jsx', '\t');
+    const toHead = mapElements(files({ 'App.jsx': base }), files({ 'App.jsx': head })).toHead;
+    expect(toHead.get(locOf(base, 'App.jsx', 'HeroSection'))).toBe(locOf(head, 'App.jsx', 'Herosection'));
   });
 
   it('does not map a removed element to an unrelated one', () => {

@@ -1,3 +1,4 @@
+import { realpathSync } from 'node:fs';
 import path from 'node:path';
 import MagicString from 'magic-string';
 import { acceptsProps, listJsx } from './jsx.ts';
@@ -22,6 +23,19 @@ export function annotate(code: string, file: string) {
   return { code: s.toString(), map: s.generateMap({ hires: true }) };
 }
 
+/**
+ * The name of a file as the disk spells it. On Windows and macOS an import with other capitals finds the
+ * file, and Vite names the module as the import spelled it. Locations must use the name that a scan reads
+ * from the disk, or they would point at no file.
+ */
+export function onDisk(file: string): string {
+  try {
+    return realpathSync.native(file);
+  } catch {
+    return file;
+  }
+}
+
 /** Vite plugin. Put it before the React plugin. */
 export function a11yDiffSource(options: PluginOptions = {}) {
   let root = options.root;
@@ -34,7 +48,7 @@ export function a11yDiffSource(options: PluginOptions = {}) {
     transform(code: string, id: string) {
       const file = id.split('?')[0]!;
       if (!/\.[jt]sx$/.test(file) || file.includes('/node_modules/')) return null;
-      return annotate(code, path.relative(root!, file).replaceAll('\\', '/'));
+      return annotate(code, path.relative(onDisk(root!), onDisk(file)).replaceAll('\\', '/'));
     },
   };
 }

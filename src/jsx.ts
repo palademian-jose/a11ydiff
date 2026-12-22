@@ -21,6 +21,11 @@ export interface JsxElement {
   tag: string;
   /** True for DOM tags such as `div`, false for components. */
   host: boolean;
+  /**
+   * What the tag refers to. For a component imported into the file it names the module and the export,
+   * so a call site keeps its identity when the import is renamed. Otherwise it is the tag.
+   */
+  ref: string;
   /** Nearest enclosing function whose name looks like a component. */
   component: string;
   parent: number;
@@ -64,14 +69,54 @@ function tagName(node: Node): string {
 
 const isComponentName = (name: unknown): name is string => typeof name === 'string' && /^[A-Z]/.test(name);
 
-/** Lists the JSX elements of a file in source order. */
+/** Local name of each import, mapped to `module#export`. */
+function importsOf(ast: Node): Map<string, string> {
+  const out = new Map<string, string>();
+  for (const decl of ((ast.program as Node | undefined)?.body as Node[] | undefined) ?? []) {
+    if (decl.type !== 'ImportDeclaration') continue;
+    // The module as written, without extension or index file. Capitals are ignored, because Windows
+    // and macOS find the file either way and projects get both spellings.
+    const from = ((decl.source as Node).value as string)
+      .toLowerCase()
+      .replace(/\.[cm]?[jt]sx?$/, '')
+      .replace(/\/index$/, '');
+    for (const spec of decl.specifiers as Node[]) {
+      const local = (spec.local as Node).name as string;
+      const imported =
+        spec.type === 'ImportDefaultSpecifier'
+          ? 'default'
+          : spec.type === 'ImportNamespaceSpecifier'
+            ? '*'
+            : (((spec.imported as Node).name ?? (spec.imported as Node).value) as string);
+      out.set(local, `${from}#${imported}`);
+    }
+  }
+  return out;
+}
+
+function refOf(tag: string, imports: Map<string, string>): string {
+  const [head, ...rest] = tag.split('.');
+  const from = imports.get(head!);
+  return from ? [from, ...rest].join('.') : tag;
+}
+
+/**
+ * Lists the JSX elements of a file in source order. A file that cannot be parsed has none: it may be a
+ * draft that the app never imports, and one such file must not stop a scan or a comparison.
+ */
 export function listJsx(code: string, file: string): JsxElement[] {
-  const ast = parse(code, {
-    sourceType: 'module',
-    plugins: ['jsx', ...(/\.(ts|mts|tsx)$/.test(file) ? (['typescript'] as const) : [])],
-    errorRecovery: true,
-  }) as unknown as Node;
+  let ast: Node;
+  try {
+    ast = parse(code, {
+      sourceType: 'module',
+      plugins: ['jsx', ...(/\.(ts|mts|tsx)$/.test(file) ? (['typescript'] as const) : [])],
+      errorRecovery: true,
+    }) as unknown as Node;
+  } catch {
+    return [];
+  }
   const out: JsxElement[] = [];
+  const imports = importsOf(ast);
 
   const visit = (
     node: Node,
@@ -128,6 +173,7 @@ export function listJsx(code: string, file: string): JsxElement[] {
           selfClosing: open.selfClosing as boolean,
           tag,
           host: /^[a-z]/.test(tag) && !tag.includes('.'),
+          ref: refOf(tag, imports),
           component: comp,
           parent,
           direct,

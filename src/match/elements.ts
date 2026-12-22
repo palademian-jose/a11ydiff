@@ -186,12 +186,12 @@ function outerFinder(items: Item[], matched: Map<Item, Item>): (item: Item) => I
 
 function similarity(x: Item, y: Item, toHead: Map<Item, Item>, samePlace: boolean): number {
   if (x.el.host !== y.el.host) return 0;
-  // A component call never turns into a call of another component.
-  if (!x.el.host && x.el.tag !== y.el.tag) return 0;
+  // A component call never turns into a call of another component. A renamed import is the same one.
+  if (!x.el.host && x.el.ref !== y.el.ref) return 0;
   const kids = x.children.length + y.children.length;
   const sharedKids = x.children.filter((c) => toHead.get(c)?.parent === y).length;
   const parts: [weight: number, score: number][] = [
-    [2, x.el.tag === y.el.tag ? 1 : 0],
+    [2, x.el.ref === y.el.ref ? 1 : 0],
     [3, jaccard(attrSet(x.el), attrSet(y.el))],
     [1, x.el.component === y.el.component ? 1 : 0],
     [1, x.el.file === y.el.file ? 1 : 0],
