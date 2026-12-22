@@ -11,7 +11,7 @@ export function toMarkdown(c: Comparison, repo?: string): string {
   for (const d of c.added) out.push('', ...section(d, repo));
   if (c.fixed.length) {
     out.push('', '<details><summary>Fixed</summary>', '');
-    for (const d of c.fixed) out.push(`- ${d.help} (${place(d)})`);
+    for (const d of c.fixed) out.push(`- ${escape(d.help)} (${place(d)})`);
     out.push('', '</details>');
   }
   return out.join('\n') + '\n';
@@ -23,7 +23,7 @@ function section(d: Defect, repo?: string): string[] {
     const text = '`' + file + ':' + line + '`';
     return repo ? `[${text}](${repo.replace(/\/$/, '')}/${file}#L${line})` : text;
   };
-  const lines = [`### ${d.help}`, ''];
+  const lines = [`### ${escape(d.help)}`, ''];
   if (d.src) lines.push(`- **Written at:** ${link(d.src)}`);
   if (d.chain.length)
     lines.push(`- **Used at:** ${d.chain.map((s) => `${link(s.src)} (\`${s.name}\`)`).join(', from ')}`);

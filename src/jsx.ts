@@ -49,7 +49,8 @@ export interface JsxAttr {
 
 type Node = { type: string; start: number; end: number; [key: string]: unknown };
 
-const MODULE = '(module)';
+/** The component of JSX that is in no named component. */
+export const MODULE = '(module)';
 /** React gives these no props of their own, or warns about unknown ones. */
 const NO_PROPS = new Set(['Fragment', 'StrictMode', 'Suspense', 'Profiler', 'Activity']);
 
@@ -100,21 +101,32 @@ function refOf(tag: string, imports: Map<string, string>): string {
   return from ? [from, ...rest].join('.') : tag;
 }
 
-/**
- * Lists the JSX elements of a file in source order. A file that cannot be parsed has none: it may be a
- * draft that the app never imports, and one such file must not stop a scan or a comparison.
- */
-export function listJsx(code: string, file: string): JsxElement[] {
-  let ast: Node;
+function parseFile(code: string, file: string): Node | null {
   try {
-    ast = parse(code, {
+    return parse(code, {
       sourceType: 'module',
-      plugins: ['jsx', ...(/\.(ts|mts|tsx)$/.test(file) ? (['typescript'] as const) : [])],
+      plugins: [
+        'jsx',
+        'decorators-legacy',
+        'decoratorAutoAccessors',
+        ...(/\.(ts|mts|tsx)$/.test(file) ? (['typescript'] as const) : []),
+      ],
       errorRecovery: true,
     }) as unknown as Node;
   } catch {
-    return [];
+    return null;
   }
+}
+
+export const canParse = (code: string, file: string): boolean => parseFile(code, file) !== null;
+
+/**
+ * Lists the JSX elements of a file in source order. A file that cannot be parsed has none: it may be a
+ * draft that the app never imports, and one such file must not stop a comparison. The scan names it.
+ */
+export function listJsx(code: string, file: string): JsxElement[] {
+  const ast = parseFile(code, file);
+  if (!ast) return [];
   const out: JsxElement[] = [];
   const imports = importsOf(ast);
 

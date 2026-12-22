@@ -47,8 +47,8 @@ async function scanShop(
   try {
     const out = path.join(dir, name + '.json');
     const run = await cli('scan', '--config', config, '--url', server.resolvedUrls!.local[0]!, '--out', out);
+    if (run.code !== 0) throw new Error(run.stderr);
     expect(run.stderr).toMatch(/with a source location/);
-    expect(run.code).toBe(0);
     return out;
   } finally {
     await server.close();
@@ -157,6 +157,37 @@ export function CatalogPage() {
       { name: 'Memo', src: 'src/pages/CatalogPage.tsx:4:5' },
       { name: 'Ref', src: 'src/pages/CatalogPage.tsx:4:13' },
     ]);
+  });
+
+  it('keeps old defects old when the app gets a provider around it', { timeout: 60_000 }, async () => {
+    const main = readFileSync(path.join(repo, 'examples/shop/src/main.tsx'), 'utf8').replaceAll('\r\n', '\n');
+    const theme = `import { createContext, type ReactNode } from 'react';
+const Theme = createContext('light');
+export function ThemeProvider({ children }: { children: ReactNode }) {
+  return <Theme.Provider value="dark">{children}</Theme.Provider>;
+}
+`;
+    const wrapped =
+      `import { ThemeProvider } from './theme';\n` +
+      main.replace('<App />', '<ThemeProvider><App /></ThemeProvider>');
+    const [before, after] = await Promise.all([
+      scanShop('bare', [], { 'src/theme.tsx': theme }),
+      scanShop('provided', [], { 'src/theme.tsx': theme, 'src/main.tsx': wrapped }),
+    ]);
+    const run = await cli('compare', before, after);
+    expect(run.stdout).toContain('no new defects');
+    expect(run.stdout).toContain('0 fixed');
+  });
+
+  it('fails the scan when the app does not render', { timeout: 60_000 }, async () => {
+    const crash = `export function App(): never {\n  throw new Error('boom');\n}\n`;
+    await expect(scanShop('crash', [], { 'src/App.tsx': crash })).rejects.toThrow(
+      /shows no element from your source/,
+    );
+    const broken = 'export function App( {';
+    await expect(scanShop('broken', [], { 'src/App.tsx': broken })).rejects.toThrow(
+      /Vite reports: .*App\.tsx/s,
+    );
   });
 
   it('explains wrong input and exits with 2', async () => {

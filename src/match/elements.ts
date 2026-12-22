@@ -21,7 +21,8 @@ const ROUNDS = [0.8, 0.65, 0.55];
  * 1. Subtrees that are unique and identical apart from whitespace, largest first. This follows code
  *    that was moved, wrapped or extracted to another file.
  * 2. Elements that start on lines the line diff keeps.
- * 3. The rest by similarity of attributes, text, neighbours and place, most similar first.
+ * 3. Calls of a component that each revision calls once.
+ * 4. The rest by similarity of attributes, text, neighbours and place, most similar first.
  */
 export function mapElements(base: Files, head: Files): ElementMap {
   const b = parseAll(base);
@@ -36,6 +37,7 @@ export function mapElements(base: Files, head: Files): ElementMap {
 
   matchSubtrees(b, h, link, toHead, toBase);
   matchLines(base, head, b, h, link, toHead, toBase);
+  matchSingleCalls(b, h, link);
   matchSimilar(b, h, link, toHead, toBase);
 
   return {
@@ -141,6 +143,19 @@ function matchLines(
   }
 }
 
+function matchSingleCalls(b: Item[], h: Item[], link: Link) {
+  const calls = (items: Item[]) =>
+    Map.groupBy(
+      items.filter((i) => !i.el.host),
+      (i) => i.el.tag,
+    );
+  const inHead = calls(h);
+  for (const [tag, list] of calls(b)) {
+    const other = inHead.get(tag);
+    if (list.length === 1 && other?.length === 1) link(list[0]!, other[0]!);
+  }
+}
+
 function matchSimilar(b: Item[], h: Item[], link: Link, toHead: Map<Item, Item>, toBase: Map<Item, Item>) {
   const baseUp = outerFinder(b, toHead);
   const headUp = outerFinder(h, toBase);
@@ -186,35 +201,47 @@ function outerFinder(items: Item[], matched: Map<Item, Item>): (item: Item) => I
 
 function similarity(x: Item, y: Item, toHead: Map<Item, Item>, samePlace: boolean): number {
   if (x.el.host !== y.el.host) return 0;
-  // A component call never turns into a call of another component. A renamed import is the same one.
-  if (!x.el.host && x.el.ref !== y.el.ref) return 0;
+  // The import may be renamed, or its path may change when a file moves, but not both at once.
+  const sameTag = x.el.tag === y.el.tag || x.el.ref === y.el.ref;
+  // A component call never turns into a call of another component.
+  if (!x.el.host && !sameTag) return 0;
   const kids = x.children.length + y.children.length;
   const sharedKids = x.children.filter((c) => toHead.get(c)?.parent === y).length;
   const parts: [weight: number, score: number][] = [
-    [2, x.el.ref === y.el.ref ? 1 : 0],
+    [2, sameTag ? 1 : 0],
     [3, jaccard(attrSet(x.el), attrSet(y.el))],
     [1, x.el.component === y.el.component ? 1 : 0],
     [1, x.el.file === y.el.file ? 1 : 0],
     [3, samePlace ? 1 : 0],
   ];
   if (x.el.text || y.el.text)
-    parts.push([2, x.el.text === y.el.text ? 1 : jaccard(words(x.el.text), words(y.el.text))]);
+    parts.push([2, x.el.text === y.el.text ? 1 : jaccard(words(x.el), words(y.el))]);
   if (kids) parts.push([3, (2 * sharedKids) / kids]);
   const total = parts.reduce((n, [w]) => n + w, 0);
   const score = parts.reduce((n, [w, s]) => n + w * s, 0) / total;
   return x.el.norm === y.el.norm ? (1 + score) / 2 : score;
 }
 
-const words = (s: string) => new Set(s.toLowerCase().split(/\W+/).filter(Boolean));
+/** Each element is compared with many others, so its sets are built once. */
+function once<K extends WeakKey, V>(make: (key: K) => V): (key: K) => V {
+  const made = new WeakMap<K, V>();
+  return (key) => {
+    let value = made.get(key);
+    if (value === undefined) made.set(key, (value = make(key)));
+    return value;
+  };
+}
 
-function attrSet(el: JsxElement): Set<string> {
+const words = once((el: JsxElement) => new Set(el.text.toLowerCase().split(/\W+/).filter(Boolean)));
+
+const attrSet = once((el: JsxElement) => {
   const out = new Set<string>();
   for (const a of el.attrs) {
     out.add(a.name);
     out.add(a.name + '=' + a.value.replace(/\s+/g, ''));
   }
   return out;
-}
+});
 
 export function jaccard<T>(a: Set<T>, b: Set<T>): number {
   if (!a.size && !b.size) return 1;

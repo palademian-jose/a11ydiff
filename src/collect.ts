@@ -1,6 +1,7 @@
 import { createRequire } from 'node:module';
 import { readFileSync } from 'node:fs';
 import type { Page } from 'playwright';
+import { MODULE } from './jsx.ts';
 import { SRC_ATTR } from './plugin.ts';
 
 /** One element that breaks one rule, in one page state. */
@@ -60,18 +61,27 @@ export async function collect(
   options: CollectOptions = {},
 ): Promise<RawViolation[]> {
   await page.evaluate(axeSource);
-  return page.evaluate(collectInPage, {
+  const result = await page.evaluate(collectInPage, {
     state,
     attr: SRC_ATTR,
+    unnamed: MODULE,
     tags: options.tags ?? DEFAULT_TAGS,
     extraAttr: options.extraAttr ?? null,
   });
+  if (typeof result === 'string') throw new Error(result);
+  return result;
 }
 
 /** Runs in the browser. It must not use anything from this module's scope. */
-async function collectInPage(arg: { state: string; attr: string; tags: string[]; extraAttr: string | null }) {
+async function collectInPage(arg: {
+  state: string;
+  attr: string;
+  unnamed: string;
+  tags: string[];
+  extraAttr: string | null;
+}) {
   type Fiber = { type: any; return: Fiber | null; memoizedProps: Record<string, unknown> | null };
-  const { state, attr, tags, extraAttr } = arg;
+  const { state, attr, unnamed, tags, extraAttr } = arg;
 
   const fiberOf = (el: Element): Fiber | null => {
     const key = Object.keys(el).find((k) => k.startsWith('__reactFiber$'));
@@ -89,6 +99,8 @@ async function collectInPage(arg: { state: string; attr: string; tags: string[];
     const [src, component, tag] = value.split('|') as [string, string, string];
     return { src, component, name: tag.split('.').at(-1)! };
   };
+
+  const fileOf = (src: string) => src.replace(/:\d+:\d+$/, '');
 
   // The attributes are removed below, so later states of the same page read them from here.
   const seen: WeakMap<Element, Record<string, string | null>> = ((window as any).__a11ydiff ??=
@@ -109,14 +121,28 @@ async function collectInPage(arg: { state: string; attr: string; tags: string[];
    * Follows owners, not parents: a component passed as `children` belongs to where it is written.
    * The owner is the nearest component with the wanted name, in the source or at run time. When the
    * name is lost, as with an anonymous default export, it is the nearest component of any name.
+   *
+   * JSX outside a named component is either in an anonymous one or in the code that starts the app. The
+   * components around it that are written in the same place are its parents, not its owner, so the
+   * search starts beyond them. At the start of the app nothing is left, and the chain ends. Otherwise a
+   * new provider around the app would change the chain of every element.
    */
   const ownersOf = (el: Element) => {
     const own = read(el, attr);
     let want = own ? split(own).component : null;
+    let file = own ? fileOf(split(own).src) : null;
     const chain: { src: string; name: string }[] = [];
     const extra: string[] = [];
     let from = fiberOf(el)?.return ?? null;
     while (from) {
+      if (want === unnamed) {
+        for (let f: Fiber | null = from; f; f = f.return) {
+          const site = typeof f.type === 'string' ? null : f.memoizedProps?.[attr];
+          if (typeof site !== 'string') continue;
+          const at = split(site);
+          if (at.component === unnamed && fileOf(at.src) === file) from = f.return;
+        }
+      }
       let nearest: Fiber | null = null;
       let owner: Fiber | null = null;
       let end = false;
@@ -138,6 +164,7 @@ async function collectInPage(arg: { state: string; attr: string; tags: string[];
       chain.push({ src: site.src, name: owner && want ? want : site.name });
       if (extraAttr) extra.push(String(found.memoizedProps![extraAttr] ?? ''));
       want = site.component;
+      file = fileOf(site.src);
       from = found.return;
     }
     return { src: own ? split(own).src : null, chain, extra };
@@ -146,6 +173,17 @@ async function collectInPage(arg: { state: string; attr: string; tags: string[];
   const info = new Map(
     elements.map((el) => [el, { ...ownersOf(el), own: extraAttr ? read(el, extraAttr) : null }]),
   );
+
+  // An app that crashed has no violations either, and must not pass for an accessible one.
+  if (![...info.values()].some((i) => i.src || i.chain.length)) {
+    const overlay = document.querySelector('vite-error-overlay')?.shadowRoot?.querySelector('.message');
+    return (
+      `State "${state}" shows no element from your source. ` +
+      (overlay
+        ? `Vite reports: ${overlay.textContent?.trim().slice(0, 500)}`
+        : 'Did the app fail to render, or is the a11ydiff plugin missing from this build?')
+    );
+  }
 
   const results = await (window as any).axe.run(document, {
     elementRef: true,

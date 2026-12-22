@@ -2,6 +2,7 @@
 import { readFileSync, writeFileSync } from 'node:fs';
 import { parseArgs } from 'node:util';
 import { compare } from './compare.ts';
+import { canParse } from './jsx.ts';
 import { toMarkdown } from './report.ts';
 import { loadConfig, parseSnapshot, takeSnapshot } from './snapshot.ts';
 
@@ -42,7 +43,9 @@ async function main(argv: string[]): Promise<number> {
     console.error(
       `${all} violations in ${config.states.length} states, ${located} with a source location. Saved to ${out}.`,
     );
-    if (all && !located) console.error('No locations found. Is the a11ydiff plugin in this build?');
+    for (const [file, code] of Object.entries(snapshot.files))
+      if (!canParse(code, file))
+        console.error(`Skipped ${file}: it cannot be parsed, so its elements have no location.`);
     return 0;
   }
 

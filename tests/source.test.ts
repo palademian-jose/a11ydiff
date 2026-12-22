@@ -7,6 +7,7 @@ import { listJsx } from '../src/jsx.ts';
 import { mapElements } from '../src/match/elements.ts';
 import { source } from '../src/match/matchers.ts';
 import { a11yDiffSource, annotate } from '../src/plugin.ts';
+import { toMarkdown } from '../src/report.ts';
 
 const files = (o: Record<string, string>) => new Map(Object.entries(o));
 const locOf = (code: string, file: string, tag: string, nth = 0) =>
@@ -48,6 +49,12 @@ function violation(
 describe('listJsx', () => {
   it('returns nothing for a file that cannot be parsed', () => {
     expect(listJsx('const A = () => (\n  <div>\n);\n};\n', 'Broken.tsx')).toEqual([]);
+  });
+
+  it('reads classes with decorators', () => {
+    const code =
+      '@observer\nexport class A extends C {\n  @observable accessor x = 1;\n  render() {\n    return <a />;\n  }\n}\n';
+    expect(listJsx(code, 'A.tsx')).toMatchObject([{ tag: 'a', component: 'A' }]);
   });
 });
 
@@ -130,6 +137,24 @@ describe('mapElements', () => {
     expect(toHead.get(locOf(base, 'App.jsx', 'HeroSection'))).toBe(locOf(head, 'App.jsx', 'Herosection'));
   });
 
+  it('follows a component call when the component or the caller moved to another folder', () => {
+    const app = (from: string, prop = '') =>
+      `import { Card } from '${from}';\nexport function App() {\n  return (\n    <main>\n      <h1>Shop</h1>\n      <Card title="a"${prop} />\n    </main>\n  );\n}\n`;
+    const base = app('./Card');
+    const card = locOf(base, 'App.tsx', 'Card');
+    const component = files({ 'App.tsx': app('./components/Card', ' wide') });
+    const caller = files({ 'pages/App.tsx': app('../Card', ' wide') });
+    expect(mapElements(files({ 'App.tsx': base }), component).toHead.get(card)).toBe('App.tsx:6:7');
+    expect(mapElements(files({ 'App.tsx': base }), caller).toHead.get(card)).toBe('pages/App.tsx:6:7');
+  });
+
+  it('follows the only call of a component when its place and props change', () => {
+    const base = `function App() {\n  return <Page user={a} onSave={b} />;\n}\n`;
+    const head = `function Shell() {\n  return (\n    <main>\n      <Page theme="dark" items={list} wide />\n    </main>\n  );\n}\n`;
+    const toHead = mapElements(files({ 'App.tsx': base }), files({ 'App.tsx': head })).toHead;
+    expect(toHead.get('App.tsx:2:10')).toBe('App.tsx:4:7');
+  });
+
   it('does not map a removed element to an unrelated one', () => {
     const head = BASE.replace('<img className="thumb" src="a.png" />', '<p>Sale</p>');
     expect(map({ 'Card.tsx': head }).has(img)).toBe(false);
@@ -170,5 +195,26 @@ describe('source matcher', () => {
     const v = violation(null);
     expect(run(BASE, [v], [v])).toEqual([]);
     expect(run(BASE, [], [v])).toHaveLength(1);
+  });
+});
+
+describe('toMarkdown', () => {
+  it('keeps the tag names in the text of a rule', () => {
+    const defect = {
+      rule: 'html-has-lang',
+      impact: 'serious',
+      help: '<html> element must have a lang attribute',
+      helpUrl: 'https://example.test',
+      summary: '',
+      src: null,
+      chain: [],
+      selector: 'html',
+      html: '<html>',
+      states: ['home'],
+      elements: 1,
+    };
+    const report = toMarkdown({ added: [defect], fixed: [defect], remaining: 0 });
+    expect(report).toContain('### &lt;html&gt; element must have a lang attribute');
+    expect(report).toContain('- &lt;html&gt; element must have a lang attribute');
   });
 });
