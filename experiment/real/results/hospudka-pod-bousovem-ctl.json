@@ -1,0 +1,44 @@
+{
+  "id": "hospudka-pod-bousovem-ctl",
+  "kind": "control",
+  "repo": "Luan2118/hospudka-pod-bousovem",
+  "base": "084c4411c9113fdcb8f1dec131e8079aa2c97dd5^",
+  "head": "084c4411c9113fdcb8f1dec131e8079aa2c97dd5",
+  "seconds": 0,
+  "counts": {
+    "base": 2,
+    "base2": 2,
+    "head": 2
+  },
+  "located": {
+    "base": 2,
+    "head": 2
+  },
+  "changed": {},
+  "matchers": {
+    "rule-count": {
+      "flaky": [],
+      "added": []
+    },
+    "selector": {
+      "flaky": [],
+      "added": []
+    },
+    "html-hash": {
+      "flaky": [],
+      "added": []
+    },
+    "dom-similarity": {
+      "flaky": [],
+      "added": []
+    },
+    "dom-similarity-strict": {
+      "flaky": [],
+      "added": []
+    },
+    "source": {
+      "flaky": [],
+      "added": []
+    }
+  }
+}

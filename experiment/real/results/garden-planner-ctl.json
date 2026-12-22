@@ -1,0 +1,44 @@
+{
+  "id": "garden-planner-ctl",
+  "kind": "control",
+  "repo": "Cehir/garden-planner",
+  "base": "2ef272c6524a6bd2aad87accc31d83850d326e34^",
+  "head": "2ef272c6524a6bd2aad87accc31d83850d326e34",
+  "seconds": 0,
+  "counts": {
+    "base": 51,
+    "base2": 51,
+    "head": 51
+  },
+  "located": {
+    "base": 51,
+    "head": 51
+  },
+  "changed": {},
+  "matchers": {
+    "rule-count": {
+      "flaky": [],
+      "added": []
+    },
+    "selector": {
+      "flaky": [],
+      "added": []
+    },
+    "html-hash": {
+      "flaky": [],
+      "added": []
+    },
+    "dom-similarity": {
+      "flaky": [],
+      "added": []
+    },
+    "dom-similarity-strict": {
+      "flaky": [],
+      "added": []
+    },
+    "source": {
+      "flaky": [],
+      "added": []
+    }
+  }
+}

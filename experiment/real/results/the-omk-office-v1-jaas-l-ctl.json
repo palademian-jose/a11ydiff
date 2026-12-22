@@ -1,0 +1,44 @@
+{
+  "id": "the-omk-office-v1-jaas-l-ctl",
+  "kind": "control",
+  "repo": "Amdkn/The-OMK-Office-V1-JaaS-Landing-Site-Web",
+  "base": "df782981535bf467f44d0541a74d491d5c1378a8^",
+  "head": "df782981535bf467f44d0541a74d491d5c1378a8",
+  "seconds": 0,
+  "counts": {
+    "base": 27,
+    "base2": 27,
+    "head": 27
+  },
+  "located": {
+    "base": 27,
+    "head": 27
+  },
+  "changed": {},
+  "matchers": {
+    "rule-count": {
+      "flaky": [],
+      "added": []
+    },
+    "selector": {
+      "flaky": [],
+      "added": []
+    },
+    "html-hash": {
+      "flaky": [],
+      "added": []
+    },
+    "dom-similarity": {
+      "flaky": [],
+      "added": []
+    },
+    "dom-similarity-strict": {
+      "flaky": [],
+      "added": []
+    },
+    "source": {
+      "flaky": [],
+      "added": []
+    }
+  }
+}

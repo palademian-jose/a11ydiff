@@ -1,0 +1,270 @@
+{
+  "id": "yasirraj-portfolio-reg",
+  "kind": "regression",
+  "repo": "yasirrajput4/portfolio",
+  "base": "4484608452537306bd7e5dcde4d684622e5eaaf4",
+  "head": "9111797cb5dc3294e3c67150d6e42f7a6928ee30",
+  "seconds": 0,
+  "counts": {
+    "base": 93,
+    "base2": 93,
+    "head": 97
+  },
+  "located": {
+    "base": 93,
+    "head": 97
+  },
+  "changed": {
+    "src/components/Footer.jsx": [8, 9, 53, 54, 61, 62, 65],
+    "src/components/Projects.jsx": [182, 183, 193, 194],
+    "src/components/Socials.jsx": [12, 13, 22, 23, 32, 33, 35, 36, 40, 41]
+  },
+  "matchers": {
+    "rule-count": {
+      "flaky": [],
+      "added": [
+        {
+          "state": "/",
+          "rule": "link-name",
+          "selector": ".hover\\:text-blue-500.text-gray-600[target=\"_blank\"]:nth-child(1)",
+          "src": "src/components/Socials.jsx:8:7",
+          "chain": ["src/App.jsx:13:7 (Socials)", "src/main.jsx:8:5 (App)"],
+          "html": "<a href=\"https://www.linkedin.com/in/yasirrajput\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-gray-600 hover:text-blue-500 transition\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "link-name",
+          "selector": ".hover\\:text-blue-500.text-gray-600[target=\"_blank\"]:nth-child(2)",
+          "src": "src/components/Socials.jsx:18:7",
+          "chain": ["src/App.jsx:13:7 (Socials)", "src/main.jsx:8:5 (App)"],
+          "html": "<a href=\"https://github.com/yasirrajput4\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-gray-600 hover:text-blue-500 transition\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "link-name",
+          "selector": ".hover\\:text-blue-500.text-gray-600[target=\"_blank\"]:nth-child(3)",
+          "src": "src/components/Socials.jsx:28:7",
+          "chain": ["src/App.jsx:13:7 (Socials)", "src/main.jsx:8:5 (App)"],
+          "html": "<a href=\"mailto:[email]\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-gray-600 hover:text-blue-500 transition\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "link-name",
+          "selector": "a[href=\"https://wa.me/916290840066\"]",
+          "src": "src/components/Socials.jsx:36:7",
+          "chain": ["src/App.jsx:13:7 (Socials)", "src/main.jsx:8:5 (App)"],
+          "html": "<a href=\"https://wa.me/916290840066\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-gray-600 hover:text-blue-500 transition\">",
+          "onChangedLine": true
+        }
+      ]
+    },
+    "selector": {
+      "flaky": [],
+      "added": [
+        {
+          "state": "/",
+          "rule": "link-name",
+          "selector": ".hover\\:text-blue-500.text-gray-600[target=\"_blank\"]:nth-child(1)",
+          "src": "src/components/Socials.jsx:8:7",
+          "chain": ["src/App.jsx:13:7 (Socials)", "src/main.jsx:8:5 (App)"],
+          "html": "<a href=\"https://www.linkedin.com/in/yasirrajput\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-gray-600 hover:text-blue-500 transition\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "link-name",
+          "selector": ".hover\\:text-blue-500.text-gray-600[target=\"_blank\"]:nth-child(2)",
+          "src": "src/components/Socials.jsx:18:7",
+          "chain": ["src/App.jsx:13:7 (Socials)", "src/main.jsx:8:5 (App)"],
+          "html": "<a href=\"https://github.com/yasirrajput4\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-gray-600 hover:text-blue-500 transition\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "link-name",
+          "selector": ".hover\\:text-blue-500.text-gray-600[target=\"_blank\"]:nth-child(3)",
+          "src": "src/components/Socials.jsx:28:7",
+          "chain": ["src/App.jsx:13:7 (Socials)", "src/main.jsx:8:5 (App)"],
+          "html": "<a href=\"mailto:[email]\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-gray-600 hover:text-blue-500 transition\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "link-name",
+          "selector": "a[href=\"https://wa.me/916290840066\"]",
+          "src": "src/components/Socials.jsx:36:7",
+          "chain": ["src/App.jsx:13:7 (Socials)", "src/main.jsx:8:5 (App)"],
+          "html": "<a href=\"https://wa.me/916290840066\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-gray-600 hover:text-blue-500 transition\">",
+          "onChangedLine": true
+        }
+      ]
+    },
+    "html-hash": {
+      "flaky": [],
+      "added": [
+        {
+          "state": "/",
+          "rule": "link-name",
+          "selector": ".hover\\:text-blue-500.text-gray-600[target=\"_blank\"]:nth-child(1)",
+          "src": "src/components/Socials.jsx:8:7",
+          "chain": ["src/App.jsx:13:7 (Socials)", "src/main.jsx:8:5 (App)"],
+          "html": "<a href=\"https://www.linkedin.com/in/yasirrajput\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-gray-600 hover:text-blue-500 transition\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "link-name",
+          "selector": ".hover\\:text-blue-500.text-gray-600[target=\"_blank\"]:nth-child(2)",
+          "src": "src/components/Socials.jsx:18:7",
+          "chain": ["src/App.jsx:13:7 (Socials)", "src/main.jsx:8:5 (App)"],
+          "html": "<a href=\"https://github.com/yasirrajput4\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-gray-600 hover:text-blue-500 transition\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "link-name",
+          "selector": ".hover\\:text-blue-500.text-gray-600[target=\"_blank\"]:nth-child(3)",
+          "src": "src/components/Socials.jsx:28:7",
+          "chain": ["src/App.jsx:13:7 (Socials)", "src/main.jsx:8:5 (App)"],
+          "html": "<a href=\"mailto:[email]\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-gray-600 hover:text-blue-500 transition\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "link-name",
+          "selector": "a[href=\"https://wa.me/916290840066\"]",
+          "src": "src/components/Socials.jsx:36:7",
+          "chain": ["src/App.jsx:13:7 (Socials)", "src/main.jsx:8:5 (App)"],
+          "html": "<a href=\"https://wa.me/916290840066\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-gray-600 hover:text-blue-500 transition\">",
+          "onChangedLine": true
+        }
+      ]
+    },
+    "dom-similarity": {
+      "flaky": [],
+      "added": [
+        {
+          "state": "/",
+          "rule": "link-name",
+          "selector": ".hover\\:text-blue-500.text-gray-600[target=\"_blank\"]:nth-child(1)",
+          "src": "src/components/Socials.jsx:8:7",
+          "chain": ["src/App.jsx:13:7 (Socials)", "src/main.jsx:8:5 (App)"],
+          "html": "<a href=\"https://www.linkedin.com/in/yasirrajput\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-gray-600 hover:text-blue-500 transition\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "link-name",
+          "selector": ".hover\\:text-blue-500.text-gray-600[target=\"_blank\"]:nth-child(2)",
+          "src": "src/components/Socials.jsx:18:7",
+          "chain": ["src/App.jsx:13:7 (Socials)", "src/main.jsx:8:5 (App)"],
+          "html": "<a href=\"https://github.com/yasirrajput4\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-gray-600 hover:text-blue-500 transition\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "link-name",
+          "selector": ".hover\\:text-blue-500.text-gray-600[target=\"_blank\"]:nth-child(3)",
+          "src": "src/components/Socials.jsx:28:7",
+          "chain": ["src/App.jsx:13:7 (Socials)", "src/main.jsx:8:5 (App)"],
+          "html": "<a href=\"mailto:[email]\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-gray-600 hover:text-blue-500 transition\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "link-name",
+          "selector": "a[href=\"https://wa.me/916290840066\"]",
+          "src": "src/components/Socials.jsx:36:7",
+          "chain": ["src/App.jsx:13:7 (Socials)", "src/main.jsx:8:5 (App)"],
+          "html": "<a href=\"https://wa.me/916290840066\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-gray-600 hover:text-blue-500 transition\">",
+          "onChangedLine": true
+        }
+      ]
+    },
+    "dom-similarity-strict": {
+      "flaky": [],
+      "added": [
+        {
+          "state": "/",
+          "rule": "link-name",
+          "selector": ".hover\\:text-blue-500.text-gray-600[target=\"_blank\"]:nth-child(1)",
+          "src": "src/components/Socials.jsx:8:7",
+          "chain": ["src/App.jsx:13:7 (Socials)", "src/main.jsx:8:5 (App)"],
+          "html": "<a href=\"https://www.linkedin.com/in/yasirrajput\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-gray-600 hover:text-blue-500 transition\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "link-name",
+          "selector": ".hover\\:text-blue-500.text-gray-600[target=\"_blank\"]:nth-child(2)",
+          "src": "src/components/Socials.jsx:18:7",
+          "chain": ["src/App.jsx:13:7 (Socials)", "src/main.jsx:8:5 (App)"],
+          "html": "<a href=\"https://github.com/yasirrajput4\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-gray-600 hover:text-blue-500 transition\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "link-name",
+          "selector": ".hover\\:text-blue-500.text-gray-600[target=\"_blank\"]:nth-child(3)",
+          "src": "src/components/Socials.jsx:28:7",
+          "chain": ["src/App.jsx:13:7 (Socials)", "src/main.jsx:8:5 (App)"],
+          "html": "<a href=\"mailto:[email]\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-gray-600 hover:text-blue-500 transition\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "link-name",
+          "selector": "a[href=\"https://wa.me/916290840066\"]",
+          "src": "src/components/Socials.jsx:36:7",
+          "chain": ["src/App.jsx:13:7 (Socials)", "src/main.jsx:8:5 (App)"],
+          "html": "<a href=\"https://wa.me/916290840066\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-gray-600 hover:text-blue-500 transition\">",
+          "onChangedLine": true
+        }
+      ]
+    },
+    "source": {
+      "flaky": [],
+      "added": [
+        {
+          "state": "/",
+          "rule": "link-name",
+          "selector": ".hover\\:text-blue-500.text-gray-600[target=\"_blank\"]:nth-child(1)",
+          "src": "src/components/Socials.jsx:8:7",
+          "chain": ["src/App.jsx:13:7 (Socials)", "src/main.jsx:8:5 (App)"],
+          "html": "<a href=\"https://www.linkedin.com/in/yasirrajput\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-gray-600 hover:text-blue-500 transition\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "link-name",
+          "selector": ".hover\\:text-blue-500.text-gray-600[target=\"_blank\"]:nth-child(2)",
+          "src": "src/components/Socials.jsx:18:7",
+          "chain": ["src/App.jsx:13:7 (Socials)", "src/main.jsx:8:5 (App)"],
+          "html": "<a href=\"https://github.com/yasirrajput4\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-gray-600 hover:text-blue-500 transition\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "link-name",
+          "selector": ".hover\\:text-blue-500.text-gray-600[target=\"_blank\"]:nth-child(3)",
+          "src": "src/components/Socials.jsx:28:7",
+          "chain": ["src/App.jsx:13:7 (Socials)", "src/main.jsx:8:5 (App)"],
+          "html": "<a href=\"mailto:[email]\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-gray-600 hover:text-blue-500 transition\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "link-name",
+          "selector": "a[href=\"https://wa.me/916290840066\"]",
+          "src": "src/components/Socials.jsx:36:7",
+          "chain": ["src/App.jsx:13:7 (Socials)", "src/main.jsx:8:5 (App)"],
+          "html": "<a href=\"https://wa.me/916290840066\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-gray-600 hover:text-blue-500 transition\">",
+          "onChangedLine": true
+        }
+      ]
+    }
+  }
+}

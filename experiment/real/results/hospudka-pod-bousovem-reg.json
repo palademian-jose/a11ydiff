@@ -1,0 +1,136 @@
+{
+  "id": "hospudka-pod-bousovem-reg",
+  "kind": "regression",
+  "repo": "Luan2118/hospudka-pod-bousovem",
+  "base": "553163d128338d0112de96e91378ad2bded877f5",
+  "head": "daaee29289f1e7f07e63a1c25477ed01b1bdab12",
+  "seconds": 0,
+  "counts": {
+    "base": 0,
+    "base2": 0,
+    "head": 1
+  },
+  "located": {
+    "base": 0,
+    "head": 1
+  },
+  "changed": {
+    "src/components/Contact/Contact.tsx": [184]
+  },
+  "matchers": {
+    "rule-count": {
+      "flaky": [],
+      "added": [
+        {
+          "state": "/",
+          "rule": "frame-title",
+          "selector": "iframe",
+          "src": "src/components/Contact/Contact.tsx:184:11",
+          "chain": [
+            "src/components/layout/Layout.tsx:123:7 (Contact)",
+            "src/App.tsx:15:32 (Layout)",
+            "src/main.tsx:10:7 (App)",
+            "src/main.tsx:9:5 (BrowserRouter)"
+          ],
+          "html": "<iframe src=\"https://www.google.c...\" class=\"w-full   h-[250px]  ...\" loading=\"lazy\" referrerpolicy=\"strict-origin-when-c...\">",
+          "onChangedLine": true
+        }
+      ]
+    },
+    "selector": {
+      "flaky": [],
+      "added": [
+        {
+          "state": "/",
+          "rule": "frame-title",
+          "selector": "iframe",
+          "src": "src/components/Contact/Contact.tsx:184:11",
+          "chain": [
+            "src/components/layout/Layout.tsx:123:7 (Contact)",
+            "src/App.tsx:15:32 (Layout)",
+            "src/main.tsx:10:7 (App)",
+            "src/main.tsx:9:5 (BrowserRouter)"
+          ],
+          "html": "<iframe src=\"https://www.google.c...\" class=\"w-full   h-[250px]  ...\" loading=\"lazy\" referrerpolicy=\"strict-origin-when-c...\">",
+          "onChangedLine": true
+        }
+      ]
+    },
+    "html-hash": {
+      "flaky": [],
+      "added": [
+        {
+          "state": "/",
+          "rule": "frame-title",
+          "selector": "iframe",
+          "src": "src/components/Contact/Contact.tsx:184:11",
+          "chain": [
+            "src/components/layout/Layout.tsx:123:7 (Contact)",
+            "src/App.tsx:15:32 (Layout)",
+            "src/main.tsx:10:7 (App)",
+            "src/main.tsx:9:5 (BrowserRouter)"
+          ],
+          "html": "<iframe src=\"https://www.google.c...\" class=\"w-full   h-[250px]  ...\" loading=\"lazy\" referrerpolicy=\"strict-origin-when-c...\">",
+          "onChangedLine": true
+        }
+      ]
+    },
+    "dom-similarity": {
+      "flaky": [],
+      "added": [
+        {
+          "state": "/",
+          "rule": "frame-title",
+          "selector": "iframe",
+          "src": "src/components/Contact/Contact.tsx:184:11",
+          "chain": [
+            "src/components/layout/Layout.tsx:123:7 (Contact)",
+            "src/App.tsx:15:32 (Layout)",
+            "src/main.tsx:10:7 (App)",
+            "src/main.tsx:9:5 (BrowserRouter)"
+          ],
+          "html": "<iframe src=\"https://www.google.c...\" class=\"w-full   h-[250px]  ...\" loading=\"lazy\" referrerpolicy=\"strict-origin-when-c...\">",
+          "onChangedLine": true
+        }
+      ]
+    },
+    "dom-similarity-strict": {
+      "flaky": [],
+      "added": [
+        {
+          "state": "/",
+          "rule": "frame-title",
+          "selector": "iframe",
+          "src": "src/components/Contact/Contact.tsx:184:11",
+          "chain": [
+            "src/components/layout/Layout.tsx:123:7 (Contact)",
+            "src/App.tsx:15:32 (Layout)",
+            "src/main.tsx:10:7 (App)",
+            "src/main.tsx:9:5 (BrowserRouter)"
+          ],
+          "html": "<iframe src=\"https://www.google.c...\" class=\"w-full   h-[250px]  ...\" loading=\"lazy\" referrerpolicy=\"strict-origin-when-c...\">",
+          "onChangedLine": true
+        }
+      ]
+    },
+    "source": {
+      "flaky": [],
+      "added": [
+        {
+          "state": "/",
+          "rule": "frame-title",
+          "selector": "iframe",
+          "src": "src/components/Contact/Contact.tsx:184:11",
+          "chain": [
+            "src/components/layout/Layout.tsx:123:7 (Contact)",
+            "src/App.tsx:15:32 (Layout)",
+            "src/main.tsx:10:7 (App)",
+            "src/main.tsx:9:5 (BrowserRouter)"
+          ],
+          "html": "<iframe src=\"https://www.google.c...\" class=\"w-full   h-[250px]  ...\" loading=\"lazy\" referrerpolicy=\"strict-origin-when-c...\">",
+          "onChangedLine": true
+        }
+      ]
+    }
+  }
+}

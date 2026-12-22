@@ -135,7 +135,7 @@ To compare two scans, each base element must be paired with its head element. Th
 
 1. Subtrees that are unique and identical apart from whitespace are linked, largest first. This follows code that was moved, wrapped or extracted to another file.
 2. Elements that start on lines the line diff keeps are linked.
-3. The rest are linked by similarity of attributes, text, neighbours and place, most similar first.
+3. The rest are linked by similarity of attributes, text, neighbours and place, most similar first. A component call is only linked to a call of the same import, so renaming the import keeps the link.
 
 A violation is identified by its element and the call sites around it, after base locations are mapped to head locations. A violation with no location falls back to DOM similarity.
 
@@ -231,11 +231,53 @@ Conclusion.
 - A DOM similarity matcher that is tuned well ties with source matching. The intervals overlap or touch in every table. The claim that source is better than DOM similarity is not supported by this data.
 - What source adds for certain is the file and line, and the chain of call sites, in the report.
 
+## Real pull requests
+
+Question: on real commits of real projects, does a11ydiff catch a defect that comes back, and stay quiet on an ordinary change?
+
+Method. A GitHub search found 25 commits that fix an accessibility defect axe can detect, in 23 small open-source React and Vite apps: portfolios, landing pages, calculators and dashboards with demo data. Each fix was turned around: the base is the fix and the head is the commit before it, so the head is a pull request that brings the defect back. Such a commit often changes other things too, from a renamed file to a new colour theme. For each repository one ordinary commit by the same author that is not about accessibility was taken as a control. Each case was checked out, installed without install scripts, served by Vite with the plugin added through a wrapper config, and scanned with the page states that show the fixed element. The base was scanned twice to find unstable pages. The scripts are in `experiment/real`.
+
+Labels. Every violation that any method reported as new was labelled new or old. Where the base had no violation of that rule in that state, it is new. The other 14 groups were labelled by reading the diff and the code, without knowing which method had reported which violation. The labels and the reason for each are in `experiment/real/manual.json`.
+
+25 fixes and 23 controls give 48 cases. One fix could not be checked out on Windows, because its repository has a file name with a colon in it. In three fixes no scanned state showed the defect: it needs a phone-width layout, a click into a planner, or a quiz that did not start. They are left out of the first column. 21 fixes and 23 controls remain.
+
+| Method                | Reversed fixes caught | Harmless commits that fail | New violations missed | Reported violations that are really new |
+| --------------------- | --------------------- | -------------------------- | --------------------- | --------------------------------------- |
+| rule-count            | 100% (21/21, 85-100)  | 0% (0/23, 0-14)            | 5% (22/461, 3-7)      | 97% (439/451, 95-98)                    |
+| selector              | 100% (21/21, 85-100)  | 4% (1/23, 1-21)            | 0% (0/461, 0-1)       | 24% (461/1923, 22-26)                   |
+| html-hash             | 100% (21/21, 85-100)  | 4% (1/23, 1-21)            | 0% (0/461, 0-1)       | 24% (461/1925, 22-26)                   |
+| dom-similarity        | 100% (21/21, 85-100)  | 0% (0/23, 0-14)            | 0% (0/461, 0-1)       | 100% (461/462, 99-100)                  |
+| dom-similarity-strict | 100% (21/21, 85-100)  | 4% (1/23, 1-21)            | 0% (0/461, 0-1)       | 98% (461/472, 96-99)                    |
+| source                | 100% (21/21, 85-100)  | 0% (0/23, 0-14)            | 0% (0/461, 0-1)       | 100% (461/462, 99-100)                  |
+
+"New violations missed" counts only violations that some method reported, so a violation every method missed is not in it. The one wrong report of `source` and `dom-similarity` is a badge whose colour comes from generated demo data. `selector` and `html-hash` report 1,462 old violations as new, nearly all in two cases where the fix changed classes or labels on large grids. The failing control is the same dashboard with demo data.
+
+Does the report point at the line that caused the defect? For each correct report of `source`, the test asks whether the change touched the opening tag of the element or of one of its call sites.
+
+| Rule                                                      | Correct reports by source | Of them at a changed JSX line |
+| --------------------------------------------------------- | ------------------------- | ----------------------------- |
+| color-contrast                                            | 181                       | 60% (109/181, 53-67)          |
+| whole page (html-has-lang, meta-viewport, document-title) | 2                         | 0% (0/2, 0-66)                |
+| all other rules                                           | 278                       | 96% (267/278, 93-98)          |
+
+A colour usually changes in a style sheet, and the language of the page in `index.html`, so no JSX line can be the cause there. The 11 other misses are buttons that became too small a target because the card around them was made a button: the report names the right button, but the edit was to the card.
+
+The study found two bugs in a11ydiff, and the table above is after the fixes. A JSX file that does not parse, a draft the app never imports, made the comparison fail. That was one control. On Windows and macOS an import may spell a file with other capitals than the disk does, and a commit that corrected that spelling and renamed the import raised one old defect again. Before the fixes, `source` failed 1 of 23 controls and had 2 wrong reports.
+
+Conclusion.
+
+- On these commits every method except `rule-count` finds all the defects that came back.
+- Keys made of selector or HTML report three old violations for every new one when a commit touches classes or labels. Source matching and DOM similarity do not.
+- Source matching and a well-tuned DOM similarity give the same results here as well. The difference is in the report: for element rules, 96% of the reports name a line that the pull request changed.
+- The sample is small and was chosen for ease: small personal projects whose pages render without a backend. It says little about large apps.
+
+The per-case table is in `experiment/real/results/summary.md`. To run the study again, see the header of `experiment/real/run.ts`. It clones the repositories and runs their Vite configs, so run it in a place where that is safe.
+
 ## Limits
 
-- The pull requests are synthetic mutations. They are not real pull requests.
-- There are two apps, and the author wrote both.
-- The ground truth reads component call sites with the same code as the source matcher. That makes the test friendlier to the source matcher than a neutral one would be.
+- The synthetic pull requests are mutations. The real ones are reversed fixes in small projects, not pull requests as they were opened.
+- The synthetic experiment uses two apps, and the author wrote both.
+- In the synthetic experiment, the ground truth reads component call sites with the same code as the source matcher. That makes the test friendlier to the source matcher than a neutral one would be.
 - It works with React and Vite only.
 - A list that renders more elements with the same old defect is not reported, because there is still one place to fix.
 - A component created without JSX, or with an anonymous default export, can get a less exact call site.

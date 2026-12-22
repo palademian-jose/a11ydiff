@@ -1,0 +1,106 @@
+{
+  "id": "tnb-smart-kira-reg",
+  "kind": "regression",
+  "repo": "jeremyerikleong/tnb-smart-kira",
+  "base": "34d8b4a11996d63411cc68543df18023449632cf",
+  "head": "79442986ff4ff550bd8bccb67c34125ca83d1bc5",
+  "seconds": 0,
+  "counts": {
+    "base": 1,
+    "base2": 1,
+    "head": 2
+  },
+  "located": {
+    "base": 1,
+    "head": 2
+  },
+  "changed": {
+    "src/App.tsx": [215, 220, 225, 226, 251, 258, 259, 275, 280, 281]
+  },
+  "matchers": {
+    "rule-count": {
+      "flaky": [],
+      "added": [
+        {
+          "state": "/",
+          "rule": "label",
+          "selector": ".focus\\:ring-0",
+          "src": "src/App.tsx:280:25",
+          "chain": ["src/main.tsx:8:5 (App)"],
+          "html": "<input readonly=\"\" tabindex=\"-1\" class=\"w-full bg-slate-900 border border-slate-700 rounded-xl pl-11 pr-4 py-2.5 text-sm font-extrabold text-yellow-400 focus:ou",
+          "onChangedLine": true
+        }
+      ]
+    },
+    "selector": {
+      "flaky": [],
+      "added": [
+        {
+          "state": "/",
+          "rule": "label",
+          "selector": ".focus\\:ring-0",
+          "src": "src/App.tsx:280:25",
+          "chain": ["src/main.tsx:8:5 (App)"],
+          "html": "<input readonly=\"\" tabindex=\"-1\" class=\"w-full bg-slate-900 border border-slate-700 rounded-xl pl-11 pr-4 py-2.5 text-sm font-extrabold text-yellow-400 focus:ou",
+          "onChangedLine": true
+        }
+      ]
+    },
+    "html-hash": {
+      "flaky": [],
+      "added": [
+        {
+          "state": "/",
+          "rule": "label",
+          "selector": ".focus\\:ring-0",
+          "src": "src/App.tsx:280:25",
+          "chain": ["src/main.tsx:8:5 (App)"],
+          "html": "<input readonly=\"\" tabindex=\"-1\" class=\"w-full bg-slate-900 border border-slate-700 rounded-xl pl-11 pr-4 py-2.5 text-sm font-extrabold text-yellow-400 focus:ou",
+          "onChangedLine": true
+        }
+      ]
+    },
+    "dom-similarity": {
+      "flaky": [],
+      "added": [
+        {
+          "state": "/",
+          "rule": "label",
+          "selector": ".focus\\:ring-0",
+          "src": "src/App.tsx:280:25",
+          "chain": ["src/main.tsx:8:5 (App)"],
+          "html": "<input readonly=\"\" tabindex=\"-1\" class=\"w-full bg-slate-900 border border-slate-700 rounded-xl pl-11 pr-4 py-2.5 text-sm font-extrabold text-yellow-400 focus:ou",
+          "onChangedLine": true
+        }
+      ]
+    },
+    "dom-similarity-strict": {
+      "flaky": [],
+      "added": [
+        {
+          "state": "/",
+          "rule": "label",
+          "selector": ".focus\\:ring-0",
+          "src": "src/App.tsx:280:25",
+          "chain": ["src/main.tsx:8:5 (App)"],
+          "html": "<input readonly=\"\" tabindex=\"-1\" class=\"w-full bg-slate-900 border border-slate-700 rounded-xl pl-11 pr-4 py-2.5 text-sm font-extrabold text-yellow-400 focus:ou",
+          "onChangedLine": true
+        }
+      ]
+    },
+    "source": {
+      "flaky": [],
+      "added": [
+        {
+          "state": "/",
+          "rule": "label",
+          "selector": ".focus\\:ring-0",
+          "src": "src/App.tsx:280:25",
+          "chain": ["src/main.tsx:8:5 (App)"],
+          "html": "<input readonly=\"\" tabindex=\"-1\" class=\"w-full bg-slate-900 border border-slate-700 rounded-xl pl-11 pr-4 py-2.5 text-sm font-extrabold text-yellow-400 focus:ou",
+          "onChangedLine": true
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,385 @@
+{
+  "id": "multi-tool-site-2-reg",
+  "kind": "regression",
+  "repo": "daxt61/multi-tool-site",
+  "base": "ccbe64a28d7ba1ca9fa24dddc4430fd8af3eaa78",
+  "head": "0126bb37bf7c8d87bf400214f08075b3fab12aa9",
+  "seconds": 0,
+  "counts": {
+    "base": 6,
+    "base2": 6,
+    "head": 7
+  },
+  "located": {
+    "base": 6,
+    "head": 7
+  },
+  "changed": {
+    ".Jules/palette.md": [15, 16],
+    "components/TipCalculator.tsx": [
+      2, 7, 8, 16, 17, 21, 22, 24, 25, 26, 27, 39, 57, 58, 68, 74, 75, 78, 79, 87, 88, 96
+    ]
+  },
+  "matchers": {
+    "rule-count": {
+      "flaky": [],
+      "added": [
+        {
+          "state": "/outil/tip-calculator",
+          "rule": "label",
+          "selector": ".h-2",
+          "src": "components/TipCalculator.tsx:57:14",
+          "chain": [
+            "App.tsx:973:11 (TipCalculator)",
+            "App.tsx:913:49 (ToolView)",
+            "App.tsx:1009:7 (MainApp)",
+            "main.tsx:8:5 (App)",
+            "main.tsx:7:3 (BrowserRouter)"
+          ],
+          "html": "<input type=\"range\" min=\"0\" max=\"50\" class=\"w-full h-2 bg-slate-100 dark:bg-slate-800 rounded-lg appearance-none cursor-pointer accent-indigo-600 mt-4\" value=\"1",
+          "onChangedLine": true
+        },
+        {
+          "state": "/outil/tip-calculator",
+          "rule": "label",
+          "selector": ".flex-1",
+          "src": "components/TipCalculator.tsx:78:15",
+          "chain": [
+            "App.tsx:973:11 (TipCalculator)",
+            "App.tsx:913:49 (ToolView)",
+            "App.tsx:1009:7 (MainApp)",
+            "main.tsx:8:5 (App)",
+            "main.tsx:7:3 (BrowserRouter)"
+          ],
+          "html": "<input type=\"number\" class=\"flex-1 p-4 bg-slate-50 dark:bg-slate-900/50 border border-slate-200 dark:border-slate-800 rounded-2xl text-2xl font-black font-mono ",
+          "onChangedLine": true
+        }
+      ]
+    },
+    "selector": {
+      "flaky": [],
+      "added": [
+        {
+          "state": "/outil/tip-calculator",
+          "rule": "color-contrast",
+          "selector": ".space-y-3:nth-child(1) > label",
+          "src": "components/TipCalculator.tsx:22:13",
+          "chain": [
+            "App.tsx:973:11 (TipCalculator)",
+            "App.tsx:913:49 (ToolView)",
+            "App.tsx:1009:7 (MainApp)",
+            "main.tsx:8:5 (App)",
+            "main.tsx:7:3 (BrowserRouter)"
+          ],
+          "html": "<label class=\"text-xs font-black uppercase tracking-widest text-slate-400 px-1 flex items-center gap-2\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/outil/tip-calculator",
+          "rule": "color-contrast",
+          "selector": ".space-y-3:nth-child(2) > label",
+          "src": "components/TipCalculator.tsx:39:14",
+          "chain": [
+            "App.tsx:973:11 (TipCalculator)",
+            "App.tsx:913:49 (ToolView)",
+            "App.tsx:1009:7 (MainApp)",
+            "main.tsx:8:5 (App)",
+            "main.tsx:7:3 (BrowserRouter)"
+          ],
+          "html": "<label class=\"text-xs font-black uppercase tracking-widest text-slate-400 px-1 flex items-center gap-2\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/outil/tip-calculator",
+          "rule": "color-contrast",
+          "selector": ".space-y-3:nth-child(3) > label",
+          "src": "components/TipCalculator.tsx:68:13",
+          "chain": [
+            "App.tsx:973:11 (TipCalculator)",
+            "App.tsx:913:49 (ToolView)",
+            "App.tsx:1009:7 (MainApp)",
+            "main.tsx:8:5 (App)",
+            "main.tsx:7:3 (BrowserRouter)"
+          ],
+          "html": "<label class=\"text-xs font-black uppercase tracking-widest text-slate-400 px-1 flex items-center gap-2\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/outil/tip-calculator",
+          "rule": "color-contrast",
+          "selector": ".border-b.border-slate-800.pb-6:nth-child(1) > .space-y-1 > .text-xs.uppercase.tracking-widest",
+          "src": "components/TipCalculator.tsx:100:17",
+          "chain": [
+            "App.tsx:973:11 (TipCalculator)",
+            "App.tsx:913:49 (ToolView)",
+            "App.tsx:1009:7 (MainApp)",
+            "main.tsx:8:5 (App)",
+            "main.tsx:7:3 (BrowserRouter)"
+          ],
+          "html": "<div class=\"text-slate-500 text-xs font-bold uppercase tracking-widest\">Total</div>",
+          "onChangedLine": false
+        },
+        {
+          "state": "/outil/tip-calculator",
+          "rule": "color-contrast",
+          "selector": ".border-b.border-slate-800.pb-6:nth-child(2) > .space-y-1 > .text-xs.uppercase.tracking-widest",
+          "src": "components/TipCalculator.tsx:110:17",
+          "chain": [
+            "App.tsx:973:11 (TipCalculator)",
+            "App.tsx:913:49 (ToolView)",
+            "App.tsx:1009:7 (MainApp)",
+            "main.tsx:8:5 (App)",
+            "main.tsx:7:3 (BrowserRouter)"
+          ],
+          "html": "<div class=\"text-slate-500 text-xs font-bold uppercase tracking-widest\">Addition + Pourboire</div>",
+          "onChangedLine": false
+        },
+        {
+          "state": "/outil/tip-calculator",
+          "rule": "label",
+          "selector": ".h-2",
+          "src": "components/TipCalculator.tsx:57:14",
+          "chain": [
+            "App.tsx:973:11 (TipCalculator)",
+            "App.tsx:913:49 (ToolView)",
+            "App.tsx:1009:7 (MainApp)",
+            "main.tsx:8:5 (App)",
+            "main.tsx:7:3 (BrowserRouter)"
+          ],
+          "html": "<input type=\"range\" min=\"0\" max=\"50\" class=\"w-full h-2 bg-slate-100 dark:bg-slate-800 rounded-lg appearance-none cursor-pointer accent-indigo-600 mt-4\" value=\"1",
+          "onChangedLine": true
+        },
+        {
+          "state": "/outil/tip-calculator",
+          "rule": "label",
+          "selector": ".flex-1",
+          "src": "components/TipCalculator.tsx:78:15",
+          "chain": [
+            "App.tsx:973:11 (TipCalculator)",
+            "App.tsx:913:49 (ToolView)",
+            "App.tsx:1009:7 (MainApp)",
+            "main.tsx:8:5 (App)",
+            "main.tsx:7:3 (BrowserRouter)"
+          ],
+          "html": "<input type=\"number\" class=\"flex-1 p-4 bg-slate-50 dark:bg-slate-900/50 border border-slate-200 dark:border-slate-800 rounded-2xl text-2xl font-black font-mono ",
+          "onChangedLine": true
+        }
+      ]
+    },
+    "html-hash": {
+      "flaky": [],
+      "added": [
+        {
+          "state": "/outil/tip-calculator",
+          "rule": "color-contrast",
+          "selector": ".space-y-3:nth-child(1) > label",
+          "src": "components/TipCalculator.tsx:22:13",
+          "chain": [
+            "App.tsx:973:11 (TipCalculator)",
+            "App.tsx:913:49 (ToolView)",
+            "App.tsx:1009:7 (MainApp)",
+            "main.tsx:8:5 (App)",
+            "main.tsx:7:3 (BrowserRouter)"
+          ],
+          "html": "<label class=\"text-xs font-black uppercase tracking-widest text-slate-400 px-1 flex items-center gap-2\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/outil/tip-calculator",
+          "rule": "color-contrast",
+          "selector": ".space-y-3:nth-child(2) > label",
+          "src": "components/TipCalculator.tsx:39:14",
+          "chain": [
+            "App.tsx:973:11 (TipCalculator)",
+            "App.tsx:913:49 (ToolView)",
+            "App.tsx:1009:7 (MainApp)",
+            "main.tsx:8:5 (App)",
+            "main.tsx:7:3 (BrowserRouter)"
+          ],
+          "html": "<label class=\"text-xs font-black uppercase tracking-widest text-slate-400 px-1 flex items-center gap-2\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/outil/tip-calculator",
+          "rule": "color-contrast",
+          "selector": ".space-y-3:nth-child(3) > label",
+          "src": "components/TipCalculator.tsx:68:13",
+          "chain": [
+            "App.tsx:973:11 (TipCalculator)",
+            "App.tsx:913:49 (ToolView)",
+            "App.tsx:1009:7 (MainApp)",
+            "main.tsx:8:5 (App)",
+            "main.tsx:7:3 (BrowserRouter)"
+          ],
+          "html": "<label class=\"text-xs font-black uppercase tracking-widest text-slate-400 px-1 flex items-center gap-2\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/outil/tip-calculator",
+          "rule": "color-contrast",
+          "selector": ".border-b.border-slate-800.pb-6:nth-child(1) > .space-y-1 > .text-xs.uppercase.tracking-widest",
+          "src": "components/TipCalculator.tsx:100:17",
+          "chain": [
+            "App.tsx:973:11 (TipCalculator)",
+            "App.tsx:913:49 (ToolView)",
+            "App.tsx:1009:7 (MainApp)",
+            "main.tsx:8:5 (App)",
+            "main.tsx:7:3 (BrowserRouter)"
+          ],
+          "html": "<div class=\"text-slate-500 text-xs font-bold uppercase tracking-widest\">Total</div>",
+          "onChangedLine": false
+        },
+        {
+          "state": "/outil/tip-calculator",
+          "rule": "color-contrast",
+          "selector": ".border-b.border-slate-800.pb-6:nth-child(2) > .space-y-1 > .text-xs.uppercase.tracking-widest",
+          "src": "components/TipCalculator.tsx:110:17",
+          "chain": [
+            "App.tsx:973:11 (TipCalculator)",
+            "App.tsx:913:49 (ToolView)",
+            "App.tsx:1009:7 (MainApp)",
+            "main.tsx:8:5 (App)",
+            "main.tsx:7:3 (BrowserRouter)"
+          ],
+          "html": "<div class=\"text-slate-500 text-xs font-bold uppercase tracking-widest\">Addition + Pourboire</div>",
+          "onChangedLine": false
+        },
+        {
+          "state": "/outil/tip-calculator",
+          "rule": "label",
+          "selector": ".h-2",
+          "src": "components/TipCalculator.tsx:57:14",
+          "chain": [
+            "App.tsx:973:11 (TipCalculator)",
+            "App.tsx:913:49 (ToolView)",
+            "App.tsx:1009:7 (MainApp)",
+            "main.tsx:8:5 (App)",
+            "main.tsx:7:3 (BrowserRouter)"
+          ],
+          "html": "<input type=\"range\" min=\"0\" max=\"50\" class=\"w-full h-2 bg-slate-100 dark:bg-slate-800 rounded-lg appearance-none cursor-pointer accent-indigo-600 mt-4\" value=\"1",
+          "onChangedLine": true
+        },
+        {
+          "state": "/outil/tip-calculator",
+          "rule": "label",
+          "selector": ".flex-1",
+          "src": "components/TipCalculator.tsx:78:15",
+          "chain": [
+            "App.tsx:973:11 (TipCalculator)",
+            "App.tsx:913:49 (ToolView)",
+            "App.tsx:1009:7 (MainApp)",
+            "main.tsx:8:5 (App)",
+            "main.tsx:7:3 (BrowserRouter)"
+          ],
+          "html": "<input type=\"number\" class=\"flex-1 p-4 bg-slate-50 dark:bg-slate-900/50 border border-slate-200 dark:border-slate-800 rounded-2xl text-2xl font-black font-mono ",
+          "onChangedLine": true
+        }
+      ]
+    },
+    "dom-similarity": {
+      "flaky": [],
+      "added": [
+        {
+          "state": "/outil/tip-calculator",
+          "rule": "label",
+          "selector": ".h-2",
+          "src": "components/TipCalculator.tsx:57:14",
+          "chain": [
+            "App.tsx:973:11 (TipCalculator)",
+            "App.tsx:913:49 (ToolView)",
+            "App.tsx:1009:7 (MainApp)",
+            "main.tsx:8:5 (App)",
+            "main.tsx:7:3 (BrowserRouter)"
+          ],
+          "html": "<input type=\"range\" min=\"0\" max=\"50\" class=\"w-full h-2 bg-slate-100 dark:bg-slate-800 rounded-lg appearance-none cursor-pointer accent-indigo-600 mt-4\" value=\"1",
+          "onChangedLine": true
+        },
+        {
+          "state": "/outil/tip-calculator",
+          "rule": "label",
+          "selector": ".flex-1",
+          "src": "components/TipCalculator.tsx:78:15",
+          "chain": [
+            "App.tsx:973:11 (TipCalculator)",
+            "App.tsx:913:49 (ToolView)",
+            "App.tsx:1009:7 (MainApp)",
+            "main.tsx:8:5 (App)",
+            "main.tsx:7:3 (BrowserRouter)"
+          ],
+          "html": "<input type=\"number\" class=\"flex-1 p-4 bg-slate-50 dark:bg-slate-900/50 border border-slate-200 dark:border-slate-800 rounded-2xl text-2xl font-black font-mono ",
+          "onChangedLine": true
+        }
+      ]
+    },
+    "dom-similarity-strict": {
+      "flaky": [],
+      "added": [
+        {
+          "state": "/outil/tip-calculator",
+          "rule": "label",
+          "selector": ".h-2",
+          "src": "components/TipCalculator.tsx:57:14",
+          "chain": [
+            "App.tsx:973:11 (TipCalculator)",
+            "App.tsx:913:49 (ToolView)",
+            "App.tsx:1009:7 (MainApp)",
+            "main.tsx:8:5 (App)",
+            "main.tsx:7:3 (BrowserRouter)"
+          ],
+          "html": "<input type=\"range\" min=\"0\" max=\"50\" class=\"w-full h-2 bg-slate-100 dark:bg-slate-800 rounded-lg appearance-none cursor-pointer accent-indigo-600 mt-4\" value=\"1",
+          "onChangedLine": true
+        },
+        {
+          "state": "/outil/tip-calculator",
+          "rule": "label",
+          "selector": ".flex-1",
+          "src": "components/TipCalculator.tsx:78:15",
+          "chain": [
+            "App.tsx:973:11 (TipCalculator)",
+            "App.tsx:913:49 (ToolView)",
+            "App.tsx:1009:7 (MainApp)",
+            "main.tsx:8:5 (App)",
+            "main.tsx:7:3 (BrowserRouter)"
+          ],
+          "html": "<input type=\"number\" class=\"flex-1 p-4 bg-slate-50 dark:bg-slate-900/50 border border-slate-200 dark:border-slate-800 rounded-2xl text-2xl font-black font-mono ",
+          "onChangedLine": true
+        }
+      ]
+    },
+    "source": {
+      "flaky": [],
+      "added": [
+        {
+          "state": "/outil/tip-calculator",
+          "rule": "label",
+          "selector": ".h-2",
+          "src": "components/TipCalculator.tsx:57:14",
+          "chain": [
+            "App.tsx:973:11 (TipCalculator)",
+            "App.tsx:913:49 (ToolView)",
+            "App.tsx:1009:7 (MainApp)",
+            "main.tsx:8:5 (App)",
+            "main.tsx:7:3 (BrowserRouter)"
+          ],
+          "html": "<input type=\"range\" min=\"0\" max=\"50\" class=\"w-full h-2 bg-slate-100 dark:bg-slate-800 rounded-lg appearance-none cursor-pointer accent-indigo-600 mt-4\" value=\"1",
+          "onChangedLine": true
+        },
+        {
+          "state": "/outil/tip-calculator",
+          "rule": "label",
+          "selector": ".flex-1",
+          "src": "components/TipCalculator.tsx:78:15",
+          "chain": [
+            "App.tsx:973:11 (TipCalculator)",
+            "App.tsx:913:49 (ToolView)",
+            "App.tsx:1009:7 (MainApp)",
+            "main.tsx:8:5 (App)",
+            "main.tsx:7:3 (BrowserRouter)"
+          ],
+          "html": "<input type=\"number\" class=\"flex-1 p-4 bg-slate-50 dark:bg-slate-900/50 border border-slate-200 dark:border-slate-800 rounded-2xl text-2xl font-black font-mono ",
+          "onChangedLine": true
+        }
+      ]
+    }
+  }
+}

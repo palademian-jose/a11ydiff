@@ -1,0 +1,313 @@
+{
+  "id": "agency-landing-page-reg",
+  "kind": "regression",
+  "repo": "YousefAdel8/Agency-landing-page",
+  "base": "63f495685d757c33aa0e320bdbd41c6f8f112c43",
+  "head": "7aad889115fa0fd416d46d6a5aa1926f7b738089",
+  "seconds": 0,
+  "counts": {
+    "base": 10,
+    "base2": 10,
+    "head": 13
+  },
+  "located": {
+    "base": 10,
+    "head": 13
+  },
+  "changed": {
+    "src/App.css": [
+      1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28,
+      29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54,
+      55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80,
+      81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104,
+      105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125,
+      126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146,
+      147, 148, 149, 150, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167,
+      168, 169, 170, 171, 172, 173, 174, 175, 176, 177, 178, 179, 180, 181, 182, 183, 184
+    ],
+    "src/App.jsx": [1, 2, 3, 4, 5, 6, 7, 8, 11, 14, 15, 16, 17, 18, 19, 20, 22, 23],
+    "src/Components/FooterSection/FooterSection.jsx": [
+      21, 23, 26, 27, 28, 29, 30, 31, 42, 45, 46, 47, 48, 49, 51, 52, 55, 59, 61, 62, 65, 75, 79, 82, 83, 85,
+      86, 87, 88, 89, 90, 94, 96, 98, 104, 106, 110, 111, 112, 113, 114, 115, 125, 128, 131, 132, 133, 134,
+      135, 136, 137, 141, 143, 145, 151, 153, 157, 158, 159, 160, 161, 162
+    ],
+    "src/Components/FourPicturesSection/FourPicturesSection.jsx": [
+      5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 22, 24
+    ],
+    "src/Components/FourPicturesSection/FourPicturesSection.module.css": [
+      1, 2, 3, 4, 5, 8, 10, 11, 12, 13, 14, 15, 17, 18, 19, 20, 21, 22, 24, 25, 26, 27, 28, 29, 30, 31
+    ],
+    "src/Components/GraphicSection/GraphicSection.jsx": [21, 42],
+    "src/Components/HeroSection/Herosection.jsx": [15, 16, 65],
+    "src/Components/TestimonialsSection/TestimonialsSection.jsx": [
+      15, 16, 19, 22, 24, 28, 31, 38, 44, 47, 48, 51, 53, 54, 56, 60
+    ],
+    "src/Components/TestimonialsSection/TestimonialsSection.module.css": [20, 21]
+  },
+  "matchers": {
+    "rule-count": {
+      "flaky": [],
+      "added": [
+        {
+          "state": "/",
+          "rule": "image-alt",
+          "selector": ".col-md-4.mb-5.mb-md-0:nth-child(1) > .mb-4.justify-content-center.d-flex > img",
+          "src": "src/Components/TestimonialsSection/TestimonialsSection.jsx:17:13",
+          "chain": ["src/App.jsx:18:7 (TestimonialsSection)", "src/main.jsx:10:5 (App)"],
+          "html": "<img class=\"rounded-circle shadow-1-strong\" width=\"70\" height=\"70\" src=\"/src/assets/Main%20Task/sunnyside-agency-landing-page-main/images/image-emily.jpg\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "image-alt",
+          "selector": ".col-md-4.mb-5.mb-md-0:nth-child(2) > .mb-4.justify-content-center.d-flex > img",
+          "src": "src/Components/TestimonialsSection/TestimonialsSection.jsx:33:13",
+          "chain": ["src/App.jsx:18:7 (TestimonialsSection)", "src/main.jsx:10:5 (App)"],
+          "html": "<img class=\"rounded-circle shadow-1-strong\" width=\"70\" height=\"70\" src=\"/src/assets/Main%20Task/sunnyside-agency-landing-page-main/images/image-thomas.jpg\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "image-alt",
+          "selector": ".col-md-4.mb-5.mb-md-0:nth-child(3) > .mb-4.justify-content-center.d-flex > img",
+          "src": "src/Components/TestimonialsSection/TestimonialsSection.jsx:49:13",
+          "chain": ["src/App.jsx:18:7 (TestimonialsSection)", "src/main.jsx:10:5 (App)"],
+          "html": "<img class=\"rounded-circle shadow-1-strong\" width=\"70\" height=\"70\" src=\"/src/assets/Main%20Task/sunnyside-agency-landing-page-main/images/image-jennie.jpg\">",
+          "onChangedLine": true
+        }
+      ]
+    },
+    "selector": {
+      "flaky": [],
+      "added": [
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": "._TestimonialsH2_83wfr_9",
+          "src": "src/Components/TestimonialsSection/TestimonialsSection.jsx:10:9",
+          "chain": ["src/App.jsx:18:7 (TestimonialsSection)", "src/main.jsx:10:5 (App)"],
+          "html": "<h2 class=\"_TestimonialsH2_83wfr_9 _FrauncesFont_83wfr_1\">Client testimonials</h2>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".col-md-4.mb-5.mb-md-0:nth-child(1) > ._TestimonialsJob_83wfr_35",
+          "src": "src/Components/TestimonialsSection/TestimonialsSection.jsx:29:11",
+          "chain": ["src/App.jsx:18:7 (TestimonialsSection)", "src/main.jsx:10:5 (App)"],
+          "html": "<p class=\"_TestimonialsJob_83wfr_35\">Marketing Director</p>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".col-md-4.mb-5.mb-md-0:nth-child(2) > ._TestimonialsJob_83wfr_35",
+          "src": "src/Components/TestimonialsSection/TestimonialsSection.jsx:45:11",
+          "chain": ["src/App.jsx:18:7 (TestimonialsSection)", "src/main.jsx:10:5 (App)"],
+          "html": "<p class=\"_TestimonialsJob_83wfr_35\">Chief Operating Officer</p>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".col-md-4.mb-5.mb-md-0:nth-child(3) > ._TestimonialsJob_83wfr_35",
+          "src": "src/Components/TestimonialsSection/TestimonialsSection.jsx:61:11",
+          "chain": ["src/App.jsx:18:7 (TestimonialsSection)", "src/main.jsx:10:5 (App)"],
+          "html": "<p class=\"_TestimonialsJob_83wfr_35\">Business Owner</p>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "image-alt",
+          "selector": ".col-md-4.mb-5.mb-md-0:nth-child(1) > .mb-4.justify-content-center.d-flex > img",
+          "src": "src/Components/TestimonialsSection/TestimonialsSection.jsx:17:13",
+          "chain": ["src/App.jsx:18:7 (TestimonialsSection)", "src/main.jsx:10:5 (App)"],
+          "html": "<img class=\"rounded-circle shadow-1-strong\" width=\"70\" height=\"70\" src=\"/src/assets/Main%20Task/sunnyside-agency-landing-page-main/images/image-emily.jpg\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "image-alt",
+          "selector": ".col-md-4.mb-5.mb-md-0:nth-child(2) > .mb-4.justify-content-center.d-flex > img",
+          "src": "src/Components/TestimonialsSection/TestimonialsSection.jsx:33:13",
+          "chain": ["src/App.jsx:18:7 (TestimonialsSection)", "src/main.jsx:10:5 (App)"],
+          "html": "<img class=\"rounded-circle shadow-1-strong\" width=\"70\" height=\"70\" src=\"/src/assets/Main%20Task/sunnyside-agency-landing-page-main/images/image-thomas.jpg\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "image-alt",
+          "selector": ".col-md-4.mb-5.mb-md-0:nth-child(3) > .mb-4.justify-content-center.d-flex > img",
+          "src": "src/Components/TestimonialsSection/TestimonialsSection.jsx:49:13",
+          "chain": ["src/App.jsx:18:7 (TestimonialsSection)", "src/main.jsx:10:5 (App)"],
+          "html": "<img class=\"rounded-circle shadow-1-strong\" width=\"70\" height=\"70\" src=\"/src/assets/Main%20Task/sunnyside-agency-landing-page-main/images/image-jennie.jpg\">",
+          "onChangedLine": true
+        }
+      ]
+    },
+    "html-hash": {
+      "flaky": [],
+      "added": [
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": "._TestimonialsH2_83wfr_9",
+          "src": "src/Components/TestimonialsSection/TestimonialsSection.jsx:10:9",
+          "chain": ["src/App.jsx:18:7 (TestimonialsSection)", "src/main.jsx:10:5 (App)"],
+          "html": "<h2 class=\"_TestimonialsH2_83wfr_9 _FrauncesFont_83wfr_1\">Client testimonials</h2>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".col-md-4.mb-5.mb-md-0:nth-child(1) > ._TestimonialsJob_83wfr_35",
+          "src": "src/Components/TestimonialsSection/TestimonialsSection.jsx:29:11",
+          "chain": ["src/App.jsx:18:7 (TestimonialsSection)", "src/main.jsx:10:5 (App)"],
+          "html": "<p class=\"_TestimonialsJob_83wfr_35\">Marketing Director</p>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".col-md-4.mb-5.mb-md-0:nth-child(2) > ._TestimonialsJob_83wfr_35",
+          "src": "src/Components/TestimonialsSection/TestimonialsSection.jsx:45:11",
+          "chain": ["src/App.jsx:18:7 (TestimonialsSection)", "src/main.jsx:10:5 (App)"],
+          "html": "<p class=\"_TestimonialsJob_83wfr_35\">Chief Operating Officer</p>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".col-md-4.mb-5.mb-md-0:nth-child(3) > ._TestimonialsJob_83wfr_35",
+          "src": "src/Components/TestimonialsSection/TestimonialsSection.jsx:61:11",
+          "chain": ["src/App.jsx:18:7 (TestimonialsSection)", "src/main.jsx:10:5 (App)"],
+          "html": "<p class=\"_TestimonialsJob_83wfr_35\">Business Owner</p>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "image-alt",
+          "selector": ".col-md-4.mb-5.mb-md-0:nth-child(1) > .mb-4.justify-content-center.d-flex > img",
+          "src": "src/Components/TestimonialsSection/TestimonialsSection.jsx:17:13",
+          "chain": ["src/App.jsx:18:7 (TestimonialsSection)", "src/main.jsx:10:5 (App)"],
+          "html": "<img class=\"rounded-circle shadow-1-strong\" width=\"70\" height=\"70\" src=\"/src/assets/Main%20Task/sunnyside-agency-landing-page-main/images/image-emily.jpg\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "image-alt",
+          "selector": ".col-md-4.mb-5.mb-md-0:nth-child(2) > .mb-4.justify-content-center.d-flex > img",
+          "src": "src/Components/TestimonialsSection/TestimonialsSection.jsx:33:13",
+          "chain": ["src/App.jsx:18:7 (TestimonialsSection)", "src/main.jsx:10:5 (App)"],
+          "html": "<img class=\"rounded-circle shadow-1-strong\" width=\"70\" height=\"70\" src=\"/src/assets/Main%20Task/sunnyside-agency-landing-page-main/images/image-thomas.jpg\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "image-alt",
+          "selector": ".col-md-4.mb-5.mb-md-0:nth-child(3) > .mb-4.justify-content-center.d-flex > img",
+          "src": "src/Components/TestimonialsSection/TestimonialsSection.jsx:49:13",
+          "chain": ["src/App.jsx:18:7 (TestimonialsSection)", "src/main.jsx:10:5 (App)"],
+          "html": "<img class=\"rounded-circle shadow-1-strong\" width=\"70\" height=\"70\" src=\"/src/assets/Main%20Task/sunnyside-agency-landing-page-main/images/image-jennie.jpg\">",
+          "onChangedLine": true
+        }
+      ]
+    },
+    "dom-similarity": {
+      "flaky": [],
+      "added": [
+        {
+          "state": "/",
+          "rule": "image-alt",
+          "selector": ".col-md-4.mb-5.mb-md-0:nth-child(1) > .mb-4.justify-content-center.d-flex > img",
+          "src": "src/Components/TestimonialsSection/TestimonialsSection.jsx:17:13",
+          "chain": ["src/App.jsx:18:7 (TestimonialsSection)", "src/main.jsx:10:5 (App)"],
+          "html": "<img class=\"rounded-circle shadow-1-strong\" width=\"70\" height=\"70\" src=\"/src/assets/Main%20Task/sunnyside-agency-landing-page-main/images/image-emily.jpg\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "image-alt",
+          "selector": ".col-md-4.mb-5.mb-md-0:nth-child(2) > .mb-4.justify-content-center.d-flex > img",
+          "src": "src/Components/TestimonialsSection/TestimonialsSection.jsx:33:13",
+          "chain": ["src/App.jsx:18:7 (TestimonialsSection)", "src/main.jsx:10:5 (App)"],
+          "html": "<img class=\"rounded-circle shadow-1-strong\" width=\"70\" height=\"70\" src=\"/src/assets/Main%20Task/sunnyside-agency-landing-page-main/images/image-thomas.jpg\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "image-alt",
+          "selector": ".col-md-4.mb-5.mb-md-0:nth-child(3) > .mb-4.justify-content-center.d-flex > img",
+          "src": "src/Components/TestimonialsSection/TestimonialsSection.jsx:49:13",
+          "chain": ["src/App.jsx:18:7 (TestimonialsSection)", "src/main.jsx:10:5 (App)"],
+          "html": "<img class=\"rounded-circle shadow-1-strong\" width=\"70\" height=\"70\" src=\"/src/assets/Main%20Task/sunnyside-agency-landing-page-main/images/image-jennie.jpg\">",
+          "onChangedLine": true
+        }
+      ]
+    },
+    "dom-similarity-strict": {
+      "flaky": [],
+      "added": [
+        {
+          "state": "/",
+          "rule": "image-alt",
+          "selector": ".col-md-4.mb-5.mb-md-0:nth-child(1) > .mb-4.justify-content-center.d-flex > img",
+          "src": "src/Components/TestimonialsSection/TestimonialsSection.jsx:17:13",
+          "chain": ["src/App.jsx:18:7 (TestimonialsSection)", "src/main.jsx:10:5 (App)"],
+          "html": "<img class=\"rounded-circle shadow-1-strong\" width=\"70\" height=\"70\" src=\"/src/assets/Main%20Task/sunnyside-agency-landing-page-main/images/image-emily.jpg\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "image-alt",
+          "selector": ".col-md-4.mb-5.mb-md-0:nth-child(2) > .mb-4.justify-content-center.d-flex > img",
+          "src": "src/Components/TestimonialsSection/TestimonialsSection.jsx:33:13",
+          "chain": ["src/App.jsx:18:7 (TestimonialsSection)", "src/main.jsx:10:5 (App)"],
+          "html": "<img class=\"rounded-circle shadow-1-strong\" width=\"70\" height=\"70\" src=\"/src/assets/Main%20Task/sunnyside-agency-landing-page-main/images/image-thomas.jpg\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "image-alt",
+          "selector": ".col-md-4.mb-5.mb-md-0:nth-child(3) > .mb-4.justify-content-center.d-flex > img",
+          "src": "src/Components/TestimonialsSection/TestimonialsSection.jsx:49:13",
+          "chain": ["src/App.jsx:18:7 (TestimonialsSection)", "src/main.jsx:10:5 (App)"],
+          "html": "<img class=\"rounded-circle shadow-1-strong\" width=\"70\" height=\"70\" src=\"/src/assets/Main%20Task/sunnyside-agency-landing-page-main/images/image-jennie.jpg\">",
+          "onChangedLine": true
+        }
+      ]
+    },
+    "source": {
+      "flaky": [],
+      "added": [
+        {
+          "state": "/",
+          "rule": "image-alt",
+          "selector": ".col-md-4.mb-5.mb-md-0:nth-child(1) > .mb-4.justify-content-center.d-flex > img",
+          "src": "src/Components/TestimonialsSection/TestimonialsSection.jsx:17:13",
+          "chain": ["src/App.jsx:18:7 (TestimonialsSection)", "src/main.jsx:10:5 (App)"],
+          "html": "<img class=\"rounded-circle shadow-1-strong\" width=\"70\" height=\"70\" src=\"/src/assets/Main%20Task/sunnyside-agency-landing-page-main/images/image-emily.jpg\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "image-alt",
+          "selector": ".col-md-4.mb-5.mb-md-0:nth-child(2) > .mb-4.justify-content-center.d-flex > img",
+          "src": "src/Components/TestimonialsSection/TestimonialsSection.jsx:33:13",
+          "chain": ["src/App.jsx:18:7 (TestimonialsSection)", "src/main.jsx:10:5 (App)"],
+          "html": "<img class=\"rounded-circle shadow-1-strong\" width=\"70\" height=\"70\" src=\"/src/assets/Main%20Task/sunnyside-agency-landing-page-main/images/image-thomas.jpg\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "image-alt",
+          "selector": ".col-md-4.mb-5.mb-md-0:nth-child(3) > .mb-4.justify-content-center.d-flex > img",
+          "src": "src/Components/TestimonialsSection/TestimonialsSection.jsx:49:13",
+          "chain": ["src/App.jsx:18:7 (TestimonialsSection)", "src/main.jsx:10:5 (App)"],
+          "html": "<img class=\"rounded-circle shadow-1-strong\" width=\"70\" height=\"70\" src=\"/src/assets/Main%20Task/sunnyside-agency-landing-page-main/images/image-jennie.jpg\">",
+          "onChangedLine": true
+        }
+      ]
+    }
+  }
+}

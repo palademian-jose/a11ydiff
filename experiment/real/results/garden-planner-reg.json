@@ -1,0 +1,50 @@
+{
+  "id": "garden-planner-reg",
+  "kind": "regression",
+  "repo": "Cehir/garden-planner",
+  "base": "28f2fca9cdec0af7cf96420934ae425b3f65695e",
+  "head": "3ed4e6ef7ffa5a83a4ba0e2eb8548e7dc50a766f",
+  "seconds": 0,
+  "counts": {
+    "base": 51,
+    "base2": 51,
+    "head": 51
+  },
+  "located": {
+    "base": 51,
+    "head": 51
+  },
+  "changed": {
+    "src/components/PlantLibrary.test.tsx": [4, 5, 124, 125],
+    "src/components/SeedBank.tsx": [128, 129],
+    "src/components/plants/PlantForm.tsx": [4, 97, 98],
+    "src/components/seedbank.store.test.tsx": [60, 119, 120],
+    "src/palette.ts": [37, 38, 47, 48]
+  },
+  "matchers": {
+    "rule-count": {
+      "flaky": [],
+      "added": []
+    },
+    "selector": {
+      "flaky": [],
+      "added": []
+    },
+    "html-hash": {
+      "flaky": [],
+      "added": []
+    },
+    "dom-similarity": {
+      "flaky": [],
+      "added": []
+    },
+    "dom-similarity-strict": {
+      "flaky": [],
+      "added": []
+    },
+    "source": {
+      "flaky": [],
+      "added": []
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "multi-tool-site-ctl",
+  "kind": "control",
+  "repo": "daxt61/multi-tool-site",
+  "base": "b8668b4f753772296389e06a1308021834440c0a^",
+  "head": "b8668b4f753772296389e06a1308021834440c0a",
+  "seconds": 0,
+  "counts": {
+    "base": 22,
+    "base2": 22,
+    "head": 22
+  },
+  "located": {
+    "base": 22,
+    "head": 22
+  },
+  "changed": {},
+  "matchers": {
+    "rule-count": {
+      "flaky": [],
+      "added": []
+    },
+    "selector": {
+      "flaky": [],
+      "added": []
+    },
+    "html-hash": {
+      "flaky": [],
+      "added": []
+    },
+    "dom-similarity": {
+      "flaky": [],
+      "added": []
+    },
+    "dom-similarity-strict": {
+      "flaky": [],
+      "added": []
+    },
+    "source": {
+      "flaky": [],
+      "added": []
+    }
+  }
+}

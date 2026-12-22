@@ -1,0 +1,44 @@
+{
+  "id": "butanol-calculator-ctl",
+  "kind": "control",
+  "repo": "freddysccheung-067/butanol-calculator",
+  "base": "43a0be2785d38b37a08a10a054408f4fe3092355^",
+  "head": "43a0be2785d38b37a08a10a054408f4fe3092355",
+  "seconds": 0,
+  "counts": {
+    "base": 564,
+    "base2": 564,
+    "head": 564
+  },
+  "located": {
+    "base": 564,
+    "head": 564
+  },
+  "changed": {},
+  "matchers": {
+    "rule-count": {
+      "flaky": [],
+      "added": []
+    },
+    "selector": {
+      "flaky": [],
+      "added": []
+    },
+    "html-hash": {
+      "flaky": [],
+      "added": []
+    },
+    "dom-similarity": {
+      "flaky": [],
+      "added": []
+    },
+    "dom-similarity-strict": {
+      "flaky": [],
+      "added": []
+    },
+    "source": {
+      "flaky": [],
+      "added": []
+    }
+  }
+}

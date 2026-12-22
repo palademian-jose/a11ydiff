@@ -1,0 +1,44 @@
+{
+  "id": "myportfolio-ctl",
+  "kind": "control",
+  "repo": "Mahamad-Rafi-Sogi/MyPortfolio",
+  "base": "6493cba69f78339d73481ef2046ff6055c8508e0^",
+  "head": "6493cba69f78339d73481ef2046ff6055c8508e0",
+  "seconds": 0,
+  "counts": {
+    "base": 9,
+    "base2": 9,
+    "head": 9
+  },
+  "located": {
+    "base": 9,
+    "head": 9
+  },
+  "changed": {},
+  "matchers": {
+    "rule-count": {
+      "flaky": [],
+      "added": []
+    },
+    "selector": {
+      "flaky": [],
+      "added": []
+    },
+    "html-hash": {
+      "flaky": [],
+      "added": []
+    },
+    "dom-similarity": {
+      "flaky": [],
+      "added": []
+    },
+    "dom-similarity-strict": {
+      "flaky": [],
+      "added": []
+    },
+    "source": {
+      "flaky": [],
+      "added": []
+    }
+  }
+}

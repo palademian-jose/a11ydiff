@@ -1,0 +1,44 @@
+{
+  "id": "glaive-character-builder-ctl",
+  "kind": "control",
+  "repo": "gbbeason-hub/glaive-character-builder",
+  "base": "01e0b984519faf7bd6cab1049432b92bf9df4b2f^",
+  "head": "01e0b984519faf7bd6cab1049432b92bf9df4b2f",
+  "seconds": 0,
+  "counts": {
+    "base": 19,
+    "base2": 19,
+    "head": 19
+  },
+  "located": {
+    "base": 19,
+    "head": 19
+  },
+  "changed": {},
+  "matchers": {
+    "rule-count": {
+      "flaky": [],
+      "added": []
+    },
+    "selector": {
+      "flaky": [],
+      "added": []
+    },
+    "html-hash": {
+      "flaky": [],
+      "added": []
+    },
+    "dom-similarity": {
+      "flaky": [],
+      "added": []
+    },
+    "dom-similarity-strict": {
+      "flaky": [],
+      "added": []
+    },
+    "source": {
+      "flaky": [],
+      "added": []
+    }
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "agency-landing-page-reg": [
+    {
+      "state": "/",
+      "rule": "color-contrast",
+      "label": "old",
+      "why": "Same testimonial h2 and job titles; colours unchanged, they failed in base"
+    },
+    {
+      "state": "/",
+      "rule": "link-name",
+      "label": "old",
+      "why": "Same .navbar-brand link, already nameless in base (file only renamed in case)"
+    }
+  ],
+  "ansasi-portfolio-reg": [
+    {
+      "state": "/",
+      "rule": "color-contrast",
+      "label": "old",
+      "match": "href=\"mailto:[email]",
+      "why": "Same contact email link, failed in base"
+    },
+    {
+      "state": "/",
+      "rule": "color-contrast",
+      "label": "new",
+      "why": "Skill levels, footer links and copyright passed in base; change altered gray/background/link colour variables"
+    },
+    {
+      "state": "/",
+      "rule": "link-name",
+      "label": "old",
+      "match": "src/container/Portfolio/",
+      "why": "Same portfolio hover links, nameless in base"
+    },
+    {
+      "state": "/",
+      "rule": "link-name",
+      "label": "new",
+      "why": "aria-label removed from social links, navigation dots and footer socials; named in base"
+    }
+  ],
+  "butanol-calculator-reg": [
+    {
+      "state": "/",
+      "rule": "color-contrast",
+      "label": "old",
+      "why": "Same element tile spans (only role=button dropped from selector); colours and CSS unchanged"
+    }
+  ],
+  "capitec-spending-dashboa-ctl": [
+    {
+      "state": "/",
+      "rule": "color-contrast",
+      "label": "old",
+      "why": "Change only touches the trend chart; same elements and styles failed in base (badge colour follows mock data)"
+    },
+    {
+      "state": "/dashboard",
+      "rule": "color-contrast",
+      "label": "old",
+      "why": "Change only touches the trend chart; same category pills, colour from data"
+    }
+  ],
+  "capitec-spending-dashboa-reg": [
+    {
+      "state": "/dashboard",
+      "rule": "color-contrast",
+      "label": "old",
+      "match": "rounded-full border bg-green-50",
+      "why": "Same total-spend badge, green-600 unchanged and failing in base"
+    },
+    {
+      "state": "/dashboard",
+      "rule": "color-contrast",
+      "label": "new",
+      "why": "Change lightened text (gray-500 to 400, *-700 to 600, category colour on pills); passed in base"
+    },
+    {
+      "state": "/",
+      "rule": "color-contrast",
+      "label": "old",
+      "match": "rounded-full border bg-green-50",
+      "why": "Same total-spend badge, green-600 unchanged and failing in base (copied from the /dashboard label: same dashboard, the badge failed in a rescan of /)"
+    },
+    {
+      "state": "/",
+      "rule": "color-contrast",
+      "label": "new",
+      "why": "Change lightened text (gray-500 to 400, *-700 to 600, category colour on pills); passed in base (copied from the /dashboard label: same dashboard, the badge failed in a rescan of /)"
+    }
+  ],
+  "multi-tool-site-2-reg": [
+    {
+      "state": "/outil/tip-calculator",
+      "rule": "color-contrast",
+      "label": "old",
+      "why": "Same labels and Total divs with same slate colours; only htmlFor/position changed"
+    }
+  ],
+  "multi-tool-site-3-reg": [
+    {
+      "state": "/en/outil/game-of-life",
+      "rule": "target-size",
+      "label": "old",
+      "why": "Same 1200 grid cells, size classes unchanged; only aria-label text changed"
+    },
+    {
+      "state": "/en/outil/game-of-life",
+      "rule": "color-contrast",
+      "label": "old",
+      "why": "Same Speed label, classes unchanged"
+    }
+  ],
+  "multi-tool-site-reg": [
+    {
+      "state": "/en/outil/fire-calculator",
+      "rule": "color-contrast",
+      "label": "old",
+      "why": "Same labels, Options span and Ctrl kbd with unchanged colours; htmlFor and text changes only"
+    }
+  ],
+  "portfolio-website-reg": [
+    {
+      "state": "/",
+      "rule": "label-content-name-mismatch",
+      "label": "new",
+      "why": "Project cards gained role=button and aria-label; no name to mismatch in base"
+    }
+  ],
+  "unito-human-computer-int-reg": [
+    {
+      "state": "/",
+      "rule": "color-contrast",
+      "label": "old",
+      "why": "Same language button, failed in base; only aria-label removed"
+    }
+  ]
+}

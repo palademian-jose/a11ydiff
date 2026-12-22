@@ -1,0 +1,834 @@
+[
+  {
+    "id": "myportfolio-reg",
+    "kind": "regression",
+    "base": "377dc750985a2363a2de823fbceb2026fdedf1e2",
+    "head": "c1f72b3e1b0af60a4abbf477a3534355b7a962f6",
+    "note": "link-name; also fixes footer link targets",
+    "repo": "Mahamad-Rafi-Sogi/MyPortfolio",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/",
+        "path": "/"
+      }
+    ],
+    "sources": ["."]
+  },
+  {
+    "id": "myportfolio-ctl",
+    "kind": "control",
+    "base": "6493cba69f78339d73481ef2046ff6055c8508e0^",
+    "head": "6493cba69f78339d73481ef2046ff6055c8508e0",
+    "note": "add feature",
+    "repo": "Mahamad-Rafi-Sogi/MyPortfolio",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/",
+        "path": "/"
+      }
+    ],
+    "sources": ["."]
+  },
+  {
+    "id": "yasirraj-portfolio-reg",
+    "kind": "regression",
+    "base": "4484608452537306bd7e5dcde4d684622e5eaaf4",
+    "head": "9111797cb5dc3294e3c67150d6e42f7a6928ee30",
+    "note": "link-name; also labels project and footer links",
+    "repo": "yasirrajput4/portfolio",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/",
+        "path": "/"
+      }
+    ],
+    "sources": ["."]
+  },
+  {
+    "id": "yasirraj-portfolio-ctl",
+    "kind": "control",
+    "base": "945789a23de239f8960013c459aa36f54b0cc1af^",
+    "head": "945789a23de239f8960013c459aa36f54b0cc1af",
+    "note": "perf(about): move static skills array outside of component scope",
+    "repo": "yasirrajput4/portfolio",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/",
+        "path": "/"
+      }
+    ],
+    "sources": ["."]
+  },
+  {
+    "id": "ansasi-portfolio-reg",
+    "kind": "regression",
+    "base": "736f30c595b299f4e8d147b8625beee3f89264bb",
+    "head": "92832810dadd3a4281b0e309438c875532e7b207",
+    "note": "link-name; large theme change in 21 files; colour contrast may also change",
+    "repo": "ansasi/portfolio",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/",
+        "path": "/"
+      }
+    ],
+    "sources": ["."]
+  },
+  {
+    "id": "ansasi-portfolio-ctl",
+    "kind": "control",
+    "base": "6c18013562096122390155eb7ae7d8b3bc624714^",
+    "head": "6c18013562096122390155eb7ae7d8b3bc624714",
+    "note": "Merge of a portfolio update (pull request 46)",
+    "repo": "ansasi/portfolio",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/",
+        "path": "/"
+      }
+    ],
+    "sources": ["."]
+  },
+  {
+    "id": "blue-lagoon-website-reg",
+    "kind": "regression",
+    "base": "7398a60398404d143efb29961a2df4b7e9ab7438",
+    "head": "3a71d794355af7cde7dacc3cf7adfd1e80be7dbc",
+    "note": "link-name; 8 files of accessibility updates",
+    "repo": "moncadad/blue-lagoon-website",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/",
+        "path": "/"
+      }
+    ],
+    "sources": ["."]
+  },
+  {
+    "id": "blue-lagoon-website-ctl",
+    "kind": "control",
+    "base": "141d5505f6f9de08c037e3e9d530dd1fff36d211^",
+    "head": "141d5505f6f9de08c037e3e9d530dd1fff36d211",
+    "note": "Update Step3.tsx",
+    "repo": "moncadad/blue-lagoon-website",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/",
+        "path": "/"
+      }
+    ],
+    "sources": ["."]
+  },
+  {
+    "id": "portfolios-reg",
+    "kind": "regression",
+    "base": "ec96bd61cf6169005a4721dfb4178eaaa700f3f5",
+    "head": "f996733ddf2be441ff4aedbd70b151ce13b976e4",
+    "note": "link-name; also contact form UX",
+    "repo": "118abhi/Portfolios",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/",
+        "path": "/"
+      }
+    ],
+    "sources": ["."]
+  },
+  {
+    "id": "portfolios-ctl",
+    "kind": "control",
+    "base": "af54e14de2a485a6e679c5418738187c6d964881^",
+    "head": "af54e14de2a485a6e679c5418738187c6d964881",
+    "note": "Update Contact.jsx",
+    "repo": "118abhi/Portfolios",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/",
+        "path": "/"
+      }
+    ],
+    "sources": ["."]
+  },
+  {
+    "id": "fikabaren-production-opt-reg",
+    "kind": "regression",
+    "base": "1f5cd1fdff4f6d076393725596c7a07423acc19a",
+    "head": "0fe58311feb4399c8b58e3eeb33d5047b5a6abf3",
+    "note": "link-name, button-name; 22-file merge (performance and accessibility)",
+    "repo": "Mortezaahm/fikabaren-production-optimization",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/",
+        "path": "/"
+      }
+    ],
+    "sources": ["."]
+  },
+  {
+    "id": "fikabaren-production-opt-ctl",
+    "kind": "control",
+    "base": "43b6d62c8dea615c066b2e88126af706cbd657e3^",
+    "head": "43b6d62c8dea615c066b2e88126af706cbd657e3",
+    "note": "perf: lazy load route components",
+    "repo": "Mortezaahm/fikabaren-production-optimization",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/",
+        "path": "/"
+      }
+    ],
+    "sources": ["."]
+  },
+  {
+    "id": "agency-landing-page-reg",
+    "kind": "regression",
+    "base": "63f495685d757c33aa0e320bdbd41c6f8f112c43",
+    "head": "7aad889115fa0fd416d46d6a5aa1926f7b738089",
+    "note": "image-alt, link-name; section refactor",
+    "repo": "YousefAdel8/Agency-landing-page",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/",
+        "path": "/"
+      }
+    ],
+    "sources": ["."]
+  },
+  {
+    "id": "agency-landing-page-ctl",
+    "kind": "control",
+    "base": "7aad889115fa0fd416d46d6a5aa1926f7b738089^",
+    "head": "7aad889115fa0fd416d46d6a5aa1926f7b738089",
+    "note": "Improve mobile spacing in feature sections",
+    "repo": "YousefAdel8/Agency-landing-page",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/",
+        "path": "/"
+      }
+    ],
+    "sources": ["."]
+  },
+  {
+    "id": "capitec-spending-dashboa-reg",
+    "kind": "regression",
+    "base": "1b38c4e98fb619d93da9b2f193a5c5756bbfaec8",
+    "head": "d36df741bbb59890a08f248f4f26045b197481f1",
+    "note": "select-name, label, color-contrast; 13 files, includes contrast changes",
+    "repo": "Kulanin/capitec-spending-dashboard",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/",
+        "path": "/"
+      },
+      {
+        "name": "/dashboard",
+        "path": "/dashboard"
+      }
+    ],
+    "sources": ["."]
+  },
+  {
+    "id": "capitec-spending-dashboa-ctl",
+    "kind": "control",
+    "base": "d90f38e777ba077e715d4314028891a8e23f9f60^",
+    "head": "d90f38e777ba077e715d4314028891a8e23f9f60",
+    "note": "perf(charts): memoize formatted data in MonthlyTrendsChart",
+    "repo": "Kulanin/capitec-spending-dashboard",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/",
+        "path": "/"
+      },
+      {
+        "name": "/dashboard",
+        "path": "/dashboard"
+      }
+    ],
+    "sources": ["."]
+  },
+  {
+    "id": "multi-tool-site-reg",
+    "kind": "regression",
+    "base": "3b80b8faca3c89a7ea906247fdade197859b39e6",
+    "head": "b8668b4f753772296389e06a1308021834440c0a",
+    "note": "label; UX polish in the same commit",
+    "repo": "daxt61/multi-tool-site",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/en/outil/fire-calculator",
+        "path": "/en/outil/fire-calculator"
+      }
+    ],
+    "sources": ["."]
+  },
+  {
+    "id": "multi-tool-site-ctl",
+    "kind": "control",
+    "base": "b8668b4f753772296389e06a1308021834440c0a^",
+    "head": "b8668b4f753772296389e06a1308021834440c0a",
+    "note": "🛡️ Sentinel: Fix string literal breakout in SQLToKnex migration generator (#990)",
+    "repo": "daxt61/multi-tool-site",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/en/outil/fire-calculator",
+        "path": "/en/outil/fire-calculator"
+      }
+    ],
+    "sources": ["."]
+  },
+  {
+    "id": "multi-tool-site-2-reg",
+    "kind": "regression",
+    "base": "ccbe64a28d7ba1ca9fa24dddc4430fd8af3eaa78",
+    "head": "0126bb37bf7c8d87bf400214f08075b3fab12aa9",
+    "note": "label; UX changes",
+    "repo": "daxt61/multi-tool-site",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/outil/tip-calculator",
+        "path": "/outil/tip-calculator"
+      }
+    ],
+    "sources": ["."]
+  },
+  {
+    "id": "multi-tool-site-3-reg",
+    "kind": "regression",
+    "base": "b4d1e0fb181c45f8ec5140da1f2ccd110c8e837e",
+    "head": "28ac8b19527173b76a2b9b84dd9f73f996578d83",
+    "note": "label; localisation changes",
+    "repo": "daxt61/multi-tool-site",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/en/outil/game-of-life",
+        "path": "/en/outil/game-of-life"
+      }
+    ],
+    "sources": ["."]
+  },
+  {
+    "id": "glaive-character-builder-reg",
+    "kind": "regression",
+    "base": "9f96c785564469ce2115a13acab3e115f8d48bd4",
+    "head": "3f206aedcd62b7ae9d3a3785a4f60dba9b38b17b",
+    "note": "select-name, label; accessibility only",
+    "repo": "gbbeason-hub/glaive-character-builder",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/",
+        "path": "/"
+      }
+    ],
+    "sources": ["."]
+  },
+  {
+    "id": "glaive-character-builder-ctl",
+    "kind": "control",
+    "base": "01e0b984519faf7bd6cab1049432b92bf9df4b2f^",
+    "head": "01e0b984519faf7bd6cab1049432b92bf9df4b2f",
+    "note": "background die rolls",
+    "repo": "gbbeason-hub/glaive-character-builder",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/",
+        "path": "/"
+      }
+    ],
+    "sources": ["."]
+  },
+  {
+    "id": "tnb-smart-kira-reg",
+    "kind": "regression",
+    "base": "34d8b4a11996d63411cc68543df18023449632cf",
+    "head": "79442986ff4ff550bd8bccb67c34125ca83d1bc5",
+    "note": "label; single file",
+    "repo": "jeremyerikleong/tnb-smart-kira",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/",
+        "path": "/"
+      }
+    ],
+    "sources": ["."]
+  },
+  {
+    "id": "tnb-smart-kira-ctl",
+    "kind": "control",
+    "base": "5a4f1a42bc38e45ffd21f11ad6b811fc53249312^",
+    "head": "5a4f1a42bc38e45ffd21f11ad6b811fc53249312",
+    "note": "style: reduce bottom padding of app logo in export snapshot",
+    "repo": "jeremyerikleong/tnb-smart-kira",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/",
+        "path": "/"
+      }
+    ],
+    "sources": ["."]
+  },
+  {
+    "id": "hospudka-pod-bousovem-reg",
+    "kind": "regression",
+    "base": "553163d128338d0112de96e91378ad2bded877f5",
+    "head": "daaee29289f1e7f07e63a1c25477ed01b1bdab12",
+    "note": "frame-title; single file; some content may come from Sanity CMS",
+    "repo": "Luan2118/hospudka-pod-bousovem",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/",
+        "path": "/"
+      }
+    ],
+    "sources": ["."]
+  },
+  {
+    "id": "hospudka-pod-bousovem-ctl",
+    "kind": "control",
+    "base": "084c4411c9113fdcb8f1dec131e8079aa2c97dd5^",
+    "head": "084c4411c9113fdcb8f1dec131e8079aa2c97dd5",
+    "note": "feat: update canonical URL based on current route",
+    "repo": "Luan2118/hospudka-pod-bousovem",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/",
+        "path": "/"
+      }
+    ],
+    "sources": ["."]
+  },
+  {
+    "id": "butanol-calculator-reg",
+    "kind": "regression",
+    "base": "02f4f28e925afc73741d4ec8c368274eec1e098d",
+    "head": "c5af83784a2cab63bfea809feb051ecf920dcc1c",
+    "note": "label, button-name; 18-file optimisation pass; app may be served under a base path",
+    "repo": "freddysccheung-067/butanol-calculator",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/",
+        "path": "/"
+      }
+    ],
+    "sources": ["."]
+  },
+  {
+    "id": "butanol-calculator-ctl",
+    "kind": "control",
+    "base": "43a0be2785d38b37a08a10a054408f4fe3092355^",
+    "head": "43a0be2785d38b37a08a10a054408f4fe3092355",
+    "note": "perf: code-split + docs + CI deploy",
+    "repo": "freddysccheung-067/butanol-calculator",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/",
+        "path": "/"
+      }
+    ],
+    "sources": ["."]
+  },
+  {
+    "id": "garden-planner-reg",
+    "kind": "regression",
+    "base": "28f2fca9cdec0af7cf96420934ae425b3f65695e",
+    "head": "3ed4e6ef7ffa5a83a4ba0e2eb8548e7dc50a766f",
+    "note": "button-name; also labels SeedBank edit button (had emoji text)",
+    "repo": "Cehir/garden-planner",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/",
+        "path": "/"
+      }
+    ],
+    "sources": ["."]
+  },
+  {
+    "id": "garden-planner-ctl",
+    "kind": "control",
+    "base": "2ef272c6524a6bd2aad87accc31d83850d326e34^",
+    "head": "2ef272c6524a6bd2aad87accc31d83850d326e34",
+    "note": "fix: memoize buildTargets() with useMemo in Diary component",
+    "repo": "Cehir/garden-planner",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/",
+        "path": "/"
+      }
+    ],
+    "sources": ["."]
+  },
+  {
+    "id": "portfolio-website-reg",
+    "kind": "regression",
+    "base": "4606d56d981c5e0747baea627d5aebca753e9f5a",
+    "head": "0ca801f1f123f4a2441bea1528581acc2051546e",
+    "note": "nested-interactive; single file; also removes keyboard handler",
+    "repo": "Youssef-Errachid/portfolio-website",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/",
+        "path": "/"
+      }
+    ],
+    "sources": ["."]
+  },
+  {
+    "id": "portfolio-website-ctl",
+    "kind": "control",
+    "base": "7e82a1b8dcdcf6eb5a65f711a675ff1f58828afb^",
+    "head": "7e82a1b8dcdcf6eb5a65f711a675ff1f58828afb",
+    "note": "perf(background): pause parallax loop when idle",
+    "repo": "Youssef-Errachid/portfolio-website",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/",
+        "path": "/"
+      }
+    ],
+    "sources": ["."]
+  },
+  {
+    "id": "acs_chennai-reg",
+    "kind": "regression",
+    "base": "1b3e7d843cb7cbddf6c3c5340265cf2f38df2a17",
+    "head": "65975d5305fd990fd82198c11212479d14446b6d",
+    "note": "color-contrast; portal and backend changes too; public pages need no backend (assumed)",
+    "repo": "adithya300800/ACS_Chennai",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/",
+        "path": "/"
+      },
+      {
+        "name": "/about",
+        "path": "/about"
+      }
+    ],
+    "sources": ["."]
+  },
+  {
+    "id": "acs_chennai-ctl",
+    "kind": "control",
+    "base": "5de03e823a5553841b98b74ef360aba5784c8f0d^",
+    "head": "5de03e823a5553841b98b74ef360aba5784c8f0d",
+    "note": "fix(boq): expose blockers and refuse empty exports",
+    "repo": "adithya300800/ACS_Chennai",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/",
+        "path": "/"
+      },
+      {
+        "name": "/about",
+        "path": "/about"
+      }
+    ],
+    "sources": ["."]
+  },
+  {
+    "id": "unito-human-computer-int-reg",
+    "kind": "regression",
+    "base": "6aafe762a7fe9ae4b07e8df5700843fc15da8ed8",
+    "head": "95fe3277734c10d9e9ac9559757ae113abc88b00",
+    "note": "link-name; also breadcrumbs and error handling; uses rolldown-vite alias",
+    "repo": "Seintian/unito-human-computer-interaction-25-26",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/",
+        "path": "/"
+      }
+    ],
+    "sources": ["."]
+  },
+  {
+    "id": "unito-human-computer-int-ctl",
+    "kind": "control",
+    "base": "c2419a2d0107c5941ddf64acb4ebd876716d0491^",
+    "head": "c2419a2d0107c5941ddf64acb4ebd876716d0491",
+    "note": "feat: Increment font weight of Social4School subtitle",
+    "repo": "Seintian/unito-human-computer-interaction-25-26",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/",
+        "path": "/"
+      }
+    ],
+    "sources": ["."]
+  },
+  {
+    "id": "dev-portfolio-reg",
+    "kind": "regression",
+    "base": "e6e3ac49ea1a0bf7c76f343f1542ad552b97ca41",
+    "head": "a566e7e451f1db918e8efea46743125eb87cfa3b",
+    "note": "label; small",
+    "repo": "BeeBoo175/dev-portfolio",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/studio",
+        "path": "/studio"
+      }
+    ],
+    "sources": ["."]
+  },
+  {
+    "id": "dev-portfolio-ctl",
+    "kind": "control",
+    "base": "e4a5644d545e1d3ef7682dd52e16e6a5cd88a941^",
+    "head": "e4a5644d545e1d3ef7682dd52e16e6a5cd88a941",
+    "note": "feat(galaxy): add invisible raycast hitboxes to improve celestial selection",
+    "repo": "BeeBoo175/dev-portfolio",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/studio",
+        "path": "/studio"
+      }
+    ],
+    "sources": ["."]
+  },
+  {
+    "id": "merath-website-reg",
+    "kind": "regression",
+    "base": "6c870660c6a8a06bb18410406ca9d34dd5e42c31",
+    "head": "7c2ebef5ae0a8b632f37cf972e299be98ff1ce32",
+    "note": "button-name; 43 files of bug fixes",
+    "repo": "karim1safan/merath-website",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/daily",
+        "path": "/daily"
+      }
+    ],
+    "sources": ["."]
+  },
+  {
+    "id": "merath-website-ctl",
+    "kind": "control",
+    "base": "b280fd52422c03e5ac9f20a77198b5156f0e77f1^",
+    "head": "b280fd52422c03e5ac9f20a77198b5156f0e77f1",
+    "note": "style: improve badge layout and wrapping behavior in personality pages",
+    "repo": "karim1safan/merath-website",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/daily",
+        "path": "/daily"
+      }
+    ],
+    "sources": ["."]
+  },
+  {
+    "id": "little-mathematician-rea-reg",
+    "kind": "regression",
+    "base": "c8ea30c33b5bd077d746700ef67d5f452cbaa7e5",
+    "head": "3bf0ff1e6ef6e44b87dab7dee06ff275ef323d20",
+    "note": "button-name; 58-file commit; control is a test-runner migration",
+    "repo": "LukaszGrela/little-mathematician-reacjs",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/",
+        "path": "/"
+      }
+    ],
+    "sources": ["."]
+  },
+  {
+    "id": "little-mathematician-rea-ctl",
+    "kind": "control",
+    "base": "5ee1437d35a0d60246c6ed6cb9372c0f24e25665^",
+    "head": "5ee1437d35a0d60246c6ed6cb9372c0f24e25665",
+    "note": "Migrate tests to vitest (#15)",
+    "repo": "LukaszGrela/little-mathematician-reacjs",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/",
+        "path": "/"
+      }
+    ],
+    "sources": ["."]
+  },
+  {
+    "id": "trip-planner-reg",
+    "kind": "regression",
+    "base": "16b8a44b7f2dfcc9cc3cd11d3de957bf4cd44999",
+    "head": "33579d107844eaf479b5fc9aff5314b78a0796a7",
+    "note": "select-name; 39-file feature commit; README mentions a local server, check it renders without",
+    "repo": "romiiali/trip-planner",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/",
+        "path": "/"
+      }
+    ],
+    "sources": ["."]
+  },
+  {
+    "id": "trip-planner-ctl",
+    "kind": "control",
+    "base": "33579d107844eaf479b5fc9aff5314b78a0796a7^",
+    "head": "33579d107844eaf479b5fc9aff5314b78a0796a7",
+    "note": "added fixes",
+    "repo": "romiiali/trip-planner",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/",
+        "path": "/"
+      }
+    ],
+    "sources": ["."]
+  },
+  {
+    "id": "react-final-project-reg",
+    "kind": "regression",
+    "base": "87b1a8fbc97f201b2bae46dc93ad8944fe3c23a4",
+    "head": "6e53612bd6408f6ac377ca0e909b73e39d270e3e",
+    "note": "color-contrast; also layout changes",
+    "repo": "maksym-kovalchuk-ThePolarLeo/react-final-project",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/",
+        "path": "/"
+      }
+    ],
+    "sources": ["."]
+  },
+  {
+    "id": "react-final-project-ctl",
+    "kind": "control",
+    "base": "8c3445d32160a16c49e64714889a17f70d06ee8f^",
+    "head": "8c3445d32160a16c49e64714889a17f70d06ee8f",
+    "note": "style: align native form controls and scrollbars with light and dark color-scheme",
+    "repo": "maksym-kovalchuk-ThePolarLeo/react-final-project",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/",
+        "path": "/"
+      }
+    ],
+    "sources": ["."]
+  },
+  {
+    "id": "the-omk-office-v1-jaas-l-reg",
+    "kind": "regression",
+    "base": "bb56271fea5d70fe186371162305b6becc364824",
+    "head": "d527f035e04d1b56d7fff0cd9c8e4178ca7119c9",
+    "note": "button-name; LCP and TS changes",
+    "repo": "Amdkn/The-OMK-Office-V1-JaaS-Landing-Site-Web",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/",
+        "path": "/"
+      }
+    ],
+    "sources": ["."]
+  },
+  {
+    "id": "the-omk-office-v1-jaas-l-ctl",
+    "kind": "control",
+    "base": "df782981535bf467f44d0541a74d491d5c1378a8^",
+    "head": "df782981535bf467f44d0541a74d491d5c1378a8",
+    "note": "fix(layout): enable universal sidebar overlay and backdrop on home and pole views",
+    "repo": "Amdkn/The-OMK-Office-V1-JaaS-Landing-Site-Web",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/",
+        "path": "/"
+      }
+    ],
+    "sources": ["."]
+  }
+]

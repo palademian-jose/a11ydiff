@@ -1,0 +1,44 @@
+{
+  "id": "trip-planner-ctl",
+  "kind": "control",
+  "repo": "romiiali/trip-planner",
+  "base": "33579d107844eaf479b5fc9aff5314b78a0796a7^",
+  "head": "33579d107844eaf479b5fc9aff5314b78a0796a7",
+  "seconds": 0,
+  "counts": {
+    "base": 9,
+    "base2": 9,
+    "head": 9
+  },
+  "located": {
+    "base": 9,
+    "head": 9
+  },
+  "changed": {},
+  "matchers": {
+    "rule-count": {
+      "flaky": [],
+      "added": []
+    },
+    "selector": {
+      "flaky": [],
+      "added": []
+    },
+    "html-hash": {
+      "flaky": [],
+      "added": []
+    },
+    "dom-similarity": {
+      "flaky": [],
+      "added": []
+    },
+    "dom-similarity-strict": {
+      "flaky": [],
+      "added": []
+    },
+    "source": {
+      "flaky": [],
+      "added": []
+    }
+  }
+}

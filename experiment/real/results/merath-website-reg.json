@@ -1,0 +1,82 @@
+{
+  "id": "merath-website-reg",
+  "kind": "regression",
+  "repo": "karim1safan/merath-website",
+  "base": "6c870660c6a8a06bb18410406ca9d34dd5e42c31",
+  "head": "7c2ebef5ae0a8b632f37cf972e299be98ff1ce32",
+  "seconds": 0,
+  "counts": {
+    "base": 0,
+    "base2": 0,
+    "head": 0
+  },
+  "located": {
+    "base": 0,
+    "head": 0
+  },
+  "changed": {
+    "src/App.jsx": [
+      3, 5, 6, 20, 21, 23, 24, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52,
+      53, 54, 55, 56, 57, 58, 59
+    ],
+    "src/assets/react.svg": [1],
+    "src/assets/vite.svg": [1],
+    "src/components/common/Card.jsx": [14, 15, 18, 19, 0, 1],
+    "src/components/layout/Navbar.jsx": [2, 18, 19, 56, 57, 102, 103],
+    "src/components/quiz/ShareCard.jsx": [135],
+    "src/constants/index.js": [1, 6, 7, 17, 18, 20, 21, 96, 97, 0],
+    "src/context/ThemeContext.jsx": [1, 2, 3, 0],
+    "src/data/gharib-alquran.json": [0, 1],
+    "src/data/personalities/al-bukhari.md": [27, 0, 1],
+    "src/hooks/useDailyVerse.js": [2, 6, 7, 20, 26, 27, 29, 30, 34, 39, 41, 42, 43, 44, 45],
+    "src/hooks/useDuasQuiz.js": [51],
+    "src/hooks/useFridayReminder.js": [1, 0],
+    "src/hooks/useQuizApi.js": [24, 25, 26, 29, 30, 75, 0, 1],
+    "src/hooks/useTheme.js": [2],
+    "src/layouts/MainLayout.jsx": [7, 8, 9, 0, 1],
+    "src/pages/BookmarksPage.jsx": [4, 5, 22, 114, 118, 119, 130],
+    "src/pages/DailyChallengePage.jsx": [254, 258, 259],
+    "src/pages/DuasQuizPage.jsx": [126, 130, 131, 170, 174, 175, 0, 1],
+    "src/pages/HadithQuizPage.jsx": [126, 130, 131, 170, 174, 175],
+    "src/pages/HomePage.jsx": [32, 284, 285],
+    "src/pages/NamesQuizPage.jsx": [126, 130, 131, 170, 174, 175, 0, 1],
+    "src/pages/PersonalitiesPage.jsx": [79, 80],
+    "src/pages/PersonalityDetailPage.jsx": [4, 5, 30, 38],
+    "src/pages/QuizPage.jsx": [2, 16, 17, 21, 23, 54, 60, 125, 126, 127, 129, 141, 145, 146, 197, 201, 202],
+    "src/pages/QuranExplorerPage.jsx": [62, 63],
+    "src/pages/QuranQuizPage.jsx": [126, 130, 131, 170, 174, 175],
+    "src/pages/QuranSurahPage.jsx": [
+      4, 5, 16, 25, 26, 27, 28, 29, 30, 31, 33, 36, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 51, 83, 114,
+      124
+    ],
+    "src/pages/ResultPage.jsx": [44],
+    "src/pages/ReviewPage.jsx": [124, 128, 129],
+    "src/pages/SearchPage.jsx": [6, 48, 70, 71, 0, 1]
+  },
+  "matchers": {
+    "rule-count": {
+      "flaky": [],
+      "added": []
+    },
+    "selector": {
+      "flaky": [],
+      "added": []
+    },
+    "html-hash": {
+      "flaky": [],
+      "added": []
+    },
+    "dom-similarity": {
+      "flaky": [],
+      "added": []
+    },
+    "dom-similarity-strict": {
+      "flaky": [],
+      "added": []
+    },
+    "source": {
+      "flaky": [],
+      "added": []
+    }
+  }
+}

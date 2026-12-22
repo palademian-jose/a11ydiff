@@ -1,0 +1,811 @@
+{
+  "id": "glaive-character-builder-reg",
+  "kind": "regression",
+  "repo": "gbbeason-hub/glaive-character-builder",
+  "base": "9f96c785564469ce2115a13acab3e115f8d48bd4",
+  "head": "3f206aedcd62b7ae9d3a3785a4f60dba9b38b17b",
+  "seconds": 0,
+  "counts": {
+    "base": 0,
+    "base2": 0,
+    "head": 14
+  },
+  "located": {
+    "base": 0,
+    "head": 14
+  },
+  "changed": {
+    "src/AncestryCard.tsx": [113, 114],
+    "src/App.tsx": [905, 906, 907, 918, 975, 1039, 1040, 1041, 1110, 1111],
+    "src/MutationsCard.tsx": [54, 55, 88, 89],
+    "src/index.css": [226, 227]
+  },
+  "matchers": {
+    "rule-count": {
+      "flaky": [],
+      "added": [
+        {
+          "state": "/",
+          "rule": "label",
+          "selector": ".input-tall",
+          "src": "src/App.tsx:906:17",
+          "chain": ["src/main.tsx:8:5 (App)"],
+          "html": "<input class=\"input-tall mb-2\" type=\"text\" value=\"Glaive Hero\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "select-name",
+          "selector": ".flex-1.form-group > select",
+          "src": "src/App.tsx:918:17",
+          "chain": ["src/main.tsx:8:5 (App)"],
+          "html": "<select>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "select-name",
+          "selector": ".attribute-field:nth-child(1) > select",
+          "src": "src/App.tsx:975:19",
+          "chain": ["src/main.tsx:8:5 (App)"],
+          "html": "<select><option value=\"3\">+3</option><option value=\"2\">+2</option><option value=\"1\">+1</option><option value=\"0\">+0</option></select>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "select-name",
+          "selector": ".attribute-field:nth-child(2) > select",
+          "src": "src/App.tsx:975:19",
+          "chain": ["src/main.tsx:8:5 (App)"],
+          "html": "<select><option value=\"3\">+3</option><option value=\"2\">+2</option><option value=\"1\">+1</option><option value=\"0\">+0</option></select>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "select-name",
+          "selector": ".attribute-field:nth-child(3) > select",
+          "src": "src/App.tsx:975:19",
+          "chain": ["src/main.tsx:8:5 (App)"],
+          "html": "<select><option value=\"3\">+3</option><option value=\"2\">+2</option><option value=\"1\">+1</option><option value=\"0\">+0</option></select>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "select-name",
+          "selector": ".attribute-field:nth-child(4) > select",
+          "src": "src/App.tsx:975:19",
+          "chain": ["src/main.tsx:8:5 (App)"],
+          "html": "<select><option value=\"3\">+3</option><option value=\"2\">+2</option><option value=\"1\">+1</option><option value=\"0\">+0</option></select>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "select-name",
+          "selector": ".card-panel:nth-child(4) > .form-group > select",
+          "src": "src/AncestryCard.tsx:104:11",
+          "chain": ["src/App.tsx:991:11 (AncestryCard)", "src/main.tsx:8:5 (App)"],
+          "html": "<select>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "select-name",
+          "selector": ".form-group:nth-child(1) > .form-select-spacing",
+          "src": "src/App.tsx:1040:19",
+          "chain": ["src/main.tsx:8:5 (App)"],
+          "html": "<select class=\"form-select-spacing\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "select-name",
+          "selector": ".form-group:nth-child(2) > .form-select-spacing",
+          "src": "src/App.tsx:1040:19",
+          "chain": ["src/main.tsx:8:5 (App)"],
+          "html": "<select class=\"form-select-spacing\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "select-name",
+          "selector": ".form-group:nth-child(3) > .form-select-spacing",
+          "src": "src/App.tsx:1040:19",
+          "chain": ["src/main.tsx:8:5 (App)"],
+          "html": "<select class=\"form-select-spacing\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "select-name",
+          "selector": ".form-group:nth-child(4) > .form-select-spacing",
+          "src": "src/App.tsx:1040:19",
+          "chain": ["src/main.tsx:8:5 (App)"],
+          "html": "<select class=\"form-select-spacing\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "select-name",
+          "selector": ".form-group:nth-child(5) > .form-select-spacing",
+          "src": "src/App.tsx:1040:19",
+          "chain": ["src/main.tsx:8:5 (App)"],
+          "html": "<select class=\"form-select-spacing\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "select-name",
+          "selector": ".bond-select-input",
+          "src": "src/App.tsx:1101:17",
+          "chain": ["src/main.tsx:8:5 (App)"],
+          "html": "<select class=\"bond-select-input\" style=\"flex: 2 1 0%;\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "select-name",
+          "selector": ".card-panel:nth-child(9) > div > div > .form-select-spacing",
+          "src": "src/MutationsCard.tsx:50:11",
+          "chain": ["src/App.tsx:1158:11 (MutationsCard)", "src/main.tsx:8:5 (App)"],
+          "html": "<select class=\"form-select-spacing\" style=\"margin-bottom: 0px;\"><option value=\"0\">0</option><option value=\"1\">1</option><option value=\"2\">2</option><option valu",
+          "onChangedLine": true
+        }
+      ]
+    },
+    "selector": {
+      "flaky": [],
+      "added": [
+        {
+          "state": "/",
+          "rule": "label",
+          "selector": ".input-tall",
+          "src": "src/App.tsx:906:17",
+          "chain": ["src/main.tsx:8:5 (App)"],
+          "html": "<input class=\"input-tall mb-2\" type=\"text\" value=\"Glaive Hero\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "select-name",
+          "selector": ".flex-1.form-group > select",
+          "src": "src/App.tsx:918:17",
+          "chain": ["src/main.tsx:8:5 (App)"],
+          "html": "<select>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "select-name",
+          "selector": ".attribute-field:nth-child(1) > select",
+          "src": "src/App.tsx:975:19",
+          "chain": ["src/main.tsx:8:5 (App)"],
+          "html": "<select><option value=\"3\">+3</option><option value=\"2\">+2</option><option value=\"1\">+1</option><option value=\"0\">+0</option></select>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "select-name",
+          "selector": ".attribute-field:nth-child(2) > select",
+          "src": "src/App.tsx:975:19",
+          "chain": ["src/main.tsx:8:5 (App)"],
+          "html": "<select><option value=\"3\">+3</option><option value=\"2\">+2</option><option value=\"1\">+1</option><option value=\"0\">+0</option></select>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "select-name",
+          "selector": ".attribute-field:nth-child(3) > select",
+          "src": "src/App.tsx:975:19",
+          "chain": ["src/main.tsx:8:5 (App)"],
+          "html": "<select><option value=\"3\">+3</option><option value=\"2\">+2</option><option value=\"1\">+1</option><option value=\"0\">+0</option></select>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "select-name",
+          "selector": ".attribute-field:nth-child(4) > select",
+          "src": "src/App.tsx:975:19",
+          "chain": ["src/main.tsx:8:5 (App)"],
+          "html": "<select><option value=\"3\">+3</option><option value=\"2\">+2</option><option value=\"1\">+1</option><option value=\"0\">+0</option></select>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "select-name",
+          "selector": ".card-panel:nth-child(4) > .form-group > select",
+          "src": "src/AncestryCard.tsx:104:11",
+          "chain": ["src/App.tsx:991:11 (AncestryCard)", "src/main.tsx:8:5 (App)"],
+          "html": "<select>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "select-name",
+          "selector": ".form-group:nth-child(1) > .form-select-spacing",
+          "src": "src/App.tsx:1040:19",
+          "chain": ["src/main.tsx:8:5 (App)"],
+          "html": "<select class=\"form-select-spacing\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "select-name",
+          "selector": ".form-group:nth-child(2) > .form-select-spacing",
+          "src": "src/App.tsx:1040:19",
+          "chain": ["src/main.tsx:8:5 (App)"],
+          "html": "<select class=\"form-select-spacing\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "select-name",
+          "selector": ".form-group:nth-child(3) > .form-select-spacing",
+          "src": "src/App.tsx:1040:19",
+          "chain": ["src/main.tsx:8:5 (App)"],
+          "html": "<select class=\"form-select-spacing\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "select-name",
+          "selector": ".form-group:nth-child(4) > .form-select-spacing",
+          "src": "src/App.tsx:1040:19",
+          "chain": ["src/main.tsx:8:5 (App)"],
+          "html": "<select class=\"form-select-spacing\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "select-name",
+          "selector": ".form-group:nth-child(5) > .form-select-spacing",
+          "src": "src/App.tsx:1040:19",
+          "chain": ["src/main.tsx:8:5 (App)"],
+          "html": "<select class=\"form-select-spacing\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "select-name",
+          "selector": ".bond-select-input",
+          "src": "src/App.tsx:1101:17",
+          "chain": ["src/main.tsx:8:5 (App)"],
+          "html": "<select class=\"bond-select-input\" style=\"flex: 2 1 0%;\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "select-name",
+          "selector": ".card-panel:nth-child(9) > div > div > .form-select-spacing",
+          "src": "src/MutationsCard.tsx:50:11",
+          "chain": ["src/App.tsx:1158:11 (MutationsCard)", "src/main.tsx:8:5 (App)"],
+          "html": "<select class=\"form-select-spacing\" style=\"margin-bottom: 0px;\"><option value=\"0\">0</option><option value=\"1\">1</option><option value=\"2\">2</option><option valu",
+          "onChangedLine": true
+        }
+      ]
+    },
+    "html-hash": {
+      "flaky": [],
+      "added": [
+        {
+          "state": "/",
+          "rule": "label",
+          "selector": ".input-tall",
+          "src": "src/App.tsx:906:17",
+          "chain": ["src/main.tsx:8:5 (App)"],
+          "html": "<input class=\"input-tall mb-2\" type=\"text\" value=\"Glaive Hero\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "select-name",
+          "selector": ".flex-1.form-group > select",
+          "src": "src/App.tsx:918:17",
+          "chain": ["src/main.tsx:8:5 (App)"],
+          "html": "<select>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "select-name",
+          "selector": ".attribute-field:nth-child(1) > select",
+          "src": "src/App.tsx:975:19",
+          "chain": ["src/main.tsx:8:5 (App)"],
+          "html": "<select><option value=\"3\">+3</option><option value=\"2\">+2</option><option value=\"1\">+1</option><option value=\"0\">+0</option></select>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "select-name",
+          "selector": ".attribute-field:nth-child(2) > select",
+          "src": "src/App.tsx:975:19",
+          "chain": ["src/main.tsx:8:5 (App)"],
+          "html": "<select><option value=\"3\">+3</option><option value=\"2\">+2</option><option value=\"1\">+1</option><option value=\"0\">+0</option></select>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "select-name",
+          "selector": ".attribute-field:nth-child(3) > select",
+          "src": "src/App.tsx:975:19",
+          "chain": ["src/main.tsx:8:5 (App)"],
+          "html": "<select><option value=\"3\">+3</option><option value=\"2\">+2</option><option value=\"1\">+1</option><option value=\"0\">+0</option></select>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "select-name",
+          "selector": ".attribute-field:nth-child(4) > select",
+          "src": "src/App.tsx:975:19",
+          "chain": ["src/main.tsx:8:5 (App)"],
+          "html": "<select><option value=\"3\">+3</option><option value=\"2\">+2</option><option value=\"1\">+1</option><option value=\"0\">+0</option></select>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "select-name",
+          "selector": ".card-panel:nth-child(4) > .form-group > select",
+          "src": "src/AncestryCard.tsx:104:11",
+          "chain": ["src/App.tsx:991:11 (AncestryCard)", "src/main.tsx:8:5 (App)"],
+          "html": "<select>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "select-name",
+          "selector": ".form-group:nth-child(1) > .form-select-spacing",
+          "src": "src/App.tsx:1040:19",
+          "chain": ["src/main.tsx:8:5 (App)"],
+          "html": "<select class=\"form-select-spacing\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "select-name",
+          "selector": ".form-group:nth-child(2) > .form-select-spacing",
+          "src": "src/App.tsx:1040:19",
+          "chain": ["src/main.tsx:8:5 (App)"],
+          "html": "<select class=\"form-select-spacing\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "select-name",
+          "selector": ".form-group:nth-child(3) > .form-select-spacing",
+          "src": "src/App.tsx:1040:19",
+          "chain": ["src/main.tsx:8:5 (App)"],
+          "html": "<select class=\"form-select-spacing\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "select-name",
+          "selector": ".form-group:nth-child(4) > .form-select-spacing",
+          "src": "src/App.tsx:1040:19",
+          "chain": ["src/main.tsx:8:5 (App)"],
+          "html": "<select class=\"form-select-spacing\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "select-name",
+          "selector": ".form-group:nth-child(5) > .form-select-spacing",
+          "src": "src/App.tsx:1040:19",
+          "chain": ["src/main.tsx:8:5 (App)"],
+          "html": "<select class=\"form-select-spacing\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "select-name",
+          "selector": ".bond-select-input",
+          "src": "src/App.tsx:1101:17",
+          "chain": ["src/main.tsx:8:5 (App)"],
+          "html": "<select class=\"bond-select-input\" style=\"flex: 2 1 0%;\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "select-name",
+          "selector": ".card-panel:nth-child(9) > div > div > .form-select-spacing",
+          "src": "src/MutationsCard.tsx:50:11",
+          "chain": ["src/App.tsx:1158:11 (MutationsCard)", "src/main.tsx:8:5 (App)"],
+          "html": "<select class=\"form-select-spacing\" style=\"margin-bottom: 0px;\"><option value=\"0\">0</option><option value=\"1\">1</option><option value=\"2\">2</option><option valu",
+          "onChangedLine": true
+        }
+      ]
+    },
+    "dom-similarity": {
+      "flaky": [],
+      "added": [
+        {
+          "state": "/",
+          "rule": "label",
+          "selector": ".input-tall",
+          "src": "src/App.tsx:906:17",
+          "chain": ["src/main.tsx:8:5 (App)"],
+          "html": "<input class=\"input-tall mb-2\" type=\"text\" value=\"Glaive Hero\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "select-name",
+          "selector": ".flex-1.form-group > select",
+          "src": "src/App.tsx:918:17",
+          "chain": ["src/main.tsx:8:5 (App)"],
+          "html": "<select>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "select-name",
+          "selector": ".attribute-field:nth-child(1) > select",
+          "src": "src/App.tsx:975:19",
+          "chain": ["src/main.tsx:8:5 (App)"],
+          "html": "<select><option value=\"3\">+3</option><option value=\"2\">+2</option><option value=\"1\">+1</option><option value=\"0\">+0</option></select>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "select-name",
+          "selector": ".attribute-field:nth-child(2) > select",
+          "src": "src/App.tsx:975:19",
+          "chain": ["src/main.tsx:8:5 (App)"],
+          "html": "<select><option value=\"3\">+3</option><option value=\"2\">+2</option><option value=\"1\">+1</option><option value=\"0\">+0</option></select>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "select-name",
+          "selector": ".attribute-field:nth-child(3) > select",
+          "src": "src/App.tsx:975:19",
+          "chain": ["src/main.tsx:8:5 (App)"],
+          "html": "<select><option value=\"3\">+3</option><option value=\"2\">+2</option><option value=\"1\">+1</option><option value=\"0\">+0</option></select>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "select-name",
+          "selector": ".attribute-field:nth-child(4) > select",
+          "src": "src/App.tsx:975:19",
+          "chain": ["src/main.tsx:8:5 (App)"],
+          "html": "<select><option value=\"3\">+3</option><option value=\"2\">+2</option><option value=\"1\">+1</option><option value=\"0\">+0</option></select>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "select-name",
+          "selector": ".card-panel:nth-child(4) > .form-group > select",
+          "src": "src/AncestryCard.tsx:104:11",
+          "chain": ["src/App.tsx:991:11 (AncestryCard)", "src/main.tsx:8:5 (App)"],
+          "html": "<select>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "select-name",
+          "selector": ".form-group:nth-child(1) > .form-select-spacing",
+          "src": "src/App.tsx:1040:19",
+          "chain": ["src/main.tsx:8:5 (App)"],
+          "html": "<select class=\"form-select-spacing\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "select-name",
+          "selector": ".form-group:nth-child(2) > .form-select-spacing",
+          "src": "src/App.tsx:1040:19",
+          "chain": ["src/main.tsx:8:5 (App)"],
+          "html": "<select class=\"form-select-spacing\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "select-name",
+          "selector": ".form-group:nth-child(3) > .form-select-spacing",
+          "src": "src/App.tsx:1040:19",
+          "chain": ["src/main.tsx:8:5 (App)"],
+          "html": "<select class=\"form-select-spacing\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "select-name",
+          "selector": ".form-group:nth-child(4) > .form-select-spacing",
+          "src": "src/App.tsx:1040:19",
+          "chain": ["src/main.tsx:8:5 (App)"],
+          "html": "<select class=\"form-select-spacing\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "select-name",
+          "selector": ".form-group:nth-child(5) > .form-select-spacing",
+          "src": "src/App.tsx:1040:19",
+          "chain": ["src/main.tsx:8:5 (App)"],
+          "html": "<select class=\"form-select-spacing\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "select-name",
+          "selector": ".bond-select-input",
+          "src": "src/App.tsx:1101:17",
+          "chain": ["src/main.tsx:8:5 (App)"],
+          "html": "<select class=\"bond-select-input\" style=\"flex: 2 1 0%;\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "select-name",
+          "selector": ".card-panel:nth-child(9) > div > div > .form-select-spacing",
+          "src": "src/MutationsCard.tsx:50:11",
+          "chain": ["src/App.tsx:1158:11 (MutationsCard)", "src/main.tsx:8:5 (App)"],
+          "html": "<select class=\"form-select-spacing\" style=\"margin-bottom: 0px;\"><option value=\"0\">0</option><option value=\"1\">1</option><option value=\"2\">2</option><option valu",
+          "onChangedLine": true
+        }
+      ]
+    },
+    "dom-similarity-strict": {
+      "flaky": [],
+      "added": [
+        {
+          "state": "/",
+          "rule": "label",
+          "selector": ".input-tall",
+          "src": "src/App.tsx:906:17",
+          "chain": ["src/main.tsx:8:5 (App)"],
+          "html": "<input class=\"input-tall mb-2\" type=\"text\" value=\"Glaive Hero\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "select-name",
+          "selector": ".flex-1.form-group > select",
+          "src": "src/App.tsx:918:17",
+          "chain": ["src/main.tsx:8:5 (App)"],
+          "html": "<select>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "select-name",
+          "selector": ".attribute-field:nth-child(1) > select",
+          "src": "src/App.tsx:975:19",
+          "chain": ["src/main.tsx:8:5 (App)"],
+          "html": "<select><option value=\"3\">+3</option><option value=\"2\">+2</option><option value=\"1\">+1</option><option value=\"0\">+0</option></select>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "select-name",
+          "selector": ".attribute-field:nth-child(2) > select",
+          "src": "src/App.tsx:975:19",
+          "chain": ["src/main.tsx:8:5 (App)"],
+          "html": "<select><option value=\"3\">+3</option><option value=\"2\">+2</option><option value=\"1\">+1</option><option value=\"0\">+0</option></select>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "select-name",
+          "selector": ".attribute-field:nth-child(3) > select",
+          "src": "src/App.tsx:975:19",
+          "chain": ["src/main.tsx:8:5 (App)"],
+          "html": "<select><option value=\"3\">+3</option><option value=\"2\">+2</option><option value=\"1\">+1</option><option value=\"0\">+0</option></select>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "select-name",
+          "selector": ".attribute-field:nth-child(4) > select",
+          "src": "src/App.tsx:975:19",
+          "chain": ["src/main.tsx:8:5 (App)"],
+          "html": "<select><option value=\"3\">+3</option><option value=\"2\">+2</option><option value=\"1\">+1</option><option value=\"0\">+0</option></select>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "select-name",
+          "selector": ".card-panel:nth-child(4) > .form-group > select",
+          "src": "src/AncestryCard.tsx:104:11",
+          "chain": ["src/App.tsx:991:11 (AncestryCard)", "src/main.tsx:8:5 (App)"],
+          "html": "<select>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "select-name",
+          "selector": ".form-group:nth-child(1) > .form-select-spacing",
+          "src": "src/App.tsx:1040:19",
+          "chain": ["src/main.tsx:8:5 (App)"],
+          "html": "<select class=\"form-select-spacing\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "select-name",
+          "selector": ".form-group:nth-child(2) > .form-select-spacing",
+          "src": "src/App.tsx:1040:19",
+          "chain": ["src/main.tsx:8:5 (App)"],
+          "html": "<select class=\"form-select-spacing\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "select-name",
+          "selector": ".form-group:nth-child(3) > .form-select-spacing",
+          "src": "src/App.tsx:1040:19",
+          "chain": ["src/main.tsx:8:5 (App)"],
+          "html": "<select class=\"form-select-spacing\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "select-name",
+          "selector": ".form-group:nth-child(4) > .form-select-spacing",
+          "src": "src/App.tsx:1040:19",
+          "chain": ["src/main.tsx:8:5 (App)"],
+          "html": "<select class=\"form-select-spacing\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "select-name",
+          "selector": ".form-group:nth-child(5) > .form-select-spacing",
+          "src": "src/App.tsx:1040:19",
+          "chain": ["src/main.tsx:8:5 (App)"],
+          "html": "<select class=\"form-select-spacing\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "select-name",
+          "selector": ".bond-select-input",
+          "src": "src/App.tsx:1101:17",
+          "chain": ["src/main.tsx:8:5 (App)"],
+          "html": "<select class=\"bond-select-input\" style=\"flex: 2 1 0%;\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "select-name",
+          "selector": ".card-panel:nth-child(9) > div > div > .form-select-spacing",
+          "src": "src/MutationsCard.tsx:50:11",
+          "chain": ["src/App.tsx:1158:11 (MutationsCard)", "src/main.tsx:8:5 (App)"],
+          "html": "<select class=\"form-select-spacing\" style=\"margin-bottom: 0px;\"><option value=\"0\">0</option><option value=\"1\">1</option><option value=\"2\">2</option><option valu",
+          "onChangedLine": true
+        }
+      ]
+    },
+    "source": {
+      "flaky": [],
+      "added": [
+        {
+          "state": "/",
+          "rule": "label",
+          "selector": ".input-tall",
+          "src": "src/App.tsx:906:17",
+          "chain": ["src/main.tsx:8:5 (App)"],
+          "html": "<input class=\"input-tall mb-2\" type=\"text\" value=\"Glaive Hero\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "select-name",
+          "selector": ".flex-1.form-group > select",
+          "src": "src/App.tsx:918:17",
+          "chain": ["src/main.tsx:8:5 (App)"],
+          "html": "<select>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "select-name",
+          "selector": ".attribute-field:nth-child(1) > select",
+          "src": "src/App.tsx:975:19",
+          "chain": ["src/main.tsx:8:5 (App)"],
+          "html": "<select><option value=\"3\">+3</option><option value=\"2\">+2</option><option value=\"1\">+1</option><option value=\"0\">+0</option></select>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "select-name",
+          "selector": ".attribute-field:nth-child(2) > select",
+          "src": "src/App.tsx:975:19",
+          "chain": ["src/main.tsx:8:5 (App)"],
+          "html": "<select><option value=\"3\">+3</option><option value=\"2\">+2</option><option value=\"1\">+1</option><option value=\"0\">+0</option></select>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "select-name",
+          "selector": ".attribute-field:nth-child(3) > select",
+          "src": "src/App.tsx:975:19",
+          "chain": ["src/main.tsx:8:5 (App)"],
+          "html": "<select><option value=\"3\">+3</option><option value=\"2\">+2</option><option value=\"1\">+1</option><option value=\"0\">+0</option></select>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "select-name",
+          "selector": ".attribute-field:nth-child(4) > select",
+          "src": "src/App.tsx:975:19",
+          "chain": ["src/main.tsx:8:5 (App)"],
+          "html": "<select><option value=\"3\">+3</option><option value=\"2\">+2</option><option value=\"1\">+1</option><option value=\"0\">+0</option></select>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "select-name",
+          "selector": ".card-panel:nth-child(4) > .form-group > select",
+          "src": "src/AncestryCard.tsx:104:11",
+          "chain": ["src/App.tsx:991:11 (AncestryCard)", "src/main.tsx:8:5 (App)"],
+          "html": "<select>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "select-name",
+          "selector": ".form-group:nth-child(1) > .form-select-spacing",
+          "src": "src/App.tsx:1040:19",
+          "chain": ["src/main.tsx:8:5 (App)"],
+          "html": "<select class=\"form-select-spacing\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "select-name",
+          "selector": ".form-group:nth-child(2) > .form-select-spacing",
+          "src": "src/App.tsx:1040:19",
+          "chain": ["src/main.tsx:8:5 (App)"],
+          "html": "<select class=\"form-select-spacing\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "select-name",
+          "selector": ".form-group:nth-child(3) > .form-select-spacing",
+          "src": "src/App.tsx:1040:19",
+          "chain": ["src/main.tsx:8:5 (App)"],
+          "html": "<select class=\"form-select-spacing\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "select-name",
+          "selector": ".form-group:nth-child(4) > .form-select-spacing",
+          "src": "src/App.tsx:1040:19",
+          "chain": ["src/main.tsx:8:5 (App)"],
+          "html": "<select class=\"form-select-spacing\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "select-name",
+          "selector": ".form-group:nth-child(5) > .form-select-spacing",
+          "src": "src/App.tsx:1040:19",
+          "chain": ["src/main.tsx:8:5 (App)"],
+          "html": "<select class=\"form-select-spacing\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "select-name",
+          "selector": ".bond-select-input",
+          "src": "src/App.tsx:1101:17",
+          "chain": ["src/main.tsx:8:5 (App)"],
+          "html": "<select class=\"bond-select-input\" style=\"flex: 2 1 0%;\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "select-name",
+          "selector": ".card-panel:nth-child(9) > div > div > .form-select-spacing",
+          "src": "src/MutationsCard.tsx:50:11",
+          "chain": ["src/App.tsx:1158:11 (MutationsCard)", "src/main.tsx:8:5 (App)"],
+          "html": "<select class=\"form-select-spacing\" style=\"margin-bottom: 0px;\"><option value=\"0\">0</option><option value=\"1\">1</option><option value=\"2\">2</option><option valu",
+          "onChangedLine": true
+        }
+      ]
+    }
+  }
+}

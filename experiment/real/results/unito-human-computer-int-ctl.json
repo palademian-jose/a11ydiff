@@ -1,0 +1,44 @@
+{
+  "id": "unito-human-computer-int-ctl",
+  "kind": "control",
+  "repo": "Seintian/unito-human-computer-interaction-25-26",
+  "base": "c2419a2d0107c5941ddf64acb4ebd876716d0491^",
+  "head": "c2419a2d0107c5941ddf64acb4ebd876716d0491",
+  "seconds": 0,
+  "counts": {
+    "base": 7,
+    "base2": 7,
+    "head": 7
+  },
+  "located": {
+    "base": 7,
+    "head": 7
+  },
+  "changed": {},
+  "matchers": {
+    "rule-count": {
+      "flaky": [],
+      "added": []
+    },
+    "selector": {
+      "flaky": [],
+      "added": []
+    },
+    "html-hash": {
+      "flaky": [],
+      "added": []
+    },
+    "dom-similarity": {
+      "flaky": [],
+      "added": []
+    },
+    "dom-similarity-strict": {
+      "flaky": [],
+      "added": []
+    },
+    "source": {
+      "flaky": [],
+      "added": []
+    }
+  }
+}

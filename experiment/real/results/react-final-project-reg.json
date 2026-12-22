@@ -1,0 +1,112 @@
+{
+  "id": "react-final-project-reg",
+  "kind": "regression",
+  "repo": "maksym-kovalchuk-ThePolarLeo/react-final-project",
+  "base": "87b1a8fbc97f201b2bae46dc93ad8944fe3c23a4",
+  "head": "6e53612bd6408f6ac377ca0e909b73e39d270e3e",
+  "seconds": 0,
+  "counts": {
+    "base": 0,
+    "base2": 0,
+    "head": 1
+  },
+  "located": {
+    "base": 0,
+    "head": 1
+  },
+  "changed": {
+    "src/components/audit/AuditGapCard.tsx": [155],
+    "src/components/inspector/Inspector.tsx": [61],
+    "src/components/layout/AppLayout.tsx": [
+      13, 48, 49, 50, 51, 52, 53, 54, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 69, 70, 71, 72, 73, 74,
+      75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 90, 94
+    ],
+    "src/components/layout/NetworkSimControls.tsx": [53, 62, 74]
+  },
+  "matchers": {
+    "rule-count": {
+      "flaky": [],
+      "added": [
+        {
+          "state": "/",
+          "rule": "label-content-name-mismatch",
+          "selector": "button[aria-haspopup=\"dialog\"]",
+          "src": "src/components/layout/NetworkSimControls.tsx:48:7",
+          "chain": ["src/components/layout/AppLayout.tsx:103:13 (NetworkSimControls)"],
+          "html": "<button type=\"button\" aria-expanded=\"false\" aria-haspopup=\"dialog\" aria-label=\"Network simulation c...\" class=\"inline-flex items-ce...\">",
+          "onChangedLine": true
+        }
+      ]
+    },
+    "selector": {
+      "flaky": [],
+      "added": [
+        {
+          "state": "/",
+          "rule": "label-content-name-mismatch",
+          "selector": "button[aria-haspopup=\"dialog\"]",
+          "src": "src/components/layout/NetworkSimControls.tsx:48:7",
+          "chain": ["src/components/layout/AppLayout.tsx:103:13 (NetworkSimControls)"],
+          "html": "<button type=\"button\" aria-expanded=\"false\" aria-haspopup=\"dialog\" aria-label=\"Network simulation c...\" class=\"inline-flex items-ce...\">",
+          "onChangedLine": true
+        }
+      ]
+    },
+    "html-hash": {
+      "flaky": [],
+      "added": [
+        {
+          "state": "/",
+          "rule": "label-content-name-mismatch",
+          "selector": "button[aria-haspopup=\"dialog\"]",
+          "src": "src/components/layout/NetworkSimControls.tsx:48:7",
+          "chain": ["src/components/layout/AppLayout.tsx:103:13 (NetworkSimControls)"],
+          "html": "<button type=\"button\" aria-expanded=\"false\" aria-haspopup=\"dialog\" aria-label=\"Network simulation c...\" class=\"inline-flex items-ce...\">",
+          "onChangedLine": true
+        }
+      ]
+    },
+    "dom-similarity": {
+      "flaky": [],
+      "added": [
+        {
+          "state": "/",
+          "rule": "label-content-name-mismatch",
+          "selector": "button[aria-haspopup=\"dialog\"]",
+          "src": "src/components/layout/NetworkSimControls.tsx:48:7",
+          "chain": ["src/components/layout/AppLayout.tsx:103:13 (NetworkSimControls)"],
+          "html": "<button type=\"button\" aria-expanded=\"false\" aria-haspopup=\"dialog\" aria-label=\"Network simulation c...\" class=\"inline-flex items-ce...\">",
+          "onChangedLine": true
+        }
+      ]
+    },
+    "dom-similarity-strict": {
+      "flaky": [],
+      "added": [
+        {
+          "state": "/",
+          "rule": "label-content-name-mismatch",
+          "selector": "button[aria-haspopup=\"dialog\"]",
+          "src": "src/components/layout/NetworkSimControls.tsx:48:7",
+          "chain": ["src/components/layout/AppLayout.tsx:103:13 (NetworkSimControls)"],
+          "html": "<button type=\"button\" aria-expanded=\"false\" aria-haspopup=\"dialog\" aria-label=\"Network simulation c...\" class=\"inline-flex items-ce...\">",
+          "onChangedLine": true
+        }
+      ]
+    },
+    "source": {
+      "flaky": [],
+      "added": [
+        {
+          "state": "/",
+          "rule": "label-content-name-mismatch",
+          "selector": "button[aria-haspopup=\"dialog\"]",
+          "src": "src/components/layout/NetworkSimControls.tsx:48:7",
+          "chain": ["src/components/layout/AppLayout.tsx:103:13 (NetworkSimControls)"],
+          "html": "<button type=\"button\" aria-expanded=\"false\" aria-haspopup=\"dialog\" aria-label=\"Network simulation c...\" class=\"inline-flex items-ce...\">",
+          "onChangedLine": true
+        }
+      ]
+    }
+  }
+}

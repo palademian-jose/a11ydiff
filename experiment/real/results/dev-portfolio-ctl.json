@@ -1,0 +1,44 @@
+{
+  "id": "dev-portfolio-ctl",
+  "kind": "control",
+  "repo": "BeeBoo175/dev-portfolio",
+  "base": "e4a5644d545e1d3ef7682dd52e16e6a5cd88a941^",
+  "head": "e4a5644d545e1d3ef7682dd52e16e6a5cd88a941",
+  "seconds": 0,
+  "counts": {
+    "base": 2,
+    "base2": 2,
+    "head": 2
+  },
+  "located": {
+    "base": 2,
+    "head": 2
+  },
+  "changed": {},
+  "matchers": {
+    "rule-count": {
+      "flaky": [],
+      "added": []
+    },
+    "selector": {
+      "flaky": [],
+      "added": []
+    },
+    "html-hash": {
+      "flaky": [],
+      "added": []
+    },
+    "dom-similarity": {
+      "flaky": [],
+      "added": []
+    },
+    "dom-similarity-strict": {
+      "flaky": [],
+      "added": []
+    },
+    "source": {
+      "flaky": [],
+      "added": []
+    }
+  }
+}

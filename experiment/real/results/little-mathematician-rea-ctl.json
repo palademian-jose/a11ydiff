@@ -1,0 +1,44 @@
+{
+  "id": "little-mathematician-rea-ctl",
+  "kind": "control",
+  "repo": "LukaszGrela/little-mathematician-reacjs",
+  "base": "5ee1437d35a0d60246c6ed6cb9372c0f24e25665^",
+  "head": "5ee1437d35a0d60246c6ed6cb9372c0f24e25665",
+  "seconds": 0,
+  "counts": {
+    "base": 0,
+    "base2": 0,
+    "head": 0
+  },
+  "located": {
+    "base": 0,
+    "head": 0
+  },
+  "changed": {},
+  "matchers": {
+    "rule-count": {
+      "flaky": [],
+      "added": []
+    },
+    "selector": {
+      "flaky": [],
+      "added": []
+    },
+    "html-hash": {
+      "flaky": [],
+      "added": []
+    },
+    "dom-similarity": {
+      "flaky": [],
+      "added": []
+    },
+    "dom-similarity-strict": {
+      "flaky": [],
+      "added": []
+    },
+    "source": {
+      "flaky": [],
+      "added": []
+    }
+  }
+}
