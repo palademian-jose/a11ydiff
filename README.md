@@ -26,7 +26,7 @@ In the full report each location is a link to the file and line when you pass `-
 The package is not on npm yet. Install it from a local clone:
 
 ```sh
-git clone <this repository> a11ydiff
+git clone https://github.com/palademian-jose/a11ydiff.git
 cd a11ydiff
 npm ci
 npm run build
