@@ -4,7 +4,7 @@
   "repo": "jeremyerikleong/tnb-smart-kira",
   "base": "34d8b4a11996d63411cc68543df18023449632cf",
   "head": "79442986ff4ff550bd8bccb67c34125ca83d1bc5",
-  "seconds": 0,
+  "seconds": 15,
   "counts": {
     "base": 1,
     "base2": 1,
@@ -13,6 +13,22 @@
   "located": {
     "base": 1,
     "head": 2
+  },
+  "renders": {
+    "base": [
+      {
+        "state": "/",
+        "elements": 88,
+        "errors": []
+      }
+    ],
+    "head": [
+      {
+        "state": "/",
+        "elements": 88,
+        "errors": []
+      }
+    ]
   },
   "changed": {
     "src/App.tsx": [215, 220, 225, 226, 251, 258, 259, 275, 280, 281]

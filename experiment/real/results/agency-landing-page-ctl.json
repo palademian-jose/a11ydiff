@@ -1,10 +1,11 @@
 {
   "id": "agency-landing-page-ctl",
   "kind": "control",
+  "set": "small",
   "repo": "YousefAdel8/Agency-landing-page",
-  "base": "7aad889115fa0fd416d46d6a5aa1926f7b738089^",
+  "base": "4d0d124802a70c9b53d905fe7d3211d284083d43",
   "head": "7aad889115fa0fd416d46d6a5aa1926f7b738089",
-  "seconds": 0,
+  "seconds": 17,
   "counts": {
     "base": 13,
     "base2": 13,
@@ -14,7 +15,26 @@
     "base": 13,
     "head": 13
   },
-  "changed": {},
+  "renders": {
+    "base": [
+      {
+        "state": "/",
+        "elements": 125,
+        "errors": []
+      }
+    ],
+    "head": [
+      {
+        "state": "/",
+        "elements": 125,
+        "errors": []
+      }
+    ]
+  },
+  "changed": {
+    "src/Components/EggSection/EggSection.jsx": [9],
+    "src/Components/StandoutSection/StandoutSection.jsx": [11]
+  },
   "matchers": {
     "rule-count": {
       "flaky": [],

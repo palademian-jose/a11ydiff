@@ -4,6 +4,5 @@ dist/
 .work/
 test-results/
 *.tsbuildinfo
-experiment/real/.review.md
 experiment/real/.open.md
 experiment/real/results/*.error.txt

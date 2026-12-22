@@ -1,10 +1,11 @@
 {
   "id": "merath-website-ctl",
   "kind": "control",
+  "set": "small",
   "repo": "karim1safan/merath-website",
-  "base": "b280fd52422c03e5ac9f20a77198b5156f0e77f1^",
+  "base": "da5fa0560ec6628367f583f21eda951983e7296b",
   "head": "b280fd52422c03e5ac9f20a77198b5156f0e77f1",
-  "seconds": 0,
+  "seconds": 38,
   "counts": {
     "base": 0,
     "base2": 0,
@@ -14,7 +15,27 @@
     "base": 0,
     "head": 0
   },
-  "changed": {},
+  "renders": {
+    "base": [
+      {
+        "state": "/daily",
+        "elements": 94,
+        "errors": []
+      }
+    ],
+    "head": [
+      {
+        "state": "/daily",
+        "elements": 94,
+        "errors": []
+      }
+    ]
+  },
+  "changed": {
+    "src/components/common/Badge.jsx": [24],
+    "src/pages/PersonalitiesPage.jsx": [172, 174],
+    "src/pages/PersonalityDetailPage.jsx": [68, 70]
+  },
   "matchers": {
     "rule-count": {
       "flaky": [],

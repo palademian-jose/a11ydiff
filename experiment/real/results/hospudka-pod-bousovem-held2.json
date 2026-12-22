@@ -1,0 +1,67 @@
+{
+  "id": "hospudka-pod-bousovem-held2",
+  "kind": "control",
+  "set": "held",
+  "repo": "Luan2118/hospudka-pod-bousovem",
+  "base": "d84fbb568739038aef4dd3f1a093c370fe7e9d99",
+  "head": "a179818ace446193ca201c2ad50929e6ac640340",
+  "seconds": 26,
+  "counts": {
+    "base": 2,
+    "base2": 2,
+    "head": 2
+  },
+  "located": {
+    "base": 2,
+    "head": 2
+  },
+  "renders": {
+    "base": [
+      {
+        "state": "/",
+        "elements": 81,
+        "errors": []
+      }
+    ],
+    "head": [
+      {
+        "state": "/",
+        "elements": 81,
+        "errors": []
+      }
+    ]
+  },
+  "changed": {
+    "src/components/Contact/Contact.tsx": [
+      29, 30, 31, 128, 129, 130, 179, 181, 182, 183, 184, 185, 186, 187, 188, 189, 190, 191, 192, 193, 194,
+      195, 196, 197, 198, 199, 200, 201, 202, 203
+    ],
+    "src/pages/galerie/Galerie.tsx": [9, 15, 16, 17, 18, 22, 45, 157, 168, 176, 177, 178]
+  },
+  "matchers": {
+    "rule-count": {
+      "flaky": [],
+      "added": []
+    },
+    "selector": {
+      "flaky": [],
+      "added": []
+    },
+    "html-hash": {
+      "flaky": [],
+      "added": []
+    },
+    "dom-similarity": {
+      "flaky": [],
+      "added": []
+    },
+    "dom-similarity-strict": {
+      "flaky": [],
+      "added": []
+    },
+    "source": {
+      "flaky": [],
+      "added": []
+    }
+  }
+}

@@ -4,7 +4,7 @@
   "repo": "Mahamad-Rafi-Sogi/MyPortfolio",
   "base": "377dc750985a2363a2de823fbceb2026fdedf1e2",
   "head": "c1f72b3e1b0af60a4abbf477a3534355b7a962f6",
-  "seconds": 0,
+  "seconds": 149,
   "counts": {
     "base": 0,
     "base2": 0,
@@ -13,6 +13,22 @@
   "located": {
     "base": 0,
     "head": 9
+  },
+  "renders": {
+    "base": [
+      {
+        "state": "/",
+        "elements": 670,
+        "errors": []
+      }
+    ],
+    "head": [
+      {
+        "state": "/",
+        "elements": 670,
+        "errors": []
+      }
+    ]
   },
   "changed": {
     "src/components/Footer.tsx": [19, 23, 24, 27, 31, 35],

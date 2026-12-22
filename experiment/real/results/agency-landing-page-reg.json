@@ -4,7 +4,7 @@
   "repo": "YousefAdel8/Agency-landing-page",
   "base": "63f495685d757c33aa0e320bdbd41c6f8f112c43",
   "head": "7aad889115fa0fd416d46d6a5aa1926f7b738089",
-  "seconds": 0,
+  "seconds": 24,
   "counts": {
     "base": 10,
     "base2": 10,
@@ -13,6 +13,22 @@
   "located": {
     "base": 10,
     "head": 13
+  },
+  "renders": {
+    "base": [
+      {
+        "state": "/",
+        "elements": 127,
+        "errors": []
+      }
+    ],
+    "head": [
+      {
+        "state": "/",
+        "elements": 125,
+        "errors": []
+      }
+    ]
   },
   "changed": {
     "src/App.css": [

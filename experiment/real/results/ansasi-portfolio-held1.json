@@ -1,0 +1,641 @@
+{
+  "id": "ansasi-portfolio-held1",
+  "kind": "control",
+  "set": "held",
+  "repo": "ansasi/portfolio",
+  "base": "5fe8a8dc49201f5aa90cf72bf217e3f8012dfcde",
+  "head": "95d6c4b0c56ef86c3985efa91f264eaca489c4b4",
+  "seconds": 33,
+  "counts": {
+    "base": 85,
+    "base2": 85,
+    "head": 89
+  },
+  "located": {
+    "base": 85,
+    "head": 89
+  },
+  "renders": {
+    "base": [
+      {
+        "state": "/",
+        "elements": 495,
+        "errors": []
+      }
+    ],
+    "head": [
+      {
+        "state": "/",
+        "elements": 507,
+        "errors": []
+      }
+    ]
+  },
+  "changed": {
+    ".pages.yml": [
+      1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28,
+      29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54,
+      55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80,
+      81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104,
+      105, 106, 107, 108, 109, 110, 111, 112, 113, 114
+    ],
+    "README.md": [
+      3, 4, 6, 8, 9, 10, 11, 12, 13, 14, 15, 16, 19, 20, 21, 22, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35,
+      36, 37, 38, 39, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56
+    ],
+    "content/about.json": [
+      1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24
+    ],
+    "content/experience.json": [
+      1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28,
+      29, 30, 31, 32
+    ],
+    "content/portfolio.json": [
+      1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28,
+      29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54,
+      55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68
+    ],
+    "content/settings.json": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17],
+    "content/skills.json": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22],
+    "index.html": [10, 14],
+    "public/portfolio/docker_containers.svg": [
+      1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28
+    ],
+    "src/components/Footer/Footer.jsx": [7, 8, 17, 42, 45, 51],
+    "src/components/SocialMedia.jsx": [5, 6, 9, 12, 15],
+    "src/constants/defaultData.js": [1, 2, 3, 4, 5, 6, 8, 10, 11, 12, 13, 15, 16, 17, 19, 21, 22, 23, 24],
+    "src/constants/images.js": [19, 20, 27, 28, 64, 65],
+    "src/container/About/About.jsx": [6, 22, 23],
+    "src/container/Contact/Contact.jsx": [5, 57, 63, 64],
+    "src/container/Header/Header.jsx": [5, 30, 31, 36, 37, 38, 39, 40, 41, 42]
+  },
+  "matchers": {
+    "rule-count": {
+      "flaky": [],
+      "added": [
+        {
+          "state": "/",
+          "rule": "image-alt",
+          "selector": ".app__portfolio-item.app__flex:nth-child(8) > .app__portfolio-img.app__flex > img",
+          "src": "src/container/Portfolio/Portfolio.jsx:63:15",
+          "chain": [
+            "src/wrapper/MotionWrap.jsx:10:9 (Portfolio)",
+            "src/wrapper/AppWrap.jsx:9:11 (HOC)",
+            "src/App.jsx:15:7 (HOC)",
+            "src/main.jsx:8:5 (App)"
+          ],
+          "html": "<img src=\"/portfolio/docker_containers.svg\">",
+          "onChangedLine": false
+        },
+        {
+          "state": "/",
+          "rule": "link-name",
+          "selector": "#contact > .app__navigation > .app__navigation-dot[href$=\"#contact\"]",
+          "src": "src/components/NavigationDots.jsx:6:7",
+          "chain": [
+            "src/wrapper/AppWrap.jsx:16:9 (NavigationDots)",
+            "src/App.jsx:18:7 (HOC)",
+            "src/main.jsx:8:5 (App)"
+          ],
+          "html": "<a href=\"#contact\" class=\"app__navigation-dot\" style=\"background-color: rgb(49, 59, 172);\"></a>",
+          "onChangedLine": false
+        },
+        {
+          "state": "/",
+          "rule": "link-name",
+          "selector": ".app__footer-socials > a[target=\"_blank\"][rel=\"noreferrer\"]:nth-child(1)",
+          "src": "src/components/Footer/Footer.jsx:42:9",
+          "chain": ["src/App.jsx:19:7 (Footer)", "src/main.jsx:8:5 (App)"],
+          "html": "<a href=\"https://www.linkedin.com/in/angelsanchezsierra/\" target=\"_blank\" rel=\"noreferrer\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "link-name",
+          "selector": ".app__footer-socials > a[href$=\"ansasi\"][target=\"_blank\"][rel=\"noreferrer\"]",
+          "src": "src/components/Footer/Footer.jsx:45:9",
+          "chain": ["src/App.jsx:19:7 (Footer)", "src/main.jsx:8:5 (App)"],
+          "html": "<a href=\"https://github.com/ansasi\" target=\"_blank\" rel=\"noreferrer\">",
+          "onChangedLine": true
+        }
+      ]
+    },
+    "selector": {
+      "flaky": [],
+      "added": [
+        {
+          "state": "/",
+          "rule": "image-alt",
+          "selector": "img[src$=\"sheetgenius.jpg\"]",
+          "src": "src/container/Portfolio/Portfolio.jsx:63:15",
+          "chain": [
+            "src/wrapper/MotionWrap.jsx:10:9 (Portfolio)",
+            "src/wrapper/AppWrap.jsx:9:11 (HOC)",
+            "src/App.jsx:15:7 (HOC)",
+            "src/main.jsx:8:5 (App)"
+          ],
+          "html": "<img src=\"/portfolio/sheetgenius.jpg\">",
+          "onChangedLine": false
+        },
+        {
+          "state": "/",
+          "rule": "image-alt",
+          "selector": "img[src$=\"ecommerce.jpg\"]",
+          "src": "src/container/Portfolio/Portfolio.jsx:63:15",
+          "chain": [
+            "src/wrapper/MotionWrap.jsx:10:9 (Portfolio)",
+            "src/wrapper/AppWrap.jsx:9:11 (HOC)",
+            "src/App.jsx:15:7 (HOC)",
+            "src/main.jsx:8:5 (App)"
+          ],
+          "html": "<img src=\"/portfolio/ecommerce.jpg\">",
+          "onChangedLine": false
+        },
+        {
+          "state": "/",
+          "rule": "image-alt",
+          "selector": "img[src$=\"event_app.jpg\"]",
+          "src": "src/container/Portfolio/Portfolio.jsx:63:15",
+          "chain": [
+            "src/wrapper/MotionWrap.jsx:10:9 (Portfolio)",
+            "src/wrapper/AppWrap.jsx:9:11 (HOC)",
+            "src/App.jsx:15:7 (HOC)",
+            "src/main.jsx:8:5 (App)"
+          ],
+          "html": "<img src=\"/portfolio/event_app.jpg\">",
+          "onChangedLine": false
+        },
+        {
+          "state": "/",
+          "rule": "image-alt",
+          "selector": "img[src$=\"social_media.jpg\"]",
+          "src": "src/container/Portfolio/Portfolio.jsx:63:15",
+          "chain": [
+            "src/wrapper/MotionWrap.jsx:10:9 (Portfolio)",
+            "src/wrapper/AppWrap.jsx:9:11 (HOC)",
+            "src/App.jsx:15:7 (HOC)",
+            "src/main.jsx:8:5 (App)"
+          ],
+          "html": "<img src=\"/portfolio/social_media.jpg\">",
+          "onChangedLine": false
+        },
+        {
+          "state": "/",
+          "rule": "image-alt",
+          "selector": "img[src$=\"openai_chat.jpg\"]",
+          "src": "src/container/Portfolio/Portfolio.jsx:63:15",
+          "chain": [
+            "src/wrapper/MotionWrap.jsx:10:9 (Portfolio)",
+            "src/wrapper/AppWrap.jsx:9:11 (HOC)",
+            "src/App.jsx:15:7 (HOC)",
+            "src/main.jsx:8:5 (App)"
+          ],
+          "html": "<img src=\"/portfolio/openai_chat.jpg\">",
+          "onChangedLine": false
+        },
+        {
+          "state": "/",
+          "rule": "image-alt",
+          "selector": ".app__portfolio-item.app__flex:nth-child(8) > .app__portfolio-img.app__flex > img",
+          "src": "src/container/Portfolio/Portfolio.jsx:63:15",
+          "chain": [
+            "src/wrapper/MotionWrap.jsx:10:9 (Portfolio)",
+            "src/wrapper/AppWrap.jsx:9:11 (HOC)",
+            "src/App.jsx:15:7 (HOC)",
+            "src/main.jsx:8:5 (App)"
+          ],
+          "html": "<img src=\"/portfolio/docker_containers.svg\">",
+          "onChangedLine": false
+        },
+        {
+          "state": "/",
+          "rule": "link-name",
+          "selector": ".app__portfolio-item.app__flex:nth-child(6) > .app__portfolio-img.app__flex > .app__portfolio-hover.app__flex > a[href=\"\"][target=\"_blank\"][rel=\"noreferrer\"]",
+          "src": "src/container/Portfolio/Portfolio.jsx:69:17",
+          "chain": [
+            "src/wrapper/MotionWrap.jsx:10:9 (Portfolio)",
+            "src/wrapper/AppWrap.jsx:9:11 (HOC)",
+            "src/App.jsx:15:7 (HOC)",
+            "src/main.jsx:8:5 (App)"
+          ],
+          "html": "<a href=\"\" target=\"_blank\" rel=\"noreferrer\">",
+          "onChangedLine": false
+        },
+        {
+          "state": "/",
+          "rule": "link-name",
+          "selector": ".app__portfolio-item.app__flex:nth-child(8) > .app__portfolio-img.app__flex > .app__portfolio-hover.app__flex > a[href=\"\"][target=\"_blank\"][rel=\"noreferrer\"]",
+          "src": "src/container/Portfolio/Portfolio.jsx:69:17",
+          "chain": [
+            "src/wrapper/MotionWrap.jsx:10:9 (Portfolio)",
+            "src/wrapper/AppWrap.jsx:9:11 (HOC)",
+            "src/App.jsx:15:7 (HOC)",
+            "src/main.jsx:8:5 (App)"
+          ],
+          "html": "<a href=\"\" target=\"_blank\" rel=\"noreferrer\">",
+          "onChangedLine": false
+        },
+        {
+          "state": "/",
+          "rule": "link-name",
+          "selector": ".app__portfolio-item.app__flex:nth-child(8) > .app__portfolio-img.app__flex > .app__portfolio-hover.app__flex > a[target=\"_blank\"][rel=\"noreferrer\"]:nth-child(2)",
+          "src": "src/container/Portfolio/Portfolio.jsx:79:17",
+          "chain": [
+            "src/wrapper/MotionWrap.jsx:10:9 (Portfolio)",
+            "src/wrapper/AppWrap.jsx:9:11 (HOC)",
+            "src/App.jsx:15:7 (HOC)",
+            "src/main.jsx:8:5 (App)"
+          ],
+          "html": "<a href=\"https://github.com/ansasi/docker_containers\" target=\"_blank\" rel=\"noreferrer\">",
+          "onChangedLine": false
+        }
+      ]
+    },
+    "html-hash": {
+      "flaky": [],
+      "added": [
+        {
+          "state": "/",
+          "rule": "image-alt",
+          "selector": "img[src$=\"sheetgenius.jpg\"]",
+          "src": "src/container/Portfolio/Portfolio.jsx:63:15",
+          "chain": [
+            "src/wrapper/MotionWrap.jsx:10:9 (Portfolio)",
+            "src/wrapper/AppWrap.jsx:9:11 (HOC)",
+            "src/App.jsx:15:7 (HOC)",
+            "src/main.jsx:8:5 (App)"
+          ],
+          "html": "<img src=\"/portfolio/sheetgenius.jpg\">",
+          "onChangedLine": false
+        },
+        {
+          "state": "/",
+          "rule": "image-alt",
+          "selector": "img[src$=\"ecommerce.jpg\"]",
+          "src": "src/container/Portfolio/Portfolio.jsx:63:15",
+          "chain": [
+            "src/wrapper/MotionWrap.jsx:10:9 (Portfolio)",
+            "src/wrapper/AppWrap.jsx:9:11 (HOC)",
+            "src/App.jsx:15:7 (HOC)",
+            "src/main.jsx:8:5 (App)"
+          ],
+          "html": "<img src=\"/portfolio/ecommerce.jpg\">",
+          "onChangedLine": false
+        },
+        {
+          "state": "/",
+          "rule": "image-alt",
+          "selector": "img[src$=\"gym.jpg\"]",
+          "src": "src/container/Portfolio/Portfolio.jsx:63:15",
+          "chain": [
+            "src/wrapper/MotionWrap.jsx:10:9 (Portfolio)",
+            "src/wrapper/AppWrap.jsx:9:11 (HOC)",
+            "src/App.jsx:15:7 (HOC)",
+            "src/main.jsx:8:5 (App)"
+          ],
+          "html": "<img src=\"/portfolio/gym.jpg\">",
+          "onChangedLine": false
+        },
+        {
+          "state": "/",
+          "rule": "image-alt",
+          "selector": "img[src$=\"event_app.jpg\"]",
+          "src": "src/container/Portfolio/Portfolio.jsx:63:15",
+          "chain": [
+            "src/wrapper/MotionWrap.jsx:10:9 (Portfolio)",
+            "src/wrapper/AppWrap.jsx:9:11 (HOC)",
+            "src/App.jsx:15:7 (HOC)",
+            "src/main.jsx:8:5 (App)"
+          ],
+          "html": "<img src=\"/portfolio/event_app.jpg\">",
+          "onChangedLine": false
+        },
+        {
+          "state": "/",
+          "rule": "image-alt",
+          "selector": "img[src$=\"social_media.jpg\"]",
+          "src": "src/container/Portfolio/Portfolio.jsx:63:15",
+          "chain": [
+            "src/wrapper/MotionWrap.jsx:10:9 (Portfolio)",
+            "src/wrapper/AppWrap.jsx:9:11 (HOC)",
+            "src/App.jsx:15:7 (HOC)",
+            "src/main.jsx:8:5 (App)"
+          ],
+          "html": "<img src=\"/portfolio/social_media.jpg\">",
+          "onChangedLine": false
+        },
+        {
+          "state": "/",
+          "rule": "image-alt",
+          "selector": "img[src$=\"openai_chat.jpg\"]",
+          "src": "src/container/Portfolio/Portfolio.jsx:63:15",
+          "chain": [
+            "src/wrapper/MotionWrap.jsx:10:9 (Portfolio)",
+            "src/wrapper/AppWrap.jsx:9:11 (HOC)",
+            "src/App.jsx:15:7 (HOC)",
+            "src/main.jsx:8:5 (App)"
+          ],
+          "html": "<img src=\"/portfolio/openai_chat.jpg\">",
+          "onChangedLine": false
+        },
+        {
+          "state": "/",
+          "rule": "image-alt",
+          "selector": ".app__portfolio-item.app__flex:nth-child(7) > .app__portfolio-img.app__flex > img",
+          "src": "src/container/Portfolio/Portfolio.jsx:63:15",
+          "chain": [
+            "src/wrapper/MotionWrap.jsx:10:9 (Portfolio)",
+            "src/wrapper/AppWrap.jsx:9:11 (HOC)",
+            "src/App.jsx:15:7 (HOC)",
+            "src/main.jsx:8:5 (App)"
+          ],
+          "html": "<img src=\"/portfolio/core_construcciones.jpg\">",
+          "onChangedLine": false
+        },
+        {
+          "state": "/",
+          "rule": "image-alt",
+          "selector": ".app__portfolio-item.app__flex:nth-child(8) > .app__portfolio-img.app__flex > img",
+          "src": "src/container/Portfolio/Portfolio.jsx:63:15",
+          "chain": [
+            "src/wrapper/MotionWrap.jsx:10:9 (Portfolio)",
+            "src/wrapper/AppWrap.jsx:9:11 (HOC)",
+            "src/App.jsx:15:7 (HOC)",
+            "src/main.jsx:8:5 (App)"
+          ],
+          "html": "<img src=\"/portfolio/docker_containers.svg\">",
+          "onChangedLine": false
+        },
+        {
+          "state": "/",
+          "rule": "link-name",
+          "selector": "#home > .app__social > a[target=\"_blank\"][rel=\"noreferrer\"]:nth-child(1)",
+          "src": "src/components/SocialMedia.jsx:9:5",
+          "chain": [
+            "src/wrapper/AppWrap.jsx:7:9 (SocialMedia)",
+            "src/App.jsx:12:7 (HOC)",
+            "src/main.jsx:8:5 (App)"
+          ],
+          "html": "<a href=\"https://www.linkedin.com/in/angelsanchezsierra/\" target=\"_blank\" rel=\"noreferrer\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "link-name",
+          "selector": "#about > .app__social > a[target=\"_blank\"][rel=\"noreferrer\"]:nth-child(1)",
+          "src": "src/components/SocialMedia.jsx:9:5",
+          "chain": [
+            "src/wrapper/AppWrap.jsx:7:9 (SocialMedia)",
+            "src/App.jsx:13:7 (HOC)",
+            "src/main.jsx:8:5 (App)"
+          ],
+          "html": "<a href=\"https://www.linkedin.com/in/angelsanchezsierra/\" target=\"_blank\" rel=\"noreferrer\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "link-name",
+          "selector": "#skills > .app__social > a[target=\"_blank\"][rel=\"noreferrer\"]:nth-child(1)",
+          "src": "src/components/SocialMedia.jsx:9:5",
+          "chain": [
+            "src/wrapper/AppWrap.jsx:7:9 (SocialMedia)",
+            "src/App.jsx:14:7 (HOC)",
+            "src/main.jsx:8:5 (App)"
+          ],
+          "html": "<a href=\"https://www.linkedin.com/in/angelsanchezsierra/\" target=\"_blank\" rel=\"noreferrer\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "link-name",
+          "selector": "#portfolio > .app__social > a[target=\"_blank\"][rel=\"noreferrer\"]:nth-child(1)",
+          "src": "src/components/SocialMedia.jsx:9:5",
+          "chain": [
+            "src/wrapper/AppWrap.jsx:7:9 (SocialMedia)",
+            "src/App.jsx:15:7 (HOC)",
+            "src/main.jsx:8:5 (App)"
+          ],
+          "html": "<a href=\"https://www.linkedin.com/in/angelsanchezsierra/\" target=\"_blank\" rel=\"noreferrer\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "link-name",
+          "selector": ".app__portfolio-item.app__flex:nth-child(4) > .app__portfolio-img.app__flex > .app__portfolio-hover.app__flex > a[target=\"_blank\"][rel=\"noreferrer\"]:nth-child(1)",
+          "src": "src/container/Portfolio/Portfolio.jsx:69:17",
+          "chain": [
+            "src/wrapper/MotionWrap.jsx:10:9 (Portfolio)",
+            "src/wrapper/AppWrap.jsx:9:11 (HOC)",
+            "src/App.jsx:15:7 (HOC)",
+            "src/main.jsx:8:5 (App)"
+          ],
+          "html": "<a href=\"https://event-webapp.vercel.app\" target=\"_blank\" rel=\"noreferrer\">",
+          "onChangedLine": false
+        },
+        {
+          "state": "/",
+          "rule": "link-name",
+          "selector": ".app__portfolio-item.app__flex:nth-child(6) > .app__portfolio-img.app__flex > .app__portfolio-hover.app__flex > a[href=\"\"][target=\"_blank\"][rel=\"noreferrer\"]",
+          "src": "src/container/Portfolio/Portfolio.jsx:69:17",
+          "chain": [
+            "src/wrapper/MotionWrap.jsx:10:9 (Portfolio)",
+            "src/wrapper/AppWrap.jsx:9:11 (HOC)",
+            "src/App.jsx:15:7 (HOC)",
+            "src/main.jsx:8:5 (App)"
+          ],
+          "html": "<a href=\"\" target=\"_blank\" rel=\"noreferrer\">",
+          "onChangedLine": false
+        },
+        {
+          "state": "/",
+          "rule": "link-name",
+          "selector": ".app__portfolio-item.app__flex:nth-child(8) > .app__portfolio-img.app__flex > .app__portfolio-hover.app__flex > a[href=\"\"][target=\"_blank\"][rel=\"noreferrer\"]",
+          "src": "src/container/Portfolio/Portfolio.jsx:69:17",
+          "chain": [
+            "src/wrapper/MotionWrap.jsx:10:9 (Portfolio)",
+            "src/wrapper/AppWrap.jsx:9:11 (HOC)",
+            "src/App.jsx:15:7 (HOC)",
+            "src/main.jsx:8:5 (App)"
+          ],
+          "html": "<a href=\"\" target=\"_blank\" rel=\"noreferrer\">",
+          "onChangedLine": false
+        },
+        {
+          "state": "/",
+          "rule": "link-name",
+          "selector": ".app__portfolio-item.app__flex:nth-child(8) > .app__portfolio-img.app__flex > .app__portfolio-hover.app__flex > a[target=\"_blank\"][rel=\"noreferrer\"]:nth-child(2)",
+          "src": "src/container/Portfolio/Portfolio.jsx:79:17",
+          "chain": [
+            "src/wrapper/MotionWrap.jsx:10:9 (Portfolio)",
+            "src/wrapper/AppWrap.jsx:9:11 (HOC)",
+            "src/App.jsx:15:7 (HOC)",
+            "src/main.jsx:8:5 (App)"
+          ],
+          "html": "<a href=\"https://github.com/ansasi/docker_containers\" target=\"_blank\" rel=\"noreferrer\">",
+          "onChangedLine": false
+        },
+        {
+          "state": "/",
+          "rule": "link-name",
+          "selector": "#experience > .app__social > a[target=\"_blank\"][rel=\"noreferrer\"]:nth-child(1)",
+          "src": "src/components/SocialMedia.jsx:9:5",
+          "chain": [
+            "src/wrapper/AppWrap.jsx:7:9 (SocialMedia)",
+            "src/App.jsx:17:7 (HOC)",
+            "src/main.jsx:8:5 (App)"
+          ],
+          "html": "<a href=\"https://www.linkedin.com/in/angelsanchezsierra/\" target=\"_blank\" rel=\"noreferrer\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "link-name",
+          "selector": "#contact > .app__social > a[target=\"_blank\"][rel=\"noreferrer\"]:nth-child(1)",
+          "src": "src/components/SocialMedia.jsx:9:5",
+          "chain": [
+            "src/wrapper/AppWrap.jsx:7:9 (SocialMedia)",
+            "src/App.jsx:18:7 (HOC)",
+            "src/main.jsx:8:5 (App)"
+          ],
+          "html": "<a href=\"https://www.linkedin.com/in/angelsanchezsierra/\" target=\"_blank\" rel=\"noreferrer\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "link-name",
+          "selector": ".app__footer-socials > a[target=\"_blank\"][rel=\"noreferrer\"]:nth-child(1)",
+          "src": "src/components/Footer/Footer.jsx:42:9",
+          "chain": ["src/App.jsx:19:7 (Footer)", "src/main.jsx:8:5 (App)"],
+          "html": "<a href=\"https://www.linkedin.com/in/angelsanchezsierra/\" target=\"_blank\" rel=\"noreferrer\">",
+          "onChangedLine": true
+        }
+      ]
+    },
+    "dom-similarity": {
+      "flaky": [],
+      "added": [
+        {
+          "state": "/",
+          "rule": "image-alt",
+          "selector": "img[src$=\"sheetgenius.jpg\"]",
+          "src": "src/container/Portfolio/Portfolio.jsx:63:15",
+          "chain": [
+            "src/wrapper/MotionWrap.jsx:10:9 (Portfolio)",
+            "src/wrapper/AppWrap.jsx:9:11 (HOC)",
+            "src/App.jsx:15:7 (HOC)",
+            "src/main.jsx:8:5 (App)"
+          ],
+          "html": "<img src=\"/portfolio/sheetgenius.jpg\">",
+          "onChangedLine": false
+        },
+        {
+          "state": "/",
+          "rule": "link-name",
+          "selector": ".app__portfolio-item.app__flex:nth-child(6) > .app__portfolio-img.app__flex > .app__portfolio-hover.app__flex > a[href=\"\"][target=\"_blank\"][rel=\"noreferrer\"]",
+          "src": "src/container/Portfolio/Portfolio.jsx:69:17",
+          "chain": [
+            "src/wrapper/MotionWrap.jsx:10:9 (Portfolio)",
+            "src/wrapper/AppWrap.jsx:9:11 (HOC)",
+            "src/App.jsx:15:7 (HOC)",
+            "src/main.jsx:8:5 (App)"
+          ],
+          "html": "<a href=\"\" target=\"_blank\" rel=\"noreferrer\">",
+          "onChangedLine": false
+        },
+        {
+          "state": "/",
+          "rule": "link-name",
+          "selector": ".app__portfolio-item.app__flex:nth-child(8) > .app__portfolio-img.app__flex > .app__portfolio-hover.app__flex > a[href=\"\"][target=\"_blank\"][rel=\"noreferrer\"]",
+          "src": "src/container/Portfolio/Portfolio.jsx:69:17",
+          "chain": [
+            "src/wrapper/MotionWrap.jsx:10:9 (Portfolio)",
+            "src/wrapper/AppWrap.jsx:9:11 (HOC)",
+            "src/App.jsx:15:7 (HOC)",
+            "src/main.jsx:8:5 (App)"
+          ],
+          "html": "<a href=\"\" target=\"_blank\" rel=\"noreferrer\">",
+          "onChangedLine": false
+        },
+        {
+          "state": "/",
+          "rule": "link-name",
+          "selector": ".app__portfolio-item.app__flex:nth-child(8) > .app__portfolio-img.app__flex > .app__portfolio-hover.app__flex > a[target=\"_blank\"][rel=\"noreferrer\"]:nth-child(2)",
+          "src": "src/container/Portfolio/Portfolio.jsx:79:17",
+          "chain": [
+            "src/wrapper/MotionWrap.jsx:10:9 (Portfolio)",
+            "src/wrapper/AppWrap.jsx:9:11 (HOC)",
+            "src/App.jsx:15:7 (HOC)",
+            "src/main.jsx:8:5 (App)"
+          ],
+          "html": "<a href=\"https://github.com/ansasi/docker_containers\" target=\"_blank\" rel=\"noreferrer\">",
+          "onChangedLine": false
+        }
+      ]
+    },
+    "dom-similarity-strict": {
+      "flaky": [],
+      "added": [
+        {
+          "state": "/",
+          "rule": "image-alt",
+          "selector": "img[src$=\"sheetgenius.jpg\"]",
+          "src": "src/container/Portfolio/Portfolio.jsx:63:15",
+          "chain": [
+            "src/wrapper/MotionWrap.jsx:10:9 (Portfolio)",
+            "src/wrapper/AppWrap.jsx:9:11 (HOC)",
+            "src/App.jsx:15:7 (HOC)",
+            "src/main.jsx:8:5 (App)"
+          ],
+          "html": "<img src=\"/portfolio/sheetgenius.jpg\">",
+          "onChangedLine": false
+        },
+        {
+          "state": "/",
+          "rule": "link-name",
+          "selector": ".app__portfolio-item.app__flex:nth-child(6) > .app__portfolio-img.app__flex > .app__portfolio-hover.app__flex > a[href=\"\"][target=\"_blank\"][rel=\"noreferrer\"]",
+          "src": "src/container/Portfolio/Portfolio.jsx:69:17",
+          "chain": [
+            "src/wrapper/MotionWrap.jsx:10:9 (Portfolio)",
+            "src/wrapper/AppWrap.jsx:9:11 (HOC)",
+            "src/App.jsx:15:7 (HOC)",
+            "src/main.jsx:8:5 (App)"
+          ],
+          "html": "<a href=\"\" target=\"_blank\" rel=\"noreferrer\">",
+          "onChangedLine": false
+        },
+        {
+          "state": "/",
+          "rule": "link-name",
+          "selector": ".app__portfolio-item.app__flex:nth-child(8) > .app__portfolio-img.app__flex > .app__portfolio-hover.app__flex > a[href=\"\"][target=\"_blank\"][rel=\"noreferrer\"]",
+          "src": "src/container/Portfolio/Portfolio.jsx:69:17",
+          "chain": [
+            "src/wrapper/MotionWrap.jsx:10:9 (Portfolio)",
+            "src/wrapper/AppWrap.jsx:9:11 (HOC)",
+            "src/App.jsx:15:7 (HOC)",
+            "src/main.jsx:8:5 (App)"
+          ],
+          "html": "<a href=\"\" target=\"_blank\" rel=\"noreferrer\">",
+          "onChangedLine": false
+        },
+        {
+          "state": "/",
+          "rule": "link-name",
+          "selector": ".app__portfolio-item.app__flex:nth-child(8) > .app__portfolio-img.app__flex > .app__portfolio-hover.app__flex > a[target=\"_blank\"][rel=\"noreferrer\"]:nth-child(2)",
+          "src": "src/container/Portfolio/Portfolio.jsx:79:17",
+          "chain": [
+            "src/wrapper/MotionWrap.jsx:10:9 (Portfolio)",
+            "src/wrapper/AppWrap.jsx:9:11 (HOC)",
+            "src/App.jsx:15:7 (HOC)",
+            "src/main.jsx:8:5 (App)"
+          ],
+          "html": "<a href=\"https://github.com/ansasi/docker_containers\" target=\"_blank\" rel=\"noreferrer\">",
+          "onChangedLine": false
+        }
+      ]
+    },
+    "source": {
+      "flaky": [],
+      "added": []
+    }
+  }
+}

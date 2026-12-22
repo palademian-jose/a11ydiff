@@ -4,7 +4,7 @@
   "repo": "Youssef-Errachid/portfolio-website",
   "base": "4606d56d981c5e0747baea627d5aebca753e9f5a",
   "head": "0ca801f1f123f4a2441bea1528581acc2051546e",
-  "seconds": 0,
+  "seconds": 21,
   "counts": {
     "base": 21,
     "base2": 21,
@@ -13,6 +13,22 @@
   "located": {
     "base": 21,
     "head": 43
+  },
+  "renders": {
+    "base": [
+      {
+        "state": "/",
+        "elements": 943,
+        "errors": []
+      }
+    ],
+    "head": [
+      {
+        "state": "/",
+        "elements": 943,
+        "errors": []
+      }
+    ]
   },
   "changed": {
     "src/features/github/components/Projects.jsx": [115, 116, 117, 119, 120, 121, 122, 123, 124, 125, 174]
@@ -26,12 +42,7 @@
           "rule": "nested-interactive",
           "selector": "div[data-cat=\"python\"]",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"python\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for Intelligent Document & Audio Search – RAG Searc",
           "onChangedLine": true
         },
@@ -40,12 +51,7 @@
           "rule": "nested-interactive",
           "selector": ".project.project-clickable[data-cat=\"java\"]:nth-child(2)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"java\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for e-Social Systems – Enterprise Social Security App",
           "onChangedLine": true
         },
@@ -54,12 +60,7 @@
           "rule": "nested-interactive",
           "selector": ".project.project-clickable[data-cat=\"java\"]:nth-child(3)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"java\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for FinPay – Payment & Invoicing Management System\">",
           "onChangedLine": true
         },
@@ -68,12 +69,7 @@
           "rule": "nested-interactive",
           "selector": ".project.project-clickable[data-cat=\"java\"]:nth-child(4)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"java\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for XTrade – Simplified Trading System\">",
           "onChangedLine": true
         },
@@ -82,12 +78,7 @@
           "rule": "nested-interactive",
           "selector": ".project.project-clickable[data-cat=\"java\"]:nth-child(5)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"java\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for E-BANK – Bank Management System\">",
           "onChangedLine": true
         },
@@ -96,12 +87,7 @@
           "rule": "nested-interactive",
           "selector": ".project.project-clickable[data-cat=\"java\"]:nth-child(6)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"java\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for EduManager – Online Course Management System\">",
           "onChangedLine": true
         },
@@ -110,12 +96,7 @@
           "rule": "nested-interactive",
           "selector": ".project.project-clickable[data-cat=\"javascript\"]:nth-child(7)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"javascript\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for BiblioManager – Library Management System\">",
           "onChangedLine": true
         },
@@ -124,12 +105,7 @@
           "rule": "nested-interactive",
           "selector": ".project.project-clickable[data-cat=\"javascript\"]:nth-child(8)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"javascript\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for Taskify – Interactive To-Do List Manager\">",
           "onChangedLine": true
         },
@@ -138,12 +114,7 @@
           "rule": "nested-interactive",
           "selector": ".project.project-clickable[data-cat=\"javascript\"]:nth-child(9)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"javascript\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for JS CALCULATOR – JavaScript Console App\">",
           "onChangedLine": true
         },
@@ -152,12 +123,7 @@
           "rule": "nested-interactive",
           "selector": ".project.project-clickable[data-cat=\"cpp\"]:nth-child(10)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"cpp\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for ROCK PAPER SCISSORS GAME – C++ Console App\">",
           "onChangedLine": true
         },
@@ -166,12 +132,7 @@
           "rule": "nested-interactive",
           "selector": ".project.project-clickable[data-cat=\"cpp\"]:nth-child(11)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"cpp\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for MATH QUIZ GAME – C++ Console App\">",
           "onChangedLine": true
         },
@@ -180,12 +141,7 @@
           "rule": "target-size",
           "selector": "div[data-cat=\"python\"] > .project-content > .project-top > .project-links > a[aria-label=\"GitHub repository\"][target=\"_blank\"][rel=\"noopener noreferrer\"]",
           "src": "src/features/github/components/Projects.jsx:139:21",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<a href=\"https://github.com/Youssef-Errachid/intelligent-document-audio-search--system\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"GitHub repository\"",
           "onChangedLine": false
         },
@@ -194,12 +150,7 @@
           "rule": "target-size",
           "selector": ".project.project-clickable[data-cat=\"java\"]:nth-child(2) > .project-content > .project-top > .project-links > a[aria-label=\"GitHub repository\"][target=\"_blank\"][rel=\"noopener noreferrer\"]",
           "src": "src/features/github/components/Projects.jsx:139:21",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<a href=\"https://github.com/Youssef-Errachid/e-Social-Systems.git\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"GitHub repository\"><i class=\"fab fa-git",
           "onChangedLine": false
         },
@@ -208,12 +159,7 @@
           "rule": "target-size",
           "selector": ".project.project-clickable[data-cat=\"java\"]:nth-child(3) > .project-content > .project-top > .project-links > a[aria-label=\"GitHub repository\"][target=\"_blank\"][rel=\"noopener noreferrer\"]",
           "src": "src/features/github/components/Projects.jsx:139:21",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<a href=\"https://github.com/Youssef-Errachid/FinPay\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"GitHub repository\"><i class=\"fab fa-github\"></i></a>",
           "onChangedLine": false
         },
@@ -222,12 +168,7 @@
           "rule": "target-size",
           "selector": ".project.project-clickable[data-cat=\"java\"]:nth-child(4) > .project-content > .project-top > .project-links > a[aria-label=\"GitHub repository\"][target=\"_blank\"][rel=\"noopener noreferrer\"]",
           "src": "src/features/github/components/Projects.jsx:139:21",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<a href=\"https://github.com/Youssef-Errachid/Xtrade-App\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"GitHub repository\"><i class=\"fab fa-github\"></i><",
           "onChangedLine": false
         },
@@ -236,12 +177,7 @@
           "rule": "target-size",
           "selector": ".project.project-clickable[data-cat=\"java\"]:nth-child(5) > .project-content > .project-top > .project-links > a[aria-label=\"GitHub repository\"][target=\"_blank\"][rel=\"noopener noreferrer\"]",
           "src": "src/features/github/components/Projects.jsx:139:21",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<a href=\"https://github.com/Youssef-Errachid/E-BANK-Bank-Management-System\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"GitHub repository\"><i class=\"f",
           "onChangedLine": false
         },
@@ -250,12 +186,7 @@
           "rule": "target-size",
           "selector": ".project.project-clickable[data-cat=\"java\"]:nth-child(6) > .project-content > .project-top > .project-links > a[aria-label=\"GitHub repository\"][target=\"_blank\"][rel=\"noopener noreferrer\"]",
           "src": "src/features/github/components/Projects.jsx:139:21",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<a href=\"https://github.com/Youssef-Errachid/System-de-gestion-de-cours-en-line.git\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"GitHub repository\"><i",
           "onChangedLine": false
         },
@@ -264,12 +195,7 @@
           "rule": "target-size",
           "selector": ".project.project-clickable[data-cat=\"javascript\"]:nth-child(7) > .project-content > .project-top > .project-links > a[aria-label=\"GitHub repository\"][target=\"_blank\"][rel=\"noopener noreferrer\"]",
           "src": "src/features/github/components/Projects.jsx:139:21",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<a href=\"https://github.com/Youssef-Errachid/Library-Management-System\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"GitHub repository\"><i class=\"fab f",
           "onChangedLine": false
         },
@@ -278,12 +204,7 @@
           "rule": "target-size",
           "selector": ".project.project-clickable[data-cat=\"javascript\"]:nth-child(8) > .project-content > .project-top > .project-links > a[aria-label=\"GitHub repository\"][target=\"_blank\"][rel=\"noopener noreferrer\"]",
           "src": "src/features/github/components/Projects.jsx:139:21",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<a href=\"https://github.com/Youssef-Errachid/Todo-List-Manager\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"GitHub repository\"><i class=\"fab fa-github",
           "onChangedLine": false
         },
@@ -292,12 +213,7 @@
           "rule": "target-size",
           "selector": ".project.project-clickable[data-cat=\"javascript\"]:nth-child(9) > .project-content > .project-top > .project-links > a[aria-label=\"GitHub repository\"][target=\"_blank\"][rel=\"noopener noreferrer\"]",
           "src": "src/features/github/components/Projects.jsx:139:21",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<a href=\"https://github.com/Youssef-Errachid/calculator-project\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"GitHub repository\"><i class=\"fab fa-githu",
           "onChangedLine": false
         },
@@ -306,12 +222,7 @@
           "rule": "target-size",
           "selector": ".project.project-clickable[data-cat=\"cpp\"]:nth-child(10) > .project-content > .project-top > .project-links > a[aria-label=\"GitHub repository\"][target=\"_blank\"][rel=\"noopener noreferrer\"]",
           "src": "src/features/github/components/Projects.jsx:139:21",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<a href=\"https://github.com/Youssef-Errachid/Rock-Paper-ScissRock-Paper-Scissors-gameors-game/tree/master\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=",
           "onChangedLine": false
         },
@@ -320,12 +231,7 @@
           "rule": "target-size",
           "selector": ".project.project-clickable[data-cat=\"cpp\"]:nth-child(11) > .project-content > .project-top > .project-links > a[aria-label=\"GitHub repository\"][target=\"_blank\"][rel=\"noopener noreferrer\"]",
           "src": "src/features/github/components/Projects.jsx:139:21",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<a href=\"https://github.com/Youssef-Errachid/Math-Quiz-Game/blob/master/MathOperationsQuiz.cpp\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"GitHub rep",
           "onChangedLine": false
         }
@@ -339,12 +245,7 @@
           "rule": "label-content-name-mismatch",
           "selector": "div[data-cat=\"python\"]",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"python\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for Intelligent Document & Audio Search – RAG Searc",
           "onChangedLine": true
         },
@@ -353,12 +254,7 @@
           "rule": "label-content-name-mismatch",
           "selector": ".project.project-clickable[data-cat=\"java\"]:nth-child(2)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"java\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for e-Social Systems – Enterprise Social Security App",
           "onChangedLine": true
         },
@@ -367,12 +263,7 @@
           "rule": "label-content-name-mismatch",
           "selector": ".project.project-clickable[data-cat=\"java\"]:nth-child(3)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"java\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for FinPay – Payment & Invoicing Management System\">",
           "onChangedLine": true
         },
@@ -381,12 +272,7 @@
           "rule": "label-content-name-mismatch",
           "selector": ".project.project-clickable[data-cat=\"java\"]:nth-child(4)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"java\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for XTrade – Simplified Trading System\">",
           "onChangedLine": true
         },
@@ -395,12 +281,7 @@
           "rule": "label-content-name-mismatch",
           "selector": ".project.project-clickable[data-cat=\"java\"]:nth-child(5)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"java\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for E-BANK – Bank Management System\">",
           "onChangedLine": true
         },
@@ -409,12 +290,7 @@
           "rule": "label-content-name-mismatch",
           "selector": ".project.project-clickable[data-cat=\"java\"]:nth-child(6)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"java\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for EduManager – Online Course Management System\">",
           "onChangedLine": true
         },
@@ -423,12 +299,7 @@
           "rule": "label-content-name-mismatch",
           "selector": ".project.project-clickable[data-cat=\"javascript\"]:nth-child(7)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"javascript\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for BiblioManager – Library Management System\">",
           "onChangedLine": true
         },
@@ -437,12 +308,7 @@
           "rule": "label-content-name-mismatch",
           "selector": ".project.project-clickable[data-cat=\"javascript\"]:nth-child(8)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"javascript\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for Taskify – Interactive To-Do List Manager\">",
           "onChangedLine": true
         },
@@ -451,12 +317,7 @@
           "rule": "label-content-name-mismatch",
           "selector": ".project.project-clickable[data-cat=\"javascript\"]:nth-child(9)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"javascript\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for JS CALCULATOR – JavaScript Console App\">",
           "onChangedLine": true
         },
@@ -465,12 +326,7 @@
           "rule": "label-content-name-mismatch",
           "selector": ".project.project-clickable[data-cat=\"cpp\"]:nth-child(10)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"cpp\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for ROCK PAPER SCISSORS GAME – C++ Console App\">",
           "onChangedLine": true
         },
@@ -479,12 +335,7 @@
           "rule": "label-content-name-mismatch",
           "selector": ".project.project-clickable[data-cat=\"cpp\"]:nth-child(11)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"cpp\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for MATH QUIZ GAME – C++ Console App\">",
           "onChangedLine": true
         },
@@ -493,12 +344,7 @@
           "rule": "nested-interactive",
           "selector": "div[data-cat=\"python\"]",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"python\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for Intelligent Document & Audio Search – RAG Searc",
           "onChangedLine": true
         },
@@ -507,12 +353,7 @@
           "rule": "nested-interactive",
           "selector": ".project.project-clickable[data-cat=\"java\"]:nth-child(2)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"java\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for e-Social Systems – Enterprise Social Security App",
           "onChangedLine": true
         },
@@ -521,12 +362,7 @@
           "rule": "nested-interactive",
           "selector": ".project.project-clickable[data-cat=\"java\"]:nth-child(3)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"java\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for FinPay – Payment & Invoicing Management System\">",
           "onChangedLine": true
         },
@@ -535,12 +371,7 @@
           "rule": "nested-interactive",
           "selector": ".project.project-clickable[data-cat=\"java\"]:nth-child(4)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"java\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for XTrade – Simplified Trading System\">",
           "onChangedLine": true
         },
@@ -549,12 +380,7 @@
           "rule": "nested-interactive",
           "selector": ".project.project-clickable[data-cat=\"java\"]:nth-child(5)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"java\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for E-BANK – Bank Management System\">",
           "onChangedLine": true
         },
@@ -563,12 +389,7 @@
           "rule": "nested-interactive",
           "selector": ".project.project-clickable[data-cat=\"java\"]:nth-child(6)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"java\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for EduManager – Online Course Management System\">",
           "onChangedLine": true
         },
@@ -577,12 +398,7 @@
           "rule": "nested-interactive",
           "selector": ".project.project-clickable[data-cat=\"javascript\"]:nth-child(7)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"javascript\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for BiblioManager – Library Management System\">",
           "onChangedLine": true
         },
@@ -591,12 +407,7 @@
           "rule": "nested-interactive",
           "selector": ".project.project-clickable[data-cat=\"javascript\"]:nth-child(8)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"javascript\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for Taskify – Interactive To-Do List Manager\">",
           "onChangedLine": true
         },
@@ -605,12 +416,7 @@
           "rule": "nested-interactive",
           "selector": ".project.project-clickable[data-cat=\"javascript\"]:nth-child(9)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"javascript\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for JS CALCULATOR – JavaScript Console App\">",
           "onChangedLine": true
         },
@@ -619,12 +425,7 @@
           "rule": "nested-interactive",
           "selector": ".project.project-clickable[data-cat=\"cpp\"]:nth-child(10)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"cpp\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for ROCK PAPER SCISSORS GAME – C++ Console App\">",
           "onChangedLine": true
         },
@@ -633,12 +434,7 @@
           "rule": "nested-interactive",
           "selector": ".project.project-clickable[data-cat=\"cpp\"]:nth-child(11)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"cpp\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for MATH QUIZ GAME – C++ Console App\">",
           "onChangedLine": true
         },
@@ -647,12 +443,7 @@
           "rule": "target-size",
           "selector": "div[data-cat=\"python\"] > .project-content > .project-top > .project-links > a[aria-label=\"GitHub repository\"][target=\"_blank\"][rel=\"noopener noreferrer\"]",
           "src": "src/features/github/components/Projects.jsx:139:21",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<a href=\"https://github.com/Youssef-Errachid/intelligent-document-audio-search--system\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"GitHub repository\"",
           "onChangedLine": false
         },
@@ -661,12 +452,7 @@
           "rule": "target-size",
           "selector": ".project.project-clickable[data-cat=\"java\"]:nth-child(2) > .project-content > .project-top > .project-links > a[aria-label=\"GitHub repository\"][target=\"_blank\"][rel=\"noopener noreferrer\"]",
           "src": "src/features/github/components/Projects.jsx:139:21",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<a href=\"https://github.com/Youssef-Errachid/e-Social-Systems.git\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"GitHub repository\"><i class=\"fab fa-git",
           "onChangedLine": false
         },
@@ -675,12 +461,7 @@
           "rule": "target-size",
           "selector": ".project.project-clickable[data-cat=\"java\"]:nth-child(3) > .project-content > .project-top > .project-links > a[aria-label=\"GitHub repository\"][target=\"_blank\"][rel=\"noopener noreferrer\"]",
           "src": "src/features/github/components/Projects.jsx:139:21",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<a href=\"https://github.com/Youssef-Errachid/FinPay\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"GitHub repository\"><i class=\"fab fa-github\"></i></a>",
           "onChangedLine": false
         },
@@ -689,12 +470,7 @@
           "rule": "target-size",
           "selector": ".project.project-clickable[data-cat=\"java\"]:nth-child(4) > .project-content > .project-top > .project-links > a[aria-label=\"GitHub repository\"][target=\"_blank\"][rel=\"noopener noreferrer\"]",
           "src": "src/features/github/components/Projects.jsx:139:21",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<a href=\"https://github.com/Youssef-Errachid/Xtrade-App\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"GitHub repository\"><i class=\"fab fa-github\"></i><",
           "onChangedLine": false
         },
@@ -703,12 +479,7 @@
           "rule": "target-size",
           "selector": ".project.project-clickable[data-cat=\"java\"]:nth-child(5) > .project-content > .project-top > .project-links > a[aria-label=\"GitHub repository\"][target=\"_blank\"][rel=\"noopener noreferrer\"]",
           "src": "src/features/github/components/Projects.jsx:139:21",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<a href=\"https://github.com/Youssef-Errachid/E-BANK-Bank-Management-System\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"GitHub repository\"><i class=\"f",
           "onChangedLine": false
         },
@@ -717,12 +488,7 @@
           "rule": "target-size",
           "selector": ".project.project-clickable[data-cat=\"java\"]:nth-child(6) > .project-content > .project-top > .project-links > a[aria-label=\"GitHub repository\"][target=\"_blank\"][rel=\"noopener noreferrer\"]",
           "src": "src/features/github/components/Projects.jsx:139:21",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<a href=\"https://github.com/Youssef-Errachid/System-de-gestion-de-cours-en-line.git\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"GitHub repository\"><i",
           "onChangedLine": false
         },
@@ -731,12 +497,7 @@
           "rule": "target-size",
           "selector": ".project.project-clickable[data-cat=\"javascript\"]:nth-child(7) > .project-content > .project-top > .project-links > a[aria-label=\"GitHub repository\"][target=\"_blank\"][rel=\"noopener noreferrer\"]",
           "src": "src/features/github/components/Projects.jsx:139:21",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<a href=\"https://github.com/Youssef-Errachid/Library-Management-System\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"GitHub repository\"><i class=\"fab f",
           "onChangedLine": false
         },
@@ -745,12 +506,7 @@
           "rule": "target-size",
           "selector": ".project.project-clickable[data-cat=\"javascript\"]:nth-child(8) > .project-content > .project-top > .project-links > a[aria-label=\"GitHub repository\"][target=\"_blank\"][rel=\"noopener noreferrer\"]",
           "src": "src/features/github/components/Projects.jsx:139:21",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<a href=\"https://github.com/Youssef-Errachid/Todo-List-Manager\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"GitHub repository\"><i class=\"fab fa-github",
           "onChangedLine": false
         },
@@ -759,12 +515,7 @@
           "rule": "target-size",
           "selector": ".project.project-clickable[data-cat=\"javascript\"]:nth-child(9) > .project-content > .project-top > .project-links > a[aria-label=\"GitHub repository\"][target=\"_blank\"][rel=\"noopener noreferrer\"]",
           "src": "src/features/github/components/Projects.jsx:139:21",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<a href=\"https://github.com/Youssef-Errachid/calculator-project\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"GitHub repository\"><i class=\"fab fa-githu",
           "onChangedLine": false
         },
@@ -773,12 +524,7 @@
           "rule": "target-size",
           "selector": ".project.project-clickable[data-cat=\"cpp\"]:nth-child(10) > .project-content > .project-top > .project-links > a[aria-label=\"GitHub repository\"][target=\"_blank\"][rel=\"noopener noreferrer\"]",
           "src": "src/features/github/components/Projects.jsx:139:21",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<a href=\"https://github.com/Youssef-Errachid/Rock-Paper-ScissRock-Paper-Scissors-gameors-game/tree/master\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=",
           "onChangedLine": false
         },
@@ -787,12 +533,7 @@
           "rule": "target-size",
           "selector": ".project.project-clickable[data-cat=\"cpp\"]:nth-child(11) > .project-content > .project-top > .project-links > a[aria-label=\"GitHub repository\"][target=\"_blank\"][rel=\"noopener noreferrer\"]",
           "src": "src/features/github/components/Projects.jsx:139:21",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<a href=\"https://github.com/Youssef-Errachid/Math-Quiz-Game/blob/master/MathOperationsQuiz.cpp\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"GitHub rep",
           "onChangedLine": false
         }
@@ -806,12 +547,7 @@
           "rule": "label-content-name-mismatch",
           "selector": "div[data-cat=\"python\"]",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"python\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for Intelligent Document & Audio Search – RAG Searc",
           "onChangedLine": true
         },
@@ -820,12 +556,7 @@
           "rule": "label-content-name-mismatch",
           "selector": ".project.project-clickable[data-cat=\"java\"]:nth-child(2)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"java\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for e-Social Systems – Enterprise Social Security App",
           "onChangedLine": true
         },
@@ -834,12 +565,7 @@
           "rule": "label-content-name-mismatch",
           "selector": ".project.project-clickable[data-cat=\"java\"]:nth-child(3)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"java\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for FinPay – Payment & Invoicing Management System\">",
           "onChangedLine": true
         },
@@ -848,12 +574,7 @@
           "rule": "label-content-name-mismatch",
           "selector": ".project.project-clickable[data-cat=\"java\"]:nth-child(4)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"java\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for XTrade – Simplified Trading System\">",
           "onChangedLine": true
         },
@@ -862,12 +583,7 @@
           "rule": "label-content-name-mismatch",
           "selector": ".project.project-clickable[data-cat=\"java\"]:nth-child(5)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"java\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for E-BANK – Bank Management System\">",
           "onChangedLine": true
         },
@@ -876,12 +592,7 @@
           "rule": "label-content-name-mismatch",
           "selector": ".project.project-clickable[data-cat=\"java\"]:nth-child(6)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"java\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for EduManager – Online Course Management System\">",
           "onChangedLine": true
         },
@@ -890,12 +601,7 @@
           "rule": "label-content-name-mismatch",
           "selector": ".project.project-clickable[data-cat=\"javascript\"]:nth-child(7)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"javascript\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for BiblioManager – Library Management System\">",
           "onChangedLine": true
         },
@@ -904,12 +610,7 @@
           "rule": "label-content-name-mismatch",
           "selector": ".project.project-clickable[data-cat=\"javascript\"]:nth-child(8)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"javascript\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for Taskify – Interactive To-Do List Manager\">",
           "onChangedLine": true
         },
@@ -918,12 +619,7 @@
           "rule": "label-content-name-mismatch",
           "selector": ".project.project-clickable[data-cat=\"javascript\"]:nth-child(9)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"javascript\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for JS CALCULATOR – JavaScript Console App\">",
           "onChangedLine": true
         },
@@ -932,12 +628,7 @@
           "rule": "label-content-name-mismatch",
           "selector": ".project.project-clickable[data-cat=\"cpp\"]:nth-child(10)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"cpp\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for ROCK PAPER SCISSORS GAME – C++ Console App\">",
           "onChangedLine": true
         },
@@ -946,12 +637,7 @@
           "rule": "label-content-name-mismatch",
           "selector": ".project.project-clickable[data-cat=\"cpp\"]:nth-child(11)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"cpp\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for MATH QUIZ GAME – C++ Console App\">",
           "onChangedLine": true
         },
@@ -960,12 +646,7 @@
           "rule": "nested-interactive",
           "selector": "div[data-cat=\"python\"]",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"python\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for Intelligent Document & Audio Search – RAG Searc",
           "onChangedLine": true
         },
@@ -974,12 +655,7 @@
           "rule": "nested-interactive",
           "selector": ".project.project-clickable[data-cat=\"java\"]:nth-child(2)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"java\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for e-Social Systems – Enterprise Social Security App",
           "onChangedLine": true
         },
@@ -988,12 +664,7 @@
           "rule": "nested-interactive",
           "selector": ".project.project-clickable[data-cat=\"java\"]:nth-child(3)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"java\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for FinPay – Payment & Invoicing Management System\">",
           "onChangedLine": true
         },
@@ -1002,12 +673,7 @@
           "rule": "nested-interactive",
           "selector": ".project.project-clickable[data-cat=\"java\"]:nth-child(4)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"java\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for XTrade – Simplified Trading System\">",
           "onChangedLine": true
         },
@@ -1016,12 +682,7 @@
           "rule": "nested-interactive",
           "selector": ".project.project-clickable[data-cat=\"java\"]:nth-child(5)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"java\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for E-BANK – Bank Management System\">",
           "onChangedLine": true
         },
@@ -1030,12 +691,7 @@
           "rule": "nested-interactive",
           "selector": ".project.project-clickable[data-cat=\"java\"]:nth-child(6)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"java\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for EduManager – Online Course Management System\">",
           "onChangedLine": true
         },
@@ -1044,12 +700,7 @@
           "rule": "nested-interactive",
           "selector": ".project.project-clickable[data-cat=\"javascript\"]:nth-child(7)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"javascript\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for BiblioManager – Library Management System\">",
           "onChangedLine": true
         },
@@ -1058,12 +709,7 @@
           "rule": "nested-interactive",
           "selector": ".project.project-clickable[data-cat=\"javascript\"]:nth-child(8)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"javascript\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for Taskify – Interactive To-Do List Manager\">",
           "onChangedLine": true
         },
@@ -1072,12 +718,7 @@
           "rule": "nested-interactive",
           "selector": ".project.project-clickable[data-cat=\"javascript\"]:nth-child(9)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"javascript\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for JS CALCULATOR – JavaScript Console App\">",
           "onChangedLine": true
         },
@@ -1086,12 +727,7 @@
           "rule": "nested-interactive",
           "selector": ".project.project-clickable[data-cat=\"cpp\"]:nth-child(10)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"cpp\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for ROCK PAPER SCISSORS GAME – C++ Console App\">",
           "onChangedLine": true
         },
@@ -1100,12 +736,7 @@
           "rule": "nested-interactive",
           "selector": ".project.project-clickable[data-cat=\"cpp\"]:nth-child(11)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"cpp\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for MATH QUIZ GAME – C++ Console App\">",
           "onChangedLine": true
         },
@@ -1114,12 +745,7 @@
           "rule": "target-size",
           "selector": "div[data-cat=\"python\"] > .project-content > .project-top > .project-links > a[aria-label=\"GitHub repository\"][target=\"_blank\"][rel=\"noopener noreferrer\"]",
           "src": "src/features/github/components/Projects.jsx:139:21",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<a href=\"https://github.com/Youssef-Errachid/intelligent-document-audio-search--system\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"GitHub repository\"",
           "onChangedLine": false
         },
@@ -1128,12 +754,7 @@
           "rule": "target-size",
           "selector": ".project.project-clickable[data-cat=\"java\"]:nth-child(2) > .project-content > .project-top > .project-links > a[aria-label=\"GitHub repository\"][target=\"_blank\"][rel=\"noopener noreferrer\"]",
           "src": "src/features/github/components/Projects.jsx:139:21",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<a href=\"https://github.com/Youssef-Errachid/e-Social-Systems.git\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"GitHub repository\"><i class=\"fab fa-git",
           "onChangedLine": false
         },
@@ -1142,12 +763,7 @@
           "rule": "target-size",
           "selector": ".project.project-clickable[data-cat=\"java\"]:nth-child(3) > .project-content > .project-top > .project-links > a[aria-label=\"GitHub repository\"][target=\"_blank\"][rel=\"noopener noreferrer\"]",
           "src": "src/features/github/components/Projects.jsx:139:21",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<a href=\"https://github.com/Youssef-Errachid/FinPay\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"GitHub repository\"><i class=\"fab fa-github\"></i></a>",
           "onChangedLine": false
         },
@@ -1156,12 +772,7 @@
           "rule": "target-size",
           "selector": ".project.project-clickable[data-cat=\"java\"]:nth-child(4) > .project-content > .project-top > .project-links > a[aria-label=\"GitHub repository\"][target=\"_blank\"][rel=\"noopener noreferrer\"]",
           "src": "src/features/github/components/Projects.jsx:139:21",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<a href=\"https://github.com/Youssef-Errachid/Xtrade-App\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"GitHub repository\"><i class=\"fab fa-github\"></i><",
           "onChangedLine": false
         },
@@ -1170,12 +781,7 @@
           "rule": "target-size",
           "selector": ".project.project-clickable[data-cat=\"java\"]:nth-child(5) > .project-content > .project-top > .project-links > a[aria-label=\"GitHub repository\"][target=\"_blank\"][rel=\"noopener noreferrer\"]",
           "src": "src/features/github/components/Projects.jsx:139:21",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<a href=\"https://github.com/Youssef-Errachid/E-BANK-Bank-Management-System\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"GitHub repository\"><i class=\"f",
           "onChangedLine": false
         },
@@ -1184,12 +790,7 @@
           "rule": "target-size",
           "selector": ".project.project-clickable[data-cat=\"java\"]:nth-child(6) > .project-content > .project-top > .project-links > a[aria-label=\"GitHub repository\"][target=\"_blank\"][rel=\"noopener noreferrer\"]",
           "src": "src/features/github/components/Projects.jsx:139:21",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<a href=\"https://github.com/Youssef-Errachid/System-de-gestion-de-cours-en-line.git\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"GitHub repository\"><i",
           "onChangedLine": false
         },
@@ -1198,12 +799,7 @@
           "rule": "target-size",
           "selector": ".project.project-clickable[data-cat=\"javascript\"]:nth-child(7) > .project-content > .project-top > .project-links > a[aria-label=\"GitHub repository\"][target=\"_blank\"][rel=\"noopener noreferrer\"]",
           "src": "src/features/github/components/Projects.jsx:139:21",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<a href=\"https://github.com/Youssef-Errachid/Library-Management-System\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"GitHub repository\"><i class=\"fab f",
           "onChangedLine": false
         },
@@ -1212,12 +808,7 @@
           "rule": "target-size",
           "selector": ".project.project-clickable[data-cat=\"javascript\"]:nth-child(8) > .project-content > .project-top > .project-links > a[aria-label=\"GitHub repository\"][target=\"_blank\"][rel=\"noopener noreferrer\"]",
           "src": "src/features/github/components/Projects.jsx:139:21",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<a href=\"https://github.com/Youssef-Errachid/Todo-List-Manager\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"GitHub repository\"><i class=\"fab fa-github",
           "onChangedLine": false
         },
@@ -1226,12 +817,7 @@
           "rule": "target-size",
           "selector": ".project.project-clickable[data-cat=\"javascript\"]:nth-child(9) > .project-content > .project-top > .project-links > a[aria-label=\"GitHub repository\"][target=\"_blank\"][rel=\"noopener noreferrer\"]",
           "src": "src/features/github/components/Projects.jsx:139:21",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<a href=\"https://github.com/Youssef-Errachid/calculator-project\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"GitHub repository\"><i class=\"fab fa-githu",
           "onChangedLine": false
         },
@@ -1240,12 +826,7 @@
           "rule": "target-size",
           "selector": ".project.project-clickable[data-cat=\"cpp\"]:nth-child(10) > .project-content > .project-top > .project-links > a[aria-label=\"GitHub repository\"][target=\"_blank\"][rel=\"noopener noreferrer\"]",
           "src": "src/features/github/components/Projects.jsx:139:21",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<a href=\"https://github.com/Youssef-Errachid/Rock-Paper-ScissRock-Paper-Scissors-gameors-game/tree/master\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=",
           "onChangedLine": false
         },
@@ -1254,12 +835,7 @@
           "rule": "target-size",
           "selector": ".project.project-clickable[data-cat=\"cpp\"]:nth-child(11) > .project-content > .project-top > .project-links > a[aria-label=\"GitHub repository\"][target=\"_blank\"][rel=\"noopener noreferrer\"]",
           "src": "src/features/github/components/Projects.jsx:139:21",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<a href=\"https://github.com/Youssef-Errachid/Math-Quiz-Game/blob/master/MathOperationsQuiz.cpp\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"GitHub rep",
           "onChangedLine": false
         }
@@ -1273,12 +849,7 @@
           "rule": "label-content-name-mismatch",
           "selector": "div[data-cat=\"python\"]",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"python\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for Intelligent Document & Audio Search – RAG Searc",
           "onChangedLine": true
         },
@@ -1287,12 +858,7 @@
           "rule": "label-content-name-mismatch",
           "selector": ".project.project-clickable[data-cat=\"java\"]:nth-child(2)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"java\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for e-Social Systems – Enterprise Social Security App",
           "onChangedLine": true
         },
@@ -1301,12 +867,7 @@
           "rule": "label-content-name-mismatch",
           "selector": ".project.project-clickable[data-cat=\"java\"]:nth-child(3)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"java\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for FinPay – Payment & Invoicing Management System\">",
           "onChangedLine": true
         },
@@ -1315,12 +876,7 @@
           "rule": "label-content-name-mismatch",
           "selector": ".project.project-clickable[data-cat=\"java\"]:nth-child(4)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"java\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for XTrade – Simplified Trading System\">",
           "onChangedLine": true
         },
@@ -1329,12 +885,7 @@
           "rule": "label-content-name-mismatch",
           "selector": ".project.project-clickable[data-cat=\"java\"]:nth-child(5)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"java\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for E-BANK – Bank Management System\">",
           "onChangedLine": true
         },
@@ -1343,12 +894,7 @@
           "rule": "label-content-name-mismatch",
           "selector": ".project.project-clickable[data-cat=\"java\"]:nth-child(6)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"java\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for EduManager – Online Course Management System\">",
           "onChangedLine": true
         },
@@ -1357,12 +903,7 @@
           "rule": "label-content-name-mismatch",
           "selector": ".project.project-clickable[data-cat=\"javascript\"]:nth-child(7)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"javascript\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for BiblioManager – Library Management System\">",
           "onChangedLine": true
         },
@@ -1371,12 +912,7 @@
           "rule": "label-content-name-mismatch",
           "selector": ".project.project-clickable[data-cat=\"javascript\"]:nth-child(8)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"javascript\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for Taskify – Interactive To-Do List Manager\">",
           "onChangedLine": true
         },
@@ -1385,12 +921,7 @@
           "rule": "label-content-name-mismatch",
           "selector": ".project.project-clickable[data-cat=\"javascript\"]:nth-child(9)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"javascript\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for JS CALCULATOR – JavaScript Console App\">",
           "onChangedLine": true
         },
@@ -1399,12 +930,7 @@
           "rule": "label-content-name-mismatch",
           "selector": ".project.project-clickable[data-cat=\"cpp\"]:nth-child(10)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"cpp\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for ROCK PAPER SCISSORS GAME – C++ Console App\">",
           "onChangedLine": true
         },
@@ -1413,12 +939,7 @@
           "rule": "label-content-name-mismatch",
           "selector": ".project.project-clickable[data-cat=\"cpp\"]:nth-child(11)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"cpp\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for MATH QUIZ GAME – C++ Console App\">",
           "onChangedLine": true
         },
@@ -1427,12 +948,7 @@
           "rule": "nested-interactive",
           "selector": "div[data-cat=\"python\"]",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"python\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for Intelligent Document & Audio Search – RAG Searc",
           "onChangedLine": true
         },
@@ -1441,12 +957,7 @@
           "rule": "nested-interactive",
           "selector": ".project.project-clickable[data-cat=\"java\"]:nth-child(2)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"java\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for e-Social Systems – Enterprise Social Security App",
           "onChangedLine": true
         },
@@ -1455,12 +966,7 @@
           "rule": "nested-interactive",
           "selector": ".project.project-clickable[data-cat=\"java\"]:nth-child(3)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"java\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for FinPay – Payment & Invoicing Management System\">",
           "onChangedLine": true
         },
@@ -1469,12 +975,7 @@
           "rule": "nested-interactive",
           "selector": ".project.project-clickable[data-cat=\"java\"]:nth-child(4)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"java\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for XTrade – Simplified Trading System\">",
           "onChangedLine": true
         },
@@ -1483,12 +984,7 @@
           "rule": "nested-interactive",
           "selector": ".project.project-clickable[data-cat=\"java\"]:nth-child(5)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"java\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for E-BANK – Bank Management System\">",
           "onChangedLine": true
         },
@@ -1497,12 +993,7 @@
           "rule": "nested-interactive",
           "selector": ".project.project-clickable[data-cat=\"java\"]:nth-child(6)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"java\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for EduManager – Online Course Management System\">",
           "onChangedLine": true
         },
@@ -1511,12 +1002,7 @@
           "rule": "nested-interactive",
           "selector": ".project.project-clickable[data-cat=\"javascript\"]:nth-child(7)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"javascript\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for BiblioManager – Library Management System\">",
           "onChangedLine": true
         },
@@ -1525,12 +1011,7 @@
           "rule": "nested-interactive",
           "selector": ".project.project-clickable[data-cat=\"javascript\"]:nth-child(8)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"javascript\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for Taskify – Interactive To-Do List Manager\">",
           "onChangedLine": true
         },
@@ -1539,12 +1020,7 @@
           "rule": "nested-interactive",
           "selector": ".project.project-clickable[data-cat=\"javascript\"]:nth-child(9)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"javascript\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for JS CALCULATOR – JavaScript Console App\">",
           "onChangedLine": true
         },
@@ -1553,12 +1029,7 @@
           "rule": "nested-interactive",
           "selector": ".project.project-clickable[data-cat=\"cpp\"]:nth-child(10)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"cpp\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for ROCK PAPER SCISSORS GAME – C++ Console App\">",
           "onChangedLine": true
         },
@@ -1567,12 +1038,7 @@
           "rule": "nested-interactive",
           "selector": ".project.project-clickable[data-cat=\"cpp\"]:nth-child(11)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"cpp\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for MATH QUIZ GAME – C++ Console App\">",
           "onChangedLine": true
         },
@@ -1581,12 +1047,7 @@
           "rule": "target-size",
           "selector": "div[data-cat=\"python\"] > .project-content > .project-top > .project-links > a[aria-label=\"GitHub repository\"][target=\"_blank\"][rel=\"noopener noreferrer\"]",
           "src": "src/features/github/components/Projects.jsx:139:21",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<a href=\"https://github.com/Youssef-Errachid/intelligent-document-audio-search--system\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"GitHub repository\"",
           "onChangedLine": false
         },
@@ -1595,12 +1056,7 @@
           "rule": "target-size",
           "selector": ".project.project-clickable[data-cat=\"java\"]:nth-child(2) > .project-content > .project-top > .project-links > a[aria-label=\"GitHub repository\"][target=\"_blank\"][rel=\"noopener noreferrer\"]",
           "src": "src/features/github/components/Projects.jsx:139:21",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<a href=\"https://github.com/Youssef-Errachid/e-Social-Systems.git\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"GitHub repository\"><i class=\"fab fa-git",
           "onChangedLine": false
         },
@@ -1609,12 +1065,7 @@
           "rule": "target-size",
           "selector": ".project.project-clickable[data-cat=\"java\"]:nth-child(3) > .project-content > .project-top > .project-links > a[aria-label=\"GitHub repository\"][target=\"_blank\"][rel=\"noopener noreferrer\"]",
           "src": "src/features/github/components/Projects.jsx:139:21",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<a href=\"https://github.com/Youssef-Errachid/FinPay\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"GitHub repository\"><i class=\"fab fa-github\"></i></a>",
           "onChangedLine": false
         },
@@ -1623,12 +1074,7 @@
           "rule": "target-size",
           "selector": ".project.project-clickable[data-cat=\"java\"]:nth-child(4) > .project-content > .project-top > .project-links > a[aria-label=\"GitHub repository\"][target=\"_blank\"][rel=\"noopener noreferrer\"]",
           "src": "src/features/github/components/Projects.jsx:139:21",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<a href=\"https://github.com/Youssef-Errachid/Xtrade-App\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"GitHub repository\"><i class=\"fab fa-github\"></i><",
           "onChangedLine": false
         },
@@ -1637,12 +1083,7 @@
           "rule": "target-size",
           "selector": ".project.project-clickable[data-cat=\"java\"]:nth-child(5) > .project-content > .project-top > .project-links > a[aria-label=\"GitHub repository\"][target=\"_blank\"][rel=\"noopener noreferrer\"]",
           "src": "src/features/github/components/Projects.jsx:139:21",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<a href=\"https://github.com/Youssef-Errachid/E-BANK-Bank-Management-System\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"GitHub repository\"><i class=\"f",
           "onChangedLine": false
         },
@@ -1651,12 +1092,7 @@
           "rule": "target-size",
           "selector": ".project.project-clickable[data-cat=\"java\"]:nth-child(6) > .project-content > .project-top > .project-links > a[aria-label=\"GitHub repository\"][target=\"_blank\"][rel=\"noopener noreferrer\"]",
           "src": "src/features/github/components/Projects.jsx:139:21",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<a href=\"https://github.com/Youssef-Errachid/System-de-gestion-de-cours-en-line.git\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"GitHub repository\"><i",
           "onChangedLine": false
         },
@@ -1665,12 +1101,7 @@
           "rule": "target-size",
           "selector": ".project.project-clickable[data-cat=\"javascript\"]:nth-child(7) > .project-content > .project-top > .project-links > a[aria-label=\"GitHub repository\"][target=\"_blank\"][rel=\"noopener noreferrer\"]",
           "src": "src/features/github/components/Projects.jsx:139:21",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<a href=\"https://github.com/Youssef-Errachid/Library-Management-System\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"GitHub repository\"><i class=\"fab f",
           "onChangedLine": false
         },
@@ -1679,12 +1110,7 @@
           "rule": "target-size",
           "selector": ".project.project-clickable[data-cat=\"javascript\"]:nth-child(8) > .project-content > .project-top > .project-links > a[aria-label=\"GitHub repository\"][target=\"_blank\"][rel=\"noopener noreferrer\"]",
           "src": "src/features/github/components/Projects.jsx:139:21",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<a href=\"https://github.com/Youssef-Errachid/Todo-List-Manager\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"GitHub repository\"><i class=\"fab fa-github",
           "onChangedLine": false
         },
@@ -1693,12 +1119,7 @@
           "rule": "target-size",
           "selector": ".project.project-clickable[data-cat=\"javascript\"]:nth-child(9) > .project-content > .project-top > .project-links > a[aria-label=\"GitHub repository\"][target=\"_blank\"][rel=\"noopener noreferrer\"]",
           "src": "src/features/github/components/Projects.jsx:139:21",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<a href=\"https://github.com/Youssef-Errachid/calculator-project\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"GitHub repository\"><i class=\"fab fa-githu",
           "onChangedLine": false
         },
@@ -1707,12 +1128,7 @@
           "rule": "target-size",
           "selector": ".project.project-clickable[data-cat=\"cpp\"]:nth-child(10) > .project-content > .project-top > .project-links > a[aria-label=\"GitHub repository\"][target=\"_blank\"][rel=\"noopener noreferrer\"]",
           "src": "src/features/github/components/Projects.jsx:139:21",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<a href=\"https://github.com/Youssef-Errachid/Rock-Paper-ScissRock-Paper-Scissors-gameors-game/tree/master\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=",
           "onChangedLine": false
         },
@@ -1721,12 +1137,7 @@
           "rule": "target-size",
           "selector": ".project.project-clickable[data-cat=\"cpp\"]:nth-child(11) > .project-content > .project-top > .project-links > a[aria-label=\"GitHub repository\"][target=\"_blank\"][rel=\"noopener noreferrer\"]",
           "src": "src/features/github/components/Projects.jsx:139:21",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<a href=\"https://github.com/Youssef-Errachid/Math-Quiz-Game/blob/master/MathOperationsQuiz.cpp\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"GitHub rep",
           "onChangedLine": false
         }
@@ -1740,12 +1151,7 @@
           "rule": "label-content-name-mismatch",
           "selector": "div[data-cat=\"python\"]",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"python\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for Intelligent Document & Audio Search – RAG Searc",
           "onChangedLine": true
         },
@@ -1754,12 +1160,7 @@
           "rule": "label-content-name-mismatch",
           "selector": ".project.project-clickable[data-cat=\"java\"]:nth-child(2)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"java\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for e-Social Systems – Enterprise Social Security App",
           "onChangedLine": true
         },
@@ -1768,12 +1169,7 @@
           "rule": "label-content-name-mismatch",
           "selector": ".project.project-clickable[data-cat=\"java\"]:nth-child(3)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"java\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for FinPay – Payment & Invoicing Management System\">",
           "onChangedLine": true
         },
@@ -1782,12 +1178,7 @@
           "rule": "label-content-name-mismatch",
           "selector": ".project.project-clickable[data-cat=\"java\"]:nth-child(4)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"java\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for XTrade – Simplified Trading System\">",
           "onChangedLine": true
         },
@@ -1796,12 +1187,7 @@
           "rule": "label-content-name-mismatch",
           "selector": ".project.project-clickable[data-cat=\"java\"]:nth-child(5)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"java\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for E-BANK – Bank Management System\">",
           "onChangedLine": true
         },
@@ -1810,12 +1196,7 @@
           "rule": "label-content-name-mismatch",
           "selector": ".project.project-clickable[data-cat=\"java\"]:nth-child(6)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"java\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for EduManager – Online Course Management System\">",
           "onChangedLine": true
         },
@@ -1824,12 +1205,7 @@
           "rule": "label-content-name-mismatch",
           "selector": ".project.project-clickable[data-cat=\"javascript\"]:nth-child(7)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"javascript\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for BiblioManager – Library Management System\">",
           "onChangedLine": true
         },
@@ -1838,12 +1214,7 @@
           "rule": "label-content-name-mismatch",
           "selector": ".project.project-clickable[data-cat=\"javascript\"]:nth-child(8)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"javascript\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for Taskify – Interactive To-Do List Manager\">",
           "onChangedLine": true
         },
@@ -1852,12 +1223,7 @@
           "rule": "label-content-name-mismatch",
           "selector": ".project.project-clickable[data-cat=\"javascript\"]:nth-child(9)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"javascript\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for JS CALCULATOR – JavaScript Console App\">",
           "onChangedLine": true
         },
@@ -1866,12 +1232,7 @@
           "rule": "label-content-name-mismatch",
           "selector": ".project.project-clickable[data-cat=\"cpp\"]:nth-child(10)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"cpp\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for ROCK PAPER SCISSORS GAME – C++ Console App\">",
           "onChangedLine": true
         },
@@ -1880,12 +1241,7 @@
           "rule": "label-content-name-mismatch",
           "selector": ".project.project-clickable[data-cat=\"cpp\"]:nth-child(11)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"cpp\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for MATH QUIZ GAME – C++ Console App\">",
           "onChangedLine": true
         },
@@ -1894,12 +1250,7 @@
           "rule": "nested-interactive",
           "selector": "div[data-cat=\"python\"]",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"python\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for Intelligent Document & Audio Search – RAG Searc",
           "onChangedLine": true
         },
@@ -1908,12 +1259,7 @@
           "rule": "nested-interactive",
           "selector": ".project.project-clickable[data-cat=\"java\"]:nth-child(2)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"java\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for e-Social Systems – Enterprise Social Security App",
           "onChangedLine": true
         },
@@ -1922,12 +1268,7 @@
           "rule": "nested-interactive",
           "selector": ".project.project-clickable[data-cat=\"java\"]:nth-child(3)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"java\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for FinPay – Payment & Invoicing Management System\">",
           "onChangedLine": true
         },
@@ -1936,12 +1277,7 @@
           "rule": "nested-interactive",
           "selector": ".project.project-clickable[data-cat=\"java\"]:nth-child(4)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"java\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for XTrade – Simplified Trading System\">",
           "onChangedLine": true
         },
@@ -1950,12 +1286,7 @@
           "rule": "nested-interactive",
           "selector": ".project.project-clickable[data-cat=\"java\"]:nth-child(5)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"java\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for E-BANK – Bank Management System\">",
           "onChangedLine": true
         },
@@ -1964,12 +1295,7 @@
           "rule": "nested-interactive",
           "selector": ".project.project-clickable[data-cat=\"java\"]:nth-child(6)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"java\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for EduManager – Online Course Management System\">",
           "onChangedLine": true
         },
@@ -1978,12 +1304,7 @@
           "rule": "nested-interactive",
           "selector": ".project.project-clickable[data-cat=\"javascript\"]:nth-child(7)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"javascript\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for BiblioManager – Library Management System\">",
           "onChangedLine": true
         },
@@ -1992,12 +1313,7 @@
           "rule": "nested-interactive",
           "selector": ".project.project-clickable[data-cat=\"javascript\"]:nth-child(8)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"javascript\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for Taskify – Interactive To-Do List Manager\">",
           "onChangedLine": true
         },
@@ -2006,12 +1322,7 @@
           "rule": "nested-interactive",
           "selector": ".project.project-clickable[data-cat=\"javascript\"]:nth-child(9)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"javascript\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for JS CALCULATOR – JavaScript Console App\">",
           "onChangedLine": true
         },
@@ -2020,12 +1331,7 @@
           "rule": "nested-interactive",
           "selector": ".project.project-clickable[data-cat=\"cpp\"]:nth-child(10)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"cpp\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for ROCK PAPER SCISSORS GAME – C++ Console App\">",
           "onChangedLine": true
         },
@@ -2034,12 +1340,7 @@
           "rule": "nested-interactive",
           "selector": ".project.project-clickable[data-cat=\"cpp\"]:nth-child(11)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"cpp\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for MATH QUIZ GAME – C++ Console App\">",
           "onChangedLine": true
         },
@@ -2048,12 +1349,7 @@
           "rule": "target-size",
           "selector": "div[data-cat=\"python\"] > .project-content > .project-top > .project-links > a[aria-label=\"GitHub repository\"][target=\"_blank\"][rel=\"noopener noreferrer\"]",
           "src": "src/features/github/components/Projects.jsx:139:21",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<a href=\"https://github.com/Youssef-Errachid/intelligent-document-audio-search--system\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"GitHub repository\"",
           "onChangedLine": false
         },
@@ -2062,12 +1358,7 @@
           "rule": "target-size",
           "selector": ".project.project-clickable[data-cat=\"java\"]:nth-child(2) > .project-content > .project-top > .project-links > a[aria-label=\"GitHub repository\"][target=\"_blank\"][rel=\"noopener noreferrer\"]",
           "src": "src/features/github/components/Projects.jsx:139:21",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<a href=\"https://github.com/Youssef-Errachid/e-Social-Systems.git\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"GitHub repository\"><i class=\"fab fa-git",
           "onChangedLine": false
         },
@@ -2076,12 +1367,7 @@
           "rule": "target-size",
           "selector": ".project.project-clickable[data-cat=\"java\"]:nth-child(3) > .project-content > .project-top > .project-links > a[aria-label=\"GitHub repository\"][target=\"_blank\"][rel=\"noopener noreferrer\"]",
           "src": "src/features/github/components/Projects.jsx:139:21",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<a href=\"https://github.com/Youssef-Errachid/FinPay\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"GitHub repository\"><i class=\"fab fa-github\"></i></a>",
           "onChangedLine": false
         },
@@ -2090,12 +1376,7 @@
           "rule": "target-size",
           "selector": ".project.project-clickable[data-cat=\"java\"]:nth-child(4) > .project-content > .project-top > .project-links > a[aria-label=\"GitHub repository\"][target=\"_blank\"][rel=\"noopener noreferrer\"]",
           "src": "src/features/github/components/Projects.jsx:139:21",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<a href=\"https://github.com/Youssef-Errachid/Xtrade-App\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"GitHub repository\"><i class=\"fab fa-github\"></i><",
           "onChangedLine": false
         },
@@ -2104,12 +1385,7 @@
           "rule": "target-size",
           "selector": ".project.project-clickable[data-cat=\"java\"]:nth-child(5) > .project-content > .project-top > .project-links > a[aria-label=\"GitHub repository\"][target=\"_blank\"][rel=\"noopener noreferrer\"]",
           "src": "src/features/github/components/Projects.jsx:139:21",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<a href=\"https://github.com/Youssef-Errachid/E-BANK-Bank-Management-System\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"GitHub repository\"><i class=\"f",
           "onChangedLine": false
         },
@@ -2118,12 +1394,7 @@
           "rule": "target-size",
           "selector": ".project.project-clickable[data-cat=\"java\"]:nth-child(6) > .project-content > .project-top > .project-links > a[aria-label=\"GitHub repository\"][target=\"_blank\"][rel=\"noopener noreferrer\"]",
           "src": "src/features/github/components/Projects.jsx:139:21",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<a href=\"https://github.com/Youssef-Errachid/System-de-gestion-de-cours-en-line.git\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"GitHub repository\"><i",
           "onChangedLine": false
         },
@@ -2132,12 +1403,7 @@
           "rule": "target-size",
           "selector": ".project.project-clickable[data-cat=\"javascript\"]:nth-child(7) > .project-content > .project-top > .project-links > a[aria-label=\"GitHub repository\"][target=\"_blank\"][rel=\"noopener noreferrer\"]",
           "src": "src/features/github/components/Projects.jsx:139:21",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<a href=\"https://github.com/Youssef-Errachid/Library-Management-System\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"GitHub repository\"><i class=\"fab f",
           "onChangedLine": false
         },
@@ -2146,12 +1412,7 @@
           "rule": "target-size",
           "selector": ".project.project-clickable[data-cat=\"javascript\"]:nth-child(8) > .project-content > .project-top > .project-links > a[aria-label=\"GitHub repository\"][target=\"_blank\"][rel=\"noopener noreferrer\"]",
           "src": "src/features/github/components/Projects.jsx:139:21",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<a href=\"https://github.com/Youssef-Errachid/Todo-List-Manager\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"GitHub repository\"><i class=\"fab fa-github",
           "onChangedLine": false
         },
@@ -2160,12 +1421,7 @@
           "rule": "target-size",
           "selector": ".project.project-clickable[data-cat=\"javascript\"]:nth-child(9) > .project-content > .project-top > .project-links > a[aria-label=\"GitHub repository\"][target=\"_blank\"][rel=\"noopener noreferrer\"]",
           "src": "src/features/github/components/Projects.jsx:139:21",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<a href=\"https://github.com/Youssef-Errachid/calculator-project\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"GitHub repository\"><i class=\"fab fa-githu",
           "onChangedLine": false
         },
@@ -2174,12 +1430,7 @@
           "rule": "target-size",
           "selector": ".project.project-clickable[data-cat=\"cpp\"]:nth-child(10) > .project-content > .project-top > .project-links > a[aria-label=\"GitHub repository\"][target=\"_blank\"][rel=\"noopener noreferrer\"]",
           "src": "src/features/github/components/Projects.jsx:139:21",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<a href=\"https://github.com/Youssef-Errachid/Rock-Paper-ScissRock-Paper-Scissors-gameors-game/tree/master\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=",
           "onChangedLine": false
         },
@@ -2188,12 +1439,7 @@
           "rule": "target-size",
           "selector": ".project.project-clickable[data-cat=\"cpp\"]:nth-child(11) > .project-content > .project-top > .project-links > a[aria-label=\"GitHub repository\"][target=\"_blank\"][rel=\"noopener noreferrer\"]",
           "src": "src/features/github/components/Projects.jsx:139:21",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<a href=\"https://github.com/Youssef-Errachid/Math-Quiz-Game/blob/master/MathOperationsQuiz.cpp\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"GitHub rep",
           "onChangedLine": false
         }
@@ -2207,12 +1453,7 @@
           "rule": "label-content-name-mismatch",
           "selector": "div[data-cat=\"python\"]",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"python\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for Intelligent Document & Audio Search – RAG Searc",
           "onChangedLine": true
         },
@@ -2221,12 +1462,7 @@
           "rule": "label-content-name-mismatch",
           "selector": ".project.project-clickable[data-cat=\"java\"]:nth-child(2)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"java\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for e-Social Systems – Enterprise Social Security App",
           "onChangedLine": true
         },
@@ -2235,12 +1471,7 @@
           "rule": "label-content-name-mismatch",
           "selector": ".project.project-clickable[data-cat=\"java\"]:nth-child(3)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"java\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for FinPay – Payment & Invoicing Management System\">",
           "onChangedLine": true
         },
@@ -2249,12 +1480,7 @@
           "rule": "label-content-name-mismatch",
           "selector": ".project.project-clickable[data-cat=\"java\"]:nth-child(4)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"java\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for XTrade – Simplified Trading System\">",
           "onChangedLine": true
         },
@@ -2263,12 +1489,7 @@
           "rule": "label-content-name-mismatch",
           "selector": ".project.project-clickable[data-cat=\"java\"]:nth-child(5)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"java\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for E-BANK – Bank Management System\">",
           "onChangedLine": true
         },
@@ -2277,12 +1498,7 @@
           "rule": "label-content-name-mismatch",
           "selector": ".project.project-clickable[data-cat=\"java\"]:nth-child(6)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"java\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for EduManager – Online Course Management System\">",
           "onChangedLine": true
         },
@@ -2291,12 +1507,7 @@
           "rule": "label-content-name-mismatch",
           "selector": ".project.project-clickable[data-cat=\"javascript\"]:nth-child(7)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"javascript\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for BiblioManager – Library Management System\">",
           "onChangedLine": true
         },
@@ -2305,12 +1516,7 @@
           "rule": "label-content-name-mismatch",
           "selector": ".project.project-clickable[data-cat=\"javascript\"]:nth-child(8)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"javascript\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for Taskify – Interactive To-Do List Manager\">",
           "onChangedLine": true
         },
@@ -2319,12 +1525,7 @@
           "rule": "label-content-name-mismatch",
           "selector": ".project.project-clickable[data-cat=\"javascript\"]:nth-child(9)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"javascript\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for JS CALCULATOR – JavaScript Console App\">",
           "onChangedLine": true
         },
@@ -2333,12 +1534,7 @@
           "rule": "label-content-name-mismatch",
           "selector": ".project.project-clickable[data-cat=\"cpp\"]:nth-child(10)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"cpp\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for ROCK PAPER SCISSORS GAME – C++ Console App\">",
           "onChangedLine": true
         },
@@ -2347,12 +1543,7 @@
           "rule": "label-content-name-mismatch",
           "selector": ".project.project-clickable[data-cat=\"cpp\"]:nth-child(11)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"cpp\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for MATH QUIZ GAME – C++ Console App\">",
           "onChangedLine": true
         },
@@ -2361,12 +1552,7 @@
           "rule": "nested-interactive",
           "selector": "div[data-cat=\"python\"]",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"python\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for Intelligent Document & Audio Search – RAG Searc",
           "onChangedLine": true
         },
@@ -2375,12 +1561,7 @@
           "rule": "nested-interactive",
           "selector": ".project.project-clickable[data-cat=\"java\"]:nth-child(2)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"java\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for e-Social Systems – Enterprise Social Security App",
           "onChangedLine": true
         },
@@ -2389,12 +1570,7 @@
           "rule": "nested-interactive",
           "selector": ".project.project-clickable[data-cat=\"java\"]:nth-child(3)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"java\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for FinPay – Payment & Invoicing Management System\">",
           "onChangedLine": true
         },
@@ -2403,12 +1579,7 @@
           "rule": "nested-interactive",
           "selector": ".project.project-clickable[data-cat=\"java\"]:nth-child(4)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"java\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for XTrade – Simplified Trading System\">",
           "onChangedLine": true
         },
@@ -2417,12 +1588,7 @@
           "rule": "nested-interactive",
           "selector": ".project.project-clickable[data-cat=\"java\"]:nth-child(5)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"java\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for E-BANK – Bank Management System\">",
           "onChangedLine": true
         },
@@ -2431,12 +1597,7 @@
           "rule": "nested-interactive",
           "selector": ".project.project-clickable[data-cat=\"java\"]:nth-child(6)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"java\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for EduManager – Online Course Management System\">",
           "onChangedLine": true
         },
@@ -2445,12 +1606,7 @@
           "rule": "nested-interactive",
           "selector": ".project.project-clickable[data-cat=\"javascript\"]:nth-child(7)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"javascript\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for BiblioManager – Library Management System\">",
           "onChangedLine": true
         },
@@ -2459,12 +1615,7 @@
           "rule": "nested-interactive",
           "selector": ".project.project-clickable[data-cat=\"javascript\"]:nth-child(8)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"javascript\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for Taskify – Interactive To-Do List Manager\">",
           "onChangedLine": true
         },
@@ -2473,12 +1624,7 @@
           "rule": "nested-interactive",
           "selector": ".project.project-clickable[data-cat=\"javascript\"]:nth-child(9)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"javascript\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for JS CALCULATOR – JavaScript Console App\">",
           "onChangedLine": true
         },
@@ -2487,12 +1633,7 @@
           "rule": "nested-interactive",
           "selector": ".project.project-clickable[data-cat=\"cpp\"]:nth-child(10)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"cpp\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for ROCK PAPER SCISSORS GAME – C++ Console App\">",
           "onChangedLine": true
         },
@@ -2501,12 +1642,7 @@
           "rule": "nested-interactive",
           "selector": ".project.project-clickable[data-cat=\"cpp\"]:nth-child(11)",
           "src": "src/features/github/components/Projects.jsx:111:13",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<div class=\"project project-clickable\" data-cat=\"cpp\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for MATH QUIZ GAME – C++ Console App\">",
           "onChangedLine": true
         },
@@ -2515,12 +1651,7 @@
           "rule": "target-size",
           "selector": "div[data-cat=\"python\"] > .project-content > .project-top > .project-links > a[aria-label=\"GitHub repository\"][target=\"_blank\"][rel=\"noopener noreferrer\"]",
           "src": "src/features/github/components/Projects.jsx:139:21",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<a href=\"https://github.com/Youssef-Errachid/intelligent-document-audio-search--system\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"GitHub repository\"",
           "onChangedLine": false
         },
@@ -2529,12 +1660,7 @@
           "rule": "target-size",
           "selector": ".project.project-clickable[data-cat=\"java\"]:nth-child(2) > .project-content > .project-top > .project-links > a[aria-label=\"GitHub repository\"][target=\"_blank\"][rel=\"noopener noreferrer\"]",
           "src": "src/features/github/components/Projects.jsx:139:21",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<a href=\"https://github.com/Youssef-Errachid/e-Social-Systems.git\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"GitHub repository\"><i class=\"fab fa-git",
           "onChangedLine": false
         },
@@ -2543,12 +1669,7 @@
           "rule": "target-size",
           "selector": ".project.project-clickable[data-cat=\"java\"]:nth-child(3) > .project-content > .project-top > .project-links > a[aria-label=\"GitHub repository\"][target=\"_blank\"][rel=\"noopener noreferrer\"]",
           "src": "src/features/github/components/Projects.jsx:139:21",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<a href=\"https://github.com/Youssef-Errachid/FinPay\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"GitHub repository\"><i class=\"fab fa-github\"></i></a>",
           "onChangedLine": false
         },
@@ -2557,12 +1678,7 @@
           "rule": "target-size",
           "selector": ".project.project-clickable[data-cat=\"java\"]:nth-child(4) > .project-content > .project-top > .project-links > a[aria-label=\"GitHub repository\"][target=\"_blank\"][rel=\"noopener noreferrer\"]",
           "src": "src/features/github/components/Projects.jsx:139:21",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<a href=\"https://github.com/Youssef-Errachid/Xtrade-App\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"GitHub repository\"><i class=\"fab fa-github\"></i><",
           "onChangedLine": false
         },
@@ -2571,12 +1687,7 @@
           "rule": "target-size",
           "selector": ".project.project-clickable[data-cat=\"java\"]:nth-child(5) > .project-content > .project-top > .project-links > a[aria-label=\"GitHub repository\"][target=\"_blank\"][rel=\"noopener noreferrer\"]",
           "src": "src/features/github/components/Projects.jsx:139:21",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<a href=\"https://github.com/Youssef-Errachid/E-BANK-Bank-Management-System\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"GitHub repository\"><i class=\"f",
           "onChangedLine": false
         },
@@ -2585,12 +1696,7 @@
           "rule": "target-size",
           "selector": ".project.project-clickable[data-cat=\"java\"]:nth-child(6) > .project-content > .project-top > .project-links > a[aria-label=\"GitHub repository\"][target=\"_blank\"][rel=\"noopener noreferrer\"]",
           "src": "src/features/github/components/Projects.jsx:139:21",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<a href=\"https://github.com/Youssef-Errachid/System-de-gestion-de-cours-en-line.git\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"GitHub repository\"><i",
           "onChangedLine": false
         },
@@ -2599,12 +1705,7 @@
           "rule": "target-size",
           "selector": ".project.project-clickable[data-cat=\"javascript\"]:nth-child(7) > .project-content > .project-top > .project-links > a[aria-label=\"GitHub repository\"][target=\"_blank\"][rel=\"noopener noreferrer\"]",
           "src": "src/features/github/components/Projects.jsx:139:21",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<a href=\"https://github.com/Youssef-Errachid/Library-Management-System\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"GitHub repository\"><i class=\"fab f",
           "onChangedLine": false
         },
@@ -2613,12 +1714,7 @@
           "rule": "target-size",
           "selector": ".project.project-clickable[data-cat=\"javascript\"]:nth-child(8) > .project-content > .project-top > .project-links > a[aria-label=\"GitHub repository\"][target=\"_blank\"][rel=\"noopener noreferrer\"]",
           "src": "src/features/github/components/Projects.jsx:139:21",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<a href=\"https://github.com/Youssef-Errachid/Todo-List-Manager\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"GitHub repository\"><i class=\"fab fa-github",
           "onChangedLine": false
         },
@@ -2627,12 +1723,7 @@
           "rule": "target-size",
           "selector": ".project.project-clickable[data-cat=\"javascript\"]:nth-child(9) > .project-content > .project-top > .project-links > a[aria-label=\"GitHub repository\"][target=\"_blank\"][rel=\"noopener noreferrer\"]",
           "src": "src/features/github/components/Projects.jsx:139:21",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<a href=\"https://github.com/Youssef-Errachid/calculator-project\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"GitHub repository\"><i class=\"fab fa-githu",
           "onChangedLine": false
         },
@@ -2641,12 +1732,7 @@
           "rule": "target-size",
           "selector": ".project.project-clickable[data-cat=\"cpp\"]:nth-child(10) > .project-content > .project-top > .project-links > a[aria-label=\"GitHub repository\"][target=\"_blank\"][rel=\"noopener noreferrer\"]",
           "src": "src/features/github/components/Projects.jsx:139:21",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<a href=\"https://github.com/Youssef-Errachid/Rock-Paper-ScissRock-Paper-Scissors-gameors-game/tree/master\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=",
           "onChangedLine": false
         },
@@ -2655,12 +1741,7 @@
           "rule": "target-size",
           "selector": ".project.project-clickable[data-cat=\"cpp\"]:nth-child(11) > .project-content > .project-top > .project-links > a[aria-label=\"GitHub repository\"][target=\"_blank\"][rel=\"noopener noreferrer\"]",
           "src": "src/features/github/components/Projects.jsx:139:21",
-          "chain": [
-            "src/App.jsx:111:9 (Projects)",
-            "src/main.jsx:36:7 (App)",
-            "src/features/github/GithubProvider.jsx:29:5 (Provider)",
-            "src/main.jsx:35:5 (GithubProvider)"
-          ],
+          "chain": ["src/App.jsx:111:9 (Projects)", "src/main.jsx:36:7 (App)"],
           "html": "<a href=\"https://github.com/Youssef-Errachid/Math-Quiz-Game/blob/master/MathOperationsQuiz.cpp\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"GitHub rep",
           "onChangedLine": false
         }

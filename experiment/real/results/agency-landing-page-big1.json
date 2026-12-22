@@ -1,0 +1,75 @@
+{
+  "id": "agency-landing-page-big1",
+  "kind": "control",
+  "set": "tuned",
+  "repo": "YousefAdel8/Agency-landing-page",
+  "base": "2b9956e6b34eda98ff9eff878f05c45da62178d3",
+  "head": "5f2e29df0e770ea26df6c9c2d313aee799f7d05e",
+  "seconds": 16,
+  "counts": {
+    "base": 1,
+    "base2": 1,
+    "head": 1
+  },
+  "located": {
+    "base": 1,
+    "head": 1
+  },
+  "renders": {
+    "base": [
+      {
+        "state": "/",
+        "elements": 40,
+        "errors": []
+      }
+    ],
+    "head": [
+      {
+        "state": "/",
+        "elements": 52,
+        "errors": []
+      }
+    ]
+  },
+  "changed": {
+    "src/App.jsx": [3, 14],
+    "src/Components/EggSection/EggSection.jsx": [11, 17],
+    "src/Components/EggSection/EggSection.module.css": [19, 20, 21],
+    "src/Components/GraphicSection/GraphicSection.jsx": [
+      1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28,
+      29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53
+    ],
+    "src/Components/GraphicSection/GraphicSection.module.css": [
+      1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28,
+      29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42
+    ],
+    "src/Components/StandoutSection/StandoutSection.jsx": [13, 21],
+    "src/Components/StandoutSection/StandoutSection.module.css": [20, 21, 22, 23]
+  },
+  "matchers": {
+    "rule-count": {
+      "flaky": [],
+      "added": []
+    },
+    "selector": {
+      "flaky": [],
+      "added": []
+    },
+    "html-hash": {
+      "flaky": [],
+      "added": []
+    },
+    "dom-similarity": {
+      "flaky": [],
+      "added": []
+    },
+    "dom-similarity-strict": {
+      "flaky": [],
+      "added": []
+    },
+    "source": {
+      "flaky": [],
+      "added": []
+    }
+  }
+}

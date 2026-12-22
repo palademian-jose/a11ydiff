@@ -1,133 +1,65 @@
 {
   "id": "fikabaren-production-opt-ctl",
   "kind": "control",
+  "set": "small",
   "repo": "Mortezaahm/fikabaren-production-optimization",
-  "base": "43b6d62c8dea615c066b2e88126af706cbd657e3^",
+  "base": "a7b090e5f4fcb63c9b584ffc4c404980faec8cae",
   "head": "43b6d62c8dea615c066b2e88126af706cbd657e3",
-  "seconds": 0,
+  "seconds": 34,
   "counts": {
-    "base": 67,
+    "base": 68,
     "base2": 68,
-    "head": 67
+    "head": 68
   },
   "located": {
-    "base": 65,
-    "head": 65
+    "base": 66,
+    "head": 66
   },
-  "changed": {},
+  "renders": {
+    "base": [
+      {
+        "state": "/",
+        "elements": 178,
+        "errors": []
+      }
+    ],
+    "head": [
+      {
+        "state": "/",
+        "elements": 178,
+        "errors": []
+      }
+    ]
+  },
+  "changed": {
+    "src/App.jsx": [
+      3, 7, 8, 9, 10, 11, 12, 14, 15, 16, 31, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48,
+      49
+    ]
+  },
   "matchers": {
     "rule-count": {
-      "flaky": [
-        {
-          "state": "/",
-          "rule": "color-contrast",
-          "selector": ".btn-small",
-          "src": "src/components/CookieBanner.jsx:16:7",
-          "chain": [
-            "src/App.jsx:52:7 (CookieBanner)",
-            "src/main.jsx:12:9 (App)",
-            "src/context/CartContext.jsx:48:5 (Provider)",
-            "src/main.jsx:11:7 (CartProvider)",
-            "src/main.jsx:10:5 (BrowserRouter)"
-          ],
-          "html": "<div class=\"btn btn-small\">Okej!</div>"
-        }
-      ],
+      "flaky": [],
       "added": []
     },
     "selector": {
-      "flaky": [
-        {
-          "state": "/",
-          "rule": "color-contrast",
-          "selector": ".promo > span:nth-child(1)",
-          "src": "src/components/PromoBanner.jsx:16:7",
-          "chain": [
-            "src/App.jsx:29:7 (PromoBanner)",
-            "src/main.jsx:12:9 (App)",
-            "src/context/CartContext.jsx:48:5 (Provider)",
-            "src/main.jsx:11:7 (CartProvider)",
-            "src/main.jsx:10:5 (BrowserRouter)"
-          ],
-          "html": "<span>☕ Veckans erbjudande: Kaffe + kanelbulle för 59 kr! Gäller t.o.m. söndag.</span>"
-        }
-      ],
+      "flaky": [],
       "added": []
     },
     "html-hash": {
-      "flaky": [
-        {
-          "state": "/",
-          "rule": "color-contrast",
-          "selector": ".promo > span:nth-child(1)",
-          "src": "src/components/PromoBanner.jsx:16:7",
-          "chain": [
-            "src/App.jsx:29:7 (PromoBanner)",
-            "src/main.jsx:12:9 (App)",
-            "src/context/CartContext.jsx:48:5 (Provider)",
-            "src/main.jsx:11:7 (CartProvider)",
-            "src/main.jsx:10:5 (BrowserRouter)"
-          ],
-          "html": "<span>☕ Veckans erbjudande: Kaffe + kanelbulle för 59 kr! Gäller t.o.m. söndag.</span>"
-        }
-      ],
+      "flaky": [],
       "added": []
     },
     "dom-similarity": {
-      "flaky": [
-        {
-          "state": "/",
-          "rule": "color-contrast",
-          "selector": ".promo > span:nth-child(1)",
-          "src": "src/components/PromoBanner.jsx:16:7",
-          "chain": [
-            "src/App.jsx:29:7 (PromoBanner)",
-            "src/main.jsx:12:9 (App)",
-            "src/context/CartContext.jsx:48:5 (Provider)",
-            "src/main.jsx:11:7 (CartProvider)",
-            "src/main.jsx:10:5 (BrowserRouter)"
-          ],
-          "html": "<span>☕ Veckans erbjudande: Kaffe + kanelbulle för 59 kr! Gäller t.o.m. söndag.</span>"
-        }
-      ],
+      "flaky": [],
       "added": []
     },
     "dom-similarity-strict": {
-      "flaky": [
-        {
-          "state": "/",
-          "rule": "color-contrast",
-          "selector": ".promo > span:nth-child(1)",
-          "src": "src/components/PromoBanner.jsx:16:7",
-          "chain": [
-            "src/App.jsx:29:7 (PromoBanner)",
-            "src/main.jsx:12:9 (App)",
-            "src/context/CartContext.jsx:48:5 (Provider)",
-            "src/main.jsx:11:7 (CartProvider)",
-            "src/main.jsx:10:5 (BrowserRouter)"
-          ],
-          "html": "<span>☕ Veckans erbjudande: Kaffe + kanelbulle för 59 kr! Gäller t.o.m. söndag.</span>"
-        }
-      ],
+      "flaky": [],
       "added": []
     },
     "source": {
-      "flaky": [
-        {
-          "state": "/",
-          "rule": "color-contrast",
-          "selector": ".promo > span:nth-child(1)",
-          "src": "src/components/PromoBanner.jsx:16:7",
-          "chain": [
-            "src/App.jsx:29:7 (PromoBanner)",
-            "src/main.jsx:12:9 (App)",
-            "src/context/CartContext.jsx:48:5 (Provider)",
-            "src/main.jsx:11:7 (CartProvider)",
-            "src/main.jsx:10:5 (BrowserRouter)"
-          ],
-          "html": "<span>☕ Veckans erbjudande: Kaffe + kanelbulle för 59 kr! Gäller t.o.m. söndag.</span>"
-        }
-      ],
+      "flaky": [],
       "added": []
     }
   }

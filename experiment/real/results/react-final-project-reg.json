@@ -4,7 +4,7 @@
   "repo": "maksym-kovalchuk-ThePolarLeo/react-final-project",
   "base": "87b1a8fbc97f201b2bae46dc93ad8944fe3c23a4",
   "head": "6e53612bd6408f6ac377ca0e909b73e39d270e3e",
-  "seconds": 0,
+  "seconds": 39,
   "counts": {
     "base": 0,
     "base2": 0,
@@ -13,6 +13,22 @@
   "located": {
     "base": 0,
     "head": 1
+  },
+  "renders": {
+    "base": [
+      {
+        "state": "/",
+        "elements": 218,
+        "errors": []
+      }
+    ],
+    "head": [
+      {
+        "state": "/",
+        "elements": 220,
+        "errors": []
+      }
+    ]
   },
   "changed": {
     "src/components/audit/AuditGapCard.tsx": [155],

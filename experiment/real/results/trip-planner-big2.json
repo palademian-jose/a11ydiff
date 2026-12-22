@@ -1,0 +1,357 @@
+{
+  "id": "trip-planner-big2",
+  "kind": "control",
+  "set": "tuned",
+  "repo": "romiiali/trip-planner",
+  "base": "5362b7308c904d26b68f1ec73b5ffe0c74a4d538",
+  "head": "eb56b62defe47cd47cc6a8ab58cd3b96587cfb02",
+  "seconds": 18,
+  "counts": {
+    "base": 6,
+    "base2": 6,
+    "head": 9
+  },
+  "located": {
+    "base": 6,
+    "head": 9
+  },
+  "renders": {
+    "base": [
+      {
+        "state": "/",
+        "elements": 52,
+        "errors": []
+      }
+    ],
+    "head": [
+      {
+        "state": "/",
+        "elements": 57,
+        "errors": []
+      }
+    ]
+  },
+  "changed": {
+    "src/components/ActivityCard.jsx": [
+      1, 2, 3, 5, 7, 8, 9, 10, 11, 12, 13, 14, 15, 23, 24, 32, 34, 35, 40, 42, 46, 48, 52, 53, 54, 55, 56, 57,
+      58, 61
+    ],
+    "src/components/DayColumn.jsx": [
+      1, 2, 4, 5, 6, 9, 11, 12, 13, 14, 15, 16, 17, 18, 19, 23, 25, 27, 28, 42, 43, 44, 45, 46, 47, 48, 51,
+      53, 55, 58, 59, 60, 66, 67, 68, 70, 71, 72, 73, 74, 76, 78, 80, 82, 83, 84, 87, 90, 91, 92, 93, 94, 95,
+      96, 97
+    ],
+    "src/components/ItineraryBoard.jsx": [1, 16, 17, 18, 19, 20, 21, 44],
+    "src/components/Modal.jsx": [
+      1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26
+    ],
+    "src/components/ToolBar.jsx": [5, 27, 28, 29, 30, 31, 32, 44],
+    "src/scripts/seedData.js": [
+      1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26
+    ]
+  },
+  "matchers": {
+    "rule-count": {
+      "flaky": [],
+      "added": [
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".flex-col > p",
+          "src": "src/components/ToolBar.jsx:49:9",
+          "chain": [
+            "src/components/Home.jsx:18:13 (ToolBar)",
+            "src/App.jsx:7:7 (Home)",
+            "src/main.jsx:11:7 (App)"
+          ],
+          "html": "<p class=\" subtext \">0 activities</p>",
+          "onChangedLine": false
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".accent-border.m-2.md\\:m-4:nth-child(1) > .text-xs.text-gray-400",
+          "src": "src/components/DayColumn.jsx:66:13",
+          "chain": [
+            "src/components/ItineraryBoard.jsx:44:13 (DayColumnInner)",
+            "src/components/Home.jsx:21:15 (ItineraryBoard)",
+            "src/App.jsx:7:7 (Home)",
+            "src/main.jsx:11:7 (App)"
+          ],
+          "html": "<p class=\"text-xs text-gray-400\">0 activities</p>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".accent-border.m-2.md\\:m-4:nth-child(2) > .text-xs.text-gray-400",
+          "src": "src/components/DayColumn.jsx:66:13",
+          "chain": [
+            "src/components/ItineraryBoard.jsx:44:13 (DayColumnInner)",
+            "src/components/Home.jsx:21:15 (ItineraryBoard)",
+            "src/App.jsx:7:7 (Home)",
+            "src/main.jsx:11:7 (App)"
+          ],
+          "html": "<p class=\"text-xs text-gray-400\">0 activities</p>",
+          "onChangedLine": true
+        }
+      ]
+    },
+    "selector": {
+      "flaky": [],
+      "added": [
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".rounded-xl.scale-90.toggle-btn:nth-child(1)",
+          "src": "src/components/ToolBar.jsx:44:11",
+          "chain": [
+            "src/components/Home.jsx:18:13 (ToolBar)",
+            "src/App.jsx:7:7 (Home)",
+            "src/main.jsx:11:7 (App)"
+          ],
+          "html": "<button type=\"button\" class=\"toggle-btn rounded-xl scale-90\">Seed 1000</button>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".scale-70",
+          "src": "src/components/ToolBar.jsx:47:11",
+          "chain": [
+            "src/components/Home.jsx:18:13 (ToolBar)",
+            "src/App.jsx:7:7 (Home)",
+            "src/main.jsx:11:7 (App)"
+          ],
+          "html": "<p class=\"text-gray-400 scale-70 \">shift+n for a new day || ctrl+z for undo || ctrl/shift + y for redo</p>",
+          "onChangedLine": false
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".accent-border.m-2.md\\:m-4:nth-child(1) > .text-xs.text-gray-400",
+          "src": "src/components/DayColumn.jsx:66:13",
+          "chain": [
+            "src/components/ItineraryBoard.jsx:44:13 (DayColumnInner)",
+            "src/components/Home.jsx:21:15 (ItineraryBoard)",
+            "src/App.jsx:7:7 (Home)",
+            "src/main.jsx:11:7 (App)"
+          ],
+          "html": "<p class=\"text-xs text-gray-400\">0 activities</p>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".accent-border.m-2.md\\:m-4:nth-child(2) > .text-xs.text-gray-400",
+          "src": "src/components/DayColumn.jsx:66:13",
+          "chain": [
+            "src/components/ItineraryBoard.jsx:44:13 (DayColumnInner)",
+            "src/components/Home.jsx:21:15 (ItineraryBoard)",
+            "src/App.jsx:7:7 (Home)",
+            "src/main.jsx:11:7 (App)"
+          ],
+          "html": "<p class=\"text-xs text-gray-400\">0 activities</p>",
+          "onChangedLine": true
+        }
+      ]
+    },
+    "html-hash": {
+      "flaky": [],
+      "added": [
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".rounded-xl.scale-90.toggle-btn:nth-child(1)",
+          "src": "src/components/ToolBar.jsx:44:11",
+          "chain": [
+            "src/components/Home.jsx:18:13 (ToolBar)",
+            "src/App.jsx:7:7 (Home)",
+            "src/main.jsx:11:7 (App)"
+          ],
+          "html": "<button type=\"button\" class=\"toggle-btn rounded-xl scale-90\">Seed 1000</button>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".scale-70",
+          "src": "src/components/ToolBar.jsx:47:11",
+          "chain": [
+            "src/components/Home.jsx:18:13 (ToolBar)",
+            "src/App.jsx:7:7 (Home)",
+            "src/main.jsx:11:7 (App)"
+          ],
+          "html": "<p class=\"text-gray-400 scale-70 \">shift+n for a new day || ctrl+z for undo || ctrl/shift + y for redo</p>",
+          "onChangedLine": false
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".accent-border.m-2.md\\:m-4:nth-child(1) > .text-xs.text-gray-400",
+          "src": "src/components/DayColumn.jsx:66:13",
+          "chain": [
+            "src/components/ItineraryBoard.jsx:44:13 (DayColumnInner)",
+            "src/components/Home.jsx:21:15 (ItineraryBoard)",
+            "src/App.jsx:7:7 (Home)",
+            "src/main.jsx:11:7 (App)"
+          ],
+          "html": "<p class=\"text-xs text-gray-400\">0 activities</p>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".accent-border.m-2.md\\:m-4:nth-child(2) > .text-xs.text-gray-400",
+          "src": "src/components/DayColumn.jsx:66:13",
+          "chain": [
+            "src/components/ItineraryBoard.jsx:44:13 (DayColumnInner)",
+            "src/components/Home.jsx:21:15 (ItineraryBoard)",
+            "src/App.jsx:7:7 (Home)",
+            "src/main.jsx:11:7 (App)"
+          ],
+          "html": "<p class=\"text-xs text-gray-400\">0 activities</p>",
+          "onChangedLine": true
+        }
+      ]
+    },
+    "dom-similarity": {
+      "flaky": [],
+      "added": [
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".rounded-xl.scale-90.toggle-btn:nth-child(1)",
+          "src": "src/components/ToolBar.jsx:44:11",
+          "chain": [
+            "src/components/Home.jsx:18:13 (ToolBar)",
+            "src/App.jsx:7:7 (Home)",
+            "src/main.jsx:11:7 (App)"
+          ],
+          "html": "<button type=\"button\" class=\"toggle-btn rounded-xl scale-90\">Seed 1000</button>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".accent-border.m-2.md\\:m-4:nth-child(1) > .text-xs.text-gray-400",
+          "src": "src/components/DayColumn.jsx:66:13",
+          "chain": [
+            "src/components/ItineraryBoard.jsx:44:13 (DayColumnInner)",
+            "src/components/Home.jsx:21:15 (ItineraryBoard)",
+            "src/App.jsx:7:7 (Home)",
+            "src/main.jsx:11:7 (App)"
+          ],
+          "html": "<p class=\"text-xs text-gray-400\">0 activities</p>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".accent-border.m-2.md\\:m-4:nth-child(2) > .text-xs.text-gray-400",
+          "src": "src/components/DayColumn.jsx:66:13",
+          "chain": [
+            "src/components/ItineraryBoard.jsx:44:13 (DayColumnInner)",
+            "src/components/Home.jsx:21:15 (ItineraryBoard)",
+            "src/App.jsx:7:7 (Home)",
+            "src/main.jsx:11:7 (App)"
+          ],
+          "html": "<p class=\"text-xs text-gray-400\">0 activities</p>",
+          "onChangedLine": true
+        }
+      ]
+    },
+    "dom-similarity-strict": {
+      "flaky": [],
+      "added": [
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".rounded-xl.scale-90.toggle-btn:nth-child(1)",
+          "src": "src/components/ToolBar.jsx:44:11",
+          "chain": [
+            "src/components/Home.jsx:18:13 (ToolBar)",
+            "src/App.jsx:7:7 (Home)",
+            "src/main.jsx:11:7 (App)"
+          ],
+          "html": "<button type=\"button\" class=\"toggle-btn rounded-xl scale-90\">Seed 1000</button>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".accent-border.m-2.md\\:m-4:nth-child(1) > .text-xs.text-gray-400",
+          "src": "src/components/DayColumn.jsx:66:13",
+          "chain": [
+            "src/components/ItineraryBoard.jsx:44:13 (DayColumnInner)",
+            "src/components/Home.jsx:21:15 (ItineraryBoard)",
+            "src/App.jsx:7:7 (Home)",
+            "src/main.jsx:11:7 (App)"
+          ],
+          "html": "<p class=\"text-xs text-gray-400\">0 activities</p>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".accent-border.m-2.md\\:m-4:nth-child(2) > .text-xs.text-gray-400",
+          "src": "src/components/DayColumn.jsx:66:13",
+          "chain": [
+            "src/components/ItineraryBoard.jsx:44:13 (DayColumnInner)",
+            "src/components/Home.jsx:21:15 (ItineraryBoard)",
+            "src/App.jsx:7:7 (Home)",
+            "src/main.jsx:11:7 (App)"
+          ],
+          "html": "<p class=\"text-xs text-gray-400\">0 activities</p>",
+          "onChangedLine": true
+        }
+      ]
+    },
+    "source": {
+      "flaky": [],
+      "added": [
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".rounded-xl.scale-90.toggle-btn:nth-child(1)",
+          "src": "src/components/ToolBar.jsx:44:11",
+          "chain": [
+            "src/components/Home.jsx:18:13 (ToolBar)",
+            "src/App.jsx:7:7 (Home)",
+            "src/main.jsx:11:7 (App)"
+          ],
+          "html": "<button type=\"button\" class=\"toggle-btn rounded-xl scale-90\">Seed 1000</button>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".accent-border.m-2.md\\:m-4:nth-child(1) > .text-xs.text-gray-400",
+          "src": "src/components/DayColumn.jsx:66:13",
+          "chain": [
+            "src/components/ItineraryBoard.jsx:44:13 (DayColumnInner)",
+            "src/components/Home.jsx:21:15 (ItineraryBoard)",
+            "src/App.jsx:7:7 (Home)",
+            "src/main.jsx:11:7 (App)"
+          ],
+          "html": "<p class=\"text-xs text-gray-400\">0 activities</p>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".accent-border.m-2.md\\:m-4:nth-child(2) > .text-xs.text-gray-400",
+          "src": "src/components/DayColumn.jsx:66:13",
+          "chain": [
+            "src/components/ItineraryBoard.jsx:44:13 (DayColumnInner)",
+            "src/components/Home.jsx:21:15 (ItineraryBoard)",
+            "src/App.jsx:7:7 (Home)",
+            "src/main.jsx:11:7 (App)"
+          ],
+          "html": "<p class=\"text-xs text-gray-400\">0 activities</p>",
+          "onChangedLine": true
+        }
+      ]
+    }
+  }
+}

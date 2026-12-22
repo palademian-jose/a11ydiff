@@ -1,0 +1,75 @@
+{
+  "id": "hospudka-pod-bousovem-held1",
+  "kind": "control",
+  "set": "held",
+  "repo": "Luan2118/hospudka-pod-bousovem",
+  "base": "084c4411c9113fdcb8f1dec131e8079aa2c97dd5",
+  "head": "558bb990b040cb47eb1f20cd9281213e00e05f4f",
+  "seconds": 28,
+  "counts": {
+    "base": 2,
+    "base2": 2,
+    "head": 2
+  },
+  "located": {
+    "base": 2,
+    "head": 2
+  },
+  "renders": {
+    "base": [
+      {
+        "state": "/",
+        "elements": 81,
+        "errors": []
+      }
+    ],
+    "head": [
+      {
+        "state": "/",
+        "elements": 82,
+        "errors": []
+      }
+    ]
+  },
+  "changed": {
+    "src/components/Contact/Contact.tsx": [15, 19, 23, 33, 164, 165],
+    "src/components/StructuredData/StructuredData.tsx": [
+      1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28,
+      29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54,
+      55, 56, 57, 58, 59, 60, 61, 62, 63, 64
+    ],
+    "src/components/layout/Layout.tsx": [
+      9, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 41, 42, 43, 44, 45, 46, 76, 77, 78, 79, 80, 81, 82,
+      83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 121, 123
+    ],
+    "src/pages/homepage/Homepage.tsx": [5, 6, 7, 10, 11, 18],
+    "src/types/contact.ts": [1, 2, 14, 15, 16, 17],
+    "src/types/openingHours.ts": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+  },
+  "matchers": {
+    "rule-count": {
+      "flaky": [],
+      "added": []
+    },
+    "selector": {
+      "flaky": [],
+      "added": []
+    },
+    "html-hash": {
+      "flaky": [],
+      "added": []
+    },
+    "dom-similarity": {
+      "flaky": [],
+      "added": []
+    },
+    "dom-similarity-strict": {
+      "flaky": [],
+      "added": []
+    },
+    "source": {
+      "flaky": [],
+      "added": []
+    }
+  }
+}

@@ -1,10 +1,11 @@
 {
   "id": "tnb-smart-kira-ctl",
   "kind": "control",
+  "set": "small",
   "repo": "jeremyerikleong/tnb-smart-kira",
-  "base": "5a4f1a42bc38e45ffd21f11ad6b811fc53249312^",
+  "base": "623621bbcf3c0917c002aef6a39c3fff044ea5c3",
   "head": "5a4f1a42bc38e45ffd21f11ad6b811fc53249312",
-  "seconds": 0,
+  "seconds": 16,
   "counts": {
     "base": 2,
     "base2": 2,
@@ -14,7 +15,25 @@
     "base": 2,
     "head": 2
   },
-  "changed": {},
+  "renders": {
+    "base": [
+      {
+        "state": "/",
+        "elements": 88,
+        "errors": []
+      }
+    ],
+    "head": [
+      {
+        "state": "/",
+        "elements": 88,
+        "errors": []
+      }
+    ]
+  },
+  "changed": {
+    "src/App.tsx": [460]
+  },
   "matchers": {
     "rule-count": {
       "flaky": [],

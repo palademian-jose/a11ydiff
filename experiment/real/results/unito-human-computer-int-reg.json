@@ -4,7 +4,7 @@
   "repo": "Seintian/unito-human-computer-interaction-25-26",
   "base": "6aafe762a7fe9ae4b07e8df5700843fc15da8ed8",
   "head": "95fe3277734c10d9e9ac9559757ae113abc88b00",
-  "seconds": 0,
+  "seconds": 22,
   "counts": {
     "base": 2,
     "base2": 2,
@@ -13,6 +13,22 @@
   "located": {
     "base": 2,
     "head": 6
+  },
+  "renders": {
+    "base": [
+      {
+        "state": "/",
+        "elements": 99,
+        "errors": []
+      }
+    ],
+    "head": [
+      {
+        "state": "/",
+        "elements": 95,
+        "errors": []
+      }
+    ]
   },
   "changed": {
     "src/components/common/FeatureCard.tsx": [34, 49, 50, 0, 1],
@@ -39,10 +55,7 @@
           "chain": [
             "src/components/layout/Layout.tsx:12:13 (AppNavbar)",
             "src/App.tsx:22:5 (Layout)",
-            "src/main.tsx:15:11 (App)",
-            "src/main.tsx:13:7 (BrowserRouter)",
-            "src/context/ThemeContext.tsx:52:9 (Provider)",
-            "src/main.tsx:12:5 (ThemeProvider)"
+            "src/main.tsx:15:11 (App)"
           ],
           "html": "<button type=\"button\" id=\"dropdown-theme\" aria-expanded=\"false\" class=\"px-2 dropdown-toggle btn btn-outline-secondary btn-sm\">",
           "onChangedLine": true
@@ -55,10 +68,7 @@
           "chain": [
             "src/components/layout/Layout.tsx:16:13 (Footer)",
             "src/App.tsx:22:5 (Layout)",
-            "src/main.tsx:15:11 (App)",
-            "src/main.tsx:13:7 (BrowserRouter)",
-            "src/context/ThemeContext.tsx:52:9 (Provider)",
-            "src/main.tsx:12:5 (ThemeProvider)"
+            "src/main.tsx:15:11 (App)"
           ],
           "html": "<a href=\"#\" class=\"text-body fs-4\">",
           "onChangedLine": true
@@ -71,10 +81,7 @@
           "chain": [
             "src/components/layout/Layout.tsx:16:13 (Footer)",
             "src/App.tsx:22:5 (Layout)",
-            "src/main.tsx:15:11 (App)",
-            "src/main.tsx:13:7 (BrowserRouter)",
-            "src/context/ThemeContext.tsx:52:9 (Provider)",
-            "src/main.tsx:12:5 (ThemeProvider)"
+            "src/main.tsx:15:11 (App)"
           ],
           "html": "<a href=\"#\" class=\"text-body fs-4\">",
           "onChangedLine": true
@@ -87,10 +94,7 @@
           "chain": [
             "src/components/layout/Layout.tsx:16:13 (Footer)",
             "src/App.tsx:22:5 (Layout)",
-            "src/main.tsx:15:11 (App)",
-            "src/main.tsx:13:7 (BrowserRouter)",
-            "src/context/ThemeContext.tsx:52:9 (Provider)",
-            "src/main.tsx:12:5 (ThemeProvider)"
+            "src/main.tsx:15:11 (App)"
           ],
           "html": "<a href=\"#\" class=\"text-body fs-4\">",
           "onChangedLine": true
@@ -103,10 +107,7 @@
           "chain": [
             "src/components/layout/Layout.tsx:16:13 (Footer)",
             "src/App.tsx:22:5 (Layout)",
-            "src/main.tsx:15:11 (App)",
-            "src/main.tsx:13:7 (BrowserRouter)",
-            "src/context/ThemeContext.tsx:52:9 (Provider)",
-            "src/main.tsx:12:5 (ThemeProvider)"
+            "src/main.tsx:15:11 (App)"
           ],
           "html": "<a href=\"#\" class=\"text-body fs-4\">",
           "onChangedLine": true
@@ -124,10 +125,7 @@
           "chain": [
             "src/components/layout/Layout.tsx:12:13 (AppNavbar)",
             "src/App.tsx:22:5 (Layout)",
-            "src/main.tsx:15:11 (App)",
-            "src/main.tsx:13:7 (BrowserRouter)",
-            "src/context/ThemeContext.tsx:52:9 (Provider)",
-            "src/main.tsx:12:5 (ThemeProvider)"
+            "src/main.tsx:15:11 (App)"
           ],
           "html": "<button type=\"button\" id=\"dropdown-theme\" aria-expanded=\"false\" class=\"px-2 dropdown-toggle btn btn-outline-secondary btn-sm\">",
           "onChangedLine": true
@@ -140,10 +138,7 @@
           "chain": [
             "src/components/layout/Layout.tsx:16:13 (Footer)",
             "src/App.tsx:22:5 (Layout)",
-            "src/main.tsx:15:11 (App)",
-            "src/main.tsx:13:7 (BrowserRouter)",
-            "src/context/ThemeContext.tsx:52:9 (Provider)",
-            "src/main.tsx:12:5 (ThemeProvider)"
+            "src/main.tsx:15:11 (App)"
           ],
           "html": "<a href=\"#\" class=\"text-body fs-4\">",
           "onChangedLine": true
@@ -156,10 +151,7 @@
           "chain": [
             "src/components/layout/Layout.tsx:16:13 (Footer)",
             "src/App.tsx:22:5 (Layout)",
-            "src/main.tsx:15:11 (App)",
-            "src/main.tsx:13:7 (BrowserRouter)",
-            "src/context/ThemeContext.tsx:52:9 (Provider)",
-            "src/main.tsx:12:5 (ThemeProvider)"
+            "src/main.tsx:15:11 (App)"
           ],
           "html": "<a href=\"#\" class=\"text-body fs-4\">",
           "onChangedLine": true
@@ -172,10 +164,7 @@
           "chain": [
             "src/components/layout/Layout.tsx:16:13 (Footer)",
             "src/App.tsx:22:5 (Layout)",
-            "src/main.tsx:15:11 (App)",
-            "src/main.tsx:13:7 (BrowserRouter)",
-            "src/context/ThemeContext.tsx:52:9 (Provider)",
-            "src/main.tsx:12:5 (ThemeProvider)"
+            "src/main.tsx:15:11 (App)"
           ],
           "html": "<a href=\"#\" class=\"text-body fs-4\">",
           "onChangedLine": true
@@ -188,10 +177,7 @@
           "chain": [
             "src/components/layout/Layout.tsx:16:13 (Footer)",
             "src/App.tsx:22:5 (Layout)",
-            "src/main.tsx:15:11 (App)",
-            "src/main.tsx:13:7 (BrowserRouter)",
-            "src/context/ThemeContext.tsx:52:9 (Provider)",
-            "src/main.tsx:12:5 (ThemeProvider)"
+            "src/main.tsx:15:11 (App)"
           ],
           "html": "<a href=\"#\" class=\"text-body fs-4\">",
           "onChangedLine": true
@@ -209,10 +195,7 @@
           "chain": [
             "src/components/layout/Layout.tsx:12:13 (AppNavbar)",
             "src/App.tsx:22:5 (Layout)",
-            "src/main.tsx:15:11 (App)",
-            "src/main.tsx:13:7 (BrowserRouter)",
-            "src/context/ThemeContext.tsx:52:9 (Provider)",
-            "src/main.tsx:12:5 (ThemeProvider)"
+            "src/main.tsx:15:11 (App)"
           ],
           "html": "<button type=\"button\" id=\"dropdown-theme\" aria-expanded=\"false\" class=\"px-2 dropdown-toggle btn btn-outline-secondary btn-sm\">",
           "onChangedLine": true
@@ -225,10 +208,7 @@
           "chain": [
             "src/components/layout/Layout.tsx:12:13 (AppNavbar)",
             "src/App.tsx:22:5 (Layout)",
-            "src/main.tsx:15:11 (App)",
-            "src/main.tsx:13:7 (BrowserRouter)",
-            "src/context/ThemeContext.tsx:52:9 (Provider)",
-            "src/main.tsx:12:5 (ThemeProvider)"
+            "src/main.tsx:15:11 (App)"
           ],
           "html": "<button type=\"button\" title=\"Passa all'Italiano\" class=\"d-flex align-items-center gap-1 px-2 btn btn-outline-secondary btn-sm\">",
           "onChangedLine": true
@@ -241,10 +221,7 @@
           "chain": [
             "src/components/layout/Layout.tsx:16:13 (Footer)",
             "src/App.tsx:22:5 (Layout)",
-            "src/main.tsx:15:11 (App)",
-            "src/main.tsx:13:7 (BrowserRouter)",
-            "src/context/ThemeContext.tsx:52:9 (Provider)",
-            "src/main.tsx:12:5 (ThemeProvider)"
+            "src/main.tsx:15:11 (App)"
           ],
           "html": "<a href=\"#\" class=\"text-body fs-4\">",
           "onChangedLine": true
@@ -257,10 +234,7 @@
           "chain": [
             "src/components/layout/Layout.tsx:16:13 (Footer)",
             "src/App.tsx:22:5 (Layout)",
-            "src/main.tsx:15:11 (App)",
-            "src/main.tsx:13:7 (BrowserRouter)",
-            "src/context/ThemeContext.tsx:52:9 (Provider)",
-            "src/main.tsx:12:5 (ThemeProvider)"
+            "src/main.tsx:15:11 (App)"
           ],
           "html": "<a href=\"#\" class=\"text-body fs-4\">",
           "onChangedLine": true
@@ -273,10 +247,7 @@
           "chain": [
             "src/components/layout/Layout.tsx:16:13 (Footer)",
             "src/App.tsx:22:5 (Layout)",
-            "src/main.tsx:15:11 (App)",
-            "src/main.tsx:13:7 (BrowserRouter)",
-            "src/context/ThemeContext.tsx:52:9 (Provider)",
-            "src/main.tsx:12:5 (ThemeProvider)"
+            "src/main.tsx:15:11 (App)"
           ],
           "html": "<a href=\"#\" class=\"text-body fs-4\">",
           "onChangedLine": true
@@ -289,10 +260,7 @@
           "chain": [
             "src/components/layout/Layout.tsx:16:13 (Footer)",
             "src/App.tsx:22:5 (Layout)",
-            "src/main.tsx:15:11 (App)",
-            "src/main.tsx:13:7 (BrowserRouter)",
-            "src/context/ThemeContext.tsx:52:9 (Provider)",
-            "src/main.tsx:12:5 (ThemeProvider)"
+            "src/main.tsx:15:11 (App)"
           ],
           "html": "<a href=\"#\" class=\"text-body fs-4\">",
           "onChangedLine": true
@@ -310,10 +278,7 @@
           "chain": [
             "src/components/layout/Layout.tsx:12:13 (AppNavbar)",
             "src/App.tsx:22:5 (Layout)",
-            "src/main.tsx:15:11 (App)",
-            "src/main.tsx:13:7 (BrowserRouter)",
-            "src/context/ThemeContext.tsx:52:9 (Provider)",
-            "src/main.tsx:12:5 (ThemeProvider)"
+            "src/main.tsx:15:11 (App)"
           ],
           "html": "<button type=\"button\" id=\"dropdown-theme\" aria-expanded=\"false\" class=\"px-2 dropdown-toggle btn btn-outline-secondary btn-sm\">",
           "onChangedLine": true
@@ -326,10 +291,7 @@
           "chain": [
             "src/components/layout/Layout.tsx:16:13 (Footer)",
             "src/App.tsx:22:5 (Layout)",
-            "src/main.tsx:15:11 (App)",
-            "src/main.tsx:13:7 (BrowserRouter)",
-            "src/context/ThemeContext.tsx:52:9 (Provider)",
-            "src/main.tsx:12:5 (ThemeProvider)"
+            "src/main.tsx:15:11 (App)"
           ],
           "html": "<a href=\"#\" class=\"text-body fs-4\">",
           "onChangedLine": true
@@ -342,10 +304,7 @@
           "chain": [
             "src/components/layout/Layout.tsx:16:13 (Footer)",
             "src/App.tsx:22:5 (Layout)",
-            "src/main.tsx:15:11 (App)",
-            "src/main.tsx:13:7 (BrowserRouter)",
-            "src/context/ThemeContext.tsx:52:9 (Provider)",
-            "src/main.tsx:12:5 (ThemeProvider)"
+            "src/main.tsx:15:11 (App)"
           ],
           "html": "<a href=\"#\" class=\"text-body fs-4\">",
           "onChangedLine": true
@@ -358,10 +317,7 @@
           "chain": [
             "src/components/layout/Layout.tsx:16:13 (Footer)",
             "src/App.tsx:22:5 (Layout)",
-            "src/main.tsx:15:11 (App)",
-            "src/main.tsx:13:7 (BrowserRouter)",
-            "src/context/ThemeContext.tsx:52:9 (Provider)",
-            "src/main.tsx:12:5 (ThemeProvider)"
+            "src/main.tsx:15:11 (App)"
           ],
           "html": "<a href=\"#\" class=\"text-body fs-4\">",
           "onChangedLine": true
@@ -374,10 +330,7 @@
           "chain": [
             "src/components/layout/Layout.tsx:16:13 (Footer)",
             "src/App.tsx:22:5 (Layout)",
-            "src/main.tsx:15:11 (App)",
-            "src/main.tsx:13:7 (BrowserRouter)",
-            "src/context/ThemeContext.tsx:52:9 (Provider)",
-            "src/main.tsx:12:5 (ThemeProvider)"
+            "src/main.tsx:15:11 (App)"
           ],
           "html": "<a href=\"#\" class=\"text-body fs-4\">",
           "onChangedLine": true
@@ -395,10 +348,7 @@
           "chain": [
             "src/components/layout/Layout.tsx:12:13 (AppNavbar)",
             "src/App.tsx:22:5 (Layout)",
-            "src/main.tsx:15:11 (App)",
-            "src/main.tsx:13:7 (BrowserRouter)",
-            "src/context/ThemeContext.tsx:52:9 (Provider)",
-            "src/main.tsx:12:5 (ThemeProvider)"
+            "src/main.tsx:15:11 (App)"
           ],
           "html": "<button type=\"button\" id=\"dropdown-theme\" aria-expanded=\"false\" class=\"px-2 dropdown-toggle btn btn-outline-secondary btn-sm\">",
           "onChangedLine": true
@@ -411,10 +361,7 @@
           "chain": [
             "src/components/layout/Layout.tsx:16:13 (Footer)",
             "src/App.tsx:22:5 (Layout)",
-            "src/main.tsx:15:11 (App)",
-            "src/main.tsx:13:7 (BrowserRouter)",
-            "src/context/ThemeContext.tsx:52:9 (Provider)",
-            "src/main.tsx:12:5 (ThemeProvider)"
+            "src/main.tsx:15:11 (App)"
           ],
           "html": "<a href=\"#\" class=\"text-body fs-4\">",
           "onChangedLine": true
@@ -427,10 +374,7 @@
           "chain": [
             "src/components/layout/Layout.tsx:16:13 (Footer)",
             "src/App.tsx:22:5 (Layout)",
-            "src/main.tsx:15:11 (App)",
-            "src/main.tsx:13:7 (BrowserRouter)",
-            "src/context/ThemeContext.tsx:52:9 (Provider)",
-            "src/main.tsx:12:5 (ThemeProvider)"
+            "src/main.tsx:15:11 (App)"
           ],
           "html": "<a href=\"#\" class=\"text-body fs-4\">",
           "onChangedLine": true
@@ -443,10 +387,7 @@
           "chain": [
             "src/components/layout/Layout.tsx:16:13 (Footer)",
             "src/App.tsx:22:5 (Layout)",
-            "src/main.tsx:15:11 (App)",
-            "src/main.tsx:13:7 (BrowserRouter)",
-            "src/context/ThemeContext.tsx:52:9 (Provider)",
-            "src/main.tsx:12:5 (ThemeProvider)"
+            "src/main.tsx:15:11 (App)"
           ],
           "html": "<a href=\"#\" class=\"text-body fs-4\">",
           "onChangedLine": true
@@ -459,10 +400,7 @@
           "chain": [
             "src/components/layout/Layout.tsx:16:13 (Footer)",
             "src/App.tsx:22:5 (Layout)",
-            "src/main.tsx:15:11 (App)",
-            "src/main.tsx:13:7 (BrowserRouter)",
-            "src/context/ThemeContext.tsx:52:9 (Provider)",
-            "src/main.tsx:12:5 (ThemeProvider)"
+            "src/main.tsx:15:11 (App)"
           ],
           "html": "<a href=\"#\" class=\"text-body fs-4\">",
           "onChangedLine": true
@@ -480,10 +418,7 @@
           "chain": [
             "src/components/layout/Layout.tsx:12:13 (AppNavbar)",
             "src/App.tsx:22:5 (Layout)",
-            "src/main.tsx:15:11 (App)",
-            "src/main.tsx:13:7 (BrowserRouter)",
-            "src/context/ThemeContext.tsx:52:9 (Provider)",
-            "src/main.tsx:12:5 (ThemeProvider)"
+            "src/main.tsx:15:11 (App)"
           ],
           "html": "<button type=\"button\" id=\"dropdown-theme\" aria-expanded=\"false\" class=\"px-2 dropdown-toggle btn btn-outline-secondary btn-sm\">",
           "onChangedLine": true
@@ -496,10 +431,7 @@
           "chain": [
             "src/components/layout/Layout.tsx:16:13 (Footer)",
             "src/App.tsx:22:5 (Layout)",
-            "src/main.tsx:15:11 (App)",
-            "src/main.tsx:13:7 (BrowserRouter)",
-            "src/context/ThemeContext.tsx:52:9 (Provider)",
-            "src/main.tsx:12:5 (ThemeProvider)"
+            "src/main.tsx:15:11 (App)"
           ],
           "html": "<a href=\"#\" class=\"text-body fs-4\">",
           "onChangedLine": true
@@ -512,10 +444,7 @@
           "chain": [
             "src/components/layout/Layout.tsx:16:13 (Footer)",
             "src/App.tsx:22:5 (Layout)",
-            "src/main.tsx:15:11 (App)",
-            "src/main.tsx:13:7 (BrowserRouter)",
-            "src/context/ThemeContext.tsx:52:9 (Provider)",
-            "src/main.tsx:12:5 (ThemeProvider)"
+            "src/main.tsx:15:11 (App)"
           ],
           "html": "<a href=\"#\" class=\"text-body fs-4\">",
           "onChangedLine": true
@@ -528,10 +457,7 @@
           "chain": [
             "src/components/layout/Layout.tsx:16:13 (Footer)",
             "src/App.tsx:22:5 (Layout)",
-            "src/main.tsx:15:11 (App)",
-            "src/main.tsx:13:7 (BrowserRouter)",
-            "src/context/ThemeContext.tsx:52:9 (Provider)",
-            "src/main.tsx:12:5 (ThemeProvider)"
+            "src/main.tsx:15:11 (App)"
           ],
           "html": "<a href=\"#\" class=\"text-body fs-4\">",
           "onChangedLine": true
@@ -544,10 +470,7 @@
           "chain": [
             "src/components/layout/Layout.tsx:16:13 (Footer)",
             "src/App.tsx:22:5 (Layout)",
-            "src/main.tsx:15:11 (App)",
-            "src/main.tsx:13:7 (BrowserRouter)",
-            "src/context/ThemeContext.tsx:52:9 (Provider)",
-            "src/main.tsx:12:5 (ThemeProvider)"
+            "src/main.tsx:15:11 (App)"
           ],
           "html": "<a href=\"#\" class=\"text-body fs-4\">",
           "onChangedLine": true

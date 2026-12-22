@@ -1,0 +1,67 @@
+{
+  "id": "portfolios-held2",
+  "kind": "control",
+  "set": "held",
+  "repo": "118abhi/Portfolios",
+  "base": "fe8d0f7b127e31c886df7e5ac17fae84bb11223e",
+  "head": "c5a1f6193f8158bb5422886f976061ae00e0a831",
+  "seconds": 37,
+  "counts": {
+    "base": 19,
+    "base2": 19,
+    "head": 18
+  },
+  "located": {
+    "base": 19,
+    "head": 18
+  },
+  "renders": {
+    "base": [
+      {
+        "state": "/",
+        "elements": 404,
+        "errors": []
+      }
+    ],
+    "head": [
+      {
+        "state": "/",
+        "elements": 388,
+        "errors": []
+      }
+    ]
+  },
+  "changed": {
+    "index.html": [5],
+    "package.json": [1, 2, 8, 9],
+    "src/App.jsx": [28],
+    "src/components/Contact/Contact.jsx": [73, 75],
+    "src/components/Design.jsx": [19, 20, 23, 24, 25, 26]
+  },
+  "matchers": {
+    "rule-count": {
+      "flaky": [],
+      "added": []
+    },
+    "selector": {
+      "flaky": [],
+      "added": []
+    },
+    "html-hash": {
+      "flaky": [],
+      "added": []
+    },
+    "dom-similarity": {
+      "flaky": [],
+      "added": []
+    },
+    "dom-similarity-strict": {
+      "flaky": [],
+      "added": []
+    },
+    "source": {
+      "flaky": [],
+      "added": []
+    }
+  }
+}

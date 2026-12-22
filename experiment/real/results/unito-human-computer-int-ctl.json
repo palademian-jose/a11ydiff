@@ -1,10 +1,11 @@
 {
   "id": "unito-human-computer-int-ctl",
   "kind": "control",
+  "set": "small",
   "repo": "Seintian/unito-human-computer-interaction-25-26",
-  "base": "c2419a2d0107c5941ddf64acb4ebd876716d0491^",
+  "base": "12649f336c836acfa43b003216487f2f5b0dc0e2",
   "head": "c2419a2d0107c5941ddf64acb4ebd876716d0491",
-  "seconds": 0,
+  "seconds": 28,
   "counts": {
     "base": 7,
     "base2": 7,
@@ -14,7 +15,25 @@
     "base": 7,
     "head": 7
   },
-  "changed": {},
+  "renders": {
+    "base": [
+      {
+        "state": "/",
+        "elements": 112,
+        "errors": []
+      }
+    ],
+    "head": [
+      {
+        "state": "/",
+        "elements": 112,
+        "errors": []
+      }
+    ]
+  },
+  "changed": {
+    "src/pages/projects/Social4School.tsx": [24]
+  },
   "matchers": {
     "rule-count": {
       "flaky": [],

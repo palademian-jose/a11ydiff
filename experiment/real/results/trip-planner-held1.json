@@ -1,0 +1,75 @@
+{
+  "id": "trip-planner-held1",
+  "kind": "control",
+  "set": "held",
+  "repo": "romiiali/trip-planner",
+  "base": "80766397584afbe05c5a73b4b3fabfba2dd045ab",
+  "head": "5cb7c482047c954bba34fe9474b7122f8ddf7117",
+  "seconds": 30,
+  "counts": {
+    "base": 5,
+    "base2": 5,
+    "head": 5
+  },
+  "located": {
+    "base": 5,
+    "head": 5
+  },
+  "renders": {
+    "base": [
+      {
+        "state": "/",
+        "elements": 47,
+        "errors": []
+      }
+    ],
+    "head": [
+      {
+        "state": "/",
+        "elements": 47,
+        "errors": []
+      }
+    ]
+  },
+  "changed": {
+    "src/components/ActivityCard.jsx": [1, 7, 9, 12, 13, 30, 33, 38, 41, 43, 47, 48],
+    "src/components/ActivityModalCard.jsx": [
+      11, 12, 13, 14, 15, 16, 17, 19, 21, 22, 24, 26, 27, 28, 29, 30, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42,
+      43, 44, 45, 64, 65, 67, 68, 70, 71, 73, 74, 85
+    ],
+    "src/components/DayColumn.jsx": [7, 56, 62, 63, 64],
+    "src/components/ErrorComponent.jsx": [12, 13],
+    "src/components/Home.jsx": [0, 1],
+    "src/components/InlineEditor.jsx": [3],
+    "src/components/ToolBar.jsx": [0, 1],
+    "src/context/TripProvider.jsx": [1],
+    "src/index.css": [31, 32, 33],
+    "src/utils/helpers.js": [53, 54, 55]
+  },
+  "matchers": {
+    "rule-count": {
+      "flaky": [],
+      "added": []
+    },
+    "selector": {
+      "flaky": [],
+      "added": []
+    },
+    "html-hash": {
+      "flaky": [],
+      "added": []
+    },
+    "dom-similarity": {
+      "flaky": [],
+      "added": []
+    },
+    "dom-similarity-strict": {
+      "flaky": [],
+      "added": []
+    },
+    "source": {
+      "flaky": [],
+      "added": []
+    }
+  }
+}

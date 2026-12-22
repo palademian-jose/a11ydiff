@@ -4,7 +4,7 @@
   "repo": "BeeBoo175/dev-portfolio",
   "base": "e6e3ac49ea1a0bf7c76f343f1542ad552b97ca41",
   "head": "a566e7e451f1db918e8efea46743125eb87cfa3b",
-  "seconds": 0,
+  "seconds": 39,
   "counts": {
     "base": 0,
     "base2": 0,
@@ -13,6 +13,22 @@
   "located": {
     "base": 0,
     "head": 2
+  },
+  "renders": {
+    "base": [
+      {
+        "state": "/studio",
+        "elements": 129,
+        "errors": []
+      }
+    ],
+    "head": [
+      {
+        "state": "/studio",
+        "elements": 129,
+        "errors": []
+      }
+    ]
   },
   "changed": {
     "src/features/galaxy-studio/components/AppearancePanel.tsx": [149, 150, 151, 160, 366, 367],
@@ -35,7 +51,7 @@
             "src/App.tsx:12:48 (StudioPage)",
             "src/main.tsx:8:5 (App)"
           ],
-          "html": "<input id=\"sun-color\" type=\"color\" value=\"#ffe59e\">",
+          "html": "<input id=\"sun-color\" type=\"color\" value=\"#ffe59e\" style=\"\">",
           "onChangedLine": true
         },
         {
@@ -49,7 +65,7 @@
             "src/App.tsx:12:48 (StudioPage)",
             "src/main.tsx:8:5 (App)"
           ],
-          "html": "<input id=\"sun-flare-color\" type=\"color\" value=\"#fffbeb\">",
+          "html": "<input id=\"sun-flare-color\" type=\"color\" value=\"#fffbeb\" style=\"\">",
           "onChangedLine": true
         }
       ]
@@ -68,7 +84,7 @@
             "src/App.tsx:12:48 (StudioPage)",
             "src/main.tsx:8:5 (App)"
           ],
-          "html": "<input id=\"sun-color\" type=\"color\" value=\"#ffe59e\">",
+          "html": "<input id=\"sun-color\" type=\"color\" value=\"#ffe59e\" style=\"\">",
           "onChangedLine": true
         },
         {
@@ -82,7 +98,7 @@
             "src/App.tsx:12:48 (StudioPage)",
             "src/main.tsx:8:5 (App)"
           ],
-          "html": "<input id=\"sun-flare-color\" type=\"color\" value=\"#fffbeb\">",
+          "html": "<input id=\"sun-flare-color\" type=\"color\" value=\"#fffbeb\" style=\"\">",
           "onChangedLine": true
         }
       ]
@@ -101,7 +117,7 @@
             "src/App.tsx:12:48 (StudioPage)",
             "src/main.tsx:8:5 (App)"
           ],
-          "html": "<input id=\"sun-color\" type=\"color\" value=\"#ffe59e\">",
+          "html": "<input id=\"sun-color\" type=\"color\" value=\"#ffe59e\" style=\"\">",
           "onChangedLine": true
         },
         {
@@ -115,7 +131,7 @@
             "src/App.tsx:12:48 (StudioPage)",
             "src/main.tsx:8:5 (App)"
           ],
-          "html": "<input id=\"sun-flare-color\" type=\"color\" value=\"#fffbeb\">",
+          "html": "<input id=\"sun-flare-color\" type=\"color\" value=\"#fffbeb\" style=\"\">",
           "onChangedLine": true
         }
       ]
@@ -134,7 +150,7 @@
             "src/App.tsx:12:48 (StudioPage)",
             "src/main.tsx:8:5 (App)"
           ],
-          "html": "<input id=\"sun-color\" type=\"color\" value=\"#ffe59e\">",
+          "html": "<input id=\"sun-color\" type=\"color\" value=\"#ffe59e\" style=\"\">",
           "onChangedLine": true
         },
         {
@@ -148,7 +164,7 @@
             "src/App.tsx:12:48 (StudioPage)",
             "src/main.tsx:8:5 (App)"
           ],
-          "html": "<input id=\"sun-flare-color\" type=\"color\" value=\"#fffbeb\">",
+          "html": "<input id=\"sun-flare-color\" type=\"color\" value=\"#fffbeb\" style=\"\">",
           "onChangedLine": true
         }
       ]
@@ -167,7 +183,7 @@
             "src/App.tsx:12:48 (StudioPage)",
             "src/main.tsx:8:5 (App)"
           ],
-          "html": "<input id=\"sun-color\" type=\"color\" value=\"#ffe59e\">",
+          "html": "<input id=\"sun-color\" type=\"color\" value=\"#ffe59e\" style=\"\">",
           "onChangedLine": true
         },
         {
@@ -181,7 +197,7 @@
             "src/App.tsx:12:48 (StudioPage)",
             "src/main.tsx:8:5 (App)"
           ],
-          "html": "<input id=\"sun-flare-color\" type=\"color\" value=\"#fffbeb\">",
+          "html": "<input id=\"sun-flare-color\" type=\"color\" value=\"#fffbeb\" style=\"\">",
           "onChangedLine": true
         }
       ]
@@ -200,7 +216,7 @@
             "src/App.tsx:12:48 (StudioPage)",
             "src/main.tsx:8:5 (App)"
           ],
-          "html": "<input id=\"sun-color\" type=\"color\" value=\"#ffe59e\">",
+          "html": "<input id=\"sun-color\" type=\"color\" value=\"#ffe59e\" style=\"\">",
           "onChangedLine": true
         },
         {
@@ -214,7 +230,7 @@
             "src/App.tsx:12:48 (StudioPage)",
             "src/main.tsx:8:5 (App)"
           ],
-          "html": "<input id=\"sun-flare-color\" type=\"color\" value=\"#fffbeb\">",
+          "html": "<input id=\"sun-flare-color\" type=\"color\" value=\"#fffbeb\" style=\"\">",
           "onChangedLine": true
         }
       ]

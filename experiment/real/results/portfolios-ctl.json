@@ -1,20 +1,39 @@
 {
   "id": "portfolios-ctl",
   "kind": "control",
+  "set": "small",
   "repo": "118abhi/Portfolios",
-  "base": "af54e14de2a485a6e679c5418738187c6d964881^",
+  "base": "3e1c873702c992489f1eae4182c20e8128b40543",
   "head": "af54e14de2a485a6e679c5418738187c6d964881",
-  "seconds": 0,
+  "seconds": 20,
   "counts": {
-    "base": 14,
-    "base2": 14,
-    "head": 14
+    "base": 11,
+    "base2": 11,
+    "head": 11
   },
   "located": {
-    "base": 14,
-    "head": 14
+    "base": 11,
+    "head": 11
   },
-  "changed": {},
+  "renders": {
+    "base": [
+      {
+        "state": "/",
+        "elements": 369,
+        "errors": []
+      }
+    ],
+    "head": [
+      {
+        "state": "/",
+        "elements": 369,
+        "errors": []
+      }
+    ]
+  },
+  "changed": {
+    "src/components/Contact/Contact.jsx": [62]
+  },
   "matchers": {
     "rule-count": {
       "flaky": [],

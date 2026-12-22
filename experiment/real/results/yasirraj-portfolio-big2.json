@@ -1,0 +1,64 @@
+{
+  "id": "yasirraj-portfolio-big2",
+  "kind": "control",
+  "set": "tuned",
+  "repo": "yasirrajput4/portfolio",
+  "base": "e9e1b3dcb6b4b3d5fd4f6680ef8b2b0ec626c083",
+  "head": "d1a9a7abceb184de4a8497a630de1d0fc42c73b5",
+  "seconds": 20,
+  "counts": {
+    "base": 97,
+    "base2": 97,
+    "head": 97
+  },
+  "located": {
+    "base": 97,
+    "head": 97
+  },
+  "renders": {
+    "base": [
+      {
+        "state": "/",
+        "elements": 366,
+        "errors": []
+      }
+    ],
+    "head": [
+      {
+        "state": "/",
+        "elements": 366,
+        "errors": []
+      }
+    ]
+  },
+  "changed": {
+    "src/components/AboutExperience.jsx": [63, 65, 0, 1],
+    "src/components/MovingSkills.jsx": [55, 57, 65, 67, 0, 1]
+  },
+  "matchers": {
+    "rule-count": {
+      "flaky": [],
+      "added": []
+    },
+    "selector": {
+      "flaky": [],
+      "added": []
+    },
+    "html-hash": {
+      "flaky": [],
+      "added": []
+    },
+    "dom-similarity": {
+      "flaky": [],
+      "added": []
+    },
+    "dom-similarity-strict": {
+      "flaky": [],
+      "added": []
+    },
+    "source": {
+      "flaky": [],
+      "added": []
+    }
+  }
+}

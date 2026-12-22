@@ -1,44 +1,1945 @@
 {
   "id": "the-omk-office-v1-jaas-l-ctl",
   "kind": "control",
+  "set": "small",
   "repo": "Amdkn/The-OMK-Office-V1-JaaS-Landing-Site-Web",
-  "base": "df782981535bf467f44d0541a74d491d5c1378a8^",
+  "base": "f091c7b1b807a3230d1b4a4c7c6f5313fe7dc20f",
   "head": "df782981535bf467f44d0541a74d491d5c1378a8",
-  "seconds": 0,
+  "seconds": 22,
   "counts": {
-    "base": 27,
-    "base2": 27,
+    "base": 3,
+    "base2": 3,
     "head": 27
   },
   "located": {
-    "base": 27,
+    "base": 3,
     "head": 27
   },
-  "changed": {},
+  "renders": {
+    "base": [
+      {
+        "state": "/",
+        "elements": 1220,
+        "errors": []
+      }
+    ],
+    "head": [
+      {
+        "state": "/",
+        "elements": 1331,
+        "errors": []
+      }
+    ]
+  },
+  "changed": {
+    "src/App.tsx": [
+      548, 549, 550, 551, 552, 553, 554, 555, 556, 557, 558, 559, 560, 561, 562, 563, 564, 565, 566, 567, 568,
+      569, 570, 571, 572, 615, 616, 617, 618, 619, 620, 621, 622, 623, 624, 626
+    ]
+  },
   "matchers": {
     "rule-count": {
       "flaky": [],
-      "added": []
+      "added": [
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(1) > .px-2\\.5.justify-between.items-center > .tracking-widest.text-\\[10px\\].uppercase",
+          "src": "src/components/layout/Sidebar.tsx:429:23",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-[10px] font-black text-slate-400 uppercase tracking-widest\">PRÉSENTATION &amp; ARCHITECTURE</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".text-blue-100",
+          "src": "src/components/layout/Sidebar.tsx:518:31",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-[9px] font-medium mt-0.5 truncate max-w-full text-blue-100\">Accueil &amp; Guichet Cincinnati</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(1) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white > .min-w-0.items-start.whitespace-nowrap > .w-full.gap-1.justify-between > .leading-tight.truncate.text-xs",
+          "src": "src/components/layout/Sidebar.tsx:495:33",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-xs font-bold leading-tight truncate \">Matrice MSG2</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(1) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white > .min-w-0.items-start.whitespace-nowrap > .group-hover\\:text-slate-300.max-w-full.mt-0\\.5",
+          "src": "src/components/layout/Sidebar.tsx:518:31",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-[9px] font-medium mt-0.5 truncate max-w-full text-slate-500 group-hover:text-slate-300\">Explorateur 75 Actes (3x5x5)</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(2) > .px-2\\.5.justify-between.items-center > .tracking-widest.text-\\[10px\\].uppercase",
+          "src": "src/components/layout/Sidebar.tsx:429:23",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-[10px] font-black text-slate-400 uppercase tracking-widest\">LES 3 PÔLES OPÉRATIONNELS</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(2) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white:nth-child(1) > .min-w-0.items-start.whitespace-nowrap > .w-full.gap-1.justify-between > .leading-tight.truncate.text-xs",
+          "src": "src/components/layout/Sidebar.tsx:495:33",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-xs font-bold leading-tight truncate \">Pôle 1 · Légal &amp; Statut</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(2) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white:nth-child(1) > .min-w-0.items-start.whitespace-nowrap > .group-hover\\:text-slate-300.max-w-full.mt-0\\.5",
+          "src": "src/components/layout/Sidebar.tsx:518:31",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-[9px] font-medium mt-0.5 truncate max-w-full text-slate-500 group-hover:text-slate-300\">25 Actes · USCIS, Asile &amp; EAD</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(2) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white:nth-child(2) > .min-w-0.items-start.whitespace-nowrap > .w-full.gap-1.justify-between > .leading-tight.truncate.text-xs",
+          "src": "src/components/layout/Sidebar.tsx:495:33",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-xs font-bold leading-tight truncate \">Pôle 2 · Finance &amp; Fisc</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(2) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white:nth-child(2) > .min-w-0.items-start.whitespace-nowrap > .group-hover\\:text-slate-300.max-w-full.mt-0\\.5",
+          "src": "src/components/layout/Sidebar.tsx:518:31",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-[9px] font-medium mt-0.5 truncate max-w-full text-slate-500 group-hover:text-slate-300\">25 Actes · 1040, ITIN &amp; LLC</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(2) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white:nth-child(3) > .min-w-0.items-start.whitespace-nowrap > .w-full.gap-1.justify-between > .leading-tight.truncate.text-xs",
+          "src": "src/components/layout/Sidebar.tsx:495:33",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-xs font-bold leading-tight truncate \">Pôle 3 · Carrière &amp; Emploi</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(2) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white:nth-child(3) > .min-w-0.items-start.whitespace-nowrap > .group-hover\\:text-slate-300.max-w-full.mt-0\\.5",
+          "src": "src/components/layout/Sidebar.tsx:518:31",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-[9px] font-medium mt-0.5 truncate max-w-full text-slate-500 group-hover:text-slate-300\">25 Actes · Skills &amp; Dispatch CVG</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(3) > .px-2\\.5.justify-between.items-center > .tracking-widest.text-\\[10px\\].uppercase",
+          "src": "src/components/layout/Sidebar.tsx:429:23",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-[10px] font-black text-slate-400 uppercase tracking-widest\">FORMULES D'ADHÉSION</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(3) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white:nth-child(1) > .min-w-0.items-start.whitespace-nowrap > .w-full.gap-1.justify-between > .leading-tight.truncate.text-xs",
+          "src": "src/components/layout/Sidebar.tsx:495:33",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-xs font-bold leading-tight truncate \">JOB (JaaS - $300/an)</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(3) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white:nth-child(1) > .min-w-0.items-start.whitespace-nowrap > .group-hover\\:text-slate-300.max-w-full.mt-0\\.5",
+          "src": "src/components/layout/Sidebar.tsx:518:31",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-[9px] font-medium mt-0.5 truncate max-w-full text-slate-500 group-hover:text-slate-300\">Passeport 3 Pôles &amp; $0 Net</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(3) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white:nth-child(2) > .min-w-0.items-start.whitespace-nowrap > .w-full.gap-1.justify-between > .leading-tight.truncate.text-xs",
+          "src": "src/components/layout/Sidebar.tsx:495:33",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-xs font-bold leading-tight truncate \">BUZZ (BaaS - $720)</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(3) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white:nth-child(2) > .min-w-0.items-start.whitespace-nowrap > .group-hover\\:text-slate-300.max-w-full.mt-0\\.5",
+          "src": "src/components/layout/Sidebar.tsx:518:31",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-[9px] font-medium mt-0.5 truncate max-w-full text-slate-500 group-hover:text-slate-300\">Business Launchpad Solarpunk</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(3) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white:nth-child(3) > .min-w-0.items-start.whitespace-nowrap > .w-full.gap-1.justify-between > .leading-tight.truncate.text-xs",
+          "src": "src/components/layout/Sidebar.tsx:495:33",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-xs font-bold leading-tight truncate \">PRO (PaaS - $1,500)</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(3) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white:nth-child(3) > .min-w-0.items-start.whitespace-nowrap > .group-hover\\:text-slate-300.max-w-full.mt-0\\.5",
+          "src": "src/components/layout/Sidebar.tsx:518:31",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-[9px] font-medium mt-0.5 truncate max-w-full text-slate-500 group-hover:text-slate-300\">BaaS Factory &amp; Hubs Locaux</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(4) > .px-2\\.5.justify-between.items-center > .tracking-widest.text-\\[10px\\].uppercase",
+          "src": "src/components/layout/Sidebar.tsx:429:23",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-[10px] font-black text-slate-400 uppercase tracking-widest\">OUTILS &amp; LABS</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(4) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white:nth-child(1) > .min-w-0.items-start.whitespace-nowrap > .w-full.gap-1.justify-between > .leading-tight.truncate.text-xs",
+          "src": "src/components/layout/Sidebar.tsx:495:33",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-xs font-bold leading-tight truncate \">Études de Cas Réels</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(4) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white:nth-child(1) > .min-w-0.items-start.whitespace-nowrap > .group-hover\\:text-slate-300.max-w-full.mt-0\\.5",
+          "src": "src/components/layout/Sidebar.tsx:518:31",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-[9px] font-medium mt-0.5 truncate max-w-full text-slate-500 group-hover:text-slate-300\">Récits d'Exécution (3 Pôles)</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(4) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white:nth-child(2) > .min-w-0.items-start.whitespace-nowrap > .w-full.gap-1.justify-between > .leading-tight.truncate.text-xs",
+          "src": "src/components/layout/Sidebar.tsx:495:33",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-xs font-bold leading-tight truncate \">Mobile OS (Aperçu)</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(4) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white:nth-child(2) > .min-w-0.items-start.whitespace-nowrap > .group-hover\\:text-slate-300.max-w-full.mt-0\\.5",
+          "src": "src/components/layout/Sidebar.tsx:518:31",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-[9px] font-medium mt-0.5 truncate max-w-full text-slate-500 group-hover:text-slate-300\">Portail Découverte Mobile</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".md\\:inline-flex > span",
+          "src": "src/components/profile/UserProfileButton.tsx:133:13",
+          "chain": [
+            "src/components/layout/Header.tsx:165:11 (UserProfileButton)",
+            "src/App.tsx:586:15 (Header)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span>Espace Client</span>",
+          "onChangedLine": false
+        }
+      ]
     },
     "selector": {
       "flaky": [],
-      "added": []
+      "added": [
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".font-medium.text-slate-400.text-\\[11px\\]",
+          "src": "src/components/layout/Sidebar.tsx:414:19",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-[11px] font-medium text-slate-400\">The OMK Office · Cincinnati Hub</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(1) > .px-2\\.5.justify-between.items-center > .tracking-widest.text-\\[10px\\].uppercase",
+          "src": "src/components/layout/Sidebar.tsx:429:23",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-[10px] font-black text-slate-400 uppercase tracking-widest\">PRÉSENTATION &amp; ARCHITECTURE</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".text-blue-100",
+          "src": "src/components/layout/Sidebar.tsx:518:31",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-[9px] font-medium mt-0.5 truncate max-w-full text-blue-100\">Accueil &amp; Guichet Cincinnati</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(1) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white > .min-w-0.items-start.whitespace-nowrap > .w-full.gap-1.justify-between > .leading-tight.truncate.text-xs",
+          "src": "src/components/layout/Sidebar.tsx:495:33",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-xs font-bold leading-tight truncate \">Matrice MSG2</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(1) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white > .min-w-0.items-start.whitespace-nowrap > .group-hover\\:text-slate-300.max-w-full.mt-0\\.5",
+          "src": "src/components/layout/Sidebar.tsx:518:31",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-[9px] font-medium mt-0.5 truncate max-w-full text-slate-500 group-hover:text-slate-300\">Explorateur 75 Actes (3x5x5)</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(2) > .px-2\\.5.justify-between.items-center > .tracking-widest.text-\\[10px\\].uppercase",
+          "src": "src/components/layout/Sidebar.tsx:429:23",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-[10px] font-black text-slate-400 uppercase tracking-widest\">LES 3 PÔLES OPÉRATIONNELS</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(2) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white:nth-child(1) > .min-w-0.items-start.whitespace-nowrap > .w-full.gap-1.justify-between > .leading-tight.truncate.text-xs",
+          "src": "src/components/layout/Sidebar.tsx:495:33",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-xs font-bold leading-tight truncate \">Pôle 1 · Légal &amp; Statut</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(2) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white:nth-child(1) > .min-w-0.items-start.whitespace-nowrap > .group-hover\\:text-slate-300.max-w-full.mt-0\\.5",
+          "src": "src/components/layout/Sidebar.tsx:518:31",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-[9px] font-medium mt-0.5 truncate max-w-full text-slate-500 group-hover:text-slate-300\">25 Actes · USCIS, Asile &amp; EAD</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(2) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white:nth-child(2) > .min-w-0.items-start.whitespace-nowrap > .w-full.gap-1.justify-between > .leading-tight.truncate.text-xs",
+          "src": "src/components/layout/Sidebar.tsx:495:33",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-xs font-bold leading-tight truncate \">Pôle 2 · Finance &amp; Fisc</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(2) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white:nth-child(2) > .min-w-0.items-start.whitespace-nowrap > .group-hover\\:text-slate-300.max-w-full.mt-0\\.5",
+          "src": "src/components/layout/Sidebar.tsx:518:31",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-[9px] font-medium mt-0.5 truncate max-w-full text-slate-500 group-hover:text-slate-300\">25 Actes · 1040, ITIN &amp; LLC</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(2) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white:nth-child(3) > .min-w-0.items-start.whitespace-nowrap > .w-full.gap-1.justify-between > .leading-tight.truncate.text-xs",
+          "src": "src/components/layout/Sidebar.tsx:495:33",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-xs font-bold leading-tight truncate \">Pôle 3 · Carrière &amp; Emploi</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(2) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white:nth-child(3) > .min-w-0.items-start.whitespace-nowrap > .group-hover\\:text-slate-300.max-w-full.mt-0\\.5",
+          "src": "src/components/layout/Sidebar.tsx:518:31",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-[9px] font-medium mt-0.5 truncate max-w-full text-slate-500 group-hover:text-slate-300\">25 Actes · Skills &amp; Dispatch CVG</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(3) > .px-2\\.5.justify-between.items-center > .tracking-widest.text-\\[10px\\].uppercase",
+          "src": "src/components/layout/Sidebar.tsx:429:23",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-[10px] font-black text-slate-400 uppercase tracking-widest\">FORMULES D'ADHÉSION</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(3) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white:nth-child(1) > .min-w-0.items-start.whitespace-nowrap > .w-full.gap-1.justify-between > .leading-tight.truncate.text-xs",
+          "src": "src/components/layout/Sidebar.tsx:495:33",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-xs font-bold leading-tight truncate \">JOB (JaaS - $300/an)</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(3) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white:nth-child(1) > .min-w-0.items-start.whitespace-nowrap > .group-hover\\:text-slate-300.max-w-full.mt-0\\.5",
+          "src": "src/components/layout/Sidebar.tsx:518:31",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-[9px] font-medium mt-0.5 truncate max-w-full text-slate-500 group-hover:text-slate-300\">Passeport 3 Pôles &amp; $0 Net</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(3) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white:nth-child(2) > .min-w-0.items-start.whitespace-nowrap > .w-full.gap-1.justify-between > .leading-tight.truncate.text-xs",
+          "src": "src/components/layout/Sidebar.tsx:495:33",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-xs font-bold leading-tight truncate \">BUZZ (BaaS - $720)</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(3) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white:nth-child(2) > .min-w-0.items-start.whitespace-nowrap > .group-hover\\:text-slate-300.max-w-full.mt-0\\.5",
+          "src": "src/components/layout/Sidebar.tsx:518:31",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-[9px] font-medium mt-0.5 truncate max-w-full text-slate-500 group-hover:text-slate-300\">Business Launchpad Solarpunk</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(3) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white:nth-child(3) > .min-w-0.items-start.whitespace-nowrap > .w-full.gap-1.justify-between > .leading-tight.truncate.text-xs",
+          "src": "src/components/layout/Sidebar.tsx:495:33",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-xs font-bold leading-tight truncate \">PRO (PaaS - $1,500)</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(3) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white:nth-child(3) > .min-w-0.items-start.whitespace-nowrap > .group-hover\\:text-slate-300.max-w-full.mt-0\\.5",
+          "src": "src/components/layout/Sidebar.tsx:518:31",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-[9px] font-medium mt-0.5 truncate max-w-full text-slate-500 group-hover:text-slate-300\">BaaS Factory &amp; Hubs Locaux</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(4) > .px-2\\.5.justify-between.items-center > .tracking-widest.text-\\[10px\\].uppercase",
+          "src": "src/components/layout/Sidebar.tsx:429:23",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-[10px] font-black text-slate-400 uppercase tracking-widest\">OUTILS &amp; LABS</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(4) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white:nth-child(1) > .min-w-0.items-start.whitespace-nowrap > .w-full.gap-1.justify-between > .leading-tight.truncate.text-xs",
+          "src": "src/components/layout/Sidebar.tsx:495:33",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-xs font-bold leading-tight truncate \">Études de Cas Réels</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(4) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white:nth-child(1) > .min-w-0.items-start.whitespace-nowrap > .group-hover\\:text-slate-300.max-w-full.mt-0\\.5",
+          "src": "src/components/layout/Sidebar.tsx:518:31",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-[9px] font-medium mt-0.5 truncate max-w-full text-slate-500 group-hover:text-slate-300\">Récits d'Exécution (3 Pôles)</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(4) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white:nth-child(2) > .min-w-0.items-start.whitespace-nowrap > .w-full.gap-1.justify-between > .leading-tight.truncate.text-xs",
+          "src": "src/components/layout/Sidebar.tsx:495:33",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-xs font-bold leading-tight truncate \">Mobile OS (Aperçu)</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(4) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white:nth-child(2) > .min-w-0.items-start.whitespace-nowrap > .group-hover\\:text-slate-300.max-w-full.mt-0\\.5",
+          "src": "src/components/layout/Sidebar.tsx:518:31",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-[9px] font-medium mt-0.5 truncate max-w-full text-slate-500 group-hover:text-slate-300\">Portail Découverte Mobile</span>",
+          "onChangedLine": true
+        }
+      ]
     },
     "html-hash": {
       "flaky": [],
-      "added": []
+      "added": [
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".font-medium.text-slate-400.text-\\[11px\\]",
+          "src": "src/components/layout/Sidebar.tsx:414:19",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-[11px] font-medium text-slate-400\">The OMK Office · Cincinnati Hub</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(1) > .px-2\\.5.justify-between.items-center > .tracking-widest.text-\\[10px\\].uppercase",
+          "src": "src/components/layout/Sidebar.tsx:429:23",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-[10px] font-black text-slate-400 uppercase tracking-widest\">PRÉSENTATION &amp; ARCHITECTURE</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".text-blue-100",
+          "src": "src/components/layout/Sidebar.tsx:518:31",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-[9px] font-medium mt-0.5 truncate max-w-full text-blue-100\">Accueil &amp; Guichet Cincinnati</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(1) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white > .min-w-0.items-start.whitespace-nowrap > .w-full.gap-1.justify-between > .leading-tight.truncate.text-xs",
+          "src": "src/components/layout/Sidebar.tsx:495:33",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-xs font-bold leading-tight truncate \">Matrice MSG2</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(1) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white > .min-w-0.items-start.whitespace-nowrap > .group-hover\\:text-slate-300.max-w-full.mt-0\\.5",
+          "src": "src/components/layout/Sidebar.tsx:518:31",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-[9px] font-medium mt-0.5 truncate max-w-full text-slate-500 group-hover:text-slate-300\">Explorateur 75 Actes (3x5x5)</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(2) > .px-2\\.5.justify-between.items-center > .tracking-widest.text-\\[10px\\].uppercase",
+          "src": "src/components/layout/Sidebar.tsx:429:23",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-[10px] font-black text-slate-400 uppercase tracking-widest\">LES 3 PÔLES OPÉRATIONNELS</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(2) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white:nth-child(1) > .min-w-0.items-start.whitespace-nowrap > .w-full.gap-1.justify-between > .leading-tight.truncate.text-xs",
+          "src": "src/components/layout/Sidebar.tsx:495:33",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-xs font-bold leading-tight truncate \">Pôle 1 · Légal &amp; Statut</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(2) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white:nth-child(1) > .min-w-0.items-start.whitespace-nowrap > .group-hover\\:text-slate-300.max-w-full.mt-0\\.5",
+          "src": "src/components/layout/Sidebar.tsx:518:31",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-[9px] font-medium mt-0.5 truncate max-w-full text-slate-500 group-hover:text-slate-300\">25 Actes · USCIS, Asile &amp; EAD</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(2) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white:nth-child(2) > .min-w-0.items-start.whitespace-nowrap > .w-full.gap-1.justify-between > .leading-tight.truncate.text-xs",
+          "src": "src/components/layout/Sidebar.tsx:495:33",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-xs font-bold leading-tight truncate \">Pôle 2 · Finance &amp; Fisc</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(2) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white:nth-child(2) > .min-w-0.items-start.whitespace-nowrap > .group-hover\\:text-slate-300.max-w-full.mt-0\\.5",
+          "src": "src/components/layout/Sidebar.tsx:518:31",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-[9px] font-medium mt-0.5 truncate max-w-full text-slate-500 group-hover:text-slate-300\">25 Actes · 1040, ITIN &amp; LLC</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(2) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white:nth-child(3) > .min-w-0.items-start.whitespace-nowrap > .w-full.gap-1.justify-between > .leading-tight.truncate.text-xs",
+          "src": "src/components/layout/Sidebar.tsx:495:33",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-xs font-bold leading-tight truncate \">Pôle 3 · Carrière &amp; Emploi</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(2) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white:nth-child(3) > .min-w-0.items-start.whitespace-nowrap > .group-hover\\:text-slate-300.max-w-full.mt-0\\.5",
+          "src": "src/components/layout/Sidebar.tsx:518:31",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-[9px] font-medium mt-0.5 truncate max-w-full text-slate-500 group-hover:text-slate-300\">25 Actes · Skills &amp; Dispatch CVG</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(3) > .px-2\\.5.justify-between.items-center > .tracking-widest.text-\\[10px\\].uppercase",
+          "src": "src/components/layout/Sidebar.tsx:429:23",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-[10px] font-black text-slate-400 uppercase tracking-widest\">FORMULES D'ADHÉSION</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(3) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white:nth-child(1) > .min-w-0.items-start.whitespace-nowrap > .w-full.gap-1.justify-between > .leading-tight.truncate.text-xs",
+          "src": "src/components/layout/Sidebar.tsx:495:33",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-xs font-bold leading-tight truncate \">JOB (JaaS - $300/an)</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(3) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white:nth-child(1) > .min-w-0.items-start.whitespace-nowrap > .group-hover\\:text-slate-300.max-w-full.mt-0\\.5",
+          "src": "src/components/layout/Sidebar.tsx:518:31",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-[9px] font-medium mt-0.5 truncate max-w-full text-slate-500 group-hover:text-slate-300\">Passeport 3 Pôles &amp; $0 Net</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(3) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white:nth-child(2) > .min-w-0.items-start.whitespace-nowrap > .w-full.gap-1.justify-between > .leading-tight.truncate.text-xs",
+          "src": "src/components/layout/Sidebar.tsx:495:33",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-xs font-bold leading-tight truncate \">BUZZ (BaaS - $720)</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(3) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white:nth-child(2) > .min-w-0.items-start.whitespace-nowrap > .group-hover\\:text-slate-300.max-w-full.mt-0\\.5",
+          "src": "src/components/layout/Sidebar.tsx:518:31",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-[9px] font-medium mt-0.5 truncate max-w-full text-slate-500 group-hover:text-slate-300\">Business Launchpad Solarpunk</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(3) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white:nth-child(3) > .min-w-0.items-start.whitespace-nowrap > .w-full.gap-1.justify-between > .leading-tight.truncate.text-xs",
+          "src": "src/components/layout/Sidebar.tsx:495:33",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-xs font-bold leading-tight truncate \">PRO (PaaS - $1,500)</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(3) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white:nth-child(3) > .min-w-0.items-start.whitespace-nowrap > .group-hover\\:text-slate-300.max-w-full.mt-0\\.5",
+          "src": "src/components/layout/Sidebar.tsx:518:31",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-[9px] font-medium mt-0.5 truncate max-w-full text-slate-500 group-hover:text-slate-300\">BaaS Factory &amp; Hubs Locaux</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(4) > .px-2\\.5.justify-between.items-center > .tracking-widest.text-\\[10px\\].uppercase",
+          "src": "src/components/layout/Sidebar.tsx:429:23",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-[10px] font-black text-slate-400 uppercase tracking-widest\">OUTILS &amp; LABS</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(4) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white:nth-child(1) > .min-w-0.items-start.whitespace-nowrap > .w-full.gap-1.justify-between > .leading-tight.truncate.text-xs",
+          "src": "src/components/layout/Sidebar.tsx:495:33",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-xs font-bold leading-tight truncate \">Études de Cas Réels</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(4) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white:nth-child(1) > .min-w-0.items-start.whitespace-nowrap > .group-hover\\:text-slate-300.max-w-full.mt-0\\.5",
+          "src": "src/components/layout/Sidebar.tsx:518:31",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-[9px] font-medium mt-0.5 truncate max-w-full text-slate-500 group-hover:text-slate-300\">Récits d'Exécution (3 Pôles)</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(4) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white:nth-child(2) > .min-w-0.items-start.whitespace-nowrap > .w-full.gap-1.justify-between > .leading-tight.truncate.text-xs",
+          "src": "src/components/layout/Sidebar.tsx:495:33",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-xs font-bold leading-tight truncate \">Mobile OS (Aperçu)</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(4) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white:nth-child(2) > .min-w-0.items-start.whitespace-nowrap > .group-hover\\:text-slate-300.max-w-full.mt-0\\.5",
+          "src": "src/components/layout/Sidebar.tsx:518:31",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-[9px] font-medium mt-0.5 truncate max-w-full text-slate-500 group-hover:text-slate-300\">Portail Découverte Mobile</span>",
+          "onChangedLine": true
+        }
+      ]
     },
     "dom-similarity": {
       "flaky": [],
-      "added": []
+      "added": [
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".font-medium.text-slate-400.text-\\[11px\\]",
+          "src": "src/components/layout/Sidebar.tsx:414:19",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-[11px] font-medium text-slate-400\">The OMK Office · Cincinnati Hub</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(1) > .px-2\\.5.justify-between.items-center > .tracking-widest.text-\\[10px\\].uppercase",
+          "src": "src/components/layout/Sidebar.tsx:429:23",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-[10px] font-black text-slate-400 uppercase tracking-widest\">PRÉSENTATION &amp; ARCHITECTURE</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".text-blue-100",
+          "src": "src/components/layout/Sidebar.tsx:518:31",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-[9px] font-medium mt-0.5 truncate max-w-full text-blue-100\">Accueil &amp; Guichet Cincinnati</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(1) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white > .min-w-0.items-start.whitespace-nowrap > .w-full.gap-1.justify-between > .leading-tight.truncate.text-xs",
+          "src": "src/components/layout/Sidebar.tsx:495:33",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-xs font-bold leading-tight truncate \">Matrice MSG2</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(1) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white > .min-w-0.items-start.whitespace-nowrap > .group-hover\\:text-slate-300.max-w-full.mt-0\\.5",
+          "src": "src/components/layout/Sidebar.tsx:518:31",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-[9px] font-medium mt-0.5 truncate max-w-full text-slate-500 group-hover:text-slate-300\">Explorateur 75 Actes (3x5x5)</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(2) > .px-2\\.5.justify-between.items-center > .tracking-widest.text-\\[10px\\].uppercase",
+          "src": "src/components/layout/Sidebar.tsx:429:23",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-[10px] font-black text-slate-400 uppercase tracking-widest\">LES 3 PÔLES OPÉRATIONNELS</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(2) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white:nth-child(1) > .min-w-0.items-start.whitespace-nowrap > .w-full.gap-1.justify-between > .leading-tight.truncate.text-xs",
+          "src": "src/components/layout/Sidebar.tsx:495:33",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-xs font-bold leading-tight truncate \">Pôle 1 · Légal &amp; Statut</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(2) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white:nth-child(1) > .min-w-0.items-start.whitespace-nowrap > .group-hover\\:text-slate-300.max-w-full.mt-0\\.5",
+          "src": "src/components/layout/Sidebar.tsx:518:31",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-[9px] font-medium mt-0.5 truncate max-w-full text-slate-500 group-hover:text-slate-300\">25 Actes · USCIS, Asile &amp; EAD</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(2) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white:nth-child(2) > .min-w-0.items-start.whitespace-nowrap > .w-full.gap-1.justify-between > .leading-tight.truncate.text-xs",
+          "src": "src/components/layout/Sidebar.tsx:495:33",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-xs font-bold leading-tight truncate \">Pôle 2 · Finance &amp; Fisc</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(2) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white:nth-child(2) > .min-w-0.items-start.whitespace-nowrap > .group-hover\\:text-slate-300.max-w-full.mt-0\\.5",
+          "src": "src/components/layout/Sidebar.tsx:518:31",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-[9px] font-medium mt-0.5 truncate max-w-full text-slate-500 group-hover:text-slate-300\">25 Actes · 1040, ITIN &amp; LLC</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(2) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white:nth-child(3) > .min-w-0.items-start.whitespace-nowrap > .w-full.gap-1.justify-between > .leading-tight.truncate.text-xs",
+          "src": "src/components/layout/Sidebar.tsx:495:33",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-xs font-bold leading-tight truncate \">Pôle 3 · Carrière &amp; Emploi</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(2) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white:nth-child(3) > .min-w-0.items-start.whitespace-nowrap > .group-hover\\:text-slate-300.max-w-full.mt-0\\.5",
+          "src": "src/components/layout/Sidebar.tsx:518:31",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-[9px] font-medium mt-0.5 truncate max-w-full text-slate-500 group-hover:text-slate-300\">25 Actes · Skills &amp; Dispatch CVG</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(3) > .px-2\\.5.justify-between.items-center > .tracking-widest.text-\\[10px\\].uppercase",
+          "src": "src/components/layout/Sidebar.tsx:429:23",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-[10px] font-black text-slate-400 uppercase tracking-widest\">FORMULES D'ADHÉSION</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(3) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white:nth-child(1) > .min-w-0.items-start.whitespace-nowrap > .w-full.gap-1.justify-between > .leading-tight.truncate.text-xs",
+          "src": "src/components/layout/Sidebar.tsx:495:33",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-xs font-bold leading-tight truncate \">JOB (JaaS - $300/an)</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(3) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white:nth-child(1) > .min-w-0.items-start.whitespace-nowrap > .group-hover\\:text-slate-300.max-w-full.mt-0\\.5",
+          "src": "src/components/layout/Sidebar.tsx:518:31",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-[9px] font-medium mt-0.5 truncate max-w-full text-slate-500 group-hover:text-slate-300\">Passeport 3 Pôles &amp; $0 Net</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(3) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white:nth-child(2) > .min-w-0.items-start.whitespace-nowrap > .w-full.gap-1.justify-between > .leading-tight.truncate.text-xs",
+          "src": "src/components/layout/Sidebar.tsx:495:33",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-xs font-bold leading-tight truncate \">BUZZ (BaaS - $720)</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(3) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white:nth-child(2) > .min-w-0.items-start.whitespace-nowrap > .group-hover\\:text-slate-300.max-w-full.mt-0\\.5",
+          "src": "src/components/layout/Sidebar.tsx:518:31",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-[9px] font-medium mt-0.5 truncate max-w-full text-slate-500 group-hover:text-slate-300\">Business Launchpad Solarpunk</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(3) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white:nth-child(3) > .min-w-0.items-start.whitespace-nowrap > .w-full.gap-1.justify-between > .leading-tight.truncate.text-xs",
+          "src": "src/components/layout/Sidebar.tsx:495:33",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-xs font-bold leading-tight truncate \">PRO (PaaS - $1,500)</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(3) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white:nth-child(3) > .min-w-0.items-start.whitespace-nowrap > .group-hover\\:text-slate-300.max-w-full.mt-0\\.5",
+          "src": "src/components/layout/Sidebar.tsx:518:31",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-[9px] font-medium mt-0.5 truncate max-w-full text-slate-500 group-hover:text-slate-300\">BaaS Factory &amp; Hubs Locaux</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(4) > .px-2\\.5.justify-between.items-center > .tracking-widest.text-\\[10px\\].uppercase",
+          "src": "src/components/layout/Sidebar.tsx:429:23",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-[10px] font-black text-slate-400 uppercase tracking-widest\">OUTILS &amp; LABS</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(4) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white:nth-child(1) > .min-w-0.items-start.whitespace-nowrap > .w-full.gap-1.justify-between > .leading-tight.truncate.text-xs",
+          "src": "src/components/layout/Sidebar.tsx:495:33",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-xs font-bold leading-tight truncate \">Études de Cas Réels</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(4) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white:nth-child(1) > .min-w-0.items-start.whitespace-nowrap > .group-hover\\:text-slate-300.max-w-full.mt-0\\.5",
+          "src": "src/components/layout/Sidebar.tsx:518:31",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-[9px] font-medium mt-0.5 truncate max-w-full text-slate-500 group-hover:text-slate-300\">Récits d'Exécution (3 Pôles)</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(4) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white:nth-child(2) > .min-w-0.items-start.whitespace-nowrap > .w-full.gap-1.justify-between > .leading-tight.truncate.text-xs",
+          "src": "src/components/layout/Sidebar.tsx:495:33",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-xs font-bold leading-tight truncate \">Mobile OS (Aperçu)</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(4) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white:nth-child(2) > .min-w-0.items-start.whitespace-nowrap > .group-hover\\:text-slate-300.max-w-full.mt-0\\.5",
+          "src": "src/components/layout/Sidebar.tsx:518:31",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-[9px] font-medium mt-0.5 truncate max-w-full text-slate-500 group-hover:text-slate-300\">Portail Découverte Mobile</span>",
+          "onChangedLine": true
+        }
+      ]
     },
     "dom-similarity-strict": {
       "flaky": [],
-      "added": []
+      "added": [
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".font-medium.text-slate-400.text-\\[11px\\]",
+          "src": "src/components/layout/Sidebar.tsx:414:19",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-[11px] font-medium text-slate-400\">The OMK Office · Cincinnati Hub</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(1) > .px-2\\.5.justify-between.items-center > .tracking-widest.text-\\[10px\\].uppercase",
+          "src": "src/components/layout/Sidebar.tsx:429:23",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-[10px] font-black text-slate-400 uppercase tracking-widest\">PRÉSENTATION &amp; ARCHITECTURE</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".text-blue-100",
+          "src": "src/components/layout/Sidebar.tsx:518:31",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-[9px] font-medium mt-0.5 truncate max-w-full text-blue-100\">Accueil &amp; Guichet Cincinnati</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(1) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white > .min-w-0.items-start.whitespace-nowrap > .w-full.gap-1.justify-between > .leading-tight.truncate.text-xs",
+          "src": "src/components/layout/Sidebar.tsx:495:33",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-xs font-bold leading-tight truncate \">Matrice MSG2</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(1) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white > .min-w-0.items-start.whitespace-nowrap > .group-hover\\:text-slate-300.max-w-full.mt-0\\.5",
+          "src": "src/components/layout/Sidebar.tsx:518:31",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-[9px] font-medium mt-0.5 truncate max-w-full text-slate-500 group-hover:text-slate-300\">Explorateur 75 Actes (3x5x5)</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(2) > .px-2\\.5.justify-between.items-center > .tracking-widest.text-\\[10px\\].uppercase",
+          "src": "src/components/layout/Sidebar.tsx:429:23",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-[10px] font-black text-slate-400 uppercase tracking-widest\">LES 3 PÔLES OPÉRATIONNELS</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(2) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white:nth-child(1) > .min-w-0.items-start.whitespace-nowrap > .w-full.gap-1.justify-between > .leading-tight.truncate.text-xs",
+          "src": "src/components/layout/Sidebar.tsx:495:33",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-xs font-bold leading-tight truncate \">Pôle 1 · Légal &amp; Statut</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(2) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white:nth-child(1) > .min-w-0.items-start.whitespace-nowrap > .group-hover\\:text-slate-300.max-w-full.mt-0\\.5",
+          "src": "src/components/layout/Sidebar.tsx:518:31",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-[9px] font-medium mt-0.5 truncate max-w-full text-slate-500 group-hover:text-slate-300\">25 Actes · USCIS, Asile &amp; EAD</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(2) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white:nth-child(2) > .min-w-0.items-start.whitespace-nowrap > .w-full.gap-1.justify-between > .leading-tight.truncate.text-xs",
+          "src": "src/components/layout/Sidebar.tsx:495:33",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-xs font-bold leading-tight truncate \">Pôle 2 · Finance &amp; Fisc</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(2) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white:nth-child(2) > .min-w-0.items-start.whitespace-nowrap > .group-hover\\:text-slate-300.max-w-full.mt-0\\.5",
+          "src": "src/components/layout/Sidebar.tsx:518:31",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-[9px] font-medium mt-0.5 truncate max-w-full text-slate-500 group-hover:text-slate-300\">25 Actes · 1040, ITIN &amp; LLC</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(2) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white:nth-child(3) > .min-w-0.items-start.whitespace-nowrap > .w-full.gap-1.justify-between > .leading-tight.truncate.text-xs",
+          "src": "src/components/layout/Sidebar.tsx:495:33",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-xs font-bold leading-tight truncate \">Pôle 3 · Carrière &amp; Emploi</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(2) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white:nth-child(3) > .min-w-0.items-start.whitespace-nowrap > .group-hover\\:text-slate-300.max-w-full.mt-0\\.5",
+          "src": "src/components/layout/Sidebar.tsx:518:31",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-[9px] font-medium mt-0.5 truncate max-w-full text-slate-500 group-hover:text-slate-300\">25 Actes · Skills &amp; Dispatch CVG</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(3) > .px-2\\.5.justify-between.items-center > .tracking-widest.text-\\[10px\\].uppercase",
+          "src": "src/components/layout/Sidebar.tsx:429:23",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-[10px] font-black text-slate-400 uppercase tracking-widest\">FORMULES D'ADHÉSION</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(3) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white:nth-child(1) > .min-w-0.items-start.whitespace-nowrap > .w-full.gap-1.justify-between > .leading-tight.truncate.text-xs",
+          "src": "src/components/layout/Sidebar.tsx:495:33",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-xs font-bold leading-tight truncate \">JOB (JaaS - $300/an)</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(3) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white:nth-child(1) > .min-w-0.items-start.whitespace-nowrap > .group-hover\\:text-slate-300.max-w-full.mt-0\\.5",
+          "src": "src/components/layout/Sidebar.tsx:518:31",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-[9px] font-medium mt-0.5 truncate max-w-full text-slate-500 group-hover:text-slate-300\">Passeport 3 Pôles &amp; $0 Net</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(3) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white:nth-child(2) > .min-w-0.items-start.whitespace-nowrap > .w-full.gap-1.justify-between > .leading-tight.truncate.text-xs",
+          "src": "src/components/layout/Sidebar.tsx:495:33",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-xs font-bold leading-tight truncate \">BUZZ (BaaS - $720)</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(3) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white:nth-child(2) > .min-w-0.items-start.whitespace-nowrap > .group-hover\\:text-slate-300.max-w-full.mt-0\\.5",
+          "src": "src/components/layout/Sidebar.tsx:518:31",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-[9px] font-medium mt-0.5 truncate max-w-full text-slate-500 group-hover:text-slate-300\">Business Launchpad Solarpunk</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(3) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white:nth-child(3) > .min-w-0.items-start.whitespace-nowrap > .w-full.gap-1.justify-between > .leading-tight.truncate.text-xs",
+          "src": "src/components/layout/Sidebar.tsx:495:33",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-xs font-bold leading-tight truncate \">PRO (PaaS - $1,500)</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(3) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white:nth-child(3) > .min-w-0.items-start.whitespace-nowrap > .group-hover\\:text-slate-300.max-w-full.mt-0\\.5",
+          "src": "src/components/layout/Sidebar.tsx:518:31",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-[9px] font-medium mt-0.5 truncate max-w-full text-slate-500 group-hover:text-slate-300\">BaaS Factory &amp; Hubs Locaux</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(4) > .px-2\\.5.justify-between.items-center > .tracking-widest.text-\\[10px\\].uppercase",
+          "src": "src/components/layout/Sidebar.tsx:429:23",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-[10px] font-black text-slate-400 uppercase tracking-widest\">OUTILS &amp; LABS</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(4) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white:nth-child(1) > .min-w-0.items-start.whitespace-nowrap > .w-full.gap-1.justify-between > .leading-tight.truncate.text-xs",
+          "src": "src/components/layout/Sidebar.tsx:495:33",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-xs font-bold leading-tight truncate \">Études de Cas Réels</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(4) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white:nth-child(1) > .min-w-0.items-start.whitespace-nowrap > .group-hover\\:text-slate-300.max-w-full.mt-0\\.5",
+          "src": "src/components/layout/Sidebar.tsx:518:31",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-[9px] font-medium mt-0.5 truncate max-w-full text-slate-500 group-hover:text-slate-300\">Récits d'Exécution (3 Pôles)</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(4) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white:nth-child(2) > .min-w-0.items-start.whitespace-nowrap > .w-full.gap-1.justify-between > .leading-tight.truncate.text-xs",
+          "src": "src/components/layout/Sidebar.tsx:495:33",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-xs font-bold leading-tight truncate \">Mobile OS (Aperçu)</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(4) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white:nth-child(2) > .min-w-0.items-start.whitespace-nowrap > .group-hover\\:text-slate-300.max-w-full.mt-0\\.5",
+          "src": "src/components/layout/Sidebar.tsx:518:31",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-[9px] font-medium mt-0.5 truncate max-w-full text-slate-500 group-hover:text-slate-300\">Portail Découverte Mobile</span>",
+          "onChangedLine": true
+        }
+      ]
     },
     "source": {
       "flaky": [],
-      "added": []
+      "added": [
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".font-medium.text-slate-400.text-\\[11px\\]",
+          "src": "src/components/layout/Sidebar.tsx:414:19",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-[11px] font-medium text-slate-400\">The OMK Office · Cincinnati Hub</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(1) > .px-2\\.5.justify-between.items-center > .tracking-widest.text-\\[10px\\].uppercase",
+          "src": "src/components/layout/Sidebar.tsx:429:23",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-[10px] font-black text-slate-400 uppercase tracking-widest\">PRÉSENTATION &amp; ARCHITECTURE</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".text-blue-100",
+          "src": "src/components/layout/Sidebar.tsx:518:31",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-[9px] font-medium mt-0.5 truncate max-w-full text-blue-100\">Accueil &amp; Guichet Cincinnati</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(1) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white > .min-w-0.items-start.whitespace-nowrap > .w-full.gap-1.justify-between > .leading-tight.truncate.text-xs",
+          "src": "src/components/layout/Sidebar.tsx:495:33",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-xs font-bold leading-tight truncate \">Matrice MSG2</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(1) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white > .min-w-0.items-start.whitespace-nowrap > .group-hover\\:text-slate-300.max-w-full.mt-0\\.5",
+          "src": "src/components/layout/Sidebar.tsx:518:31",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-[9px] font-medium mt-0.5 truncate max-w-full text-slate-500 group-hover:text-slate-300\">Explorateur 75 Actes (3x5x5)</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(2) > .px-2\\.5.justify-between.items-center > .tracking-widest.text-\\[10px\\].uppercase",
+          "src": "src/components/layout/Sidebar.tsx:429:23",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-[10px] font-black text-slate-400 uppercase tracking-widest\">LES 3 PÔLES OPÉRATIONNELS</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(2) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white:nth-child(1) > .min-w-0.items-start.whitespace-nowrap > .w-full.gap-1.justify-between > .leading-tight.truncate.text-xs",
+          "src": "src/components/layout/Sidebar.tsx:495:33",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-xs font-bold leading-tight truncate \">Pôle 1 · Légal &amp; Statut</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(2) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white:nth-child(1) > .min-w-0.items-start.whitespace-nowrap > .group-hover\\:text-slate-300.max-w-full.mt-0\\.5",
+          "src": "src/components/layout/Sidebar.tsx:518:31",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-[9px] font-medium mt-0.5 truncate max-w-full text-slate-500 group-hover:text-slate-300\">25 Actes · USCIS, Asile &amp; EAD</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(2) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white:nth-child(2) > .min-w-0.items-start.whitespace-nowrap > .w-full.gap-1.justify-between > .leading-tight.truncate.text-xs",
+          "src": "src/components/layout/Sidebar.tsx:495:33",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-xs font-bold leading-tight truncate \">Pôle 2 · Finance &amp; Fisc</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(2) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white:nth-child(2) > .min-w-0.items-start.whitespace-nowrap > .group-hover\\:text-slate-300.max-w-full.mt-0\\.5",
+          "src": "src/components/layout/Sidebar.tsx:518:31",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-[9px] font-medium mt-0.5 truncate max-w-full text-slate-500 group-hover:text-slate-300\">25 Actes · 1040, ITIN &amp; LLC</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(2) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white:nth-child(3) > .min-w-0.items-start.whitespace-nowrap > .w-full.gap-1.justify-between > .leading-tight.truncate.text-xs",
+          "src": "src/components/layout/Sidebar.tsx:495:33",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-xs font-bold leading-tight truncate \">Pôle 3 · Carrière &amp; Emploi</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(2) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white:nth-child(3) > .min-w-0.items-start.whitespace-nowrap > .group-hover\\:text-slate-300.max-w-full.mt-0\\.5",
+          "src": "src/components/layout/Sidebar.tsx:518:31",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-[9px] font-medium mt-0.5 truncate max-w-full text-slate-500 group-hover:text-slate-300\">25 Actes · Skills &amp; Dispatch CVG</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(3) > .px-2\\.5.justify-between.items-center > .tracking-widest.text-\\[10px\\].uppercase",
+          "src": "src/components/layout/Sidebar.tsx:429:23",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-[10px] font-black text-slate-400 uppercase tracking-widest\">FORMULES D'ADHÉSION</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(3) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white:nth-child(1) > .min-w-0.items-start.whitespace-nowrap > .w-full.gap-1.justify-between > .leading-tight.truncate.text-xs",
+          "src": "src/components/layout/Sidebar.tsx:495:33",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-xs font-bold leading-tight truncate \">JOB (JaaS - $300/an)</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(3) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white:nth-child(1) > .min-w-0.items-start.whitespace-nowrap > .group-hover\\:text-slate-300.max-w-full.mt-0\\.5",
+          "src": "src/components/layout/Sidebar.tsx:518:31",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-[9px] font-medium mt-0.5 truncate max-w-full text-slate-500 group-hover:text-slate-300\">Passeport 3 Pôles &amp; $0 Net</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(3) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white:nth-child(2) > .min-w-0.items-start.whitespace-nowrap > .w-full.gap-1.justify-between > .leading-tight.truncate.text-xs",
+          "src": "src/components/layout/Sidebar.tsx:495:33",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-xs font-bold leading-tight truncate \">BUZZ (BaaS - $720)</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(3) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white:nth-child(2) > .min-w-0.items-start.whitespace-nowrap > .group-hover\\:text-slate-300.max-w-full.mt-0\\.5",
+          "src": "src/components/layout/Sidebar.tsx:518:31",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-[9px] font-medium mt-0.5 truncate max-w-full text-slate-500 group-hover:text-slate-300\">Business Launchpad Solarpunk</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(3) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white:nth-child(3) > .min-w-0.items-start.whitespace-nowrap > .w-full.gap-1.justify-between > .leading-tight.truncate.text-xs",
+          "src": "src/components/layout/Sidebar.tsx:495:33",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-xs font-bold leading-tight truncate \">PRO (PaaS - $1,500)</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(3) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white:nth-child(3) > .min-w-0.items-start.whitespace-nowrap > .group-hover\\:text-slate-300.max-w-full.mt-0\\.5",
+          "src": "src/components/layout/Sidebar.tsx:518:31",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-[9px] font-medium mt-0.5 truncate max-w-full text-slate-500 group-hover:text-slate-300\">BaaS Factory &amp; Hubs Locaux</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(4) > .px-2\\.5.justify-between.items-center > .tracking-widest.text-\\[10px\\].uppercase",
+          "src": "src/components/layout/Sidebar.tsx:429:23",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-[10px] font-black text-slate-400 uppercase tracking-widest\">OUTILS &amp; LABS</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(4) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white:nth-child(1) > .min-w-0.items-start.whitespace-nowrap > .w-full.gap-1.justify-between > .leading-tight.truncate.text-xs",
+          "src": "src/components/layout/Sidebar.tsx:495:33",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-xs font-bold leading-tight truncate \">Études de Cas Réels</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(4) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white:nth-child(1) > .min-w-0.items-start.whitespace-nowrap > .group-hover\\:text-slate-300.max-w-full.mt-0\\.5",
+          "src": "src/components/layout/Sidebar.tsx:518:31",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-[9px] font-medium mt-0.5 truncate max-w-full text-slate-500 group-hover:text-slate-300\">Récits d'Exécution (3 Pôles)</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(4) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white:nth-child(2) > .min-w-0.items-start.whitespace-nowrap > .w-full.gap-1.justify-between > .leading-tight.truncate.text-xs",
+          "src": "src/components/layout/Sidebar.tsx:495:33",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-xs font-bold leading-tight truncate \">Mobile OS (Aperçu)</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".space-y-1\\.5:nth-child(4) > .space-y-1 > .hover\\:bg-white\\/8.p-2\\.5.hover\\:text-white:nth-child(2) > .min-w-0.items-start.whitespace-nowrap > .group-hover\\:text-slate-300.max-w-full.mt-0\\.5",
+          "src": "src/components/layout/Sidebar.tsx:518:31",
+          "chain": [
+            "src/App.tsx:561:13 (Sidebar)",
+            "src/App.tsx:690:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span class=\"text-[9px] font-medium mt-0.5 truncate max-w-full text-slate-500 group-hover:text-slate-300\">Portail Découverte Mobile</span>",
+          "onChangedLine": true
+        }
+      ]
     }
   }
 }

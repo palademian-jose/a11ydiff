@@ -1,0 +1,147 @@
+{
+  "id": "portfolios-big1",
+  "kind": "control",
+  "set": "tuned",
+  "repo": "118abhi/Portfolios",
+  "base": "af54e14de2a485a6e679c5418738187c6d964881",
+  "head": "5618772236920a7f24a83766b5052db6d87f97ea",
+  "seconds": 20,
+  "counts": {
+    "base": 14,
+    "base2": 14,
+    "head": 14
+  },
+  "located": {
+    "base": 14,
+    "head": 14
+  },
+  "renders": {
+    "base": [
+      {
+        "state": "/",
+        "elements": 369,
+        "errors": []
+      }
+    ],
+    "head": [
+      {
+        "state": "/",
+        "elements": 362,
+        "errors": []
+      }
+    ]
+  },
+  "changed": {
+    "index.html": [5, 7, 0, 1],
+    "src/assets/cv.pdf": [1, 2],
+    "src/components/Contact/Contact.jsx": [12, 13, 62, 64, 73, 75, 86, 105, 106],
+    "src/components/Home/Data.jsx": [34, 35, 38, 40, 41, 42],
+    "src/components/Home/Social.jsx": [7, 9, 13],
+    "src/components/Home/home.css": [65],
+    "src/components/Skills/BackEnd.jsx": [25, 29, 30, 32, 35, 50, 51, 59],
+    "src/components/Skills/FrontEnd.jsx": [22, 30, 48, 56, 64],
+    "src/components/Skills/Others.jsx": [66, 67, 72, 74, 75, 81, 83, 84, 99, 101, 102, 107, 109, 110],
+    "src/components/about/About.jsx": [4, 5, 29, 30, 31, 32, 33],
+    "src/components/about/Info.jsx": [9, 10],
+    "src/components/footer/Footer.jsx": [8, 24, 26, 30, 34, 39],
+    "src/components/header/Header.jsx": [5, 13],
+    "src/components/qualification/Qualification.jsx": [
+      46, 47, 70, 71, 82, 90, 91, 98, 99, 117, 122, 123, 124, 126, 128, 132
+    ],
+    "src/components/services/Services.jsx": [16, 18, 32, 60, 84, 85],
+    "src/index.css": [1]
+  },
+  "matchers": {
+    "rule-count": {
+      "flaky": [],
+      "added": []
+    },
+    "selector": {
+      "flaky": [],
+      "added": [
+        {
+          "state": "/",
+          "rule": "link-name",
+          "selector": "a[href$=\"twitter.com\"]",
+          "src": "src/components/Home/Social.jsx:7:9",
+          "chain": [
+            "src/components/Home/Home.jsx:24:17 (Social)",
+            "src/App.jsx:22:9 (Home)",
+            "src/main.jsx:8:5 (App)"
+          ],
+          "html": "<a href=\"https://twitter.com\" class=\"home__social-icon\" target=\"-blank\"><i class=\"bx bxl-twitter\"></i></a>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "link-name",
+          "selector": "a[href$=\"118abhi\"]",
+          "src": "src/components/Home/Social.jsx:13:9",
+          "chain": [
+            "src/components/Home/Home.jsx:24:17 (Social)",
+            "src/App.jsx:22:9 (Home)",
+            "src/main.jsx:8:5 (App)"
+          ],
+          "html": "<a href=\" https://github.com/118abhi\" class=\"home__social-icon\" target=\"-blank\"><i class=\"uil uil-github-alt\"></i></a>",
+          "onChangedLine": true
+        }
+      ]
+    },
+    "html-hash": {
+      "flaky": [],
+      "added": [
+        {
+          "state": "/",
+          "rule": "link-name",
+          "selector": "a[href$=\"twitter.com\"]",
+          "src": "src/components/Home/Social.jsx:7:9",
+          "chain": [
+            "src/components/Home/Home.jsx:24:17 (Social)",
+            "src/App.jsx:22:9 (Home)",
+            "src/main.jsx:8:5 (App)"
+          ],
+          "html": "<a href=\"https://twitter.com\" class=\"home__social-icon\" target=\"-blank\"><i class=\"bx bxl-twitter\"></i></a>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "link-name",
+          "selector": ".home__social-icon[target=\"-blank\"]:nth-child(2)",
+          "src": "src/components/Home/Social.jsx:9:9",
+          "chain": [
+            "src/components/Home/Home.jsx:24:17 (Social)",
+            "src/App.jsx:22:9 (Home)",
+            "src/main.jsx:8:5 (App)"
+          ],
+          "html": "<a href=\"https://www.linkedin.com/in/abhi-sahani-469523224/ \" class=\"home__social-icon\" target=\"-blank\"><i class=\"bx bxl-linkedin\"></i></a>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "link-name",
+          "selector": "a[href$=\"118abhi\"]",
+          "src": "src/components/Home/Social.jsx:13:9",
+          "chain": [
+            "src/components/Home/Home.jsx:24:17 (Social)",
+            "src/App.jsx:22:9 (Home)",
+            "src/main.jsx:8:5 (App)"
+          ],
+          "html": "<a href=\" https://github.com/118abhi\" class=\"home__social-icon\" target=\"-blank\"><i class=\"uil uil-github-alt\"></i></a>",
+          "onChangedLine": true
+        }
+      ]
+    },
+    "dom-similarity": {
+      "flaky": [],
+      "added": []
+    },
+    "dom-similarity-strict": {
+      "flaky": [],
+      "added": []
+    },
+    "source": {
+      "flaky": [],
+      "added": []
+    }
+  }
+}

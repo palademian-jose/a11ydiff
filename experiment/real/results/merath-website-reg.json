@@ -4,7 +4,7 @@
   "repo": "karim1safan/merath-website",
   "base": "6c870660c6a8a06bb18410406ca9d34dd5e42c31",
   "head": "7c2ebef5ae0a8b632f37cf972e299be98ff1ce32",
-  "seconds": 0,
+  "seconds": 24,
   "counts": {
     "base": 0,
     "base2": 0,
@@ -13,6 +13,22 @@
   "located": {
     "base": 0,
     "head": 0
+  },
+  "renders": {
+    "base": [
+      {
+        "state": "/daily",
+        "elements": 93,
+        "errors": []
+      }
+    ],
+    "head": [
+      {
+        "state": "/daily",
+        "elements": 86,
+        "errors": []
+      }
+    ]
   },
   "changed": {
     "src/App.jsx": [

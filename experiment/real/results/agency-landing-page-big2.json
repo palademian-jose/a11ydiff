@@ -1,0 +1,567 @@
+{
+  "id": "agency-landing-page-big2",
+  "kind": "control",
+  "set": "tuned",
+  "repo": "YousefAdel8/Agency-landing-page",
+  "base": "5f2e29df0e770ea26df6c9c2d313aee799f7d05e",
+  "head": "3929ecaa6e354ae1ebf453432da0bc9815816330",
+  "seconds": 15,
+  "counts": {
+    "base": 1,
+    "base2": 1,
+    "head": 10
+  },
+  "located": {
+    "base": 1,
+    "head": 10
+  },
+  "renders": {
+    "base": [
+      {
+        "state": "/",
+        "elements": 52,
+        "errors": []
+      }
+    ],
+    "head": [
+      {
+        "state": "/",
+        "elements": 74,
+        "errors": []
+      }
+    ]
+  },
+  "changed": {
+    "src/App.jsx": [6, 16],
+    "src/Components/EggSection/EggSection.jsx": [12],
+    "src/Components/EggSection/EggSection.module.css": [19, 20, 21],
+    "src/Components/StandoutSection/StandoutSection.jsx": [16],
+    "src/Components/StandoutSection/StandoutSection.module.css": [19, 20, 21],
+    "src/Components/TestimonialsSection/TestimonialsSection.jsx": [
+      1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28,
+      29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54,
+      55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67
+    ],
+    "src/Components/TestimonialsSection/TestimonialsSection.module.css": [
+      1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20
+    ]
+  },
+  "matchers": {
+    "rule-count": {
+      "flaky": [],
+      "added": [
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": "._EggParagraph_1x7l7_37",
+          "src": "src/Components/EggSection/EggSection.jsx:12:15",
+          "chain": ["src/App.jsx:13:7 (EggSection)", "src/main.jsx:10:5 (App)"],
+          "html": "<p class=\"pb-md-2 _EggParagraph_1x7l7_37\">We are a full-service creative agency specializing in helping brands grow fast. Engage your clients through compelling",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": "._StandoutTextParagraph_6a4qu_37",
+          "src": "src/Components/StandoutSection/StandoutSection.jsx:16:15",
+          "chain": ["src/App.jsx:14:7 (StandoutSection)", "src/main.jsx:10:5 (App)"],
+          "html": "<p class=\"pb-md-2 _StandoutTextParagraph_6a4qu_37\">Using a collaborative formula of designers, researchers, photographers, videographers, and copywriters, we’ll",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": "._TestimonialsH2_83wfr_9",
+          "src": "src/Components/TestimonialsSection/TestimonialsSection.jsx:10:9",
+          "chain": ["src/App.jsx:16:7 (TestimonialsSection)", "src/main.jsx:10:5 (App)"],
+          "html": "<h2 class=\"_TestimonialsH2_83wfr_9 _FrauncesFont_83wfr_1\">Client testimonials</h2>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".col-md-4.mb-5.mb-md-0:nth-child(1) > ._TestimonialsJob_83wfr_35",
+          "src": "src/Components/TestimonialsSection/TestimonialsSection.jsx:29:11",
+          "chain": ["src/App.jsx:16:7 (TestimonialsSection)", "src/main.jsx:10:5 (App)"],
+          "html": "<p class=\"_TestimonialsJob_83wfr_35\">Marketing Director</p>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".col-md-4.mb-5.mb-md-0:nth-child(2) > ._TestimonialsJob_83wfr_35",
+          "src": "src/Components/TestimonialsSection/TestimonialsSection.jsx:45:11",
+          "chain": ["src/App.jsx:16:7 (TestimonialsSection)", "src/main.jsx:10:5 (App)"],
+          "html": "<p class=\"_TestimonialsJob_83wfr_35\">Chief Operating Officer</p>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".col-md-4.mb-5.mb-md-0:nth-child(3) > ._TestimonialsJob_83wfr_35",
+          "src": "src/Components/TestimonialsSection/TestimonialsSection.jsx:61:11",
+          "chain": ["src/App.jsx:16:7 (TestimonialsSection)", "src/main.jsx:10:5 (App)"],
+          "html": "<p class=\"_TestimonialsJob_83wfr_35\">Business Owner</p>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "image-alt",
+          "selector": ".col-md-4.mb-5.mb-md-0:nth-child(1) > .mb-4.justify-content-center.d-flex > img",
+          "src": "src/Components/TestimonialsSection/TestimonialsSection.jsx:17:13",
+          "chain": ["src/App.jsx:16:7 (TestimonialsSection)", "src/main.jsx:10:5 (App)"],
+          "html": "<img class=\"rounded-circle shadow-1-strong\" width=\"70\" height=\"70\" src=\"/src/assets/Main%20Task/sunnyside-agency-landing-page-main/images/image-emily.jpg\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "image-alt",
+          "selector": ".col-md-4.mb-5.mb-md-0:nth-child(2) > .mb-4.justify-content-center.d-flex > img",
+          "src": "src/Components/TestimonialsSection/TestimonialsSection.jsx:33:13",
+          "chain": ["src/App.jsx:16:7 (TestimonialsSection)", "src/main.jsx:10:5 (App)"],
+          "html": "<img class=\"rounded-circle shadow-1-strong\" width=\"70\" height=\"70\" src=\"/src/assets/Main%20Task/sunnyside-agency-landing-page-main/images/image-thomas.jpg\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "image-alt",
+          "selector": ".col-md-4.mb-5.mb-md-0:nth-child(3) > .mb-4.justify-content-center.d-flex > img",
+          "src": "src/Components/TestimonialsSection/TestimonialsSection.jsx:49:13",
+          "chain": ["src/App.jsx:16:7 (TestimonialsSection)", "src/main.jsx:10:5 (App)"],
+          "html": "<img class=\"rounded-circle shadow-1-strong\" width=\"70\" height=\"70\" src=\"/src/assets/Main%20Task/sunnyside-agency-landing-page-main/images/image-jennie.jpg\">",
+          "onChangedLine": true
+        }
+      ]
+    },
+    "selector": {
+      "flaky": [],
+      "added": [
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": "._EggParagraph_1x7l7_37",
+          "src": "src/Components/EggSection/EggSection.jsx:12:15",
+          "chain": ["src/App.jsx:13:7 (EggSection)", "src/main.jsx:10:5 (App)"],
+          "html": "<p class=\"pb-md-2 _EggParagraph_1x7l7_37\">We are a full-service creative agency specializing in helping brands grow fast. Engage your clients through compelling",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": "._StandoutTextParagraph_6a4qu_37",
+          "src": "src/Components/StandoutSection/StandoutSection.jsx:16:15",
+          "chain": ["src/App.jsx:14:7 (StandoutSection)", "src/main.jsx:10:5 (App)"],
+          "html": "<p class=\"pb-md-2 _StandoutTextParagraph_6a4qu_37\">Using a collaborative formula of designers, researchers, photographers, videographers, and copywriters, we’ll",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": "._TestimonialsH2_83wfr_9",
+          "src": "src/Components/TestimonialsSection/TestimonialsSection.jsx:10:9",
+          "chain": ["src/App.jsx:16:7 (TestimonialsSection)", "src/main.jsx:10:5 (App)"],
+          "html": "<h2 class=\"_TestimonialsH2_83wfr_9 _FrauncesFont_83wfr_1\">Client testimonials</h2>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".col-md-4.mb-5.mb-md-0:nth-child(1) > ._TestimonialsJob_83wfr_35",
+          "src": "src/Components/TestimonialsSection/TestimonialsSection.jsx:29:11",
+          "chain": ["src/App.jsx:16:7 (TestimonialsSection)", "src/main.jsx:10:5 (App)"],
+          "html": "<p class=\"_TestimonialsJob_83wfr_35\">Marketing Director</p>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".col-md-4.mb-5.mb-md-0:nth-child(2) > ._TestimonialsJob_83wfr_35",
+          "src": "src/Components/TestimonialsSection/TestimonialsSection.jsx:45:11",
+          "chain": ["src/App.jsx:16:7 (TestimonialsSection)", "src/main.jsx:10:5 (App)"],
+          "html": "<p class=\"_TestimonialsJob_83wfr_35\">Chief Operating Officer</p>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".col-md-4.mb-5.mb-md-0:nth-child(3) > ._TestimonialsJob_83wfr_35",
+          "src": "src/Components/TestimonialsSection/TestimonialsSection.jsx:61:11",
+          "chain": ["src/App.jsx:16:7 (TestimonialsSection)", "src/main.jsx:10:5 (App)"],
+          "html": "<p class=\"_TestimonialsJob_83wfr_35\">Business Owner</p>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "image-alt",
+          "selector": ".col-md-4.mb-5.mb-md-0:nth-child(1) > .mb-4.justify-content-center.d-flex > img",
+          "src": "src/Components/TestimonialsSection/TestimonialsSection.jsx:17:13",
+          "chain": ["src/App.jsx:16:7 (TestimonialsSection)", "src/main.jsx:10:5 (App)"],
+          "html": "<img class=\"rounded-circle shadow-1-strong\" width=\"70\" height=\"70\" src=\"/src/assets/Main%20Task/sunnyside-agency-landing-page-main/images/image-emily.jpg\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "image-alt",
+          "selector": ".col-md-4.mb-5.mb-md-0:nth-child(2) > .mb-4.justify-content-center.d-flex > img",
+          "src": "src/Components/TestimonialsSection/TestimonialsSection.jsx:33:13",
+          "chain": ["src/App.jsx:16:7 (TestimonialsSection)", "src/main.jsx:10:5 (App)"],
+          "html": "<img class=\"rounded-circle shadow-1-strong\" width=\"70\" height=\"70\" src=\"/src/assets/Main%20Task/sunnyside-agency-landing-page-main/images/image-thomas.jpg\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "image-alt",
+          "selector": ".col-md-4.mb-5.mb-md-0:nth-child(3) > .mb-4.justify-content-center.d-flex > img",
+          "src": "src/Components/TestimonialsSection/TestimonialsSection.jsx:49:13",
+          "chain": ["src/App.jsx:16:7 (TestimonialsSection)", "src/main.jsx:10:5 (App)"],
+          "html": "<img class=\"rounded-circle shadow-1-strong\" width=\"70\" height=\"70\" src=\"/src/assets/Main%20Task/sunnyside-agency-landing-page-main/images/image-jennie.jpg\">",
+          "onChangedLine": true
+        }
+      ]
+    },
+    "html-hash": {
+      "flaky": [],
+      "added": [
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": "._EggParagraph_1x7l7_37",
+          "src": "src/Components/EggSection/EggSection.jsx:12:15",
+          "chain": ["src/App.jsx:13:7 (EggSection)", "src/main.jsx:10:5 (App)"],
+          "html": "<p class=\"pb-md-2 _EggParagraph_1x7l7_37\">We are a full-service creative agency specializing in helping brands grow fast. Engage your clients through compelling",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": "._StandoutTextParagraph_6a4qu_37",
+          "src": "src/Components/StandoutSection/StandoutSection.jsx:16:15",
+          "chain": ["src/App.jsx:14:7 (StandoutSection)", "src/main.jsx:10:5 (App)"],
+          "html": "<p class=\"pb-md-2 _StandoutTextParagraph_6a4qu_37\">Using a collaborative formula of designers, researchers, photographers, videographers, and copywriters, we’ll",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": "._TestimonialsH2_83wfr_9",
+          "src": "src/Components/TestimonialsSection/TestimonialsSection.jsx:10:9",
+          "chain": ["src/App.jsx:16:7 (TestimonialsSection)", "src/main.jsx:10:5 (App)"],
+          "html": "<h2 class=\"_TestimonialsH2_83wfr_9 _FrauncesFont_83wfr_1\">Client testimonials</h2>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".col-md-4.mb-5.mb-md-0:nth-child(1) > ._TestimonialsJob_83wfr_35",
+          "src": "src/Components/TestimonialsSection/TestimonialsSection.jsx:29:11",
+          "chain": ["src/App.jsx:16:7 (TestimonialsSection)", "src/main.jsx:10:5 (App)"],
+          "html": "<p class=\"_TestimonialsJob_83wfr_35\">Marketing Director</p>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".col-md-4.mb-5.mb-md-0:nth-child(2) > ._TestimonialsJob_83wfr_35",
+          "src": "src/Components/TestimonialsSection/TestimonialsSection.jsx:45:11",
+          "chain": ["src/App.jsx:16:7 (TestimonialsSection)", "src/main.jsx:10:5 (App)"],
+          "html": "<p class=\"_TestimonialsJob_83wfr_35\">Chief Operating Officer</p>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".col-md-4.mb-5.mb-md-0:nth-child(3) > ._TestimonialsJob_83wfr_35",
+          "src": "src/Components/TestimonialsSection/TestimonialsSection.jsx:61:11",
+          "chain": ["src/App.jsx:16:7 (TestimonialsSection)", "src/main.jsx:10:5 (App)"],
+          "html": "<p class=\"_TestimonialsJob_83wfr_35\">Business Owner</p>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "image-alt",
+          "selector": ".col-md-4.mb-5.mb-md-0:nth-child(1) > .mb-4.justify-content-center.d-flex > img",
+          "src": "src/Components/TestimonialsSection/TestimonialsSection.jsx:17:13",
+          "chain": ["src/App.jsx:16:7 (TestimonialsSection)", "src/main.jsx:10:5 (App)"],
+          "html": "<img class=\"rounded-circle shadow-1-strong\" width=\"70\" height=\"70\" src=\"/src/assets/Main%20Task/sunnyside-agency-landing-page-main/images/image-emily.jpg\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "image-alt",
+          "selector": ".col-md-4.mb-5.mb-md-0:nth-child(2) > .mb-4.justify-content-center.d-flex > img",
+          "src": "src/Components/TestimonialsSection/TestimonialsSection.jsx:33:13",
+          "chain": ["src/App.jsx:16:7 (TestimonialsSection)", "src/main.jsx:10:5 (App)"],
+          "html": "<img class=\"rounded-circle shadow-1-strong\" width=\"70\" height=\"70\" src=\"/src/assets/Main%20Task/sunnyside-agency-landing-page-main/images/image-thomas.jpg\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "image-alt",
+          "selector": ".col-md-4.mb-5.mb-md-0:nth-child(3) > .mb-4.justify-content-center.d-flex > img",
+          "src": "src/Components/TestimonialsSection/TestimonialsSection.jsx:49:13",
+          "chain": ["src/App.jsx:16:7 (TestimonialsSection)", "src/main.jsx:10:5 (App)"],
+          "html": "<img class=\"rounded-circle shadow-1-strong\" width=\"70\" height=\"70\" src=\"/src/assets/Main%20Task/sunnyside-agency-landing-page-main/images/image-jennie.jpg\">",
+          "onChangedLine": true
+        }
+      ]
+    },
+    "dom-similarity": {
+      "flaky": [],
+      "added": [
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": "._EggParagraph_1x7l7_37",
+          "src": "src/Components/EggSection/EggSection.jsx:12:15",
+          "chain": ["src/App.jsx:13:7 (EggSection)", "src/main.jsx:10:5 (App)"],
+          "html": "<p class=\"pb-md-2 _EggParagraph_1x7l7_37\">We are a full-service creative agency specializing in helping brands grow fast. Engage your clients through compelling",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": "._StandoutTextParagraph_6a4qu_37",
+          "src": "src/Components/StandoutSection/StandoutSection.jsx:16:15",
+          "chain": ["src/App.jsx:14:7 (StandoutSection)", "src/main.jsx:10:5 (App)"],
+          "html": "<p class=\"pb-md-2 _StandoutTextParagraph_6a4qu_37\">Using a collaborative formula of designers, researchers, photographers, videographers, and copywriters, we’ll",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": "._TestimonialsH2_83wfr_9",
+          "src": "src/Components/TestimonialsSection/TestimonialsSection.jsx:10:9",
+          "chain": ["src/App.jsx:16:7 (TestimonialsSection)", "src/main.jsx:10:5 (App)"],
+          "html": "<h2 class=\"_TestimonialsH2_83wfr_9 _FrauncesFont_83wfr_1\">Client testimonials</h2>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".col-md-4.mb-5.mb-md-0:nth-child(1) > ._TestimonialsJob_83wfr_35",
+          "src": "src/Components/TestimonialsSection/TestimonialsSection.jsx:29:11",
+          "chain": ["src/App.jsx:16:7 (TestimonialsSection)", "src/main.jsx:10:5 (App)"],
+          "html": "<p class=\"_TestimonialsJob_83wfr_35\">Marketing Director</p>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".col-md-4.mb-5.mb-md-0:nth-child(2) > ._TestimonialsJob_83wfr_35",
+          "src": "src/Components/TestimonialsSection/TestimonialsSection.jsx:45:11",
+          "chain": ["src/App.jsx:16:7 (TestimonialsSection)", "src/main.jsx:10:5 (App)"],
+          "html": "<p class=\"_TestimonialsJob_83wfr_35\">Chief Operating Officer</p>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".col-md-4.mb-5.mb-md-0:nth-child(3) > ._TestimonialsJob_83wfr_35",
+          "src": "src/Components/TestimonialsSection/TestimonialsSection.jsx:61:11",
+          "chain": ["src/App.jsx:16:7 (TestimonialsSection)", "src/main.jsx:10:5 (App)"],
+          "html": "<p class=\"_TestimonialsJob_83wfr_35\">Business Owner</p>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "image-alt",
+          "selector": ".col-md-4.mb-5.mb-md-0:nth-child(1) > .mb-4.justify-content-center.d-flex > img",
+          "src": "src/Components/TestimonialsSection/TestimonialsSection.jsx:17:13",
+          "chain": ["src/App.jsx:16:7 (TestimonialsSection)", "src/main.jsx:10:5 (App)"],
+          "html": "<img class=\"rounded-circle shadow-1-strong\" width=\"70\" height=\"70\" src=\"/src/assets/Main%20Task/sunnyside-agency-landing-page-main/images/image-emily.jpg\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "image-alt",
+          "selector": ".col-md-4.mb-5.mb-md-0:nth-child(2) > .mb-4.justify-content-center.d-flex > img",
+          "src": "src/Components/TestimonialsSection/TestimonialsSection.jsx:33:13",
+          "chain": ["src/App.jsx:16:7 (TestimonialsSection)", "src/main.jsx:10:5 (App)"],
+          "html": "<img class=\"rounded-circle shadow-1-strong\" width=\"70\" height=\"70\" src=\"/src/assets/Main%20Task/sunnyside-agency-landing-page-main/images/image-thomas.jpg\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "image-alt",
+          "selector": ".col-md-4.mb-5.mb-md-0:nth-child(3) > .mb-4.justify-content-center.d-flex > img",
+          "src": "src/Components/TestimonialsSection/TestimonialsSection.jsx:49:13",
+          "chain": ["src/App.jsx:16:7 (TestimonialsSection)", "src/main.jsx:10:5 (App)"],
+          "html": "<img class=\"rounded-circle shadow-1-strong\" width=\"70\" height=\"70\" src=\"/src/assets/Main%20Task/sunnyside-agency-landing-page-main/images/image-jennie.jpg\">",
+          "onChangedLine": true
+        }
+      ]
+    },
+    "dom-similarity-strict": {
+      "flaky": [],
+      "added": [
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": "._EggParagraph_1x7l7_37",
+          "src": "src/Components/EggSection/EggSection.jsx:12:15",
+          "chain": ["src/App.jsx:13:7 (EggSection)", "src/main.jsx:10:5 (App)"],
+          "html": "<p class=\"pb-md-2 _EggParagraph_1x7l7_37\">We are a full-service creative agency specializing in helping brands grow fast. Engage your clients through compelling",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": "._StandoutTextParagraph_6a4qu_37",
+          "src": "src/Components/StandoutSection/StandoutSection.jsx:16:15",
+          "chain": ["src/App.jsx:14:7 (StandoutSection)", "src/main.jsx:10:5 (App)"],
+          "html": "<p class=\"pb-md-2 _StandoutTextParagraph_6a4qu_37\">Using a collaborative formula of designers, researchers, photographers, videographers, and copywriters, we’ll",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": "._TestimonialsH2_83wfr_9",
+          "src": "src/Components/TestimonialsSection/TestimonialsSection.jsx:10:9",
+          "chain": ["src/App.jsx:16:7 (TestimonialsSection)", "src/main.jsx:10:5 (App)"],
+          "html": "<h2 class=\"_TestimonialsH2_83wfr_9 _FrauncesFont_83wfr_1\">Client testimonials</h2>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".col-md-4.mb-5.mb-md-0:nth-child(1) > ._TestimonialsJob_83wfr_35",
+          "src": "src/Components/TestimonialsSection/TestimonialsSection.jsx:29:11",
+          "chain": ["src/App.jsx:16:7 (TestimonialsSection)", "src/main.jsx:10:5 (App)"],
+          "html": "<p class=\"_TestimonialsJob_83wfr_35\">Marketing Director</p>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".col-md-4.mb-5.mb-md-0:nth-child(2) > ._TestimonialsJob_83wfr_35",
+          "src": "src/Components/TestimonialsSection/TestimonialsSection.jsx:45:11",
+          "chain": ["src/App.jsx:16:7 (TestimonialsSection)", "src/main.jsx:10:5 (App)"],
+          "html": "<p class=\"_TestimonialsJob_83wfr_35\">Chief Operating Officer</p>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".col-md-4.mb-5.mb-md-0:nth-child(3) > ._TestimonialsJob_83wfr_35",
+          "src": "src/Components/TestimonialsSection/TestimonialsSection.jsx:61:11",
+          "chain": ["src/App.jsx:16:7 (TestimonialsSection)", "src/main.jsx:10:5 (App)"],
+          "html": "<p class=\"_TestimonialsJob_83wfr_35\">Business Owner</p>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "image-alt",
+          "selector": ".col-md-4.mb-5.mb-md-0:nth-child(1) > .mb-4.justify-content-center.d-flex > img",
+          "src": "src/Components/TestimonialsSection/TestimonialsSection.jsx:17:13",
+          "chain": ["src/App.jsx:16:7 (TestimonialsSection)", "src/main.jsx:10:5 (App)"],
+          "html": "<img class=\"rounded-circle shadow-1-strong\" width=\"70\" height=\"70\" src=\"/src/assets/Main%20Task/sunnyside-agency-landing-page-main/images/image-emily.jpg\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "image-alt",
+          "selector": ".col-md-4.mb-5.mb-md-0:nth-child(2) > .mb-4.justify-content-center.d-flex > img",
+          "src": "src/Components/TestimonialsSection/TestimonialsSection.jsx:33:13",
+          "chain": ["src/App.jsx:16:7 (TestimonialsSection)", "src/main.jsx:10:5 (App)"],
+          "html": "<img class=\"rounded-circle shadow-1-strong\" width=\"70\" height=\"70\" src=\"/src/assets/Main%20Task/sunnyside-agency-landing-page-main/images/image-thomas.jpg\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "image-alt",
+          "selector": ".col-md-4.mb-5.mb-md-0:nth-child(3) > .mb-4.justify-content-center.d-flex > img",
+          "src": "src/Components/TestimonialsSection/TestimonialsSection.jsx:49:13",
+          "chain": ["src/App.jsx:16:7 (TestimonialsSection)", "src/main.jsx:10:5 (App)"],
+          "html": "<img class=\"rounded-circle shadow-1-strong\" width=\"70\" height=\"70\" src=\"/src/assets/Main%20Task/sunnyside-agency-landing-page-main/images/image-jennie.jpg\">",
+          "onChangedLine": true
+        }
+      ]
+    },
+    "source": {
+      "flaky": [],
+      "added": [
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": "._EggParagraph_1x7l7_37",
+          "src": "src/Components/EggSection/EggSection.jsx:12:15",
+          "chain": ["src/App.jsx:13:7 (EggSection)", "src/main.jsx:10:5 (App)"],
+          "html": "<p class=\"pb-md-2 _EggParagraph_1x7l7_37\">We are a full-service creative agency specializing in helping brands grow fast. Engage your clients through compelling",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": "._StandoutTextParagraph_6a4qu_37",
+          "src": "src/Components/StandoutSection/StandoutSection.jsx:16:15",
+          "chain": ["src/App.jsx:14:7 (StandoutSection)", "src/main.jsx:10:5 (App)"],
+          "html": "<p class=\"pb-md-2 _StandoutTextParagraph_6a4qu_37\">Using a collaborative formula of designers, researchers, photographers, videographers, and copywriters, we’ll",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": "._TestimonialsH2_83wfr_9",
+          "src": "src/Components/TestimonialsSection/TestimonialsSection.jsx:10:9",
+          "chain": ["src/App.jsx:16:7 (TestimonialsSection)", "src/main.jsx:10:5 (App)"],
+          "html": "<h2 class=\"_TestimonialsH2_83wfr_9 _FrauncesFont_83wfr_1\">Client testimonials</h2>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".col-md-4.mb-5.mb-md-0:nth-child(1) > ._TestimonialsJob_83wfr_35",
+          "src": "src/Components/TestimonialsSection/TestimonialsSection.jsx:29:11",
+          "chain": ["src/App.jsx:16:7 (TestimonialsSection)", "src/main.jsx:10:5 (App)"],
+          "html": "<p class=\"_TestimonialsJob_83wfr_35\">Marketing Director</p>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".col-md-4.mb-5.mb-md-0:nth-child(2) > ._TestimonialsJob_83wfr_35",
+          "src": "src/Components/TestimonialsSection/TestimonialsSection.jsx:45:11",
+          "chain": ["src/App.jsx:16:7 (TestimonialsSection)", "src/main.jsx:10:5 (App)"],
+          "html": "<p class=\"_TestimonialsJob_83wfr_35\">Chief Operating Officer</p>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".col-md-4.mb-5.mb-md-0:nth-child(3) > ._TestimonialsJob_83wfr_35",
+          "src": "src/Components/TestimonialsSection/TestimonialsSection.jsx:61:11",
+          "chain": ["src/App.jsx:16:7 (TestimonialsSection)", "src/main.jsx:10:5 (App)"],
+          "html": "<p class=\"_TestimonialsJob_83wfr_35\">Business Owner</p>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "image-alt",
+          "selector": ".col-md-4.mb-5.mb-md-0:nth-child(1) > .mb-4.justify-content-center.d-flex > img",
+          "src": "src/Components/TestimonialsSection/TestimonialsSection.jsx:17:13",
+          "chain": ["src/App.jsx:16:7 (TestimonialsSection)", "src/main.jsx:10:5 (App)"],
+          "html": "<img class=\"rounded-circle shadow-1-strong\" width=\"70\" height=\"70\" src=\"/src/assets/Main%20Task/sunnyside-agency-landing-page-main/images/image-emily.jpg\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "image-alt",
+          "selector": ".col-md-4.mb-5.mb-md-0:nth-child(2) > .mb-4.justify-content-center.d-flex > img",
+          "src": "src/Components/TestimonialsSection/TestimonialsSection.jsx:33:13",
+          "chain": ["src/App.jsx:16:7 (TestimonialsSection)", "src/main.jsx:10:5 (App)"],
+          "html": "<img class=\"rounded-circle shadow-1-strong\" width=\"70\" height=\"70\" src=\"/src/assets/Main%20Task/sunnyside-agency-landing-page-main/images/image-thomas.jpg\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "image-alt",
+          "selector": ".col-md-4.mb-5.mb-md-0:nth-child(3) > .mb-4.justify-content-center.d-flex > img",
+          "src": "src/Components/TestimonialsSection/TestimonialsSection.jsx:49:13",
+          "chain": ["src/App.jsx:16:7 (TestimonialsSection)", "src/main.jsx:10:5 (App)"],
+          "html": "<img class=\"rounded-circle shadow-1-strong\" width=\"70\" height=\"70\" src=\"/src/assets/Main%20Task/sunnyside-agency-landing-page-main/images/image-jennie.jpg\">",
+          "onChangedLine": true
+        }
+      ]
+    }
+  }
+}

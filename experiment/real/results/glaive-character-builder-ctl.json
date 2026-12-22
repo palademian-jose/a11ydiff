@@ -1,10 +1,11 @@
 {
   "id": "glaive-character-builder-ctl",
   "kind": "control",
+  "set": "small",
   "repo": "gbbeason-hub/glaive-character-builder",
-  "base": "01e0b984519faf7bd6cab1049432b92bf9df4b2f^",
+  "base": "90b3e84d15341358a6fc3d424c4066d1f8fd12b8",
   "head": "01e0b984519faf7bd6cab1049432b92bf9df4b2f",
-  "seconds": 0,
+  "seconds": 20,
   "counts": {
     "base": 19,
     "base2": 19,
@@ -14,7 +15,26 @@
     "base": 19,
     "head": 19
   },
-  "changed": {},
+  "renders": {
+    "base": [
+      {
+        "state": "/",
+        "elements": 571,
+        "errors": []
+      }
+    ],
+    "head": [
+      {
+        "state": "/",
+        "elements": 571,
+        "errors": []
+      }
+    ]
+  },
+  "changed": {
+    "progress.md": [322, 324, 325],
+    "src/BackgroundSelectorModal.tsx": [372]
+  },
   "matchers": {
     "rule-count": {
       "flaky": [],

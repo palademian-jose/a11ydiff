@@ -4,7 +4,7 @@
   "repo": "romiiali/trip-planner",
   "base": "16b8a44b7f2dfcc9cc3cd11d3de957bf4cd44999",
   "head": "33579d107844eaf479b5fc9aff5314b78a0796a7",
-  "seconds": 0,
+  "seconds": 47,
   "counts": {
     "base": 0,
     "base2": 0,
@@ -13,6 +13,22 @@
   "located": {
     "base": 0,
     "head": 9
+  },
+  "renders": {
+    "base": [
+      {
+        "state": "/",
+        "elements": 61,
+        "errors": []
+      }
+    ],
+    "head": [
+      {
+        "state": "/",
+        "elements": 57,
+        "errors": []
+      }
+    ]
   },
   "changed": {
     "README.md": [1, 3, 5, 7, 8, 10, 12, 14, 15, 17, 19, 0],

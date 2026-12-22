@@ -4,7 +4,7 @@
   "repo": "yasirrajput4/portfolio",
   "base": "4484608452537306bd7e5dcde4d684622e5eaaf4",
   "head": "9111797cb5dc3294e3c67150d6e42f7a6928ee30",
-  "seconds": 0,
+  "seconds": 44,
   "counts": {
     "base": 93,
     "base2": 93,
@@ -13,6 +13,22 @@
   "located": {
     "base": 93,
     "head": 97
+  },
+  "renders": {
+    "base": [
+      {
+        "state": "/",
+        "elements": 366,
+        "errors": []
+      }
+    ],
+    "head": [
+      {
+        "state": "/",
+        "elements": 366,
+        "errors": []
+      }
+    ]
   },
   "changed": {
     "src/components/Footer.jsx": [8, 9, 53, 54, 61, 62, 65],

@@ -1,10 +1,11 @@
 {
   "id": "react-final-project-ctl",
   "kind": "control",
+  "set": "small",
   "repo": "maksym-kovalchuk-ThePolarLeo/react-final-project",
-  "base": "8c3445d32160a16c49e64714889a17f70d06ee8f^",
+  "base": "39b88f954f07275217e46e29eae7d0a36b4157a4",
   "head": "8c3445d32160a16c49e64714889a17f70d06ee8f",
-  "seconds": 0,
+  "seconds": 17,
   "counts": {
     "base": 1,
     "base2": 1,
@@ -14,7 +15,26 @@
     "base": 1,
     "head": 1
   },
-  "changed": {},
+  "renders": {
+    "base": [
+      {
+        "state": "/",
+        "elements": 220,
+        "errors": []
+      }
+    ],
+    "head": [
+      {
+        "state": "/",
+        "elements": 220,
+        "errors": []
+      }
+    ]
+  },
+  "changed": {
+    "src/forms/FactForm.tsx": [202],
+    "src/index.css": [5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21]
+  },
   "matchers": {
     "rule-count": {
       "flaky": [],

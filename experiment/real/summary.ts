@@ -2,95 +2,126 @@
 // Scores each matcher against the labels in labels.json and writes results/summary.md.
 import { readFileSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
+import { format } from 'prettier';
 import { wilson } from '../summary.ts';
-import { keyOf, readResults } from './review.ts';
+import type { Case } from './run.ts';
+import { keyOf, readResults, RESULTS, type Added, type Result } from './results.ts';
 
-const HERE = import.meta.dirname;
-const labels: Record<string, Record<string, 'new' | 'old'>> = JSON.parse(
-  readFileSync(path.join(HERE, 'labels.json'), 'utf8'),
-);
+const read = (file: string) => JSON.parse(readFileSync(path.join(import.meta.dirname, file), 'utf8'));
+const cases: Case[] = read('cases.json');
+const labels: Record<string, Record<string, 'new' | 'old'>> = read('labels.json');
 const results = readResults().sort((a, b) => a.id.localeCompare(b.id));
-const missing = results.flatMap((r) =>
-  Object.values(r.matchers).flatMap((m) => m.added.filter((a) => !labels[r.id]?.[keyOf(a)]).map(() => r.id)),
-);
-if (missing.length) throw new Error(`unlabelled violations in ${[...new Set(missing)].join(', ')}`);
+
+const isNew = (r: Result, a: Added) => {
+  const label = labels[r.id]?.[keyOf(a)];
+  if (!label) throw new Error(`${r.id} has violations without a label. Run label.ts first.`);
+  return label === 'new';
+};
+/** What some matcher reported and the labels call new. A defect that every matcher missed is not in it. */
+const truth = (r: Result) =>
+  new Set(Object.entries(labels[r.id]!).flatMap(([key, label]) => (label === 'new' ? [key] : [])));
 
 const pct = (k: number, n: number) => {
-  if (!n) return 'n/a';
+  if (!n) return 'none';
   const [lo, hi] = wilson(k, n);
   return `${Math.round((100 * k) / n)}% (${k}/${n}, ${Math.round(100 * lo)}-${Math.round(100 * hi)})`;
 };
+const row = (cells: (string | number)[]) => `| ${cells.join(' | ')} |\n`;
+const table = (head: string[], rows: (string | number)[][]) =>
+  row(head) + row(head.map(() => '---')) + rows.map(row).join('') + '\n';
+const sum = (list: number[]) => list.reduce((n, x) => n + x, 0);
+
+function score(name: string, list: Result[]) {
+  const per = list.map((r) => {
+    const added = r.matchers[name]!.added;
+    const right = added.filter((a) => isNew(r, a)).length;
+    return { right, wrong: added.length - right, all: truth(r).size };
+  });
+  return {
+    caught: per.filter((p) => p.right).length,
+    falseAlarm: per.filter((p) => p.wrong).length,
+    right: sum(per.map((p) => p.right)),
+    wrong: sum(per.map((p) => p.wrong)),
+    all: sum(per.map((p) => p.all)),
+  };
+}
 
 const matchers = Object.keys(results[0]!.matchers);
-const regressions = results.filter((r) => r.kind === 'regression');
-const controls = results.filter((r) => r.kind === 'control');
-// The new violations of a case are those labelled new. A matcher can only find what some matcher reported,
-// so a defect that every matcher missed is not counted. The report says so.
-const truth = (id: string) =>
-  new Set(
-    Object.entries(labels[id] ?? {})
-      .filter(([, v]) => v === 'new')
-      .map(([k]) => k),
+const regressions = results.filter((r) => r.kind === 'regression' && truth(r).size);
+let md = `# Real commits\n\n## Reversed fixes\n\n${regressions.length} cases.\n\n`;
+md += table(
+  ['Method', 'Cases caught', 'New violations missed', 'Old violations reported as new', 'Cases with one'],
+  matchers.map((name) => {
+    const s = score(name, regressions);
+    return [
+      name,
+      pct(s.caught, regressions.length),
+      pct(s.all - s.right, s.all),
+      s.wrong,
+      pct(s.falseAlarm, regressions.length),
+    ];
+  }),
+);
+
+md += '## Ordinary commits\n\n';
+for (const [set, title] of [
+  ['small', 'Small, chosen by hand'],
+  ['tuned', 'Large, used to improve the matcher'],
+  ['held', 'Large, held out'],
+] as const) {
+  const list = results.filter((r) => r.set === set);
+  md += `### ${title}\n\n${list.length} commits.\n\n`;
+  md += table(
+    ['Method', 'Commits with a false alarm', 'Old violations reported as new', 'New violations missed'],
+    matchers.map((name) => {
+      const s = score(name, list);
+      return [name, pct(s.falseAlarm, list.length), s.wrong, pct(s.all - s.right, s.all)];
+    }),
   );
-
-let md = `| Method | Reversed fixes caught | Harmless commits that fail | New violations missed | Reported violations that are really new |\n`;
-md += `| --- | --- | --- | --- | --- |\n`;
-for (const name of matchers) {
-  let caught = 0;
-  let found = 0;
-  let total = 0;
-  let reported = 0;
-  let correct = 0;
-  let failing = 0;
-  const withTruth = regressions.filter((r) => truth(r.id).size);
-  for (const r of withTruth) {
-    const t = truth(r.id);
-    const added = new Set(r.matchers[name]!.added.map(keyOf));
-    const hit = [...t].filter((k) => added.has(k)).length;
-    if (hit) caught++;
-    found += hit;
-    total += t.size;
-  }
-  for (const r of results) {
-    const t = truth(r.id);
-    const added = r.matchers[name]!.added.map(keyOf);
-    reported += added.length;
-    correct += added.filter((k) => t.has(k)).length;
-  }
-  for (const r of controls) if (r.matchers[name]!.added.some((a) => !truth(r.id).has(keyOf(a)))) failing++;
-  md += `| ${name} | ${pct(caught, withTruth.length)} | ${pct(failing, controls.length)} | ${pct(total - found, total)} | ${pct(correct, reported)} |\n`;
 }
 
-let cases = `| Case | Kind | Violations base -> head | Labelled new | source reports | of them new | on a changed line |\n`;
-cases += `| --- | --- | --- | --- | --- | --- | --- |\n`;
-for (const r of results) {
-  const t = truth(r.id);
-  const src = r.matchers['source']!.added;
-  const right = src.filter((a) => t.has(keyOf(a)));
-  cases += `| ${r.id} | ${r.kind} | ${r.counts.base} -> ${r.counts.head} | ${t.size} | ${src.length} | ${right.length} | ${right.filter((a) => a.onChangedLine).length} |\n`;
-}
-const unseen = regressions.filter((r) => !truth(r.id).size).map((r) => r.id);
-const flaky = results.filter((r) => r.matchers['source']!.flaky.length).map((r) => r.id);
-
-// Does the report point at a line the pull request changed? Colour comes from style sheets, and rules about
-// the whole page from index.html, so for those a JSX line cannot be the cause.
-const KINDS: [string, (rule: string) => boolean][] = [
-  ['color-contrast', (rule) => rule === 'color-contrast'],
+// Colour comes from style sheets, and rules about the whole page from index.html.
+const PAGE = ['html-has-lang', 'meta-viewport', 'document-title'];
+const right = regressions.flatMap((r) => r.matchers['source']!.added.filter((a) => isNew(r, a)));
+const blame = (label: string, test: (rule: string) => boolean) => {
+  const list = right.filter((a) => test(a.rule));
+  return [label, list.length, pct(list.filter((a) => a.onChangedLine).length, list.length)];
+};
+md += '## Does the report of `source` name a JSX line that the change touched?\n\n';
+md += table(
+  ['Rule', 'Correct reports on reversed fixes', 'Of them at a changed line'],
   [
-    'whole page (html-has-lang, meta-viewport, document-title)',
-    (rule) => ['html-has-lang', 'meta-viewport', 'document-title'].includes(rule),
+    blame('color-contrast', (rule) => rule === 'color-contrast'),
+    blame('whole page', (rule) => PAGE.includes(rule)),
+    blame('all other rules', (rule) => rule !== 'color-contrast' && !PAGE.includes(rule)),
   ],
-  ['all other rules', () => true],
-];
-let blame = `| Rule | Correct reports by source | of them at a changed JSX line |\n| --- | --- | --- |\n`;
-const right = results.flatMap((r) => r.matchers['source']!.added.filter((a) => truth(r.id).has(keyOf(a))));
-const done = new Set<object>();
-for (const [label, test] of KINDS) {
-  const group = right.filter((a) => !done.has(a) && test(a.rule));
-  group.forEach((a) => done.add(a));
-  blame += `| ${label} | ${group.length} | ${pct(group.filter((a) => a.onChangedLine).length, group.length)} |\n`;
-}
+);
 
-const out = `${md}\nReversed fixes left out of the first column because no scanned state showed a new violation: ${unseen.join(', ') || 'none'}.\n\n${blame}\n${cases}\nCases where two scans of the same commit differed for \`source\`: ${flaky.length ? flaky.join(', ') : 'none'}.\n`;
-writeFileSync(path.join(HERE, 'results', 'summary.md'), out);
+md += '## Cases\n\n';
+md += table(
+  ['Case', 'Set', 'Violations', 'New', ...matchers.map((m) => m + ': right, wrong')],
+  results.map((r) => [
+    r.id,
+    r.set ?? 'fix',
+    `${r.counts.base} -> ${r.counts.head}`,
+    truth(r).size,
+    ...matchers.map((m) => {
+      const s = score(m, [r]);
+      return `${s.right}, ${s.wrong}`;
+    }),
+  ]),
+);
+const ids = (list: { id: string }[]) => list.map((r) => r.id).join(', ') || 'none';
+md += `Left out, because the project could not be checked out, installed or rendered: ${ids(
+  cases.filter((c) => !results.some((r) => r.id === c.id)),
+)}.\n\n`;
+md += `Reversed fixes left out, because no scanned state showed a new violation: ${ids(
+  results.filter((r) => r.kind === 'regression' && !truth(r).size),
+)}.\n\n`;
+md += `Two scans of the same commit differed for \`source\`: ${ids(
+  results.filter((r) => r.matchers['source']!.flaky.length),
+)}.\n`;
+
+const out = await format(md, { parser: 'markdown' });
+writeFileSync(path.join(RESULTS, 'summary.md'), out);
 console.log(out);

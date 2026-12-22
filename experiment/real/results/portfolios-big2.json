@@ -1,0 +1,336 @@
+{
+  "id": "portfolios-big2",
+  "kind": "control",
+  "set": "tuned",
+  "repo": "118abhi/Portfolios",
+  "base": "395c345ba1298c795fdd38b4bf7375788bcdb71a",
+  "head": "f14c6ba78fd2717cdffee5a018fd752d14ec2108",
+  "seconds": 39,
+  "counts": {
+    "base": 15,
+    "base2": 18,
+    "head": 14
+  },
+  "located": {
+    "base": 15,
+    "head": 14
+  },
+  "renders": {
+    "base": [
+      {
+        "state": "/",
+        "elements": 388,
+        "errors": []
+      }
+    ],
+    "head": [
+      {
+        "state": "/",
+        "elements": 361,
+        "errors": []
+      }
+    ]
+  },
+  "changed": {
+    "index.html": [7, 10, 15],
+    "package-lock.json": [
+      389, 390, 391, 405, 406, 407, 421, 422, 423, 437, 438, 439, 453, 454, 455, 469, 470, 471, 485, 486, 487,
+      501, 502, 503, 517, 518, 519, 533, 534, 535, 549, 550, 551, 565, 566, 567, 581, 582, 583, 597, 598, 599,
+      613, 614, 615, 629, 630, 631, 645, 646, 647, 661, 662, 663, 677, 678, 679, 693, 694, 695, 709, 710, 711,
+      725, 726, 727, 741, 742, 743, 944, 945, 946, 957, 958, 959, 970, 971, 972, 983, 984, 985, 996, 997, 998,
+      999, 1000, 1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1022, 1023, 1024, 1035,
+      1036, 1037, 1047, 1048, 1049, 1050, 1051, 1052, 1053, 1054, 1055, 1056, 1057, 1058, 1059, 1061, 1062,
+      1063, 1073, 1074, 1075, 1076, 1077, 1078, 1079, 1080, 1081, 1082, 1083, 1084, 1085, 1087, 1088, 1089,
+      1100, 1101, 1102, 1113, 1114, 1115, 1126, 1127, 1128, 1139, 1140, 1141, 1872, 1873, 1874, 1884, 1885,
+      1886, 1887, 1888, 1889, 1890, 1891, 1892, 1893, 1894, 1895, 1896, 1897, 1898, 1899, 1900, 1901, 1902,
+      1903, 1904, 1905, 1906, 3625, 3626, 3627, 3646, 3862, 3863, 3864, 3877, 3878, 3879, 3880, 3881, 3882,
+      3883, 3884, 3885, 3886, 3887, 3888, 3889, 3890, 3891, 3892, 4054, 4055, 4056, 4814, 4815, 4816, 4819,
+      4820, 4821, 0, 1
+    ],
+    "src/App.jsx": [27],
+    "src/components/Skills/BackEnd.jsx": [16, 30, 32, 48, 50, 51],
+    "src/components/Skills/FrontEnd.jsx": [15],
+    "src/components/Skills/Others.jsx": [
+      1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28,
+      29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54,
+      55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80,
+      81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102
+    ],
+    "src/components/Skills/Skills.jsx": [5, 20, 21, 22],
+    "src/components/Skills/skills.css": [7, 8, 9, 10, 11, 12, 13],
+    "src/components/about/About.jsx": [29],
+    "src/components/about/Info.jsx": [12, 21],
+    "src/components/header/Header.jsx": [15, 40, 45, 46],
+    "src/components/qualification/Qualification.jsx": [21],
+    "src/components/services/Services.jsx": [
+      5, 6, 8, 9, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43,
+      44, 45, 46, 47, 48, 49, 50, 51, 52, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73,
+      74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 90, 91, 92, 93, 94, 95, 96, 97, 99, 100
+    ]
+  },
+  "matchers": {
+    "rule-count": {
+      "flaky": [
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".qualifation > .section__subtitle",
+          "src": "src/components/qualification/Qualification.jsx:23:9",
+          "chain": ["src/App.jsx:26:9 (Qualification)", "src/main.jsx:8:5 (App)"],
+          "html": "<span class=\"section__subtitle\">My personal journey</span>"
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": "#portfolio > .section__subtitle",
+          "src": "src/components/Work/Work.jsx:11:9",
+          "chain": ["src/App.jsx:27:9 (Work)", "src/main.jsx:8:5 (App)"],
+          "html": "<span class=\"section__subtitle\">Most recent works</span>"
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": "#contact > .section__subtitle",
+          "src": "src/components/Contact/Contact.jsx:50:9",
+          "chain": ["src/App.jsx:29:9 (Contact)", "src/main.jsx:8:5 (App)"],
+          "html": "<span class=\"section__subtitle\">Contact Me</span>"
+        }
+      ],
+      "added": []
+    },
+    "selector": {
+      "flaky": [
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".about__box:nth-child(1) > .about__subtitle",
+          "src": "src/components/about/Info.jsx:12:9",
+          "chain": [
+            "src/components/about/About.jsx:27:17 (Info)",
+            "src/App.jsx:23:9 (About)",
+            "src/main.jsx:8:5 (App)"
+          ],
+          "html": "<span class=\"about__subtitle\"> &lt;1 year <br>Working</span>"
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".about__box:nth-child(2) > .about__subtitle",
+          "src": "src/components/about/Info.jsx:21:9",
+          "chain": [
+            "src/components/about/About.jsx:27:17 (Info)",
+            "src/App.jsx:23:9 (About)",
+            "src/main.jsx:8:5 (App)"
+          ],
+          "html": "<span class=\"about__subtitle\">&lt; 10 <br> projects</span>"
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".about__box:nth-child(3) > .about__subtitle",
+          "src": "src/components/about/Info.jsx:30:9",
+          "chain": [
+            "src/components/about/About.jsx:27:17 (Info)",
+            "src/App.jsx:23:9 (About)",
+            "src/main.jsx:8:5 (App)"
+          ],
+          "html": "<span class=\"about__subtitle\">Online <br> 24/7</span>"
+        }
+      ],
+      "added": [
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": "#qualification > .section__subtitle",
+          "src": "src/components/qualification/Qualification.jsx:23:9",
+          "chain": ["src/App.jsx:26:9 (Qualification)", "src/main.jsx:8:5 (App)"],
+          "html": "<span class=\"section__subtitle\">My personal journey</span>",
+          "onChangedLine": false
+        }
+      ]
+    },
+    "html-hash": {
+      "flaky": [
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".about__box:nth-child(1) > .about__subtitle",
+          "src": "src/components/about/Info.jsx:12:9",
+          "chain": [
+            "src/components/about/About.jsx:27:17 (Info)",
+            "src/App.jsx:23:9 (About)",
+            "src/main.jsx:8:5 (App)"
+          ],
+          "html": "<span class=\"about__subtitle\"> &lt;1 year <br>Working</span>"
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".about__box:nth-child(2) > .about__subtitle",
+          "src": "src/components/about/Info.jsx:21:9",
+          "chain": [
+            "src/components/about/About.jsx:27:17 (Info)",
+            "src/App.jsx:23:9 (About)",
+            "src/main.jsx:8:5 (App)"
+          ],
+          "html": "<span class=\"about__subtitle\">&lt; 10 <br> projects</span>"
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".about__box:nth-child(3) > .about__subtitle",
+          "src": "src/components/about/Info.jsx:30:9",
+          "chain": [
+            "src/components/about/About.jsx:27:17 (Info)",
+            "src/App.jsx:23:9 (About)",
+            "src/main.jsx:8:5 (App)"
+          ],
+          "html": "<span class=\"about__subtitle\">Online <br> 24/7</span>"
+        }
+      ],
+      "added": [
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".about__description",
+          "src": "src/components/about/About.jsx:29:17",
+          "chain": ["src/App.jsx:23:9 (About)", "src/main.jsx:8:5 (App)"],
+          "html": "<p class=\"about__description\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": "#qualification > .section__subtitle",
+          "src": "src/components/qualification/Qualification.jsx:23:9",
+          "chain": ["src/App.jsx:26:9 (Qualification)", "src/main.jsx:8:5 (App)"],
+          "html": "<span class=\"section__subtitle\">My personal journey</span>",
+          "onChangedLine": false
+        }
+      ]
+    },
+    "dom-similarity": {
+      "flaky": [
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".about__box:nth-child(1) > .about__subtitle",
+          "src": "src/components/about/Info.jsx:12:9",
+          "chain": [
+            "src/components/about/About.jsx:27:17 (Info)",
+            "src/App.jsx:23:9 (About)",
+            "src/main.jsx:8:5 (App)"
+          ],
+          "html": "<span class=\"about__subtitle\"> &lt;1 year <br>Working</span>"
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".about__box:nth-child(2) > .about__subtitle",
+          "src": "src/components/about/Info.jsx:21:9",
+          "chain": [
+            "src/components/about/About.jsx:27:17 (Info)",
+            "src/App.jsx:23:9 (About)",
+            "src/main.jsx:8:5 (App)"
+          ],
+          "html": "<span class=\"about__subtitle\">&lt; 10 <br> projects</span>"
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".about__box:nth-child(3) > .about__subtitle",
+          "src": "src/components/about/Info.jsx:30:9",
+          "chain": [
+            "src/components/about/About.jsx:27:17 (Info)",
+            "src/App.jsx:23:9 (About)",
+            "src/main.jsx:8:5 (App)"
+          ],
+          "html": "<span class=\"about__subtitle\">Online <br> 24/7</span>"
+        }
+      ],
+      "added": []
+    },
+    "dom-similarity-strict": {
+      "flaky": [
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".about__box:nth-child(1) > .about__subtitle",
+          "src": "src/components/about/Info.jsx:12:9",
+          "chain": [
+            "src/components/about/About.jsx:27:17 (Info)",
+            "src/App.jsx:23:9 (About)",
+            "src/main.jsx:8:5 (App)"
+          ],
+          "html": "<span class=\"about__subtitle\"> &lt;1 year <br>Working</span>"
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".about__box:nth-child(2) > .about__subtitle",
+          "src": "src/components/about/Info.jsx:21:9",
+          "chain": [
+            "src/components/about/About.jsx:27:17 (Info)",
+            "src/App.jsx:23:9 (About)",
+            "src/main.jsx:8:5 (App)"
+          ],
+          "html": "<span class=\"about__subtitle\">&lt; 10 <br> projects</span>"
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".about__box:nth-child(3) > .about__subtitle",
+          "src": "src/components/about/Info.jsx:30:9",
+          "chain": [
+            "src/components/about/About.jsx:27:17 (Info)",
+            "src/App.jsx:23:9 (About)",
+            "src/main.jsx:8:5 (App)"
+          ],
+          "html": "<span class=\"about__subtitle\">Online <br> 24/7</span>"
+        }
+      ],
+      "added": []
+    },
+    "source": {
+      "flaky": [
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".about__box:nth-child(1) > .about__subtitle",
+          "src": "src/components/about/Info.jsx:12:9",
+          "chain": [
+            "src/components/about/About.jsx:27:17 (Info)",
+            "src/App.jsx:23:9 (About)",
+            "src/main.jsx:8:5 (App)"
+          ],
+          "html": "<span class=\"about__subtitle\"> &lt;1 year <br>Working</span>"
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".about__box:nth-child(2) > .about__subtitle",
+          "src": "src/components/about/Info.jsx:21:9",
+          "chain": [
+            "src/components/about/About.jsx:27:17 (Info)",
+            "src/App.jsx:23:9 (About)",
+            "src/main.jsx:8:5 (App)"
+          ],
+          "html": "<span class=\"about__subtitle\">&lt; 10 <br> projects</span>"
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".about__box:nth-child(3) > .about__subtitle",
+          "src": "src/components/about/Info.jsx:30:9",
+          "chain": [
+            "src/components/about/About.jsx:27:17 (Info)",
+            "src/App.jsx:23:9 (About)",
+            "src/main.jsx:8:5 (App)"
+          ],
+          "html": "<span class=\"about__subtitle\">Online <br> 24/7</span>"
+        }
+      ],
+      "added": []
+    }
+  }
+}

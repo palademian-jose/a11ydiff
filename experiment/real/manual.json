@@ -136,5 +136,376 @@
       "label": "old",
       "why": "Same language button, failed in base; only aria-label removed"
     }
+  ],
+  "ansasi-portfolio-big1": [
+    {
+      "state": "/",
+      "rule": "color-contrast",
+      "label": "new",
+      "match": "app__skills-skill-level",
+      "why": "Skill level text was not in the base list. It did not break the rule before."
+    },
+    {
+      "state": "/",
+      "rule": "color-contrast",
+      "label": "new",
+      "match": "app__profile-item",
+      "why": "About card text was not in the base list. It did not break the rule before."
+    },
+    {
+      "state": "/",
+      "rule": "color-contrast",
+      "label": "old",
+      "why": "Same contact link, footer link or copyright line is broken in base."
+    }
+  ],
+  "ansasi-portfolio-ctl": [
+    {
+      "state": "/",
+      "rule": "image-alt",
+      "label": "old",
+      "match": "docker_containers",
+      "why": "Docker HomeLab image is broken in base."
+    },
+    {
+      "state": "/",
+      "rule": "image-alt",
+      "label": "new",
+      "why": "New project image. Base has no forge or Terraform image."
+    },
+    {
+      "state": "/",
+      "rule": "link-name",
+      "label": "old",
+      "match": "href=\"https://sheetgenius.vercel.app/\"",
+      "why": "SheetGenius live link is broken in base."
+    },
+    {
+      "state": "/",
+      "rule": "link-name",
+      "label": "old",
+      "match": "href=\"https://github.com/ansasi/docker_containers\"",
+      "why": "Docker HomeLab code link is broken in base."
+    },
+    {
+      "state": "/",
+      "rule": "link-name",
+      "label": "new",
+      "why": "Link of a new project (Fitness App or Terraform). Base has no link to this target."
+    }
+  ],
+  "ansasi-portfolio-held1": [
+    {
+      "state": "/",
+      "rule": "image-alt",
+      "label": "new",
+      "match": "docker_containers",
+      "why": "Base list has no Docker HomeLab project image."
+    },
+    {
+      "state": "/",
+      "rule": "image-alt",
+      "label": "old",
+      "why": "Same project image is broken in base. Only the path changed."
+    },
+    {
+      "state": "/",
+      "rule": "link-name",
+      "label": "new",
+      "match": "a[href=\"\"]",
+      "why": "Empty link. Base had no href here (Open AI Chat) or no project (Docker), so nothing broke."
+    },
+    {
+      "state": "/",
+      "rule": "link-name",
+      "label": "new",
+      "match": "docker_containers",
+      "why": "Docker HomeLab project is not in base."
+    },
+    {
+      "state": "/",
+      "rule": "link-name",
+      "label": "old",
+      "why": "Same social, footer, dot or Event App link is broken in base."
+    }
+  ],
+  "blue-lagoon-website-big1": [
+    {
+      "state": "/",
+      "rule": "color-contrast",
+      "label": "new",
+      "match": "class=\"logo-text",
+      "why": "Text logo replaces an image. Base had no text here."
+    },
+    {
+      "state": "/",
+      "rule": "color-contrast",
+      "label": "new",
+      "match": "class=\"logo  pb-4",
+      "why": "Text logo replaces an image. Base had no text here."
+    },
+    {
+      "state": "/",
+      "rule": "color-contrast",
+      "label": "new",
+      "match": "Step2.tsx",
+      "why": "Step 2 heading text is not in the base list."
+    },
+    {
+      "state": "/",
+      "rule": "color-contrast",
+      "label": "old",
+      "why": "Same nav link, heading, button or text is broken in base."
+    },
+    {
+      "state": "/",
+      "rule": "link-name",
+      "label": "old",
+      "why": "Same three cocktail card select links are broken in base. Only the random drink ids changed."
+    }
+  ],
+  "capitec-spending-dashboa-big2": [
+    {
+      "state": "/",
+      "rule": "color-contrast",
+      "label": "old",
+      "why": "Same profile status, metric badge or table category badge is broken in base. Only data values and colours changed."
+    },
+    {
+      "state": "/dashboard",
+      "rule": "color-contrast",
+      "label": "old",
+      "why": "Same profile status, metric badge or table category badge is broken in base. Only data values and colours changed."
+    }
+  ],
+  "capitec-spending-dashboa-held1": [
+    {
+      "state": "/dashboard",
+      "rule": "color-contrast",
+      "label": "old",
+      "why": "Same profile status, metric badge or table category badge is broken in base. Only data values and colours changed."
+    },
+    {
+      "state": "/",
+      "rule": "color-contrast",
+      "label": "old",
+      "why": "Same profile status, metric badge or table category badge is broken in base. Only data values and colours changed."
+    }
+  ],
+  "glaive-character-builder-big1": [
+    {
+      "state": "/",
+      "rule": "select-name",
+      "label": "old",
+      "why": "Same ancestry select and bond select are broken in base."
+    }
+  ],
+  "glaive-character-builder-big2": [
+    {
+      "state": "/",
+      "rule": "color-contrast",
+      "label": "old",
+      "why": "Same empty inventory text is broken in base."
+    },
+    {
+      "state": "/",
+      "rule": "label",
+      "label": "old",
+      "why": "Same input or textarea is broken in base."
+    },
+    {
+      "state": "/",
+      "rule": "select-name",
+      "label": "old",
+      "why": "Same level, background, attribute or ancestry select is broken in base."
+    }
+  ],
+  "glaive-character-builder-held2": [
+    {
+      "state": "/",
+      "rule": "label",
+      "label": "new",
+      "match": "value=\"0\"",
+      "why": "Copper input is a new field."
+    },
+    {
+      "state": "/",
+      "rule": "label",
+      "label": "old",
+      "why": "Same silver input and bond textarea are broken in base."
+    },
+    {
+      "state": "/",
+      "rule": "color-contrast",
+      "label": "new",
+      "why": "Free gear header text is not in the base list."
+    }
+  ],
+  "myportfolio-big1": [
+    {
+      "state": "/",
+      "rule": "link-name",
+      "label": "old",
+      "why": "Same social or mail icon link is broken in base."
+    }
+  ],
+  "myportfolio-big2": [
+    {
+      "state": "/",
+      "rule": "link-name",
+      "label": "old",
+      "why": "Same social or mail icon link is broken in base."
+    }
+  ],
+  "myportfolio-held1": [
+    {
+      "state": "/",
+      "rule": "link-name",
+      "label": "old",
+      "why": "Same social or mail icon link is broken in base."
+    }
+  ],
+  "portfolio-website-held2": [
+    {
+      "state": "/",
+      "rule": "label-content-name-mismatch",
+      "label": "old",
+      "why": "Same avatar link or project card is broken in base."
+    },
+    {
+      "state": "/",
+      "rule": "nested-interactive",
+      "label": "old",
+      "why": "Same project card is broken in base."
+    },
+    {
+      "state": "/",
+      "rule": "target-size",
+      "label": "old",
+      "why": "Same GitHub repository link is broken in base."
+    }
+  ],
+  "portfolios-big1": [
+    {
+      "state": "/",
+      "rule": "link-name",
+      "label": "old",
+      "why": "Same social icon link is broken in base. Only the profile address changed."
+    }
+  ],
+  "portfolios-big2": [
+    {
+      "state": "/",
+      "rule": "color-contrast",
+      "label": "old",
+      "why": "Same subtitle and about text are broken in base."
+    }
+  ],
+  "portfolios-held1": [
+    {
+      "state": "/",
+      "rule": "link-name",
+      "label": "old",
+      "why": "Same GitHub icon link is broken in base."
+    }
+  ],
+  "the-omk-office-v1-jaas-l-big1": [
+    {
+      "state": "/",
+      "rule": "color-contrast",
+      "label": "new",
+      "match": ">PORTAIL<",
+      "why": "Header mode badge is new. Base has no such element."
+    },
+    {
+      "state": "/",
+      "rule": "color-contrast",
+      "label": "new",
+      "match": "Cincinnati Hub</span>",
+      "why": "Header subtitle line is new. Base has no such element."
+    },
+    {
+      "state": "/",
+      "rule": "color-contrast",
+      "label": "old",
+      "why": "Same sidebar section title, menu label, menu subtitle or footer status text is broken in base. Text and classes changed."
+    },
+    {
+      "state": "/",
+      "rule": "label",
+      "label": "old",
+      "why": "Same range input is broken in base."
+    },
+    {
+      "state": "/",
+      "rule": "select-name",
+      "label": "old",
+      "why": "Same select is broken in base."
+    }
+  ],
+  "the-omk-office-v1-jaas-l-ctl": [
+    {
+      "state": "/",
+      "rule": "color-contrast",
+      "label": "old",
+      "match": "Espace Client",
+      "why": "Same Espace Client text is broken in base."
+    },
+    {
+      "state": "/",
+      "rule": "color-contrast",
+      "label": "new",
+      "why": "Sidebar text is not in the base list. Base did not show the sidebar on this page."
+    }
+  ],
+  "trip-planner-big2": [
+    {
+      "state": "/",
+      "rule": "color-contrast",
+      "label": "new",
+      "match": "DayColumn.jsx",
+      "why": "Day column counter is not in the base list."
+    },
+    {
+      "state": "/",
+      "rule": "color-contrast",
+      "label": "new",
+      "match": "Seed 1000",
+      "why": "Seed 1000 button is not in the base list."
+    },
+    {
+      "state": "/",
+      "rule": "color-contrast",
+      "label": "old",
+      "why": "Same toolbar counter and shortcut hint are broken in base."
+    }
+  ],
+  "trip-planner-held2": [
+    {
+      "state": "/",
+      "rule": "color-contrast",
+      "label": "old",
+      "why": "Same activity counter and dark mode button are broken in base."
+    },
+    {
+      "state": "/",
+      "rule": "select-name",
+      "label": "old",
+      "why": "Same currency select is broken in base."
+    }
+  ],
+  "unito-human-computer-int-held2": [
+    {
+      "state": "/",
+      "rule": "color-contrast",
+      "label": "new",
+      "why": "Language button is not in the base list."
+    },
+    {
+      "state": "/",
+      "rule": "link-name",
+      "label": "old",
+      "why": "Same four footer icon links are broken in base. Only the colour class changed."
+    }
   ]
 }

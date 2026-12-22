@@ -4,7 +4,7 @@
   "repo": "Cehir/garden-planner",
   "base": "28f2fca9cdec0af7cf96420934ae425b3f65695e",
   "head": "3ed4e6ef7ffa5a83a4ba0e2eb8548e7dc50a766f",
-  "seconds": 0,
+  "seconds": 24,
   "counts": {
     "base": 51,
     "base2": 51,
@@ -13,6 +13,22 @@
   "located": {
     "base": 51,
     "head": 51
+  },
+  "renders": {
+    "base": [
+      {
+        "state": "/",
+        "elements": 400,
+        "errors": []
+      }
+    ],
+    "head": [
+      {
+        "state": "/",
+        "elements": 400,
+        "errors": []
+      }
+    ]
   },
   "changed": {
     "src/components/PlantLibrary.test.tsx": [4, 5, 124, 125],

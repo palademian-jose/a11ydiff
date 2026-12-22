@@ -1,10 +1,11 @@
 {
   "id": "yasirraj-portfolio-ctl",
   "kind": "control",
+  "set": "small",
   "repo": "yasirrajput4/portfolio",
-  "base": "945789a23de239f8960013c459aa36f54b0cc1af^",
+  "base": "cee22ce3fd20e82ce0afbbe0963285a2b7e42b72",
   "head": "945789a23de239f8960013c459aa36f54b0cc1af",
-  "seconds": 0,
+  "seconds": 39,
   "counts": {
     "base": 97,
     "base2": 97,
@@ -14,7 +15,27 @@
     "base": 97,
     "head": 97
   },
-  "changed": {},
+  "renders": {
+    "base": [
+      {
+        "state": "/",
+        "elements": 366,
+        "errors": []
+      }
+    ],
+    "head": [
+      {
+        "state": "/",
+        "elements": 366,
+        "errors": []
+      }
+    ]
+  },
+  "changed": {
+    "src/components/AboutExperience.jsx": [
+      4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 15, 16, 17, 18, 20, 21, 22, 24, 25, 26, 27, 28, 29, 30, 31, 33, 64
+    ]
+  },
   "matchers": {
     "rule-count": {
       "flaky": [],

@@ -1,0 +1,81 @@
+{
+  "id": "capitec-spending-dashboa-big1",
+  "kind": "control",
+  "set": "tuned",
+  "repo": "Kulanin/capitec-spending-dashboard",
+  "base": "2ad4946ff1b221714409bc76b228e84516b58bef",
+  "head": "9e57fedf1a28188d0719ab10cc25d73ed11e2ba8",
+  "seconds": 29,
+  "counts": {
+    "base": 54,
+    "base2": 54,
+    "head": 54
+  },
+  "located": {
+    "base": 54,
+    "head": 54
+  },
+  "renders": {
+    "base": [
+      {
+        "state": "/",
+        "elements": 285,
+        "errors": []
+      },
+      {
+        "state": "/dashboard",
+        "elements": 285,
+        "errors": []
+      }
+    ],
+    "head": [
+      {
+        "state": "/",
+        "elements": 285,
+        "errors": []
+      },
+      {
+        "state": "/dashboard",
+        "elements": 285,
+        "errors": []
+      }
+    ]
+  },
+  "changed": {
+    "src/components/dashboard/DashboardMetricsRow.tsx": [2, 3, 4],
+    "src/components/dashboard/GoalsWidget.tsx": [2, 3, 4],
+    "src/components/dashboard/MetricsWidget.tsx": [4],
+    "src/components/dashboard/goals/SpendingGoalsProgress.tsx": [3, 4],
+    "src/components/filters/DateRangeFilterContainer.tsx": [1, 2],
+    "src/components/layout/ProfileDropdown.tsx": [2, 3],
+    "src/components/layout/Sidebar.tsx": [3],
+    "src/components/layout/UserProfileWidget.tsx": [1],
+    "src/components/pages/DashboardPage.tsx": [7, 13]
+  },
+  "matchers": {
+    "rule-count": {
+      "flaky": [],
+      "added": []
+    },
+    "selector": {
+      "flaky": [],
+      "added": []
+    },
+    "html-hash": {
+      "flaky": [],
+      "added": []
+    },
+    "dom-similarity": {
+      "flaky": [],
+      "added": []
+    },
+    "dom-similarity-strict": {
+      "flaky": [],
+      "added": []
+    },
+    "source": {
+      "flaky": [],
+      "added": []
+    }
+  }
+}

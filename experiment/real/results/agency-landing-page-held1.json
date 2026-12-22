@@ -1,0 +1,70 @@
+{
+  "id": "agency-landing-page-held1",
+  "kind": "control",
+  "set": "held",
+  "repo": "YousefAdel8/Agency-landing-page",
+  "base": "6aaf771acbc766d289356c870339a381be3be98f",
+  "head": "b58fdfb052e1fd4d3ed531a985c267b34abdbef9",
+  "seconds": 18,
+  "counts": {
+    "base": 1,
+    "base2": 1,
+    "head": 1
+  },
+  "located": {
+    "base": 1,
+    "head": 1
+  },
+  "renders": {
+    "base": [
+      {
+        "state": "/",
+        "elements": 24,
+        "errors": []
+      }
+    ],
+    "head": [
+      {
+        "state": "/",
+        "elements": 32,
+        "errors": []
+      }
+    ]
+  },
+  "changed": {
+    "src/App.jsx": [2, 10],
+    "src/Components/EggSection/EggSection.jsx": [
+      1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26
+    ],
+    "src/Components/EggSection/EggSection.module.css": [
+      1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26
+    ],
+    "src/Components/HeroSection/Herosection.jsx": [6]
+  },
+  "matchers": {
+    "rule-count": {
+      "flaky": [],
+      "added": []
+    },
+    "selector": {
+      "flaky": [],
+      "added": []
+    },
+    "html-hash": {
+      "flaky": [],
+      "added": []
+    },
+    "dom-similarity": {
+      "flaky": [],
+      "added": []
+    },
+    "dom-similarity-strict": {
+      "flaky": [],
+      "added": []
+    },
+    "source": {
+      "flaky": [],
+      "added": []
+    }
+  }
+}

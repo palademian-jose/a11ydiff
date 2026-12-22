@@ -1,0 +1,240 @@
+{
+  "id": "myportfolio-big2",
+  "kind": "control",
+  "set": "tuned",
+  "repo": "Mahamad-Rafi-Sogi/MyPortfolio",
+  "base": "02faea948435a6d1a86e9edd14fc31751c8c0aad",
+  "head": "d362860fef1734402bc622950c14a4a79f22cf2c",
+  "seconds": 144,
+  "counts": {
+    "base": 10,
+    "base2": 10,
+    "head": 10
+  },
+  "located": {
+    "base": 10,
+    "head": 10
+  },
+  "renders": {
+    "base": [
+      {
+        "state": "/",
+        "elements": 290,
+        "errors": []
+      }
+    ],
+    "head": [
+      {
+        "state": "/",
+        "elements": 292,
+        "errors": []
+      }
+    ]
+  },
+  "changed": {
+    "src/components/Carousel.tsx": [24, 31],
+    "src/components/Header.tsx": [
+      1, 2, 5, 6, 7, 8, 9, 10, 15, 16, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 36, 37, 38, 51, 53, 54,
+      56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81,
+      82, 83, 84, 85
+    ],
+    "src/components/Hero.tsx": [
+      12, 16, 23, 25, 26, 33, 34, 50, 53, 56, 60, 66, 69, 75, 79, 80, 81, 103, 104, 105, 106, 107, 108, 109,
+      110, 111, 115, 116, 117, 118
+    ],
+    "src/components/Projects.tsx": [
+      127, 129, 130, 132, 133, 134, 135, 136, 137, 139, 144, 145, 146, 147, 148, 149, 150, 154, 155, 156, 157,
+      158, 159, 161, 169, 172
+    ]
+  },
+  "matchers": {
+    "rule-count": {
+      "flaky": [],
+      "added": []
+    },
+    "selector": {
+      "flaky": [],
+      "added": [
+        {
+          "state": "/",
+          "rule": "link-name",
+          "selector": ".hidden.md\\:flex.gap-4 > .hover\\:text-gray-900.hover\\:scale-125.text-gray-600:nth-child(1)",
+          "src": "src/components/Header.tsx:39:13",
+          "chain": ["src/App.tsx:12:7 (Header)", "src/main.tsx:8:5 (App)"],
+          "html": "<a href=\"https://github.com/Mahamad-Rafi-Sogi\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-gray-600 hover:text-gray-900 hover:scale-125\">",
+          "onChangedLine": false
+        },
+        {
+          "state": "/",
+          "rule": "link-name",
+          "selector": ".hidden.md\\:flex.gap-4 > .hover\\:text-gray-900.hover\\:scale-125.text-gray-600:nth-child(2)",
+          "src": "src/components/Header.tsx:42:13",
+          "chain": ["src/App.tsx:12:7 (Header)", "src/main.tsx:8:5 (App)"],
+          "html": "<a href=\"https://www.linkedin.com/in/mdrafisogi/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-gray-600 hover:text-gray-900 hover:scale-125\">",
+          "onChangedLine": false
+        },
+        {
+          "state": "/",
+          "rule": "link-name",
+          "selector": ".hidden.md\\:flex.gap-4 > .hover\\:text-gray-900.hover\\:scale-125.text-gray-600:nth-child(3)",
+          "src": "src/components/Header.tsx:45:13",
+          "chain": ["src/App.tsx:12:7 (Header)", "src/main.tsx:8:5 (App)"],
+          "html": "<a href=\"https://www.instagram.com/al_buraq_whitebeast/\" class=\"text-gray-600 hover:text-gray-900 hover:scale-125\">",
+          "onChangedLine": false
+        },
+        {
+          "state": "/",
+          "rule": "link-name",
+          "selector": ".hover\\:text-gray-900.hover\\:scale-125[href$=\"MdRafiSogi\"]",
+          "src": "src/components/Header.tsx:48:13",
+          "chain": ["src/App.tsx:12:7 (Header)", "src/main.tsx:8:5 (App)"],
+          "html": "<a href=\"https://x.com/MdRafiSogi\" class=\"text-gray-600 hover:text-gray-900 hover:scale-125\">",
+          "onChangedLine": false
+        },
+        {
+          "state": "/",
+          "rule": "link-name",
+          "selector": "a[href=\"mailto:[email]\"]",
+          "src": "src/components/Header.tsx:51:13",
+          "chain": ["src/App.tsx:12:7 (Header)", "src/main.tsx:8:5 (App)"],
+          "html": "<a href=\"mailto:[email]\" class=\"text-gray-600 hover:text-gray-900 hover:scale-125\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "link-name",
+          "selector": ".hover\\:text-white.text-gray-400.hover\\:scale-125:nth-child(1)",
+          "src": "src/components/Footer.tsx:14:13",
+          "chain": ["src/App.tsx:19:7 (Footer)", "src/main.tsx:8:5 (App)"],
+          "html": "<a href=\"https://github.com/Mahamad-Rafi-Sogi\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-gray-400 hover:text-white transition-colors hover:scale-125",
+          "onChangedLine": false
+        },
+        {
+          "state": "/",
+          "rule": "link-name",
+          "selector": ".hover\\:text-white.text-gray-400.hover\\:scale-125:nth-child(2)",
+          "src": "src/components/Footer.tsx:18:13",
+          "chain": ["src/App.tsx:19:7 (Footer)", "src/main.tsx:8:5 (App)"],
+          "html": "<a href=\"https://www.linkedin.com/in/mdrafisogi/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-gray-400 hover:text-white transition-colors hover:scale-",
+          "onChangedLine": false
+        },
+        {
+          "state": "/",
+          "rule": "link-name",
+          "selector": ".hover\\:text-white.text-gray-400.hover\\:scale-125:nth-child(3)",
+          "src": "src/components/Footer.tsx:22:13",
+          "chain": ["src/App.tsx:19:7 (Footer)", "src/main.tsx:8:5 (App)"],
+          "html": "<a href=\"https://www.instagram.com/al_buraq_whitebeast/\" class=\"text-gray-400 hover:text-white transition-colors hover:scale-125\">",
+          "onChangedLine": false
+        },
+        {
+          "state": "/",
+          "rule": "link-name",
+          "selector": "a[href$=\"[email]\"]",
+          "src": "src/components/Footer.tsx:30:13",
+          "chain": ["src/App.tsx:19:7 (Footer)", "src/main.tsx:8:5 (App)"],
+          "html": "<a href=\"[email]\" class=\"text-gray-400 hover:text-white transition-colors hover:scale-125\">",
+          "onChangedLine": false
+        }
+      ]
+    },
+    "html-hash": {
+      "flaky": [],
+      "added": [
+        {
+          "state": "/",
+          "rule": "link-name",
+          "selector": ".hidden.md\\:flex.gap-4 > .hover\\:text-gray-900.hover\\:scale-125.text-gray-600:nth-child(1)",
+          "src": "src/components/Header.tsx:39:13",
+          "chain": ["src/App.tsx:12:7 (Header)", "src/main.tsx:8:5 (App)"],
+          "html": "<a href=\"https://github.com/Mahamad-Rafi-Sogi\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-gray-600 hover:text-gray-900 hover:scale-125\">",
+          "onChangedLine": false
+        },
+        {
+          "state": "/",
+          "rule": "link-name",
+          "selector": ".hidden.md\\:flex.gap-4 > .hover\\:text-gray-900.hover\\:scale-125.text-gray-600:nth-child(2)",
+          "src": "src/components/Header.tsx:42:13",
+          "chain": ["src/App.tsx:12:7 (Header)", "src/main.tsx:8:5 (App)"],
+          "html": "<a href=\"https://www.linkedin.com/in/mdrafisogi/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-gray-600 hover:text-gray-900 hover:scale-125\">",
+          "onChangedLine": false
+        },
+        {
+          "state": "/",
+          "rule": "link-name",
+          "selector": ".hidden.md\\:flex.gap-4 > .hover\\:text-gray-900.hover\\:scale-125.text-gray-600:nth-child(3)",
+          "src": "src/components/Header.tsx:45:13",
+          "chain": ["src/App.tsx:12:7 (Header)", "src/main.tsx:8:5 (App)"],
+          "html": "<a href=\"https://www.instagram.com/al_buraq_whitebeast/\" class=\"text-gray-600 hover:text-gray-900 hover:scale-125\">",
+          "onChangedLine": false
+        },
+        {
+          "state": "/",
+          "rule": "link-name",
+          "selector": ".hover\\:text-gray-900.hover\\:scale-125[href$=\"MdRafiSogi\"]",
+          "src": "src/components/Header.tsx:48:13",
+          "chain": ["src/App.tsx:12:7 (Header)", "src/main.tsx:8:5 (App)"],
+          "html": "<a href=\"https://x.com/MdRafiSogi\" class=\"text-gray-600 hover:text-gray-900 hover:scale-125\">",
+          "onChangedLine": false
+        },
+        {
+          "state": "/",
+          "rule": "link-name",
+          "selector": "a[href=\"mailto:[email]\"]",
+          "src": "src/components/Header.tsx:51:13",
+          "chain": ["src/App.tsx:12:7 (Header)", "src/main.tsx:8:5 (App)"],
+          "html": "<a href=\"mailto:[email]\" class=\"text-gray-600 hover:text-gray-900 hover:scale-125\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "link-name",
+          "selector": ".hover\\:text-white.text-gray-400.hover\\:scale-125:nth-child(1)",
+          "src": "src/components/Footer.tsx:14:13",
+          "chain": ["src/App.tsx:19:7 (Footer)", "src/main.tsx:8:5 (App)"],
+          "html": "<a href=\"https://github.com/Mahamad-Rafi-Sogi\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-gray-400 hover:text-white transition-colors hover:scale-125",
+          "onChangedLine": false
+        },
+        {
+          "state": "/",
+          "rule": "link-name",
+          "selector": ".hover\\:text-white.text-gray-400.hover\\:scale-125:nth-child(2)",
+          "src": "src/components/Footer.tsx:18:13",
+          "chain": ["src/App.tsx:19:7 (Footer)", "src/main.tsx:8:5 (App)"],
+          "html": "<a href=\"https://www.linkedin.com/in/mdrafisogi/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-gray-400 hover:text-white transition-colors hover:scale-",
+          "onChangedLine": false
+        },
+        {
+          "state": "/",
+          "rule": "link-name",
+          "selector": ".hover\\:text-white.text-gray-400.hover\\:scale-125:nth-child(3)",
+          "src": "src/components/Footer.tsx:22:13",
+          "chain": ["src/App.tsx:19:7 (Footer)", "src/main.tsx:8:5 (App)"],
+          "html": "<a href=\"https://www.instagram.com/al_buraq_whitebeast/\" class=\"text-gray-400 hover:text-white transition-colors hover:scale-125\">",
+          "onChangedLine": false
+        },
+        {
+          "state": "/",
+          "rule": "link-name",
+          "selector": "a[href$=\"[email]\"]",
+          "src": "src/components/Footer.tsx:30:13",
+          "chain": ["src/App.tsx:19:7 (Footer)", "src/main.tsx:8:5 (App)"],
+          "html": "<a href=\"[email]\" class=\"text-gray-400 hover:text-white transition-colors hover:scale-125\">",
+          "onChangedLine": false
+        }
+      ]
+    },
+    "dom-similarity": {
+      "flaky": [],
+      "added": []
+    },
+    "dom-similarity-strict": {
+      "flaky": [],
+      "added": []
+    },
+    "source": {
+      "flaky": [],
+      "added": []
+    }
+  }
+}

@@ -4,7 +4,7 @@
   "repo": "Luan2118/hospudka-pod-bousovem",
   "base": "553163d128338d0112de96e91378ad2bded877f5",
   "head": "daaee29289f1e7f07e63a1c25477ed01b1bdab12",
-  "seconds": 0,
+  "seconds": 27,
   "counts": {
     "base": 0,
     "base2": 0,
@@ -13,6 +13,22 @@
   "located": {
     "base": 0,
     "head": 1
+  },
+  "renders": {
+    "base": [
+      {
+        "state": "/",
+        "elements": 82,
+        "errors": []
+      }
+    ],
+    "head": [
+      {
+        "state": "/",
+        "elements": 82,
+        "errors": []
+      }
+    ]
   },
   "changed": {
     "src/components/Contact/Contact.tsx": [184]
@@ -29,8 +45,7 @@
           "chain": [
             "src/components/layout/Layout.tsx:123:7 (Contact)",
             "src/App.tsx:15:32 (Layout)",
-            "src/main.tsx:10:7 (App)",
-            "src/main.tsx:9:5 (BrowserRouter)"
+            "src/main.tsx:10:7 (App)"
           ],
           "html": "<iframe src=\"https://www.google.c...\" class=\"w-full   h-[250px]  ...\" loading=\"lazy\" referrerpolicy=\"strict-origin-when-c...\">",
           "onChangedLine": true
@@ -48,8 +63,7 @@
           "chain": [
             "src/components/layout/Layout.tsx:123:7 (Contact)",
             "src/App.tsx:15:32 (Layout)",
-            "src/main.tsx:10:7 (App)",
-            "src/main.tsx:9:5 (BrowserRouter)"
+            "src/main.tsx:10:7 (App)"
           ],
           "html": "<iframe src=\"https://www.google.c...\" class=\"w-full   h-[250px]  ...\" loading=\"lazy\" referrerpolicy=\"strict-origin-when-c...\">",
           "onChangedLine": true
@@ -67,8 +81,7 @@
           "chain": [
             "src/components/layout/Layout.tsx:123:7 (Contact)",
             "src/App.tsx:15:32 (Layout)",
-            "src/main.tsx:10:7 (App)",
-            "src/main.tsx:9:5 (BrowserRouter)"
+            "src/main.tsx:10:7 (App)"
           ],
           "html": "<iframe src=\"https://www.google.c...\" class=\"w-full   h-[250px]  ...\" loading=\"lazy\" referrerpolicy=\"strict-origin-when-c...\">",
           "onChangedLine": true
@@ -86,8 +99,7 @@
           "chain": [
             "src/components/layout/Layout.tsx:123:7 (Contact)",
             "src/App.tsx:15:32 (Layout)",
-            "src/main.tsx:10:7 (App)",
-            "src/main.tsx:9:5 (BrowserRouter)"
+            "src/main.tsx:10:7 (App)"
           ],
           "html": "<iframe src=\"https://www.google.c...\" class=\"w-full   h-[250px]  ...\" loading=\"lazy\" referrerpolicy=\"strict-origin-when-c...\">",
           "onChangedLine": true
@@ -105,8 +117,7 @@
           "chain": [
             "src/components/layout/Layout.tsx:123:7 (Contact)",
             "src/App.tsx:15:32 (Layout)",
-            "src/main.tsx:10:7 (App)",
-            "src/main.tsx:9:5 (BrowserRouter)"
+            "src/main.tsx:10:7 (App)"
           ],
           "html": "<iframe src=\"https://www.google.c...\" class=\"w-full   h-[250px]  ...\" loading=\"lazy\" referrerpolicy=\"strict-origin-when-c...\">",
           "onChangedLine": true
@@ -124,8 +135,7 @@
           "chain": [
             "src/components/layout/Layout.tsx:123:7 (Contact)",
             "src/App.tsx:15:32 (Layout)",
-            "src/main.tsx:10:7 (App)",
-            "src/main.tsx:9:5 (BrowserRouter)"
+            "src/main.tsx:10:7 (App)"
           ],
           "html": "<iframe src=\"https://www.google.c...\" class=\"w-full   h-[250px]  ...\" loading=\"lazy\" referrerpolicy=\"strict-origin-when-c...\">",
           "onChangedLine": true

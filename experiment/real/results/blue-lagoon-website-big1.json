@@ -1,0 +1,561 @@
+{
+  "id": "blue-lagoon-website-big1",
+  "kind": "control",
+  "set": "tuned",
+  "repo": "moncadad/blue-lagoon-website",
+  "base": "0d9e56fdb39948a9467f1c9fad65eb592e10aa27",
+  "head": "45fcfe973a20e60c9ba8fc196180ac3d8b39de0b",
+  "seconds": 27,
+  "counts": {
+    "base": 39,
+    "base2": 39,
+    "head": 40
+  },
+  "located": {
+    "base": 39,
+    "head": 40
+  },
+  "renders": {
+    "base": [
+      {
+        "state": "/",
+        "elements": 154,
+        "errors": []
+      }
+    ],
+    "head": [
+      {
+        "state": "/",
+        "elements": 155,
+        "errors": []
+      }
+    ]
+  },
+  "changed": {
+    "index.html": [5, 0, 1],
+    "src/components/About/About.tsx": [8, 9, 11, 12, 13, 14, 15, 23, 27],
+    "src/components/About/about.css": [2, 3, 6, 8, 11, 12, 14, 16, 17, 19, 23, 25, 27, 30, 31, 33, 34],
+    "src/components/Footer/Footer.tsx": [2, 3, 10, 11, 38, 39, 40, 41, 42, 43, 44],
+    "src/components/Footer/footer.css": [
+      2, 3, 4, 5, 6, 9, 10, 11, 13, 14, 15, 16, 17, 18, 19, 20, 30, 31, 35, 38, 39, 40, 41, 42, 43, 44, 45,
+      46, 47, 48, 49, 50, 51, 52
+    ],
+    "src/components/Home/Home.tsx": [6, 7, 8, 9, 10, 12],
+    "src/components/Home/home.css": [
+      2, 3, 4, 5, 6, 7, 8, 14, 16, 17, 19, 23, 24, 25, 28, 30, 31, 32, 33, 34, 35, 36, 37, 38
+    ],
+    "src/components/Locations/Locations.tsx": [7, 17, 24, 32],
+    "src/components/Locations/locations.css": [
+      2, 3, 4, 10, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 25, 26, 30
+    ],
+    "src/components/Navbar/Navbar.tsx": [6, 7, 43, 44, 45, 46, 49, 57, 59, 92],
+    "src/components/Navbar/navbar.css": [
+      2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 16, 17, 18, 19, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31,
+      32, 33, 34, 37, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52
+    ],
+    "src/components/Step1/Step1.tsx": [14, 22],
+    "src/components/Step1/step1.css": [
+      2, 3, 6, 9, 12, 13, 14, 19, 20, 23, 24, 25, 27, 28, 29, 34, 35, 37, 38, 44, 45, 46, 49, 54, 55, 58, 59,
+      60, 64, 66, 72, 73, 80
+    ],
+    "src/components/Step2/Step2.tsx": [
+      10, 23, 24, 32, 33, 34, 35, 38, 39, 40, 49, 50, 51, 52, 59, 61, 63, 64, 66, 67, 68, 69, 70, 71, 72, 73,
+      74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 89, 90, 91, 92, 98, 101, 105, 108, 109, 113, 133, 134,
+      138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149, 150, 151, 152, 153, 154, 155, 156, 157
+    ],
+    "src/components/Step2/step2.css": [
+      2, 3, 4, 6, 7, 9, 12, 13, 15, 19, 20, 21, 22, 23, 24, 30, 34, 42, 45, 47, 48, 49, 51, 54, 55, 58, 59,
+      60, 64, 66, 82, 92, 93, 97, 101, 102, 108, 109, 112, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127,
+      128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148,
+      149, 150, 151, 152, 153
+    ],
+    "src/components/Step3/Step3.tsx": [
+      59, 61, 65, 73, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 96
+    ],
+    "src/components/Step3/step3.css": [
+      2, 3, 4, 6, 7, 9, 12, 14, 15, 16, 17, 18, 19, 20, 27, 28, 29, 30, 31, 34, 35, 36, 37, 38, 39, 40, 44,
+      45, 46, 50, 51, 55, 56, 57, 58, 59, 60, 61
+    ],
+    "src/index.css": [1, 2, 5, 6, 7, 8, 9, 10, 11, 12, 14, 15, 16, 18, 19, 20, 21]
+  },
+  "matchers": {
+    "rule-count": {
+      "flaky": [],
+      "added": [
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".email-link",
+          "src": "src/components/Footer/Footer.tsx:40:15",
+          "chain": ["src/App.tsx:30:9 (Footer)", "src/main.tsx:8:5 (App)"],
+          "html": "<a href=\"mailto:[email]\" class=\"email-link  \">",
+          "onChangedLine": true
+        }
+      ]
+    },
+    "selector": {
+      "flaky": [
+        {
+          "state": "/",
+          "rule": "link-name",
+          "selector": ".card-12654 > .card-info > .select-btn[href$=\"#step3\"]",
+          "src": "src/components/Step2/Step2.tsx:75:11",
+          "chain": ["src/App.tsx:25:11 (Step2)", "src/main.tsx:8:5 (App)"],
+          "html": "<a href=\"#step3\" class=\"select-btn\">"
+        },
+        {
+          "state": "/",
+          "rule": "link-name",
+          "selector": ".card-16202 > .card-info > .select-btn[href$=\"#step3\"]",
+          "src": "src/components/Step2/Step2.tsx:75:11",
+          "chain": ["src/App.tsx:25:11 (Step2)", "src/main.tsx:8:5 (App)"],
+          "html": "<a href=\"#step3\" class=\"select-btn\">"
+        },
+        {
+          "state": "/",
+          "rule": "link-name",
+          "selector": ".card-15226 > .card-info > .select-btn[href$=\"#step3\"]",
+          "src": "src/components/Step2/Step2.tsx:75:11",
+          "chain": ["src/App.tsx:25:11 (Step2)", "src/main.tsx:8:5 (App)"],
+          "html": "<a href=\"#step3\" class=\"select-btn\">"
+        }
+      ],
+      "added": [
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".logo-text",
+          "src": "src/components/Navbar/Navbar.tsx:44:17",
+          "chain": ["src/App.tsx:21:9 (Navbar)", "src/main.tsx:8:5 (App)"],
+          "html": "<a href=\"#\" class=\"logo-text text-xl font-bold\">Blue Lagoon</a>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".navbar-link.hover\\:bg-white\\/5.py-2:nth-child(1)",
+          "src": "src/components/Navbar/Navbar.tsx:51:21",
+          "chain": ["src/App.tsx:21:9 (Navbar)", "src/main.tsx:8:5 (App)"],
+          "html": "<a href=\"#\" class=\"navbar-link  hover:bg-white/5    px-2 py-2 text-sm font-medium\">Home</a>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".title.text-center",
+          "src": "src/components/Step2/Step2.tsx:131:9",
+          "chain": ["src/App.tsx:25:11 (Step2)", "src/main.tsx:8:5 (App)"],
+          "html": "<h1 class=\"title text-center\">Step 2</h1>",
+          "onChangedLine": false
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": "#step2 > .wrapper.mx-auto.max-w-7xl > .pb-6",
+          "src": "src/components/Step2/Step2.tsx:132:9",
+          "chain": ["src/App.tsx:25:11 (Step2)", "src/main.tsx:8:5 (App)"],
+          "html": "<h2 class=\"subtitle pb-6 text-center\">Select a drink</h2>",
+          "onChangedLine": false
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": "h3",
+          "src": "src/components/Step2/Step2.tsx:134:9",
+          "chain": ["src/App.tsx:25:11 (Step2)", "src/main.tsx:8:5 (App)"],
+          "html": "<h3 class=\"text-center\">Select one of our <span class=\"category\">Bar Picked</span> drinks to see recipe below</h3>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".category",
+          "src": "src/components/Step2/Step2.tsx:135:29",
+          "chain": ["src/App.tsx:25:11 (Step2)", "src/main.tsx:8:5 (App)"],
+          "html": "<span class=\"category\">Bar Picked</span>",
+          "onChangedLine": false
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".pb-20.font-bold.title",
+          "src": "src/components/About/About.tsx:9:13",
+          "chain": ["src/App.tsx:27:11 (About)", "src/main.tsx:8:5 (App)"],
+          "html": "<h1 class=\"title pb-20 font-bold\">About Us</h1>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".md\\:max-w-140",
+          "src": "src/components/About/About.tsx:15:13",
+          "chain": ["src/App.tsx:27:11 (About)", "src/main.tsx:8:5 (App)"],
+          "html": "<p class=\"md:max-w-140 pb-4\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".logo",
+          "src": "src/components/Footer/Footer.tsx:10:13",
+          "chain": ["src/App.tsx:30:9 (Footer)", "src/main.tsx:8:5 (App)"],
+          "html": "<h1 class=\"logo  pb-4 text-4xl\">Blue Lagoon</h1>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".col-p.pb-4",
+          "src": "src/components/Footer/Footer.tsx:11:13",
+          "chain": ["src/App.tsx:30:9 (Footer)", "src/main.tsx:8:5 (App)"],
+          "html": "<p class=\"col-p pb-4 \">Cocktails from paradise that will have you feeling like you're on a never ending vacation.</p>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".col-title.pb-4",
+          "src": "src/components/Footer/Footer.tsx:17:13",
+          "chain": ["src/App.tsx:30:9 (Footer)", "src/main.tsx:8:5 (App)"],
+          "html": "<h1 class=\"col-title pb-4 \">Follow Us</h1>",
+          "onChangedLine": false
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".col-p > p",
+          "src": "src/components/Footer/Footer.tsx:39:15",
+          "chain": ["src/App.tsx:30:9 (Footer)", "src/main.tsx:8:5 (App)"],
+          "html": "<p>We appreciate your feedback</p>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "link-name",
+          "selector": ".card-11242 > .card-info > .select-btn[href$=\"#step3\"]",
+          "src": "src/components/Step2/Step2.tsx:114:11",
+          "chain": ["src/App.tsx:25:11 (Step2)", "src/main.tsx:8:5 (App)"],
+          "html": "<a href=\"#step3\" class=\"select-btn\">",
+          "onChangedLine": false
+        },
+        {
+          "state": "/",
+          "rule": "link-name",
+          "selector": ".card-14372 > .card-info > .select-btn[href$=\"#step3\"]",
+          "src": "src/components/Step2/Step2.tsx:114:11",
+          "chain": ["src/App.tsx:25:11 (Step2)", "src/main.tsx:8:5 (App)"],
+          "html": "<a href=\"#step3\" class=\"select-btn\">",
+          "onChangedLine": false
+        },
+        {
+          "state": "/",
+          "rule": "link-name",
+          "selector": ".card-17210 > .card-info > .select-btn[href$=\"#step3\"]",
+          "src": "src/components/Step2/Step2.tsx:114:11",
+          "chain": ["src/App.tsx:25:11 (Step2)", "src/main.tsx:8:5 (App)"],
+          "html": "<a href=\"#step3\" class=\"select-btn\">",
+          "onChangedLine": false
+        }
+      ]
+    },
+    "html-hash": {
+      "flaky": [],
+      "added": [
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".logo-text",
+          "src": "src/components/Navbar/Navbar.tsx:44:17",
+          "chain": ["src/App.tsx:21:9 (Navbar)", "src/main.tsx:8:5 (App)"],
+          "html": "<a href=\"#\" class=\"logo-text text-xl font-bold\">Blue Lagoon</a>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".navbar-link.hover\\:bg-white\\/5.py-2:nth-child(1)",
+          "src": "src/components/Navbar/Navbar.tsx:51:21",
+          "chain": ["src/App.tsx:21:9 (Navbar)", "src/main.tsx:8:5 (App)"],
+          "html": "<a href=\"#\" class=\"navbar-link  hover:bg-white/5    px-2 py-2 text-sm font-medium\">Home</a>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": "a[href$=\"#about\"]",
+          "src": "src/components/Navbar/Navbar.tsx:51:21",
+          "chain": ["src/App.tsx:21:9 (Navbar)", "src/main.tsx:8:5 (App)"],
+          "html": "<a href=\"#about\" class=\"navbar-link  hover:bg-white/5    px-2 py-2 text-sm font-medium\">About</a>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": "a[href$=\"#locations\"]",
+          "src": "src/components/Navbar/Navbar.tsx:51:21",
+          "chain": ["src/App.tsx:21:9 (Navbar)", "src/main.tsx:8:5 (App)"],
+          "html": "<a href=\"#locations\" class=\"navbar-link  hover:bg-white/5    px-2 py-2 text-sm font-medium\">Locations</a>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".cta-button",
+          "src": "src/components/Home/Home.tsx:12:11",
+          "chain": ["src/App.tsx:23:11 (Home)", "src/main.tsx:8:5 (App)"],
+          "html": "<button class=\"cta-button mt-4 rounded-full  px-9 py-4 uppercase text-white\">Explore Cocktails</button>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".title.text-center",
+          "src": "src/components/Step2/Step2.tsx:131:9",
+          "chain": ["src/App.tsx:25:11 (Step2)", "src/main.tsx:8:5 (App)"],
+          "html": "<h1 class=\"title text-center\">Step 2</h1>",
+          "onChangedLine": false
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": "#step2 > .wrapper.mx-auto.max-w-7xl > .pb-6",
+          "src": "src/components/Step2/Step2.tsx:132:9",
+          "chain": ["src/App.tsx:25:11 (Step2)", "src/main.tsx:8:5 (App)"],
+          "html": "<h2 class=\"subtitle pb-6 text-center\">Select a drink</h2>",
+          "onChangedLine": false
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": "h3",
+          "src": "src/components/Step2/Step2.tsx:134:9",
+          "chain": ["src/App.tsx:25:11 (Step2)", "src/main.tsx:8:5 (App)"],
+          "html": "<h3 class=\"text-center\">Select one of our <span class=\"category\">Bar Picked</span> drinks to see recipe below</h3>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".category",
+          "src": "src/components/Step2/Step2.tsx:135:29",
+          "chain": ["src/App.tsx:25:11 (Step2)", "src/main.tsx:8:5 (App)"],
+          "html": "<span class=\"category\">Bar Picked</span>",
+          "onChangedLine": false
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".pb-20.font-bold.title",
+          "src": "src/components/About/About.tsx:9:13",
+          "chain": ["src/App.tsx:27:11 (About)", "src/main.tsx:8:5 (App)"],
+          "html": "<h1 class=\"title pb-20 font-bold\">About Us</h1>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": "i",
+          "src": "src/components/About/About.tsx:11:13",
+          "chain": ["src/App.tsx:27:11 (About)", "src/main.tsx:8:5 (App)"],
+          "html": "<i class=\"subtitle block pb-4 font-bold\"> Owner of Blue Lagoon</i>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".wrapper.mx-auto.max-w-7xl > .pb-20.title",
+          "src": "src/components/Locations/Locations.tsx:7:9",
+          "chain": ["src/App.tsx:28:11 (Locations)", "src/main.tsx:8:5 (App)"],
+          "html": "<h1 class=\"title pb-20 \">Locations</h1>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".logo",
+          "src": "src/components/Footer/Footer.tsx:10:13",
+          "chain": ["src/App.tsx:30:9 (Footer)", "src/main.tsx:8:5 (App)"],
+          "html": "<h1 class=\"logo  pb-4 text-4xl\">Blue Lagoon</h1>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".col-p.pb-4",
+          "src": "src/components/Footer/Footer.tsx:11:13",
+          "chain": ["src/App.tsx:30:9 (Footer)", "src/main.tsx:8:5 (App)"],
+          "html": "<p class=\"col-p pb-4 \">Cocktails from paradise that will have you feeling like you're on a never ending vacation.</p>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".col-title.pb-2",
+          "src": "src/components/Footer/Footer.tsx:37:13",
+          "chain": ["src/App.tsx:30:9 (Footer)", "src/main.tsx:8:5 (App)"],
+          "html": "<h1 class=\"col-title pb-2  \">Contact Us</h1>",
+          "onChangedLine": false
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".col-p > p",
+          "src": "src/components/Footer/Footer.tsx:39:15",
+          "chain": ["src/App.tsx:30:9 (Footer)", "src/main.tsx:8:5 (App)"],
+          "html": "<p>We appreciate your feedback</p>",
+          "onChangedLine": true
+        }
+      ]
+    },
+    "dom-similarity": {
+      "flaky": [],
+      "added": [
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".logo-text",
+          "src": "src/components/Navbar/Navbar.tsx:44:17",
+          "chain": ["src/App.tsx:21:9 (Navbar)", "src/main.tsx:8:5 (App)"],
+          "html": "<a href=\"#\" class=\"logo-text text-xl font-bold\">Blue Lagoon</a>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": "h3",
+          "src": "src/components/Step2/Step2.tsx:134:9",
+          "chain": ["src/App.tsx:25:11 (Step2)", "src/main.tsx:8:5 (App)"],
+          "html": "<h3 class=\"text-center\">Select one of our <span class=\"category\">Bar Picked</span> drinks to see recipe below</h3>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".category",
+          "src": "src/components/Step2/Step2.tsx:135:29",
+          "chain": ["src/App.tsx:25:11 (Step2)", "src/main.tsx:8:5 (App)"],
+          "html": "<span class=\"category\">Bar Picked</span>",
+          "onChangedLine": false
+        }
+      ]
+    },
+    "dom-similarity-strict": {
+      "flaky": [],
+      "added": [
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".logo-text",
+          "src": "src/components/Navbar/Navbar.tsx:44:17",
+          "chain": ["src/App.tsx:21:9 (Navbar)", "src/main.tsx:8:5 (App)"],
+          "html": "<a href=\"#\" class=\"logo-text text-xl font-bold\">Blue Lagoon</a>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".title.text-center",
+          "src": "src/components/Step2/Step2.tsx:131:9",
+          "chain": ["src/App.tsx:25:11 (Step2)", "src/main.tsx:8:5 (App)"],
+          "html": "<h1 class=\"title text-center\">Step 2</h1>",
+          "onChangedLine": false
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": "#step2 > .wrapper.mx-auto.max-w-7xl > .pb-6",
+          "src": "src/components/Step2/Step2.tsx:132:9",
+          "chain": ["src/App.tsx:25:11 (Step2)", "src/main.tsx:8:5 (App)"],
+          "html": "<h2 class=\"subtitle pb-6 text-center\">Select a drink</h2>",
+          "onChangedLine": false
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": "h3",
+          "src": "src/components/Step2/Step2.tsx:134:9",
+          "chain": ["src/App.tsx:25:11 (Step2)", "src/main.tsx:8:5 (App)"],
+          "html": "<h3 class=\"text-center\">Select one of our <span class=\"category\">Bar Picked</span> drinks to see recipe below</h3>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".category",
+          "src": "src/components/Step2/Step2.tsx:135:29",
+          "chain": ["src/App.tsx:25:11 (Step2)", "src/main.tsx:8:5 (App)"],
+          "html": "<span class=\"category\">Bar Picked</span>",
+          "onChangedLine": false
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".logo",
+          "src": "src/components/Footer/Footer.tsx:10:13",
+          "chain": ["src/App.tsx:30:9 (Footer)", "src/main.tsx:8:5 (App)"],
+          "html": "<h1 class=\"logo  pb-4 text-4xl\">Blue Lagoon</h1>",
+          "onChangedLine": true
+        }
+      ]
+    },
+    "source": {
+      "flaky": [],
+      "added": [
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".logo-text",
+          "src": "src/components/Navbar/Navbar.tsx:44:17",
+          "chain": ["src/App.tsx:21:9 (Navbar)", "src/main.tsx:8:5 (App)"],
+          "html": "<a href=\"#\" class=\"logo-text text-xl font-bold\">Blue Lagoon</a>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".title.text-center",
+          "src": "src/components/Step2/Step2.tsx:131:9",
+          "chain": ["src/App.tsx:25:11 (Step2)", "src/main.tsx:8:5 (App)"],
+          "html": "<h1 class=\"title text-center\">Step 2</h1>",
+          "onChangedLine": false
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": "#step2 > .wrapper.mx-auto.max-w-7xl > .pb-6",
+          "src": "src/components/Step2/Step2.tsx:132:9",
+          "chain": ["src/App.tsx:25:11 (Step2)", "src/main.tsx:8:5 (App)"],
+          "html": "<h2 class=\"subtitle pb-6 text-center\">Select a drink</h2>",
+          "onChangedLine": false
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": "h3",
+          "src": "src/components/Step2/Step2.tsx:134:9",
+          "chain": ["src/App.tsx:25:11 (Step2)", "src/main.tsx:8:5 (App)"],
+          "html": "<h3 class=\"text-center\">Select one of our <span class=\"category\">Bar Picked</span> drinks to see recipe below</h3>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".category",
+          "src": "src/components/Step2/Step2.tsx:135:29",
+          "chain": ["src/App.tsx:25:11 (Step2)", "src/main.tsx:8:5 (App)"],
+          "html": "<span class=\"category\">Bar Picked</span>",
+          "onChangedLine": false
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".logo",
+          "src": "src/components/Footer/Footer.tsx:10:13",
+          "chain": ["src/App.tsx:30:9 (Footer)", "src/main.tsx:8:5 (App)"],
+          "html": "<h1 class=\"logo  pb-4 text-4xl\">Blue Lagoon</h1>",
+          "onChangedLine": true
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "id": "capitec-spending-dashboa-held2",
+  "kind": "control",
+  "set": "held",
+  "repo": "Kulanin/capitec-spending-dashboard",
+  "base": "2ad4946ff1b221714409bc76b228e84516b58bef",
+  "head": "9153b84083c559bd84920a3a34a5b84947d85a27",
+  "seconds": 30,
+  "counts": {
+    "base": 54,
+    "base2": 54,
+    "head": 54
+  },
+  "located": {
+    "base": 54,
+    "head": 54
+  },
+  "renders": {
+    "base": [
+      {
+        "state": "/",
+        "elements": 285,
+        "errors": []
+      },
+      {
+        "state": "/dashboard",
+        "elements": 285,
+        "errors": []
+      }
+    ],
+    "head": [
+      {
+        "state": "/",
+        "elements": 285,
+        "errors": []
+      },
+      {
+        "state": "/dashboard",
+        "elements": 285,
+        "errors": []
+      }
+    ]
+  },
+  "changed": {
+    "src/components/DashboardMetricsRow.tsx": [15, 16, 17, 23, 24, 30, 42, 49, 54, 55, 62, 63],
+    "src/components/DateRangeFilterContainer.tsx": [19],
+    "src/components/dashboard/TrendsWidget.tsx": [29],
+    "src/components/transactions/CategoryChartWidget.tsx": [32, 33, 34, 35, 36, 37, 38],
+    "src/components/transactions/TransactionsWidget.tsx": [33]
+  },
+  "matchers": {
+    "rule-count": {
+      "flaky": [],
+      "added": []
+    },
+    "selector": {
+      "flaky": [],
+      "added": []
+    },
+    "html-hash": {
+      "flaky": [],
+      "added": []
+    },
+    "dom-similarity": {
+      "flaky": [],
+      "added": []
+    },
+    "dom-similarity-strict": {
+      "flaky": [],
+      "added": []
+    },
+    "source": {
+      "flaky": [],
+      "added": []
+    }
+  }
+}

@@ -1,0 +1,557 @@
+{
+  "id": "capitec-spending-dashboa-big2",
+  "kind": "control",
+  "set": "tuned",
+  "repo": "Kulanin/capitec-spending-dashboard",
+  "base": "9f5793ab0568c1852c3eabd85b11f920e72e47b6",
+  "head": "8c720ec2dbfd38af54554de1e4a5a615e2ec000e",
+  "seconds": 30,
+  "counts": {
+    "base": 130,
+    "base2": 130,
+    "head": 130
+  },
+  "located": {
+    "base": 130,
+    "head": 130
+  },
+  "renders": {
+    "base": [
+      {
+        "state": "/",
+        "elements": 482,
+        "errors": []
+      },
+      {
+        "state": "/dashboard",
+        "elements": 482,
+        "errors": []
+      }
+    ],
+    "head": [
+      {
+        "state": "/",
+        "elements": 482,
+        "errors": []
+      },
+      {
+        "state": "/dashboard",
+        "elements": 482,
+        "errors": []
+      }
+    ]
+  },
+  "changed": {
+    "src/components/dashboard/DashboardMetricsRow.tsx": [15, 16, 23, 24, 30, 49, 68, 69],
+    "src/components/dashboard/GoalsWidget.tsx": [2, 15, 16, 17, 18, 19, 20, 21, 22],
+    "src/components/dashboard/MetricsWidget.tsx": [4, 37, 38, 40, 41, 42, 43, 44],
+    "src/components/dashboard/TrendsWidget.tsx": [5, 31, 32, 33, 34, 35, 0, 1],
+    "src/components/filters/DateRangeFilterContainer.tsx": [4, 22, 23, 24, 25, 26],
+    "src/components/pages/DashboardPage.tsx": [
+      14, 31, 32, 42, 43, 44, 52, 53, 54, 55, 56, 57, 60, 61, 62, 63, 64, 65, 68, 69, 70, 71, 72, 73, 76, 77,
+      78, 79, 80, 81, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93
+    ],
+    "src/components/transactions/CategoryChartWidget.tsx": [4, 41, 42, 43, 44, 45],
+    "src/components/transactions/TransactionsWidget.tsx": [5, 36, 37, 38, 39, 40],
+    "src/components/ui/ErrorBoundary.tsx": [
+      1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28,
+      29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52
+    ],
+    "src/components/ui/WidgetError.tsx": [
+      1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28,
+      29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52
+    ],
+    "src/components/ui/WidgetErrorBoundary.tsx": [
+      1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24
+    ]
+  },
+  "matchers": {
+    "rule-count": {
+      "flaky": [],
+      "added": []
+    },
+    "selector": {
+      "flaky": [
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".md\\:block > .gap-3.items-center.flex > .sm\\:flex.hidden.text-right > .text-green-600.uppercase.tracking-wider",
+          "src": "src/components/layout/UserProfileWidget.tsx:15:9",
+          "chain": [
+            "src/components/pages/DashboardPage.tsx:45:11 (UserProfileWidget)",
+            "src/App.tsx:20:45 (DashboardPage)",
+            "src/main.tsx:28:7 (App)"
+          ],
+          "html": "<span class=\"text-[10px] text-green-600 font-bold uppercase tracking-wider\">Online Secure</span>"
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": "dl:nth-child(2) > dd > .gap-2.min-w-0.items-center > .shrink-0.whitespace-nowrap[aria-hidden=\"true\"] > .bg-red-50.text-red-600.border-red-200",
+          "src": "src/components/dashboard/DashboardMetricsRow.tsx:34:11",
+          "chain": [
+            "src/components/dashboard/MetricsWidget.tsx:54:10 (DashboardMetricsRow)",
+            "src/components/pages/DashboardPage.tsx:50:9 (MetricsWidget)",
+            "src/App.tsx:20:45 (DashboardPage)",
+            "src/main.tsx:28:7 (App)"
+          ],
+          "html": "<span class=\"text-xs font-semibold px-2 py-0.5 rounded-full border bg-red-50 text-red-600 border-red-200\">↑ +3.1%</span>"
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": "dl:nth-child(3) > dd > .gap-2.min-w-0.items-center > .shrink-0.whitespace-nowrap[aria-hidden=\"true\"] > .bg-red-50.text-red-600.border-red-200",
+          "src": "src/components/dashboard/DashboardMetricsRow.tsx:53:11",
+          "chain": [
+            "src/components/dashboard/MetricsWidget.tsx:54:10 (DashboardMetricsRow)",
+            "src/components/pages/DashboardPage.tsx:50:9 (MetricsWidget)",
+            "src/App.tsx:20:45 (DashboardPage)",
+            "src/main.tsx:28:7 (App)"
+          ],
+          "html": "<span class=\"text-xs font-semibold px-2 py-0.5 rounded-full bg-gray-50 text-gray-600 border border-gray-200 bg-red-50 text-red-600 border-red-200\">↑ +6.5%</span"
+        }
+      ],
+      "added": [
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".md\\:block > .gap-3.items-center.flex > .sm\\:flex.hidden.text-right > .text-green-600.uppercase.tracking-wider",
+          "src": "src/components/layout/UserProfileWidget.tsx:15:9",
+          "chain": [
+            "src/components/pages/DashboardPage.tsx:47:11 (UserProfileWidget)",
+            "src/App.tsx:20:45 (DashboardPage)",
+            "src/main.tsx:28:7 (App)"
+          ],
+          "html": "<span class=\"text-[10px] text-green-600 font-bold uppercase tracking-wider\">Online Secure</span>",
+          "onChangedLine": false
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": "dl:nth-child(2) > dd > .gap-2.min-w-0.items-center > .shrink-0.whitespace-nowrap[aria-hidden=\"true\"] > .bg-red-50.text-red-600.border-red-200",
+          "src": "src/components/dashboard/DashboardMetricsRow.tsx:34:11",
+          "chain": [
+            "src/components/dashboard/MetricsWidget.tsx:48:10 (DashboardMetricsRow)",
+            "src/components/pages/DashboardPage.tsx:56:11 (MetricsWidget)",
+            "src/App.tsx:20:45 (DashboardPage)",
+            "src/main.tsx:28:7 (App)"
+          ],
+          "html": "<span class=\"text-xs font-semibold px-2 py-0.5 rounded-full border bg-red-50 text-red-600 border-red-200\">↑ +12%</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": "dl:nth-child(3) > dd > .gap-2.min-w-0.items-center > .shrink-0.whitespace-nowrap[aria-hidden=\"true\"] > .bg-red-50.text-red-600.border-red-200",
+          "src": "src/components/dashboard/DashboardMetricsRow.tsx:53:11",
+          "chain": [
+            "src/components/dashboard/MetricsWidget.tsx:48:10 (DashboardMetricsRow)",
+            "src/components/pages/DashboardPage.tsx:56:11 (MetricsWidget)",
+            "src/App.tsx:20:45 (DashboardPage)",
+            "src/main.tsx:28:7 (App)"
+          ],
+          "html": "<span class=\"text-xs font-semibold px-2 py-0.5 rounded-full bg-gray-50 text-gray-600 border border-gray-200 bg-red-50 text-red-600 border-red-200\">↑ +11.5%</spa",
+          "onChangedLine": true
+        },
+        {
+          "state": "/dashboard",
+          "rule": "color-contrast",
+          "selector": ".bg-red-50",
+          "src": "src/components/dashboard/DashboardMetricsRow.tsx:34:11",
+          "chain": [
+            "src/components/dashboard/MetricsWidget.tsx:48:10 (DashboardMetricsRow)",
+            "src/components/pages/DashboardPage.tsx:56:11 (MetricsWidget)",
+            "src/App.tsx:20:45 (DashboardPage)",
+            "src/main.tsx:28:7 (App)"
+          ],
+          "html": "<span class=\"text-xs font-semibold px-2 py-0.5 rounded-full border bg-red-50 text-red-600 border-red-200\">↑ +1.9%</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/dashboard",
+          "rule": "color-contrast",
+          "selector": ".bg-green-50",
+          "src": "src/components/dashboard/DashboardMetricsRow.tsx:53:11",
+          "chain": [
+            "src/components/dashboard/MetricsWidget.tsx:48:10 (DashboardMetricsRow)",
+            "src/components/pages/DashboardPage.tsx:56:11 (MetricsWidget)",
+            "src/App.tsx:20:45 (DashboardPage)",
+            "src/main.tsx:28:7 (App)"
+          ],
+          "html": "<span class=\"text-xs font-semibold px-2 py-0.5 rounded-full bg-gray-50 text-gray-600 border border-gray-200 bg-green-50 text-green-600 border-green-200\">↓ 0%</s",
+          "onChangedLine": true
+        }
+      ]
+    },
+    "html-hash": {
+      "flaky": [
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".md\\:block > .gap-3.items-center.flex > .sm\\:flex.hidden.text-right > .text-green-600.uppercase.tracking-wider",
+          "src": "src/components/layout/UserProfileWidget.tsx:15:9",
+          "chain": [
+            "src/components/pages/DashboardPage.tsx:45:11 (UserProfileWidget)",
+            "src/App.tsx:20:45 (DashboardPage)",
+            "src/main.tsx:28:7 (App)"
+          ],
+          "html": "<span class=\"text-[10px] text-green-600 font-bold uppercase tracking-wider\">Online Secure</span>"
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": "dl:nth-child(2) > dd > .gap-2.min-w-0.items-center > .shrink-0.whitespace-nowrap[aria-hidden=\"true\"] > .bg-red-50.text-red-600.border-red-200",
+          "src": "src/components/dashboard/DashboardMetricsRow.tsx:34:11",
+          "chain": [
+            "src/components/dashboard/MetricsWidget.tsx:54:10 (DashboardMetricsRow)",
+            "src/components/pages/DashboardPage.tsx:50:9 (MetricsWidget)",
+            "src/App.tsx:20:45 (DashboardPage)",
+            "src/main.tsx:28:7 (App)"
+          ],
+          "html": "<span class=\"text-xs font-semibold px-2 py-0.5 rounded-full border bg-red-50 text-red-600 border-red-200\">↑ +3.1%</span>"
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": "dl:nth-child(3) > dd > .gap-2.min-w-0.items-center > .shrink-0.whitespace-nowrap[aria-hidden=\"true\"] > .bg-red-50.text-red-600.border-red-200",
+          "src": "src/components/dashboard/DashboardMetricsRow.tsx:53:11",
+          "chain": [
+            "src/components/dashboard/MetricsWidget.tsx:54:10 (DashboardMetricsRow)",
+            "src/components/pages/DashboardPage.tsx:50:9 (MetricsWidget)",
+            "src/App.tsx:20:45 (DashboardPage)",
+            "src/main.tsx:28:7 (App)"
+          ],
+          "html": "<span class=\"text-xs font-semibold px-2 py-0.5 rounded-full bg-gray-50 text-gray-600 border border-gray-200 bg-red-50 text-red-600 border-red-200\">↑ +6.5%</span"
+        }
+      ],
+      "added": [
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".md\\:block > .gap-3.items-center.flex > .sm\\:flex.hidden.text-right > .text-green-600.uppercase.tracking-wider",
+          "src": "src/components/layout/UserProfileWidget.tsx:15:9",
+          "chain": [
+            "src/components/pages/DashboardPage.tsx:47:11 (UserProfileWidget)",
+            "src/App.tsx:20:45 (DashboardPage)",
+            "src/main.tsx:28:7 (App)"
+          ],
+          "html": "<span class=\"text-[10px] text-green-600 font-bold uppercase tracking-wider\">Online Secure</span>",
+          "onChangedLine": false
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": "dl:nth-child(2) > dd > .gap-2.min-w-0.items-center > .shrink-0.whitespace-nowrap[aria-hidden=\"true\"] > .bg-red-50.text-red-600.border-red-200",
+          "src": "src/components/dashboard/DashboardMetricsRow.tsx:34:11",
+          "chain": [
+            "src/components/dashboard/MetricsWidget.tsx:48:10 (DashboardMetricsRow)",
+            "src/components/pages/DashboardPage.tsx:56:11 (MetricsWidget)",
+            "src/App.tsx:20:45 (DashboardPage)",
+            "src/main.tsx:28:7 (App)"
+          ],
+          "html": "<span class=\"text-xs font-semibold px-2 py-0.5 rounded-full border bg-red-50 text-red-600 border-red-200\">↑ +12%</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": "dl:nth-child(3) > dd > .gap-2.min-w-0.items-center > .shrink-0.whitespace-nowrap[aria-hidden=\"true\"] > .bg-red-50.text-red-600.border-red-200",
+          "src": "src/components/dashboard/DashboardMetricsRow.tsx:53:11",
+          "chain": [
+            "src/components/dashboard/MetricsWidget.tsx:48:10 (DashboardMetricsRow)",
+            "src/components/pages/DashboardPage.tsx:56:11 (MetricsWidget)",
+            "src/App.tsx:20:45 (DashboardPage)",
+            "src/main.tsx:28:7 (App)"
+          ],
+          "html": "<span class=\"text-xs font-semibold px-2 py-0.5 rounded-full bg-gray-50 text-gray-600 border border-gray-200 bg-red-50 text-red-600 border-red-200\">↑ +11.5%</spa",
+          "onChangedLine": true
+        },
+        {
+          "state": "/dashboard",
+          "rule": "color-contrast",
+          "selector": ".bg-red-50",
+          "src": "src/components/dashboard/DashboardMetricsRow.tsx:34:11",
+          "chain": [
+            "src/components/dashboard/MetricsWidget.tsx:48:10 (DashboardMetricsRow)",
+            "src/components/pages/DashboardPage.tsx:56:11 (MetricsWidget)",
+            "src/App.tsx:20:45 (DashboardPage)",
+            "src/main.tsx:28:7 (App)"
+          ],
+          "html": "<span class=\"text-xs font-semibold px-2 py-0.5 rounded-full border bg-red-50 text-red-600 border-red-200\">↑ +1.9%</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/dashboard",
+          "rule": "color-contrast",
+          "selector": ".bg-green-50",
+          "src": "src/components/dashboard/DashboardMetricsRow.tsx:53:11",
+          "chain": [
+            "src/components/dashboard/MetricsWidget.tsx:48:10 (DashboardMetricsRow)",
+            "src/components/pages/DashboardPage.tsx:56:11 (MetricsWidget)",
+            "src/App.tsx:20:45 (DashboardPage)",
+            "src/main.tsx:28:7 (App)"
+          ],
+          "html": "<span class=\"text-xs font-semibold px-2 py-0.5 rounded-full bg-gray-50 text-gray-600 border border-gray-200 bg-green-50 text-green-600 border-green-200\">↓ 0%</s",
+          "onChangedLine": true
+        }
+      ]
+    },
+    "dom-similarity": {
+      "flaky": [],
+      "added": []
+    },
+    "dom-similarity-strict": {
+      "flaky": [
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": "dl:nth-child(2) > dd > .gap-2.min-w-0.items-center > .shrink-0.whitespace-nowrap[aria-hidden=\"true\"] > .bg-red-50.text-red-600.border-red-200",
+          "src": "src/components/dashboard/DashboardMetricsRow.tsx:34:11",
+          "chain": [
+            "src/components/dashboard/MetricsWidget.tsx:54:10 (DashboardMetricsRow)",
+            "src/components/pages/DashboardPage.tsx:50:9 (MetricsWidget)",
+            "src/App.tsx:20:45 (DashboardPage)",
+            "src/main.tsx:28:7 (App)"
+          ],
+          "html": "<span class=\"text-xs font-semibold px-2 py-0.5 rounded-full border bg-red-50 text-red-600 border-red-200\">↑ +3.1%</span>"
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".hover\\:bg-slate-50\\/80:nth-child(1) > .px-4:nth-child(2) > .inline-flex.py-0\\.5.px-2",
+          "src": "src/components/transactions/TransactionTable.tsx:167:19",
+          "chain": [
+            "src/components/transactions/TransactionsWidget.tsx:50:5 (TransactionTable)",
+            "src/components/pages/DashboardPage.tsx:62:9 (TransactionsWidget)",
+            "src/App.tsx:20:45 (DashboardPage)",
+            "src/main.tsx:28:7 (App)"
+          ],
+          "html": "<span class=\"inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full text-xs font-semibold\" style=\"background-color: rgba(78, 205, 196, 0.082); color: rgb(78,"
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".hover\\:bg-slate-50\\/80:nth-child(15) > .px-4:nth-child(2) > .inline-flex.py-0\\.5.px-2",
+          "src": "src/components/transactions/TransactionTable.tsx:167:19",
+          "chain": [
+            "src/components/transactions/TransactionsWidget.tsx:50:5 (TransactionTable)",
+            "src/components/pages/DashboardPage.tsx:62:9 (TransactionsWidget)",
+            "src/App.tsx:20:45 (DashboardPage)",
+            "src/main.tsx:28:7 (App)"
+          ],
+          "html": "<span class=\"inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full text-xs font-semibold\" style=\"background-color: rgba(255, 107, 107, 0.082); color: rgb(25"
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".hover\\:bg-slate-50\\/80:nth-child(17) > .px-4:nth-child(2) > .inline-flex.py-0\\.5.px-2",
+          "src": "src/components/transactions/TransactionTable.tsx:167:19",
+          "chain": [
+            "src/components/transactions/TransactionsWidget.tsx:50:5 (TransactionTable)",
+            "src/components/pages/DashboardPage.tsx:62:9 (TransactionsWidget)",
+            "src/App.tsx:20:45 (DashboardPage)",
+            "src/main.tsx:28:7 (App)"
+          ],
+          "html": "<span class=\"inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full text-xs font-semibold\" style=\"background-color: rgba(78, 205, 196, 0.082); color: rgb(78,"
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".hover\\:bg-slate-50\\/80:nth-child(19) > .px-4:nth-child(2) > .inline-flex.py-0\\.5.px-2",
+          "src": "src/components/transactions/TransactionTable.tsx:167:19",
+          "chain": [
+            "src/components/transactions/TransactionsWidget.tsx:50:5 (TransactionTable)",
+            "src/components/pages/DashboardPage.tsx:62:9 (TransactionsWidget)",
+            "src/App.tsx:20:45 (DashboardPage)",
+            "src/main.tsx:28:7 (App)"
+          ],
+          "html": "<span class=\"inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full text-xs font-semibold\" style=\"background-color: rgba(78, 205, 196, 0.082); color: rgb(78,"
+        },
+        {
+          "state": "/dashboard",
+          "rule": "color-contrast",
+          "selector": ".hover\\:bg-slate-50\\/80:nth-child(1) > .px-4:nth-child(2) > .inline-flex.py-0\\.5.px-2",
+          "src": "src/components/transactions/TransactionTable.tsx:167:19",
+          "chain": [
+            "src/components/transactions/TransactionsWidget.tsx:50:5 (TransactionTable)",
+            "src/components/pages/DashboardPage.tsx:62:9 (TransactionsWidget)",
+            "src/App.tsx:20:45 (DashboardPage)",
+            "src/main.tsx:28:7 (App)"
+          ],
+          "html": "<span class=\"inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full text-xs font-semibold\" style=\"background-color: rgba(255, 107, 107, 0.082); color: rgb(25"
+        },
+        {
+          "state": "/dashboard",
+          "rule": "color-contrast",
+          "selector": ".hover\\:bg-slate-50\\/80:nth-child(3) > .px-4:nth-child(2) > .inline-flex.py-0\\.5.px-2",
+          "src": "src/components/transactions/TransactionTable.tsx:167:19",
+          "chain": [
+            "src/components/transactions/TransactionsWidget.tsx:50:5 (TransactionTable)",
+            "src/components/pages/DashboardPage.tsx:62:9 (TransactionsWidget)",
+            "src/App.tsx:20:45 (DashboardPage)",
+            "src/main.tsx:28:7 (App)"
+          ],
+          "html": "<span class=\"inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full text-xs font-semibold\" style=\"background-color: rgba(78, 205, 196, 0.082); color: rgb(78,"
+        },
+        {
+          "state": "/dashboard",
+          "rule": "color-contrast",
+          "selector": ".hover\\:bg-slate-50\\/80:nth-child(5) > .px-4:nth-child(2) > .inline-flex.py-0\\.5.px-2",
+          "src": "src/components/transactions/TransactionTable.tsx:167:19",
+          "chain": [
+            "src/components/transactions/TransactionsWidget.tsx:50:5 (TransactionTable)",
+            "src/components/pages/DashboardPage.tsx:62:9 (TransactionsWidget)",
+            "src/App.tsx:20:45 (DashboardPage)",
+            "src/main.tsx:28:7 (App)"
+          ],
+          "html": "<span class=\"inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full text-xs font-semibold\" style=\"background-color: rgba(255, 107, 107, 0.082); color: rgb(25"
+        },
+        {
+          "state": "/dashboard",
+          "rule": "color-contrast",
+          "selector": ".hover\\:bg-slate-50\\/80:nth-child(7) > .px-4:nth-child(2) > .inline-flex.py-0\\.5.px-2",
+          "src": "src/components/transactions/TransactionTable.tsx:167:19",
+          "chain": [
+            "src/components/transactions/TransactionsWidget.tsx:50:5 (TransactionTable)",
+            "src/components/pages/DashboardPage.tsx:62:9 (TransactionsWidget)",
+            "src/App.tsx:20:45 (DashboardPage)",
+            "src/main.tsx:28:7 (App)"
+          ],
+          "html": "<span class=\"inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full text-xs font-semibold\" style=\"background-color: rgba(255, 107, 107, 0.082); color: rgb(25"
+        }
+      ],
+      "added": [
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": "dl:nth-child(2) > dd > .gap-2.min-w-0.items-center > .shrink-0.whitespace-nowrap[aria-hidden=\"true\"] > .bg-red-50.text-red-600.border-red-200",
+          "src": "src/components/dashboard/DashboardMetricsRow.tsx:34:11",
+          "chain": [
+            "src/components/dashboard/MetricsWidget.tsx:48:10 (DashboardMetricsRow)",
+            "src/components/pages/DashboardPage.tsx:56:11 (MetricsWidget)",
+            "src/App.tsx:20:45 (DashboardPage)",
+            "src/main.tsx:28:7 (App)"
+          ],
+          "html": "<span class=\"text-xs font-semibold px-2 py-0.5 rounded-full border bg-red-50 text-red-600 border-red-200\">↑ +12%</span>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".hover\\:bg-slate-50\\/80:nth-child(1) > .px-4:nth-child(2) > .inline-flex.py-0\\.5.px-2",
+          "src": "src/components/transactions/TransactionTable.tsx:167:19",
+          "chain": [
+            "src/components/transactions/TransactionsWidget.tsx:45:5 (TransactionTable)",
+            "src/components/pages/DashboardPage.tsx:88:11 (TransactionsWidget)",
+            "src/App.tsx:20:45 (DashboardPage)",
+            "src/main.tsx:28:7 (App)"
+          ],
+          "html": "<span class=\"inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full text-xs font-semibold\" style=\"background-color: rgba(187, 143, 206, 0.082); color: rgb(18",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".hover\\:bg-slate-50\\/80:nth-child(7) > .px-4:nth-child(2) > .inline-flex.py-0\\.5.px-2",
+          "src": "src/components/transactions/TransactionTable.tsx:167:19",
+          "chain": [
+            "src/components/transactions/TransactionsWidget.tsx:45:5 (TransactionTable)",
+            "src/components/pages/DashboardPage.tsx:88:11 (TransactionsWidget)",
+            "src/App.tsx:20:45 (DashboardPage)",
+            "src/main.tsx:28:7 (App)"
+          ],
+          "html": "<span class=\"inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full text-xs font-semibold\" style=\"background-color: rgba(255, 107, 107, 0.082); color: rgb(25",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".hover\\:bg-slate-50\\/80:nth-child(9) > .px-4:nth-child(2) > .inline-flex.py-0\\.5.px-2",
+          "src": "src/components/transactions/TransactionTable.tsx:167:19",
+          "chain": [
+            "src/components/transactions/TransactionsWidget.tsx:45:5 (TransactionTable)",
+            "src/components/pages/DashboardPage.tsx:88:11 (TransactionsWidget)",
+            "src/App.tsx:20:45 (DashboardPage)",
+            "src/main.tsx:28:7 (App)"
+          ],
+          "html": "<span class=\"inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full text-xs font-semibold\" style=\"background-color: rgba(255, 107, 107, 0.082); color: rgb(25",
+          "onChangedLine": true
+        },
+        {
+          "state": "/dashboard",
+          "rule": "color-contrast",
+          "selector": ".bg-green-50",
+          "src": "src/components/dashboard/DashboardMetricsRow.tsx:53:11",
+          "chain": [
+            "src/components/dashboard/MetricsWidget.tsx:48:10 (DashboardMetricsRow)",
+            "src/components/pages/DashboardPage.tsx:56:11 (MetricsWidget)",
+            "src/App.tsx:20:45 (DashboardPage)",
+            "src/main.tsx:28:7 (App)"
+          ],
+          "html": "<span class=\"text-xs font-semibold px-2 py-0.5 rounded-full bg-gray-50 text-gray-600 border border-gray-200 bg-green-50 text-green-600 border-green-200\">↓ 0%</s",
+          "onChangedLine": true
+        },
+        {
+          "state": "/dashboard",
+          "rule": "color-contrast",
+          "selector": ".hover\\:bg-slate-50\\/80:nth-child(8) > .px-4:nth-child(2) > .inline-flex.py-0\\.5.px-2",
+          "src": "src/components/transactions/TransactionTable.tsx:167:19",
+          "chain": [
+            "src/components/transactions/TransactionsWidget.tsx:45:5 (TransactionTable)",
+            "src/components/pages/DashboardPage.tsx:88:11 (TransactionsWidget)",
+            "src/App.tsx:20:45 (DashboardPage)",
+            "src/main.tsx:28:7 (App)"
+          ],
+          "html": "<span class=\"inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full text-xs font-semibold\" style=\"background-color: rgba(255, 107, 107, 0.082); color: rgb(25",
+          "onChangedLine": true
+        },
+        {
+          "state": "/dashboard",
+          "rule": "color-contrast",
+          "selector": ".hover\\:bg-slate-50\\/80:nth-child(10) > .px-4:nth-child(2) > .inline-flex.py-0\\.5.px-2",
+          "src": "src/components/transactions/TransactionTable.tsx:167:19",
+          "chain": [
+            "src/components/transactions/TransactionsWidget.tsx:45:5 (TransactionTable)",
+            "src/components/pages/DashboardPage.tsx:88:11 (TransactionsWidget)",
+            "src/App.tsx:20:45 (DashboardPage)",
+            "src/main.tsx:28:7 (App)"
+          ],
+          "html": "<span class=\"inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full text-xs font-semibold\" style=\"background-color: rgba(255, 107, 107, 0.082); color: rgb(25",
+          "onChangedLine": true
+        },
+        {
+          "state": "/dashboard",
+          "rule": "color-contrast",
+          "selector": ".hover\\:bg-slate-50\\/80:nth-child(14) > .px-4:nth-child(2) > .inline-flex.py-0\\.5.px-2",
+          "src": "src/components/transactions/TransactionTable.tsx:167:19",
+          "chain": [
+            "src/components/transactions/TransactionsWidget.tsx:45:5 (TransactionTable)",
+            "src/components/pages/DashboardPage.tsx:88:11 (TransactionsWidget)",
+            "src/App.tsx:20:45 (DashboardPage)",
+            "src/main.tsx:28:7 (App)"
+          ],
+          "html": "<span class=\"inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full text-xs font-semibold\" style=\"background-color: rgba(187, 143, 206, 0.082); color: rgb(18",
+          "onChangedLine": true
+        },
+        {
+          "state": "/dashboard",
+          "rule": "color-contrast",
+          "selector": ".hover\\:bg-slate-50\\/80:nth-child(20) > .px-4:nth-child(2) > .inline-flex.py-0\\.5.px-2",
+          "src": "src/components/transactions/TransactionTable.tsx:167:19",
+          "chain": [
+            "src/components/transactions/TransactionsWidget.tsx:45:5 (TransactionTable)",
+            "src/components/pages/DashboardPage.tsx:88:11 (TransactionsWidget)",
+            "src/App.tsx:20:45 (DashboardPage)",
+            "src/main.tsx:28:7 (App)"
+          ],
+          "html": "<span class=\"inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full text-xs font-semibold\" style=\"background-color: rgba(255, 107, 107, 0.082); color: rgb(25",
+          "onChangedLine": true
+        }
+      ]
+    },
+    "source": {
+      "flaky": [],
+      "added": []
+    }
+  }
+}

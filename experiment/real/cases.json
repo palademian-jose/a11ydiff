@@ -31,7 +31,8 @@
         "path": "/"
       }
     ],
-    "sources": ["."]
+    "sources": ["."],
+    "set": "small"
   },
   {
     "id": "yasirraj-portfolio-reg",
@@ -65,7 +66,8 @@
         "path": "/"
       }
     ],
-    "sources": ["."]
+    "sources": ["."],
+    "set": "small"
   },
   {
     "id": "ansasi-portfolio-reg",
@@ -99,7 +101,8 @@
         "path": "/"
       }
     ],
-    "sources": ["."]
+    "sources": ["."],
+    "set": "small"
   },
   {
     "id": "blue-lagoon-website-reg",
@@ -133,7 +136,8 @@
         "path": "/"
       }
     ],
-    "sources": ["."]
+    "sources": ["."],
+    "set": "small"
   },
   {
     "id": "portfolios-reg",
@@ -167,7 +171,8 @@
         "path": "/"
       }
     ],
-    "sources": ["."]
+    "sources": ["."],
+    "set": "small"
   },
   {
     "id": "fikabaren-production-opt-reg",
@@ -201,7 +206,8 @@
         "path": "/"
       }
     ],
-    "sources": ["."]
+    "sources": ["."],
+    "set": "small"
   },
   {
     "id": "agency-landing-page-reg",
@@ -235,7 +241,8 @@
         "path": "/"
       }
     ],
-    "sources": ["."]
+    "sources": ["."],
+    "set": "small"
   },
   {
     "id": "capitec-spending-dashboa-reg",
@@ -277,7 +284,8 @@
         "path": "/dashboard"
       }
     ],
-    "sources": ["."]
+    "sources": ["."],
+    "set": "small"
   },
   {
     "id": "multi-tool-site-reg",
@@ -311,7 +319,8 @@
         "path": "/en/outil/fire-calculator"
       }
     ],
-    "sources": ["."]
+    "sources": ["."],
+    "set": "small"
   },
   {
     "id": "multi-tool-site-2-reg",
@@ -379,7 +388,8 @@
         "path": "/"
       }
     ],
-    "sources": ["."]
+    "sources": ["."],
+    "set": "small"
   },
   {
     "id": "tnb-smart-kira-reg",
@@ -413,7 +423,8 @@
         "path": "/"
       }
     ],
-    "sources": ["."]
+    "sources": ["."],
+    "set": "small"
   },
   {
     "id": "hospudka-pod-bousovem-reg",
@@ -447,7 +458,8 @@
         "path": "/"
       }
     ],
-    "sources": ["."]
+    "sources": ["."],
+    "set": "small"
   },
   {
     "id": "butanol-calculator-reg",
@@ -481,7 +493,8 @@
         "path": "/"
       }
     ],
-    "sources": ["."]
+    "sources": ["."],
+    "set": "small"
   },
   {
     "id": "garden-planner-reg",
@@ -515,7 +528,8 @@
         "path": "/"
       }
     ],
-    "sources": ["."]
+    "sources": ["."],
+    "set": "small"
   },
   {
     "id": "portfolio-website-reg",
@@ -549,7 +563,8 @@
         "path": "/"
       }
     ],
-    "sources": ["."]
+    "sources": ["."],
+    "set": "small"
   },
   {
     "id": "acs_chennai-reg",
@@ -591,7 +606,8 @@
         "path": "/about"
       }
     ],
-    "sources": ["."]
+    "sources": ["."],
+    "set": "small"
   },
   {
     "id": "unito-human-computer-int-reg",
@@ -625,7 +641,8 @@
         "path": "/"
       }
     ],
-    "sources": ["."]
+    "sources": ["."],
+    "set": "small"
   },
   {
     "id": "dev-portfolio-reg",
@@ -659,7 +676,8 @@
         "path": "/studio"
       }
     ],
-    "sources": ["."]
+    "sources": ["."],
+    "set": "small"
   },
   {
     "id": "merath-website-reg",
@@ -693,7 +711,8 @@
         "path": "/daily"
       }
     ],
-    "sources": ["."]
+    "sources": ["."],
+    "set": "small"
   },
   {
     "id": "little-mathematician-rea-reg",
@@ -727,7 +746,8 @@
         "path": "/"
       }
     ],
-    "sources": ["."]
+    "sources": ["."],
+    "set": "small"
   },
   {
     "id": "trip-planner-reg",
@@ -761,7 +781,8 @@
         "path": "/"
       }
     ],
-    "sources": ["."]
+    "sources": ["."],
+    "set": "small"
   },
   {
     "id": "react-final-project-reg",
@@ -795,7 +816,8 @@
         "path": "/"
       }
     ],
-    "sources": ["."]
+    "sources": ["."],
+    "set": "small"
   },
   {
     "id": "the-omk-office-v1-jaas-l-reg",
@@ -829,6 +851,1281 @@
         "path": "/"
       }
     ],
-    "sources": ["."]
+    "sources": ["."],
+    "set": "small"
+  },
+  {
+    "id": "myportfolio-big1",
+    "kind": "control",
+    "base": "3febb4dad22863dae6d5f2298122b0cd238bd129^",
+    "head": "3febb4dad22863dae6d5f2298122b0cd238bd129",
+    "note": "6 JSX files, 385 lines: added dark theme",
+    "repo": "Mahamad-Rafi-Sogi/MyPortfolio",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/",
+        "path": "/"
+      }
+    ],
+    "sources": ["."],
+    "set": "tuned"
+  },
+  {
+    "id": "myportfolio-big2",
+    "kind": "control",
+    "base": "d362860fef1734402bc622950c14a4a79f22cf2c^",
+    "head": "d362860fef1734402bc622950c14a4a79f22cf2c",
+    "note": "4 JSX files, 158 lines: feat: improve mobile responsiveness across components",
+    "repo": "Mahamad-Rafi-Sogi/MyPortfolio",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/",
+        "path": "/"
+      }
+    ],
+    "sources": ["."],
+    "set": "tuned"
+  },
+  {
+    "id": "yasirraj-portfolio-big1",
+    "kind": "control",
+    "base": "e9e1b3dcb6b4b3d5fd4f6680ef8b2b0ec626c083^",
+    "head": "e9e1b3dcb6b4b3d5fd4f6680ef8b2b0ec626c083",
+    "note": "2 JSX files, 35 lines: fix: resolve missing SiCss3 icon crash and eliminate array index keys in Projects",
+    "repo": "yasirrajput4/portfolio",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/",
+        "path": "/"
+      }
+    ],
+    "sources": ["."],
+    "set": "tuned"
+  },
+  {
+    "id": "yasirraj-portfolio-big2",
+    "kind": "control",
+    "base": "d1a9a7abceb184de4a8497a630de1d0fc42c73b5^",
+    "head": "d1a9a7abceb184de4a8497a630de1d0fc42c73b5",
+    "note": "2 JSX files, 12 lines: fix: replace array index keys with stable IDs and remove unused components",
+    "repo": "yasirrajput4/portfolio",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/",
+        "path": "/"
+      }
+    ],
+    "sources": ["."],
+    "set": "tuned"
+  },
+  {
+    "id": "ansasi-portfolio-big1",
+    "kind": "control",
+    "base": "4cdb5f99e2e40b3e64fcd8c0c59d61b329472469^",
+    "head": "4cdb5f99e2e40b3e64fcd8c0c59d61b329472469",
+    "note": "2 JSX files, 113 lines: Redesign About and Skills layouts for better space use",
+    "repo": "ansasi/portfolio",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/",
+        "path": "/"
+      }
+    ],
+    "sources": ["."],
+    "set": "tuned"
+  },
+  {
+    "id": "ansasi-portfolio-big2",
+    "kind": "control",
+    "base": "1b9c46beedb64857e179634f02e646e2ba348258^",
+    "head": "1b9c46beedb64857e179634f02e646e2ba348258",
+    "note": "4 JSX files, 74 lines: Update dependencies and resolve all 20 security vulnerabilities",
+    "repo": "ansasi/portfolio",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/",
+        "path": "/"
+      }
+    ],
+    "sources": ["."],
+    "set": "tuned"
+  },
+  {
+    "id": "blue-lagoon-website-big1",
+    "kind": "control",
+    "base": "45fcfe973a20e60c9ba8fc196180ac3d8b39de0b^",
+    "head": "45fcfe973a20e60c9ba8fc196180ac3d8b39de0b",
+    "note": "8 JSX files, 193 lines: Total Update",
+    "repo": "moncadad/blue-lagoon-website",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/",
+        "path": "/"
+      }
+    ],
+    "sources": ["."],
+    "set": "tuned"
+  },
+  {
+    "id": "portfolios-big1",
+    "kind": "control",
+    "base": "5618772236920a7f24a83766b5052db6d87f97ea^",
+    "head": "5618772236920a7f24a83766b5052db6d87f97ea",
+    "note": "12 JSX files, 241 lines: first commit",
+    "repo": "118abhi/Portfolios",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/",
+        "path": "/"
+      }
+    ],
+    "sources": ["."],
+    "set": "tuned"
+  },
+  {
+    "id": "portfolios-big2",
+    "kind": "control",
+    "base": "f14c6ba78fd2717cdffee5a018fd752d14ec2108^",
+    "head": "f14c6ba78fd2717cdffee5a018fd752d14ec2108",
+    "note": "9 JSX files, 239 lines: changes in skills and many more",
+    "repo": "118abhi/Portfolios",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/",
+        "path": "/"
+      }
+    ],
+    "sources": ["."],
+    "set": "tuned"
+  },
+  {
+    "id": "fikabaren-production-opt-big1",
+    "kind": "control",
+    "base": "673b497fc2b34f1c2bd38a275fa175cd3f5f9ca9^",
+    "head": "673b497fc2b34f1c2bd38a275fa175cd3f5f9ca9",
+    "note": "3 JSX files, 167 lines: perf: optimize moment and lodash dependencies",
+    "repo": "Mortezaahm/fikabaren-production-optimization",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/",
+        "path": "/"
+      }
+    ],
+    "sources": ["."],
+    "set": "tuned"
+  },
+  {
+    "id": "fikabaren-production-opt-big2",
+    "kind": "control",
+    "base": "053f10bd7581f9b7a20dcd7470eefca3acc3970a^",
+    "head": "053f10bd7581f9b7a20dcd7470eefca3acc3970a",
+    "note": "2 JSX files, 144 lines: perf: optimize review data loading",
+    "repo": "Mortezaahm/fikabaren-production-optimization",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/",
+        "path": "/"
+      }
+    ],
+    "sources": ["."],
+    "set": "tuned"
+  },
+  {
+    "id": "agency-landing-page-big1",
+    "kind": "control",
+    "base": "5f2e29df0e770ea26df6c9c2d313aee799f7d05e^",
+    "head": "5f2e29df0e770ea26df6c9c2d313aee799f7d05e",
+    "note": "3 JSX files, 10 lines: Add graphic section and typography polish",
+    "repo": "YousefAdel8/Agency-landing-page",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/",
+        "path": "/"
+      }
+    ],
+    "sources": ["."],
+    "set": "tuned"
+  },
+  {
+    "id": "agency-landing-page-big2",
+    "kind": "control",
+    "base": "3929ecaa6e354ae1ebf453432da0bc9815816330^",
+    "head": "3929ecaa6e354ae1ebf453432da0bc9815816330",
+    "note": "3 JSX files, 6 lines: Add TestimonialsSection and paragraph styles",
+    "repo": "YousefAdel8/Agency-landing-page",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/",
+        "path": "/"
+      }
+    ],
+    "sources": ["."],
+    "set": "tuned"
+  },
+  {
+    "id": "capitec-spending-dashboa-big1",
+    "kind": "control",
+    "base": "9e57fedf1a28188d0719ab10cc25d73ed11e2ba8^",
+    "head": "9e57fedf1a28188d0719ab10cc25d73ed11e2ba8",
+    "note": "12 JSX files, 427 lines: refactor: move components into domain-driven subfolders for better maintainability",
+    "repo": "Kulanin/capitec-spending-dashboard",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/",
+        "path": "/"
+      },
+      {
+        "name": "/dashboard",
+        "path": "/dashboard"
+      }
+    ],
+    "sources": ["."],
+    "set": "tuned"
+  },
+  {
+    "id": "capitec-spending-dashboa-big2",
+    "kind": "control",
+    "base": "8c720ec2dbfd38af54554de1e4a5a615e2ec000e^",
+    "head": "8c720ec2dbfd38af54554de1e4a5a615e2ec000e",
+    "note": "8 JSX files, 158 lines: feature(ui): implement generic error boundaries and fallback UI",
+    "repo": "Kulanin/capitec-spending-dashboard",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/",
+        "path": "/"
+      },
+      {
+        "name": "/dashboard",
+        "path": "/dashboard"
+      }
+    ],
+    "sources": ["."],
+    "set": "tuned"
+  },
+  {
+    "id": "multi-tool-site-big1",
+    "kind": "control",
+    "base": "53f59e92bff3c04a1dd2e003b2cc8027a971a56d^",
+    "head": "53f59e92bff3c04a1dd2e003b2cc8027a971a56d",
+    "note": "2 JSX files, 298 lines: feat: add GraphQL to Valibot tool and upgrade Grade Calculator micro-UX (#988)",
+    "repo": "daxt61/multi-tool-site",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/en/outil/fire-calculator",
+        "path": "/en/outil/fire-calculator"
+      }
+    ],
+    "sources": ["."],
+    "set": "tuned"
+  },
+  {
+    "id": "multi-tool-site-big2",
+    "kind": "control",
+    "base": "b77ddea37ce2701dbe4d5f400b0d4e33303eac06^",
+    "head": "b77ddea37ce2701dbe4d5f400b0d4e33303eac06",
+    "note": "2 JSX files, 230 lines: feat: add GraphQLToGorm converter and upgrade VATCalculator to Palette micro-UX (#986)",
+    "repo": "daxt61/multi-tool-site",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/en/outil/fire-calculator",
+        "path": "/en/outil/fire-calculator"
+      }
+    ],
+    "sources": ["."],
+    "set": "tuned"
+  },
+  {
+    "id": "glaive-character-builder-big1",
+    "kind": "control",
+    "base": "144160186dde82225cf9790f4f1b24dd233bd179^",
+    "head": "144160186dde82225cf9790f4f1b24dd233bd179",
+    "note": "6 JSX files, 713 lines: Custom fields",
+    "repo": "gbbeason-hub/glaive-character-builder",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/",
+        "path": "/"
+      }
+    ],
+    "sources": ["."],
+    "set": "tuned"
+  },
+  {
+    "id": "glaive-character-builder-big2",
+    "kind": "control",
+    "base": "46a6c49d01c44a18b63174fb0a67f90e5fff5379^",
+    "head": "46a6c49d01c44a18b63174fb0a67f90e5fff5379",
+    "note": "3 JSX files, 626 lines: Style fixes",
+    "repo": "gbbeason-hub/glaive-character-builder",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/",
+        "path": "/"
+      }
+    ],
+    "sources": ["."],
+    "set": "tuned"
+  },
+  {
+    "id": "hospudka-pod-bousovem-big1",
+    "kind": "control",
+    "base": "052ca225f65dcd325c4d1d130afb0a0702e01c51^",
+    "head": "052ca225f65dcd325c4d1d130afb0a0702e01c51",
+    "note": "4 JSX files, 139 lines: refactor: share contact data from layout via props and outlet context",
+    "repo": "Luan2118/hospudka-pod-bousovem",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/",
+        "path": "/"
+      }
+    ],
+    "sources": ["."],
+    "set": "tuned"
+  },
+  {
+    "id": "hospudka-pod-bousovem-big2",
+    "kind": "control",
+    "base": "3f893b548c09925e518f5637186cd08c707de93c^",
+    "head": "3f893b548c09925e518f5637186cd08c707de93c",
+    "note": "2 JSX files, 122 lines: feat: add loading adn error state for menu",
+    "repo": "Luan2118/hospudka-pod-bousovem",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/",
+        "path": "/"
+      }
+    ],
+    "sources": ["."],
+    "set": "tuned"
+  },
+  {
+    "id": "butanol-calculator-big1",
+    "kind": "control",
+    "base": "6edd76694bf2ee600ed80af7cdeb4525ed737bd2^",
+    "head": "6edd76694bf2ee600ed80af7cdeb4525ed737bd2",
+    "note": "6 JSX files, 835 lines: refactor: museum/textbook aesthetic overhaul + encyclopedic element dossiers",
+    "repo": "freddysccheung-067/butanol-calculator",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/",
+        "path": "/"
+      }
+    ],
+    "sources": ["."],
+    "set": "tuned"
+  },
+  {
+    "id": "butanol-calculator-big2",
+    "kind": "control",
+    "base": "fc619037d521665a086e4a97dda55c7750e9e259^",
+    "head": "fc619037d521665a086e4a97dda55c7750e9e259",
+    "note": "3 JSX files, 94 lines: feat: wide tabbed inspector + Three.js 3D orbital viewer + Hund rule box diagram",
+    "repo": "freddysccheung-067/butanol-calculator",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/",
+        "path": "/"
+      }
+    ],
+    "sources": ["."],
+    "set": "tuned"
+  },
+  {
+    "id": "garden-planner-big1",
+    "kind": "control",
+    "base": "5fff9ce6f4fd51a077595419a559114a2f44a19a^",
+    "head": "5fff9ce6f4fd51a077595419a559114a2f44a19a",
+    "note": "5 JSX files, 856 lines: refactor: Phase 4 – Seitenleisten-Komponenten aufteilen (#31)",
+    "repo": "Cehir/garden-planner",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/",
+        "path": "/"
+      }
+    ],
+    "sources": ["."],
+    "set": "tuned"
+  },
+  {
+    "id": "garden-planner-big2",
+    "kind": "control",
+    "base": "e8e759334929264a754b316b335d8cd2bdfbc3d5^",
+    "head": "e8e759334929264a754b316b335d8cd2bdfbc3d5",
+    "note": "3 JSX files, 696 lines: refactor: Phase 2 – Editor in Geometrie, Drag-Logik und SVG-Komponenten aufteilen (#24)",
+    "repo": "Cehir/garden-planner",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/",
+        "path": "/"
+      }
+    ],
+    "sources": ["."],
+    "set": "tuned"
+  },
+  {
+    "id": "portfolio-website-big1",
+    "kind": "control",
+    "base": "df561df5ccc341905f8103acdcc5187daee67446^",
+    "head": "df561df5ccc341905f8103acdcc5187daee67446",
+    "note": "6 JSX files, 400 lines: feat: add elegant website preloader + redesign Contact section + fix scroll hint",
+    "repo": "Youssef-Errachid/portfolio-website",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/",
+        "path": "/"
+      }
+    ],
+    "sources": ["."],
+    "set": "tuned"
+  },
+  {
+    "id": "portfolio-website-big2",
+    "kind": "control",
+    "base": "331b559b7908b3f15b404c8441ca26967f1f5cca^",
+    "head": "331b559b7908b3f15b404c8441ca26967f1f5cca",
+    "note": "15 JSX files, 294 lines: feat: add GSAP animation system with centralized architecture",
+    "repo": "Youssef-Errachid/portfolio-website",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/",
+        "path": "/"
+      }
+    ],
+    "sources": ["."],
+    "set": "tuned"
+  },
+  {
+    "id": "acs_chennai-big1",
+    "kind": "control",
+    "base": "e95f8859cba7bd0ecf2bda197269d1b64b5ae8c8^",
+    "head": "e95f8859cba7bd0ecf2bda197269d1b64b5ae8c8",
+    "note": "7 JSX files, 311 lines: feat(portal): improve employee UX workflows (#15)",
+    "repo": "adithya300800/ACS_Chennai",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/",
+        "path": "/"
+      },
+      {
+        "name": "/about",
+        "path": "/about"
+      }
+    ],
+    "sources": ["."],
+    "set": "tuned"
+  },
+  {
+    "id": "acs_chennai-big2",
+    "kind": "control",
+    "base": "3cafb3b9f881886bed9cbcb37c2266aed9a1e068^",
+    "head": "3cafb3b9f881886bed9cbcb37c2266aed9a1e068",
+    "note": "2 JSX files, 293 lines: fix(boq): secure and recover generator submissions",
+    "repo": "adithya300800/ACS_Chennai",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/",
+        "path": "/"
+      },
+      {
+        "name": "/about",
+        "path": "/about"
+      }
+    ],
+    "sources": ["."],
+    "set": "tuned"
+  },
+  {
+    "id": "unito-human-computer-int-big1",
+    "kind": "control",
+    "base": "edb9b45dc23bae1314ddaa1dc2c1f44cc82b995c^",
+    "head": "edb9b45dc23bae1314ddaa1dc2c1f44cc82b995c",
+    "note": "11 JSX files, 874 lines: Refine Master Page UI, Content, and Navigation",
+    "repo": "Seintian/unito-human-computer-interaction-25-26",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/",
+        "path": "/"
+      }
+    ],
+    "sources": ["."],
+    "set": "tuned"
+  },
+  {
+    "id": "unito-human-computer-int-big2",
+    "kind": "control",
+    "base": "11a90c714bfec0d13eea7c65efce660efbddc695^",
+    "head": "11a90c714bfec0d13eea7c65efce660efbddc695",
+    "note": "9 JSX files, 292 lines: Refine UI/UX: Theming, Localization, and Layout Improvements",
+    "repo": "Seintian/unito-human-computer-interaction-25-26",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/",
+        "path": "/"
+      }
+    ],
+    "sources": ["."],
+    "set": "tuned"
+  },
+  {
+    "id": "dev-portfolio-big1",
+    "kind": "control",
+    "base": "f55a2977aa3c6001df4a186f417817960091eb5b^",
+    "head": "f55a2977aa3c6001df4a186f417817960091eb5b",
+    "note": "6 JSX files, 904 lines: refactor(galaxy-studio): modularize draft state and enforce React 19 compiler purity",
+    "repo": "BeeBoo175/dev-portfolio",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/studio",
+        "path": "/studio"
+      }
+    ],
+    "sources": ["."],
+    "set": "tuned"
+  },
+  {
+    "id": "dev-portfolio-big2",
+    "kind": "control",
+    "base": "e230a38ceb3c7fb18e3e4b2fcde0103548bdd9ae^",
+    "head": "e230a38ceb3c7fb18e3e4b2fcde0103548bdd9ae",
+    "note": "6 JSX files, 496 lines: feat(galaxy-studio): expand satellite inspector controls to match planet capabilities",
+    "repo": "BeeBoo175/dev-portfolio",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/studio",
+        "path": "/studio"
+      }
+    ],
+    "sources": ["."],
+    "set": "tuned"
+  },
+  {
+    "id": "merath-website-big1",
+    "kind": "control",
+    "base": "40915827af7458411bf3f6decf7fef923406fe25^",
+    "head": "40915827af7458411bf3f6decf7fef923406fe25",
+    "note": "16 JSX files, 435 lines: feat: replace UmmahAPI with mp3quran.net + modular services, fix responsiveness, add features",
+    "repo": "karim1safan/merath-website",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/daily",
+        "path": "/daily"
+      }
+    ],
+    "sources": ["."],
+    "set": "tuned"
+  },
+  {
+    "id": "trip-planner-big1",
+    "kind": "control",
+    "base": "949c7bff659d05c0bc9c54755a0e6b075ff5c2b9^",
+    "head": "949c7bff659d05c0bc9c54755a0e6b075ff5c2b9",
+    "note": "8 JSX files, 148 lines: added msw functionality with toast and conflict components",
+    "repo": "romiiali/trip-planner",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/",
+        "path": "/"
+      }
+    ],
+    "sources": ["."],
+    "set": "tuned"
+  },
+  {
+    "id": "trip-planner-big2",
+    "kind": "control",
+    "base": "eb56b62defe47cd47cc6a8ab58cd3b96587cfb02^",
+    "head": "eb56b62defe47cd47cc6a8ab58cd3b96587cfb02",
+    "note": "4 JSX files, 140 lines: added 1000 seeding data",
+    "repo": "romiiali/trip-planner",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/",
+        "path": "/"
+      }
+    ],
+    "sources": ["."],
+    "set": "tuned"
+  },
+  {
+    "id": "react-final-project-big1",
+    "kind": "control",
+    "base": "4aa1b569273c16185bea1cf1eff31dab73e714e9^",
+    "head": "4aa1b569273c16185bea1cf1eff31dab73e714e9",
+    "note": "3 JSX files, 552 lines: feat: TopologyExplorerPage",
+    "repo": "maksym-kovalchuk-ThePolarLeo/react-final-project",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/",
+        "path": "/"
+      }
+    ],
+    "sources": ["."],
+    "set": "tuned"
+  },
+  {
+    "id": "react-final-project-big2",
+    "kind": "control",
+    "base": "a36acf4e8afc49c2d6e463918d5d3c5dd269bfd8^",
+    "head": "a36acf4e8afc49c2d6e463918d5d3c5dd269bfd8",
+    "note": "2 JSX files, 19 lines: feat: implement TanStack Query, Zustand and AppLayout",
+    "repo": "maksym-kovalchuk-ThePolarLeo/react-final-project",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/",
+        "path": "/"
+      }
+    ],
+    "sources": ["."],
+    "set": "tuned"
+  },
+  {
+    "id": "the-omk-office-v1-jaas-l-big1",
+    "kind": "control",
+    "base": "0cbb93029b65961fd0df262e16978378c81bd11c^",
+    "head": "0cbb93029b65961fd0df262e16978378c81bd11c",
+    "note": "6 JSX files, 1972 lines: feat: integrate user context and theme persistence",
+    "repo": "Amdkn/The-OMK-Office-V1-JaaS-Landing-Site-Web",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/",
+        "path": "/"
+      }
+    ],
+    "sources": ["."],
+    "set": "tuned"
+  },
+  {
+    "id": "the-omk-office-v1-jaas-l-big2",
+    "kind": "control",
+    "base": "3085976d36cee9cf7f7dd25410d19b738cf16e3d^",
+    "head": "3085976d36cee9cf7f7dd25410d19b738cf16e3d",
+    "note": "6 JSX files, 795 lines: refactor: improve navigation and scroll behavior",
+    "repo": "Amdkn/The-OMK-Office-V1-JaaS-Landing-Site-Web",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/",
+        "path": "/"
+      }
+    ],
+    "sources": ["."],
+    "set": "tuned"
+  },
+  {
+    "id": "myportfolio-held1",
+    "kind": "control",
+    "base": "c1f72b3e1b0af60a4abbf477a3534355b7a962f6^",
+    "head": "c1f72b3e1b0af60a4abbf477a3534355b7a962f6",
+    "note": "9 JSX files, 140 lines: Enhance portfolio with animations, scroll-spy nav, SEO, and perf improvements",
+    "repo": "Mahamad-Rafi-Sogi/MyPortfolio",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/",
+        "path": "/"
+      }
+    ],
+    "sources": ["."],
+    "set": "held"
+  },
+  {
+    "id": "myportfolio-held2",
+    "kind": "control",
+    "base": "decaa70e14c119dbbe96629da94062cf3b0f1cc6^",
+    "head": "decaa70e14c119dbbe96629da94062cf3b0f1cc6",
+    "note": "4 JSX files, 116 lines: add features",
+    "repo": "Mahamad-Rafi-Sogi/MyPortfolio",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/",
+        "path": "/"
+      }
+    ],
+    "sources": ["."],
+    "set": "held"
+  },
+  {
+    "id": "ansasi-portfolio-held1",
+    "kind": "control",
+    "base": "95d6c4b0c56ef86c3985efa91f264eaca489c4b4^",
+    "head": "95d6c4b0c56ef86c3985efa91f264eaca489c4b4",
+    "note": "5 JSX files, 56 lines: Integrate Pages CMS and refresh content from GitHub repos",
+    "repo": "ansasi/portfolio",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/",
+        "path": "/"
+      }
+    ],
+    "sources": ["."],
+    "set": "held"
+  },
+  {
+    "id": "portfolios-held1",
+    "kind": "control",
+    "base": "3e1c873702c992489f1eae4182c20e8128b40543^",
+    "head": "3e1c873702c992489f1eae4182c20e8128b40543",
+    "note": "3 JSX files, 40 lines: added coding links,changed resume and skills,deleted unused files",
+    "repo": "118abhi/Portfolios",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/",
+        "path": "/"
+      }
+    ],
+    "sources": ["."],
+    "set": "held"
+  },
+  {
+    "id": "portfolios-held2",
+    "kind": "control",
+    "base": "c5a1f6193f8158bb5422886f976061ae00e0a831^",
+    "head": "c5a1f6193f8158bb5422886f976061ae00e0a831",
+    "note": "3 JSX files, 13 lines: favicon and some changes",
+    "repo": "118abhi/Portfolios",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/",
+        "path": "/"
+      }
+    ],
+    "sources": ["."],
+    "set": "held"
+  },
+  {
+    "id": "fikabaren-production-opt-held1",
+    "kind": "control",
+    "base": "4df9d5d80702b4c35dc884c0fff598be96668ab7^",
+    "head": "4df9d5d80702b4c35dc884c0fff598be96668ab7",
+    "note": "3 JSX files, 51 lines: Optimized images and migrated assets to WebP",
+    "repo": "Mortezaahm/fikabaren-production-optimization",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/",
+        "path": "/"
+      }
+    ],
+    "sources": ["."],
+    "set": "held"
+  },
+  {
+    "id": "agency-landing-page-held1",
+    "kind": "control",
+    "base": "b58fdfb052e1fd4d3ed531a985c267b34abdbef9^",
+    "head": "b58fdfb052e1fd4d3ed531a985c267b34abdbef9",
+    "note": "2 JSX files, 3 lines: Add brand transformation section",
+    "repo": "YousefAdel8/Agency-landing-page",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/",
+        "path": "/"
+      }
+    ],
+    "sources": ["."],
+    "set": "held"
+  },
+  {
+    "id": "capitec-spending-dashboa-held1",
+    "kind": "control",
+    "base": "792265038d09bb468b1caf71c1cc118684ac712f^",
+    "head": "792265038d09bb468b1caf71c1cc118684ac712f",
+    "note": "2 JSX files, 71 lines: perf(charts): implement code splitting via React.lazy and Suspense",
+    "repo": "Kulanin/capitec-spending-dashboard",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/",
+        "path": "/"
+      },
+      {
+        "name": "/dashboard",
+        "path": "/dashboard"
+      }
+    ],
+    "sources": ["."],
+    "set": "held"
+  },
+  {
+    "id": "capitec-spending-dashboa-held2",
+    "kind": "control",
+    "base": "9153b84083c559bd84920a3a34a5b84947d85a27^",
+    "head": "9153b84083c559bd84920a3a34a5b84947d85a27",
+    "note": "5 JSX files, 36 lines: fix: validate incoming payload to resolve missing data caused by msw when it goes to sleep",
+    "repo": "Kulanin/capitec-spending-dashboard",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/",
+        "path": "/"
+      },
+      {
+        "name": "/dashboard",
+        "path": "/dashboard"
+      }
+    ],
+    "sources": ["."],
+    "set": "held"
+  },
+  {
+    "id": "multi-tool-site-held1",
+    "kind": "control",
+    "base": "57fd9b410b8c5fd33235f29dc1041222d8ba7666^",
+    "head": "57fd9b410b8c5fd33235f29dc1041222d8ba7666",
+    "note": "2 JSX files, 215 lines: feat: add GraphQL to Prisma & Pydantic tools, upgrade JSON to Prisma (#977)",
+    "repo": "daxt61/multi-tool-site",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/en/outil/fire-calculator",
+        "path": "/en/outil/fire-calculator"
+      }
+    ],
+    "sources": ["."],
+    "set": "held"
+  },
+  {
+    "id": "multi-tool-site-held2",
+    "kind": "control",
+    "base": "1efaebd101974fedc490728ff040640eee76115c^",
+    "head": "1efaebd101974fedc490728ff040640eee76115c",
+    "note": "2 JSX files, 183 lines: feat: add GraphQLToKysely tool and upgrade MarginCalculator UX (#982)",
+    "repo": "daxt61/multi-tool-site",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/en/outil/fire-calculator",
+        "path": "/en/outil/fire-calculator"
+      }
+    ],
+    "sources": ["."],
+    "set": "held"
+  },
+  {
+    "id": "glaive-character-builder-held1",
+    "kind": "control",
+    "base": "eff34de84490cdd5d922b09495827b08e21e929e^",
+    "head": "eff34de84490cdd5d922b09495827b08e21e929e",
+    "note": "3 JSX files, 448 lines: custom talent & archetype",
+    "repo": "gbbeason-hub/glaive-character-builder",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/",
+        "path": "/"
+      }
+    ],
+    "sources": ["."],
+    "set": "held"
+  },
+  {
+    "id": "glaive-character-builder-held2",
+    "kind": "control",
+    "base": "e3d6cf7ebea220646907e3f3bb3cc709a6f43435^",
+    "head": "e3d6cf7ebea220646907e3f3bb3cc709a6f43435",
+    "note": "2 JSX files, 413 lines: inventory modals",
+    "repo": "gbbeason-hub/glaive-character-builder",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/",
+        "path": "/"
+      }
+    ],
+    "sources": ["."],
+    "set": "held"
+  },
+  {
+    "id": "hospudka-pod-bousovem-held1",
+    "kind": "control",
+    "base": "558bb990b040cb47eb1f20cd9281213e00e05f4f^",
+    "head": "558bb990b040cb47eb1f20cd9281213e00e05f4f",
+    "note": "3 JSX files, 118 lines: feat: add homepage JSON-LD with shared Sanity contact data",
+    "repo": "Luan2118/hospudka-pod-bousovem",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/",
+        "path": "/"
+      }
+    ],
+    "sources": ["."],
+    "set": "held"
+  },
+  {
+    "id": "hospudka-pod-bousovem-held2",
+    "kind": "control",
+    "base": "a179818ace446193ca201c2ad50929e6ac640340^",
+    "head": "a179818ace446193ca201c2ad50929e6ac640340",
+    "note": "2 JSX files, 67 lines: fix: handle missing contact details and gallery images",
+    "repo": "Luan2118/hospudka-pod-bousovem",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/",
+        "path": "/"
+      }
+    ],
+    "sources": ["."],
+    "set": "held"
+  },
+  {
+    "id": "garden-planner-held1",
+    "kind": "control",
+    "base": "e65ae91d6a3f524c908a11069c6c0db8333181ee^",
+    "head": "e65ae91d6a3f524c908a11069c6c0db8333181ee",
+    "note": "8 JSX files, 389 lines: refactor: Phase 1 – Store in fokussierte Module aufteilen (#23)",
+    "repo": "Cehir/garden-planner",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/",
+        "path": "/"
+      }
+    ],
+    "sources": ["."],
+    "set": "held"
+  },
+  {
+    "id": "garden-planner-held2",
+    "kind": "control",
+    "base": "49a30504e232e65f5fd2c1824c1cd2b1838490ff^",
+    "head": "49a30504e232e65f5fd2c1824c1cd2b1838490ff",
+    "note": "4 JSX files, 186 lines: Implement undo/redo functionality and transaction support for editing actions, including toolbar and keyboard shortcuts.",
+    "repo": "Cehir/garden-planner",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/",
+        "path": "/"
+      }
+    ],
+    "sources": ["."],
+    "set": "held"
+  },
+  {
+    "id": "portfolio-website-held1",
+    "kind": "control",
+    "base": "32311d965b3d995a000c33e5325b35398c8e0fa5^",
+    "head": "32311d965b3d995a000c33e5325b35398c8e0fa5",
+    "note": "3 JSX files, 284 lines: feat: rebuild footer with halftone divider + courses tab in profiles",
+    "repo": "Youssef-Errachid/portfolio-website",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/",
+        "path": "/"
+      }
+    ],
+    "sources": ["."],
+    "set": "held"
+  },
+  {
+    "id": "portfolio-website-held2",
+    "kind": "control",
+    "base": "ef3476760835501a6982e5a4c2047ef45a33accd^",
+    "head": "ef3476760835501a6982e5a4c2047ef45a33accd",
+    "note": "8 JSX files, 278 lines: refactor: Complete GitHub API refactor - browser never calls api.github.com",
+    "repo": "Youssef-Errachid/portfolio-website",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/",
+        "path": "/"
+      }
+    ],
+    "sources": ["."],
+    "set": "held"
+  },
+  {
+    "id": "acs_chennai-held1",
+    "kind": "control",
+    "base": "725d1c76e7f01c7d176a884613e61e1c56e2a89a^",
+    "head": "725d1c76e7f01c7d176a884613e61e1c56e2a89a",
+    "note": "2 JSX files, 184 lines: fix(boq): restore staged uploads across reloads",
+    "repo": "adithya300800/ACS_Chennai",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/",
+        "path": "/"
+      },
+      {
+        "name": "/about",
+        "path": "/about"
+      }
+    ],
+    "sources": ["."],
+    "set": "held"
+  },
+  {
+    "id": "acs_chennai-held2",
+    "kind": "control",
+    "base": "fd6caca0cc17960b0f7bec7b19ea6eaf12ce68d4^",
+    "head": "fd6caca0cc17960b0f7bec7b19ea6eaf12ce68d4",
+    "note": "2 JSX files, 41 lines: DR-034: correct PR #11 — restore the publish override, bound the rotation receipt at 5m, complete the DPR evidence lock",
+    "repo": "adithya300800/ACS_Chennai",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/",
+        "path": "/"
+      },
+      {
+        "name": "/about",
+        "path": "/about"
+      }
+    ],
+    "sources": ["."],
+    "set": "held"
+  },
+  {
+    "id": "unito-human-computer-int-held1",
+    "kind": "control",
+    "base": "528c1c256a56adeae2306d8641022972608ff707^",
+    "head": "528c1c256a56adeae2306d8641022972608ff707",
+    "note": "7 JSX files, 233 lines: feat: complete i18n implementation and polish UI",
+    "repo": "Seintian/unito-human-computer-interaction-25-26",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/",
+        "path": "/"
+      }
+    ],
+    "sources": ["."],
+    "set": "held"
+  },
+  {
+    "id": "unito-human-computer-int-held2",
+    "kind": "control",
+    "base": "95fe3277734c10d9e9ac9559757ae113abc88b00^",
+    "head": "95fe3277734c10d9e9ac9559757ae113abc88b00",
+    "note": "17 JSX files, 184 lines: Refactor: Switch to Bootstrap 5 Native Theming and Remove Custom CSS",
+    "repo": "Seintian/unito-human-computer-interaction-25-26",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/",
+        "path": "/"
+      }
+    ],
+    "sources": ["."],
+    "set": "held"
+  },
+  {
+    "id": "dev-portfolio-held1",
+    "kind": "control",
+    "base": "1ccb4dee4cb6044de748dba4e9bfddb2b04ffcac^",
+    "head": "1ccb4dee4cb6044de748dba4e9bfddb2b04ffcac",
+    "note": "4 JSX files, 1013 lines: refactor(galaxy): flatten complex 3D components and reduce nesting hierarchy",
+    "repo": "BeeBoo175/dev-portfolio",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/studio",
+        "path": "/studio"
+      }
+    ],
+    "sources": ["."],
+    "set": "held"
+  },
+  {
+    "id": "dev-portfolio-held2",
+    "kind": "control",
+    "base": "4c7f2e62f6379f1f25db5821e74e66effe17416d^",
+    "head": "4c7f2e62f6379f1f25db5821e74e66effe17416d",
+    "note": "6 JSX files, 378 lines: feat(planet-studio): expand slider bounds and add planetary ring size controls",
+    "repo": "BeeBoo175/dev-portfolio",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/studio",
+        "path": "/studio"
+      }
+    ],
+    "sources": ["."],
+    "set": "held"
+  },
+  {
+    "id": "trip-planner-held1",
+    "kind": "control",
+    "base": "5cb7c482047c954bba34fe9474b7122f8ddf7117^",
+    "head": "5cb7c482047c954bba34fe9474b7122f8ddf7117",
+    "note": "8 JSX files, 81 lines: added the edit card functionality",
+    "repo": "romiiali/trip-planner",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/",
+        "path": "/"
+      }
+    ],
+    "sources": ["."],
+    "set": "held"
+  },
+  {
+    "id": "trip-planner-held2",
+    "kind": "control",
+    "base": "7d4733424472b8e8df3629b0f13d33cb513ec97b^",
+    "head": "7d4733424472b8e8df3629b0f13d33cb513ec97b",
+    "note": "9 JSX files, 53 lines: added styling and theme toggling",
+    "repo": "romiiali/trip-planner",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/",
+        "path": "/"
+      }
+    ],
+    "sources": ["."],
+    "set": "held"
+  },
+  {
+    "id": "the-omk-office-v1-jaas-l-held1",
+    "kind": "control",
+    "base": "2db78e1d5a1c3857bb8b4cd9d84816abe0583a53^",
+    "head": "2db78e1d5a1c3857bb8b4cd9d84816abe0583a53",
+    "note": "4 JSX files, 587 lines: feat: implement case studies and app event bus",
+    "repo": "Amdkn/The-OMK-Office-V1-JaaS-Landing-Site-Web",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/",
+        "path": "/"
+      }
+    ],
+    "sources": ["."],
+    "set": "held"
+  },
+  {
+    "id": "the-omk-office-v1-jaas-l-held2",
+    "kind": "control",
+    "base": "ba34220694df295d0ae4207e7689735433788711^",
+    "head": "ba34220694df295d0ae4207e7689735433788711",
+    "note": "2 JSX files, 217 lines: style(ergonomics): clear Header links and move Sidebar profile to footer per ADR-002",
+    "repo": "Amdkn/The-OMK-Office-V1-JaaS-Landing-Site-Web",
+    "dir": ".",
+    "pm": "npm",
+    "states": [
+      {
+        "name": "/",
+        "path": "/"
+      }
+    ],
+    "sources": ["."],
+    "set": "held"
   }
 ]

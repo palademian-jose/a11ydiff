@@ -4,7 +4,7 @@
   "repo": "adithya300800/ACS_Chennai",
   "base": "1b3e7d843cb7cbddf6c3c5340265cf2f38df2a17",
   "head": "65975d5305fd990fd82198c11212479d14446b6d",
-  "seconds": 0,
+  "seconds": 30,
   "counts": {
     "base": 0,
     "base2": 0,
@@ -13,6 +13,32 @@
   "located": {
     "base": 0,
     "head": 16
+  },
+  "renders": {
+    "base": [
+      {
+        "state": "/",
+        "elements": 239,
+        "errors": []
+      },
+      {
+        "state": "/about",
+        "elements": 239,
+        "errors": []
+      }
+    ],
+    "head": [
+      {
+        "state": "/",
+        "elements": 239,
+        "errors": []
+      },
+      {
+        "state": "/about",
+        "elements": 239,
+        "errors": []
+      }
+    ]
   },
   "changed": {
     ".github/workflows/frontend-ci.yml": [41, 42, 53, 54, 88, 89],
@@ -39,16 +65,7 @@
           "rule": "color-contrast",
           "selector": ".active",
           "src": "src/components/Header.jsx:59:13",
-          "chain": [
-            "src/App.jsx:354:15 (Header)",
-            "src/main.jsx:16:13 (App)",
-            "src/contexts/AuthContext.jsx:415:7 (RouterScope)",
-            "src/main.jsx:15:11 (AuthProvider)",
-            "src/contexts/ToastContext.jsx:75:5 (Provider)",
-            "src/main.jsx:14:9 (ToastProvider)",
-            "src/main.jsx:13:7 (HashRouter)",
-            "src/main.jsx:12:5 (ErrorBoundary)"
-          ],
+          "chain": ["src/App.jsx:354:15 (Header)", "src/main.jsx:16:13 (App)"],
           "html": "<a class=\"active\" href=\"#/\">Home</a>",
           "onChangedLine": false
         },
@@ -57,16 +74,7 @@
           "rule": "color-contrast",
           "selector": ".project-card.reveal[data-reveal=\"true\"]:nth-child(1) > .project-card-body > .project-tag",
           "src": "src/pages/Home.jsx:263:19",
-          "chain": [
-            "src/App.jsx:357:44 (Home)",
-            "src/main.jsx:16:13 (App)",
-            "src/contexts/AuthContext.jsx:415:7 (RouterScope)",
-            "src/main.jsx:15:11 (AuthProvider)",
-            "src/contexts/ToastContext.jsx:75:5 (Provider)",
-            "src/main.jsx:14:9 (ToastProvider)",
-            "src/main.jsx:13:7 (HashRouter)",
-            "src/main.jsx:12:5 (ErrorBoundary)"
-          ],
+          "chain": ["src/App.jsx:357:44 (Home)", "src/main.jsx:16:13 (App)"],
           "html": "<span class=\"project-tag\">Chemical / PMC</span>",
           "onChangedLine": false
         },
@@ -75,16 +83,7 @@
           "rule": "color-contrast",
           "selector": ".project-card.reveal[data-reveal=\"true\"]:nth-child(1) > .project-card-body > .project-metric",
           "src": "src/pages/Home.jsx:266:19",
-          "chain": [
-            "src/App.jsx:357:44 (Home)",
-            "src/main.jsx:16:13 (App)",
-            "src/contexts/AuthContext.jsx:415:7 (RouterScope)",
-            "src/main.jsx:15:11 (AuthProvider)",
-            "src/contexts/ToastContext.jsx:75:5 (Provider)",
-            "src/main.jsx:14:9 (ToastProvider)",
-            "src/main.jsx:13:7 (HashRouter)",
-            "src/main.jsx:12:5 (ErrorBoundary)"
-          ],
+          "chain": ["src/App.jsx:357:44 (Home)", "src/main.jsx:16:13 (App)"],
           "html": "<div class=\"project-metric\"><svg width=\"14\" height=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBo",
           "onChangedLine": false
         },
@@ -93,16 +92,7 @@
           "rule": "color-contrast",
           "selector": ".project-card.reveal[data-reveal=\"true\"]:nth-child(2) > .project-card-body > .project-tag",
           "src": "src/pages/Home.jsx:263:19",
-          "chain": [
-            "src/App.jsx:357:44 (Home)",
-            "src/main.jsx:16:13 (App)",
-            "src/contexts/AuthContext.jsx:415:7 (RouterScope)",
-            "src/main.jsx:15:11 (AuthProvider)",
-            "src/contexts/ToastContext.jsx:75:5 (Provider)",
-            "src/main.jsx:14:9 (ToastProvider)",
-            "src/main.jsx:13:7 (HashRouter)",
-            "src/main.jsx:12:5 (ErrorBoundary)"
-          ],
+          "chain": ["src/App.jsx:357:44 (Home)", "src/main.jsx:16:13 (App)"],
           "html": "<span class=\"project-tag\">Pharma / PMC</span>",
           "onChangedLine": false
         },
@@ -111,16 +101,7 @@
           "rule": "color-contrast",
           "selector": ".project-card.reveal[data-reveal=\"true\"]:nth-child(2) > .project-card-body > .project-metric",
           "src": "src/pages/Home.jsx:266:19",
-          "chain": [
-            "src/App.jsx:357:44 (Home)",
-            "src/main.jsx:16:13 (App)",
-            "src/contexts/AuthContext.jsx:415:7 (RouterScope)",
-            "src/main.jsx:15:11 (AuthProvider)",
-            "src/contexts/ToastContext.jsx:75:5 (Provider)",
-            "src/main.jsx:14:9 (ToastProvider)",
-            "src/main.jsx:13:7 (HashRouter)",
-            "src/main.jsx:12:5 (ErrorBoundary)"
-          ],
+          "chain": ["src/App.jsx:357:44 (Home)", "src/main.jsx:16:13 (App)"],
           "html": "<div class=\"project-metric\"><svg width=\"14\" height=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBo",
           "onChangedLine": false
         },
@@ -129,16 +110,7 @@
           "rule": "color-contrast",
           "selector": ".btn-amber",
           "src": "src/pages/Home.jsx:289:13",
-          "chain": [
-            "src/App.jsx:357:44 (Home)",
-            "src/main.jsx:16:13 (App)",
-            "src/contexts/AuthContext.jsx:415:7 (RouterScope)",
-            "src/main.jsx:15:11 (AuthProvider)",
-            "src/contexts/ToastContext.jsx:75:5 (Provider)",
-            "src/main.jsx:14:9 (ToastProvider)",
-            "src/main.jsx:13:7 (HashRouter)",
-            "src/main.jsx:12:5 (ErrorBoundary)"
-          ],
+          "chain": ["src/App.jsx:357:44 (Home)", "src/main.jsx:16:13 (App)"],
           "html": "<a class=\"btn btn-amber\" href=\"#/contact\">",
           "onChangedLine": false
         },
@@ -147,16 +119,7 @@
           "rule": "color-contrast",
           "selector": ".footer-bottom > p",
           "src": "src/components/Footer.jsx:64:11",
-          "chain": [
-            "src/App.jsx:376:15 (Footer)",
-            "src/main.jsx:16:13 (App)",
-            "src/contexts/AuthContext.jsx:415:7 (RouterScope)",
-            "src/main.jsx:15:11 (AuthProvider)",
-            "src/contexts/ToastContext.jsx:75:5 (Provider)",
-            "src/main.jsx:14:9 (ToastProvider)",
-            "src/main.jsx:13:7 (HashRouter)",
-            "src/main.jsx:12:5 (ErrorBoundary)"
-          ],
+          "chain": ["src/App.jsx:376:15 (Footer)", "src/main.jsx:16:13 (App)"],
           "html": "<p>© 2026 ACS Chennai. All rights reserved.</p>",
           "onChangedLine": false
         },
@@ -165,16 +128,7 @@
           "rule": "color-contrast",
           "selector": "div > a[href$=\"privacy.html\"]",
           "src": "src/components/Footer.jsx:73:13",
-          "chain": [
-            "src/App.jsx:376:15 (Footer)",
-            "src/main.jsx:16:13 (App)",
-            "src/contexts/AuthContext.jsx:415:7 (RouterScope)",
-            "src/main.jsx:15:11 (AuthProvider)",
-            "src/contexts/ToastContext.jsx:75:5 (Provider)",
-            "src/main.jsx:14:9 (ToastProvider)",
-            "src/main.jsx:13:7 (HashRouter)",
-            "src/main.jsx:12:5 (ErrorBoundary)"
-          ],
+          "chain": ["src/App.jsx:376:15 (Footer)", "src/main.jsx:16:13 (App)"],
           "html": "<a href=\"/privacy.html\" style=\"font-size: 0.82rem;\">Privacy Policy</a>",
           "onChangedLine": false
         },
@@ -183,16 +137,7 @@
           "rule": "color-contrast",
           "selector": ".active",
           "src": "src/components/Header.jsx:59:13",
-          "chain": [
-            "src/App.jsx:354:15 (Header)",
-            "src/main.jsx:16:13 (App)",
-            "src/contexts/AuthContext.jsx:415:7 (RouterScope)",
-            "src/main.jsx:15:11 (AuthProvider)",
-            "src/contexts/ToastContext.jsx:75:5 (Provider)",
-            "src/main.jsx:14:9 (ToastProvider)",
-            "src/main.jsx:13:7 (HashRouter)",
-            "src/main.jsx:12:5 (ErrorBoundary)"
-          ],
+          "chain": ["src/App.jsx:354:15 (Header)", "src/main.jsx:16:13 (App)"],
           "html": "<a class=\"active\" href=\"#/\">Home</a>",
           "onChangedLine": false
         },
@@ -201,16 +146,7 @@
           "rule": "color-contrast",
           "selector": ".project-card.reveal[data-reveal=\"true\"]:nth-child(1) > .project-card-body > .project-tag",
           "src": "src/pages/Home.jsx:263:19",
-          "chain": [
-            "src/App.jsx:357:44 (Home)",
-            "src/main.jsx:16:13 (App)",
-            "src/contexts/AuthContext.jsx:415:7 (RouterScope)",
-            "src/main.jsx:15:11 (AuthProvider)",
-            "src/contexts/ToastContext.jsx:75:5 (Provider)",
-            "src/main.jsx:14:9 (ToastProvider)",
-            "src/main.jsx:13:7 (HashRouter)",
-            "src/main.jsx:12:5 (ErrorBoundary)"
-          ],
+          "chain": ["src/App.jsx:357:44 (Home)", "src/main.jsx:16:13 (App)"],
           "html": "<span class=\"project-tag\">Chemical / PMC</span>",
           "onChangedLine": false
         },
@@ -219,16 +155,7 @@
           "rule": "color-contrast",
           "selector": ".project-card.reveal[data-reveal=\"true\"]:nth-child(1) > .project-card-body > .project-metric",
           "src": "src/pages/Home.jsx:266:19",
-          "chain": [
-            "src/App.jsx:357:44 (Home)",
-            "src/main.jsx:16:13 (App)",
-            "src/contexts/AuthContext.jsx:415:7 (RouterScope)",
-            "src/main.jsx:15:11 (AuthProvider)",
-            "src/contexts/ToastContext.jsx:75:5 (Provider)",
-            "src/main.jsx:14:9 (ToastProvider)",
-            "src/main.jsx:13:7 (HashRouter)",
-            "src/main.jsx:12:5 (ErrorBoundary)"
-          ],
+          "chain": ["src/App.jsx:357:44 (Home)", "src/main.jsx:16:13 (App)"],
           "html": "<div class=\"project-metric\"><svg width=\"14\" height=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBo",
           "onChangedLine": false
         },
@@ -237,16 +164,7 @@
           "rule": "color-contrast",
           "selector": ".project-card.reveal[data-reveal=\"true\"]:nth-child(2) > .project-card-body > .project-tag",
           "src": "src/pages/Home.jsx:263:19",
-          "chain": [
-            "src/App.jsx:357:44 (Home)",
-            "src/main.jsx:16:13 (App)",
-            "src/contexts/AuthContext.jsx:415:7 (RouterScope)",
-            "src/main.jsx:15:11 (AuthProvider)",
-            "src/contexts/ToastContext.jsx:75:5 (Provider)",
-            "src/main.jsx:14:9 (ToastProvider)",
-            "src/main.jsx:13:7 (HashRouter)",
-            "src/main.jsx:12:5 (ErrorBoundary)"
-          ],
+          "chain": ["src/App.jsx:357:44 (Home)", "src/main.jsx:16:13 (App)"],
           "html": "<span class=\"project-tag\">Pharma / PMC</span>",
           "onChangedLine": false
         },
@@ -255,16 +173,7 @@
           "rule": "color-contrast",
           "selector": ".project-card.reveal[data-reveal=\"true\"]:nth-child(2) > .project-card-body > .project-metric",
           "src": "src/pages/Home.jsx:266:19",
-          "chain": [
-            "src/App.jsx:357:44 (Home)",
-            "src/main.jsx:16:13 (App)",
-            "src/contexts/AuthContext.jsx:415:7 (RouterScope)",
-            "src/main.jsx:15:11 (AuthProvider)",
-            "src/contexts/ToastContext.jsx:75:5 (Provider)",
-            "src/main.jsx:14:9 (ToastProvider)",
-            "src/main.jsx:13:7 (HashRouter)",
-            "src/main.jsx:12:5 (ErrorBoundary)"
-          ],
+          "chain": ["src/App.jsx:357:44 (Home)", "src/main.jsx:16:13 (App)"],
           "html": "<div class=\"project-metric\"><svg width=\"14\" height=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBo",
           "onChangedLine": false
         },
@@ -273,16 +182,7 @@
           "rule": "color-contrast",
           "selector": ".btn-amber",
           "src": "src/pages/Home.jsx:289:13",
-          "chain": [
-            "src/App.jsx:357:44 (Home)",
-            "src/main.jsx:16:13 (App)",
-            "src/contexts/AuthContext.jsx:415:7 (RouterScope)",
-            "src/main.jsx:15:11 (AuthProvider)",
-            "src/contexts/ToastContext.jsx:75:5 (Provider)",
-            "src/main.jsx:14:9 (ToastProvider)",
-            "src/main.jsx:13:7 (HashRouter)",
-            "src/main.jsx:12:5 (ErrorBoundary)"
-          ],
+          "chain": ["src/App.jsx:357:44 (Home)", "src/main.jsx:16:13 (App)"],
           "html": "<a class=\"btn btn-amber\" href=\"#/contact\">",
           "onChangedLine": false
         },
@@ -291,16 +191,7 @@
           "rule": "color-contrast",
           "selector": ".footer-bottom > p",
           "src": "src/components/Footer.jsx:64:11",
-          "chain": [
-            "src/App.jsx:376:15 (Footer)",
-            "src/main.jsx:16:13 (App)",
-            "src/contexts/AuthContext.jsx:415:7 (RouterScope)",
-            "src/main.jsx:15:11 (AuthProvider)",
-            "src/contexts/ToastContext.jsx:75:5 (Provider)",
-            "src/main.jsx:14:9 (ToastProvider)",
-            "src/main.jsx:13:7 (HashRouter)",
-            "src/main.jsx:12:5 (ErrorBoundary)"
-          ],
+          "chain": ["src/App.jsx:376:15 (Footer)", "src/main.jsx:16:13 (App)"],
           "html": "<p>© 2026 ACS Chennai. All rights reserved.</p>",
           "onChangedLine": false
         },
@@ -309,16 +200,7 @@
           "rule": "color-contrast",
           "selector": "div > a[href$=\"privacy.html\"]",
           "src": "src/components/Footer.jsx:73:13",
-          "chain": [
-            "src/App.jsx:376:15 (Footer)",
-            "src/main.jsx:16:13 (App)",
-            "src/contexts/AuthContext.jsx:415:7 (RouterScope)",
-            "src/main.jsx:15:11 (AuthProvider)",
-            "src/contexts/ToastContext.jsx:75:5 (Provider)",
-            "src/main.jsx:14:9 (ToastProvider)",
-            "src/main.jsx:13:7 (HashRouter)",
-            "src/main.jsx:12:5 (ErrorBoundary)"
-          ],
+          "chain": ["src/App.jsx:376:15 (Footer)", "src/main.jsx:16:13 (App)"],
           "html": "<a href=\"/privacy.html\" style=\"font-size: 0.82rem;\">Privacy Policy</a>",
           "onChangedLine": false
         }
@@ -332,16 +214,7 @@
           "rule": "color-contrast",
           "selector": ".active",
           "src": "src/components/Header.jsx:59:13",
-          "chain": [
-            "src/App.jsx:354:15 (Header)",
-            "src/main.jsx:16:13 (App)",
-            "src/contexts/AuthContext.jsx:415:7 (RouterScope)",
-            "src/main.jsx:15:11 (AuthProvider)",
-            "src/contexts/ToastContext.jsx:75:5 (Provider)",
-            "src/main.jsx:14:9 (ToastProvider)",
-            "src/main.jsx:13:7 (HashRouter)",
-            "src/main.jsx:12:5 (ErrorBoundary)"
-          ],
+          "chain": ["src/App.jsx:354:15 (Header)", "src/main.jsx:16:13 (App)"],
           "html": "<a class=\"active\" href=\"#/\">Home</a>",
           "onChangedLine": false
         },
@@ -350,16 +223,7 @@
           "rule": "color-contrast",
           "selector": ".project-card.reveal[data-reveal=\"true\"]:nth-child(1) > .project-card-body > .project-tag",
           "src": "src/pages/Home.jsx:263:19",
-          "chain": [
-            "src/App.jsx:357:44 (Home)",
-            "src/main.jsx:16:13 (App)",
-            "src/contexts/AuthContext.jsx:415:7 (RouterScope)",
-            "src/main.jsx:15:11 (AuthProvider)",
-            "src/contexts/ToastContext.jsx:75:5 (Provider)",
-            "src/main.jsx:14:9 (ToastProvider)",
-            "src/main.jsx:13:7 (HashRouter)",
-            "src/main.jsx:12:5 (ErrorBoundary)"
-          ],
+          "chain": ["src/App.jsx:357:44 (Home)", "src/main.jsx:16:13 (App)"],
           "html": "<span class=\"project-tag\">Chemical / PMC</span>",
           "onChangedLine": false
         },
@@ -368,16 +232,7 @@
           "rule": "color-contrast",
           "selector": ".project-card.reveal[data-reveal=\"true\"]:nth-child(1) > .project-card-body > .project-metric",
           "src": "src/pages/Home.jsx:266:19",
-          "chain": [
-            "src/App.jsx:357:44 (Home)",
-            "src/main.jsx:16:13 (App)",
-            "src/contexts/AuthContext.jsx:415:7 (RouterScope)",
-            "src/main.jsx:15:11 (AuthProvider)",
-            "src/contexts/ToastContext.jsx:75:5 (Provider)",
-            "src/main.jsx:14:9 (ToastProvider)",
-            "src/main.jsx:13:7 (HashRouter)",
-            "src/main.jsx:12:5 (ErrorBoundary)"
-          ],
+          "chain": ["src/App.jsx:357:44 (Home)", "src/main.jsx:16:13 (App)"],
           "html": "<div class=\"project-metric\"><svg width=\"14\" height=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBo",
           "onChangedLine": false
         },
@@ -386,16 +241,7 @@
           "rule": "color-contrast",
           "selector": ".project-card.reveal[data-reveal=\"true\"]:nth-child(2) > .project-card-body > .project-tag",
           "src": "src/pages/Home.jsx:263:19",
-          "chain": [
-            "src/App.jsx:357:44 (Home)",
-            "src/main.jsx:16:13 (App)",
-            "src/contexts/AuthContext.jsx:415:7 (RouterScope)",
-            "src/main.jsx:15:11 (AuthProvider)",
-            "src/contexts/ToastContext.jsx:75:5 (Provider)",
-            "src/main.jsx:14:9 (ToastProvider)",
-            "src/main.jsx:13:7 (HashRouter)",
-            "src/main.jsx:12:5 (ErrorBoundary)"
-          ],
+          "chain": ["src/App.jsx:357:44 (Home)", "src/main.jsx:16:13 (App)"],
           "html": "<span class=\"project-tag\">Pharma / PMC</span>",
           "onChangedLine": false
         },
@@ -404,16 +250,7 @@
           "rule": "color-contrast",
           "selector": ".project-card.reveal[data-reveal=\"true\"]:nth-child(2) > .project-card-body > .project-metric",
           "src": "src/pages/Home.jsx:266:19",
-          "chain": [
-            "src/App.jsx:357:44 (Home)",
-            "src/main.jsx:16:13 (App)",
-            "src/contexts/AuthContext.jsx:415:7 (RouterScope)",
-            "src/main.jsx:15:11 (AuthProvider)",
-            "src/contexts/ToastContext.jsx:75:5 (Provider)",
-            "src/main.jsx:14:9 (ToastProvider)",
-            "src/main.jsx:13:7 (HashRouter)",
-            "src/main.jsx:12:5 (ErrorBoundary)"
-          ],
+          "chain": ["src/App.jsx:357:44 (Home)", "src/main.jsx:16:13 (App)"],
           "html": "<div class=\"project-metric\"><svg width=\"14\" height=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBo",
           "onChangedLine": false
         },
@@ -422,16 +259,7 @@
           "rule": "color-contrast",
           "selector": ".btn-amber",
           "src": "src/pages/Home.jsx:289:13",
-          "chain": [
-            "src/App.jsx:357:44 (Home)",
-            "src/main.jsx:16:13 (App)",
-            "src/contexts/AuthContext.jsx:415:7 (RouterScope)",
-            "src/main.jsx:15:11 (AuthProvider)",
-            "src/contexts/ToastContext.jsx:75:5 (Provider)",
-            "src/main.jsx:14:9 (ToastProvider)",
-            "src/main.jsx:13:7 (HashRouter)",
-            "src/main.jsx:12:5 (ErrorBoundary)"
-          ],
+          "chain": ["src/App.jsx:357:44 (Home)", "src/main.jsx:16:13 (App)"],
           "html": "<a class=\"btn btn-amber\" href=\"#/contact\">",
           "onChangedLine": false
         },
@@ -440,16 +268,7 @@
           "rule": "color-contrast",
           "selector": ".footer-bottom > p",
           "src": "src/components/Footer.jsx:64:11",
-          "chain": [
-            "src/App.jsx:376:15 (Footer)",
-            "src/main.jsx:16:13 (App)",
-            "src/contexts/AuthContext.jsx:415:7 (RouterScope)",
-            "src/main.jsx:15:11 (AuthProvider)",
-            "src/contexts/ToastContext.jsx:75:5 (Provider)",
-            "src/main.jsx:14:9 (ToastProvider)",
-            "src/main.jsx:13:7 (HashRouter)",
-            "src/main.jsx:12:5 (ErrorBoundary)"
-          ],
+          "chain": ["src/App.jsx:376:15 (Footer)", "src/main.jsx:16:13 (App)"],
           "html": "<p>© 2026 ACS Chennai. All rights reserved.</p>",
           "onChangedLine": false
         },
@@ -458,16 +277,7 @@
           "rule": "color-contrast",
           "selector": "div > a[href$=\"privacy.html\"]",
           "src": "src/components/Footer.jsx:73:13",
-          "chain": [
-            "src/App.jsx:376:15 (Footer)",
-            "src/main.jsx:16:13 (App)",
-            "src/contexts/AuthContext.jsx:415:7 (RouterScope)",
-            "src/main.jsx:15:11 (AuthProvider)",
-            "src/contexts/ToastContext.jsx:75:5 (Provider)",
-            "src/main.jsx:14:9 (ToastProvider)",
-            "src/main.jsx:13:7 (HashRouter)",
-            "src/main.jsx:12:5 (ErrorBoundary)"
-          ],
+          "chain": ["src/App.jsx:376:15 (Footer)", "src/main.jsx:16:13 (App)"],
           "html": "<a href=\"/privacy.html\" style=\"font-size: 0.82rem;\">Privacy Policy</a>",
           "onChangedLine": false
         },
@@ -476,16 +286,7 @@
           "rule": "color-contrast",
           "selector": ".active",
           "src": "src/components/Header.jsx:59:13",
-          "chain": [
-            "src/App.jsx:354:15 (Header)",
-            "src/main.jsx:16:13 (App)",
-            "src/contexts/AuthContext.jsx:415:7 (RouterScope)",
-            "src/main.jsx:15:11 (AuthProvider)",
-            "src/contexts/ToastContext.jsx:75:5 (Provider)",
-            "src/main.jsx:14:9 (ToastProvider)",
-            "src/main.jsx:13:7 (HashRouter)",
-            "src/main.jsx:12:5 (ErrorBoundary)"
-          ],
+          "chain": ["src/App.jsx:354:15 (Header)", "src/main.jsx:16:13 (App)"],
           "html": "<a class=\"active\" href=\"#/\">Home</a>",
           "onChangedLine": false
         },
@@ -494,16 +295,7 @@
           "rule": "color-contrast",
           "selector": ".project-card.reveal[data-reveal=\"true\"]:nth-child(1) > .project-card-body > .project-tag",
           "src": "src/pages/Home.jsx:263:19",
-          "chain": [
-            "src/App.jsx:357:44 (Home)",
-            "src/main.jsx:16:13 (App)",
-            "src/contexts/AuthContext.jsx:415:7 (RouterScope)",
-            "src/main.jsx:15:11 (AuthProvider)",
-            "src/contexts/ToastContext.jsx:75:5 (Provider)",
-            "src/main.jsx:14:9 (ToastProvider)",
-            "src/main.jsx:13:7 (HashRouter)",
-            "src/main.jsx:12:5 (ErrorBoundary)"
-          ],
+          "chain": ["src/App.jsx:357:44 (Home)", "src/main.jsx:16:13 (App)"],
           "html": "<span class=\"project-tag\">Chemical / PMC</span>",
           "onChangedLine": false
         },
@@ -512,16 +304,7 @@
           "rule": "color-contrast",
           "selector": ".project-card.reveal[data-reveal=\"true\"]:nth-child(1) > .project-card-body > .project-metric",
           "src": "src/pages/Home.jsx:266:19",
-          "chain": [
-            "src/App.jsx:357:44 (Home)",
-            "src/main.jsx:16:13 (App)",
-            "src/contexts/AuthContext.jsx:415:7 (RouterScope)",
-            "src/main.jsx:15:11 (AuthProvider)",
-            "src/contexts/ToastContext.jsx:75:5 (Provider)",
-            "src/main.jsx:14:9 (ToastProvider)",
-            "src/main.jsx:13:7 (HashRouter)",
-            "src/main.jsx:12:5 (ErrorBoundary)"
-          ],
+          "chain": ["src/App.jsx:357:44 (Home)", "src/main.jsx:16:13 (App)"],
           "html": "<div class=\"project-metric\"><svg width=\"14\" height=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBo",
           "onChangedLine": false
         },
@@ -530,16 +313,7 @@
           "rule": "color-contrast",
           "selector": ".project-card.reveal[data-reveal=\"true\"]:nth-child(2) > .project-card-body > .project-tag",
           "src": "src/pages/Home.jsx:263:19",
-          "chain": [
-            "src/App.jsx:357:44 (Home)",
-            "src/main.jsx:16:13 (App)",
-            "src/contexts/AuthContext.jsx:415:7 (RouterScope)",
-            "src/main.jsx:15:11 (AuthProvider)",
-            "src/contexts/ToastContext.jsx:75:5 (Provider)",
-            "src/main.jsx:14:9 (ToastProvider)",
-            "src/main.jsx:13:7 (HashRouter)",
-            "src/main.jsx:12:5 (ErrorBoundary)"
-          ],
+          "chain": ["src/App.jsx:357:44 (Home)", "src/main.jsx:16:13 (App)"],
           "html": "<span class=\"project-tag\">Pharma / PMC</span>",
           "onChangedLine": false
         },
@@ -548,16 +322,7 @@
           "rule": "color-contrast",
           "selector": ".project-card.reveal[data-reveal=\"true\"]:nth-child(2) > .project-card-body > .project-metric",
           "src": "src/pages/Home.jsx:266:19",
-          "chain": [
-            "src/App.jsx:357:44 (Home)",
-            "src/main.jsx:16:13 (App)",
-            "src/contexts/AuthContext.jsx:415:7 (RouterScope)",
-            "src/main.jsx:15:11 (AuthProvider)",
-            "src/contexts/ToastContext.jsx:75:5 (Provider)",
-            "src/main.jsx:14:9 (ToastProvider)",
-            "src/main.jsx:13:7 (HashRouter)",
-            "src/main.jsx:12:5 (ErrorBoundary)"
-          ],
+          "chain": ["src/App.jsx:357:44 (Home)", "src/main.jsx:16:13 (App)"],
           "html": "<div class=\"project-metric\"><svg width=\"14\" height=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBo",
           "onChangedLine": false
         },
@@ -566,16 +331,7 @@
           "rule": "color-contrast",
           "selector": ".btn-amber",
           "src": "src/pages/Home.jsx:289:13",
-          "chain": [
-            "src/App.jsx:357:44 (Home)",
-            "src/main.jsx:16:13 (App)",
-            "src/contexts/AuthContext.jsx:415:7 (RouterScope)",
-            "src/main.jsx:15:11 (AuthProvider)",
-            "src/contexts/ToastContext.jsx:75:5 (Provider)",
-            "src/main.jsx:14:9 (ToastProvider)",
-            "src/main.jsx:13:7 (HashRouter)",
-            "src/main.jsx:12:5 (ErrorBoundary)"
-          ],
+          "chain": ["src/App.jsx:357:44 (Home)", "src/main.jsx:16:13 (App)"],
           "html": "<a class=\"btn btn-amber\" href=\"#/contact\">",
           "onChangedLine": false
         },
@@ -584,16 +340,7 @@
           "rule": "color-contrast",
           "selector": ".footer-bottom > p",
           "src": "src/components/Footer.jsx:64:11",
-          "chain": [
-            "src/App.jsx:376:15 (Footer)",
-            "src/main.jsx:16:13 (App)",
-            "src/contexts/AuthContext.jsx:415:7 (RouterScope)",
-            "src/main.jsx:15:11 (AuthProvider)",
-            "src/contexts/ToastContext.jsx:75:5 (Provider)",
-            "src/main.jsx:14:9 (ToastProvider)",
-            "src/main.jsx:13:7 (HashRouter)",
-            "src/main.jsx:12:5 (ErrorBoundary)"
-          ],
+          "chain": ["src/App.jsx:376:15 (Footer)", "src/main.jsx:16:13 (App)"],
           "html": "<p>© 2026 ACS Chennai. All rights reserved.</p>",
           "onChangedLine": false
         },
@@ -602,16 +349,7 @@
           "rule": "color-contrast",
           "selector": "div > a[href$=\"privacy.html\"]",
           "src": "src/components/Footer.jsx:73:13",
-          "chain": [
-            "src/App.jsx:376:15 (Footer)",
-            "src/main.jsx:16:13 (App)",
-            "src/contexts/AuthContext.jsx:415:7 (RouterScope)",
-            "src/main.jsx:15:11 (AuthProvider)",
-            "src/contexts/ToastContext.jsx:75:5 (Provider)",
-            "src/main.jsx:14:9 (ToastProvider)",
-            "src/main.jsx:13:7 (HashRouter)",
-            "src/main.jsx:12:5 (ErrorBoundary)"
-          ],
+          "chain": ["src/App.jsx:376:15 (Footer)", "src/main.jsx:16:13 (App)"],
           "html": "<a href=\"/privacy.html\" style=\"font-size: 0.82rem;\">Privacy Policy</a>",
           "onChangedLine": false
         }
@@ -625,16 +363,7 @@
           "rule": "color-contrast",
           "selector": ".active",
           "src": "src/components/Header.jsx:59:13",
-          "chain": [
-            "src/App.jsx:354:15 (Header)",
-            "src/main.jsx:16:13 (App)",
-            "src/contexts/AuthContext.jsx:415:7 (RouterScope)",
-            "src/main.jsx:15:11 (AuthProvider)",
-            "src/contexts/ToastContext.jsx:75:5 (Provider)",
-            "src/main.jsx:14:9 (ToastProvider)",
-            "src/main.jsx:13:7 (HashRouter)",
-            "src/main.jsx:12:5 (ErrorBoundary)"
-          ],
+          "chain": ["src/App.jsx:354:15 (Header)", "src/main.jsx:16:13 (App)"],
           "html": "<a class=\"active\" href=\"#/\">Home</a>",
           "onChangedLine": false
         },
@@ -643,16 +372,7 @@
           "rule": "color-contrast",
           "selector": ".project-card.reveal[data-reveal=\"true\"]:nth-child(1) > .project-card-body > .project-tag",
           "src": "src/pages/Home.jsx:263:19",
-          "chain": [
-            "src/App.jsx:357:44 (Home)",
-            "src/main.jsx:16:13 (App)",
-            "src/contexts/AuthContext.jsx:415:7 (RouterScope)",
-            "src/main.jsx:15:11 (AuthProvider)",
-            "src/contexts/ToastContext.jsx:75:5 (Provider)",
-            "src/main.jsx:14:9 (ToastProvider)",
-            "src/main.jsx:13:7 (HashRouter)",
-            "src/main.jsx:12:5 (ErrorBoundary)"
-          ],
+          "chain": ["src/App.jsx:357:44 (Home)", "src/main.jsx:16:13 (App)"],
           "html": "<span class=\"project-tag\">Chemical / PMC</span>",
           "onChangedLine": false
         },
@@ -661,16 +381,7 @@
           "rule": "color-contrast",
           "selector": ".project-card.reveal[data-reveal=\"true\"]:nth-child(1) > .project-card-body > .project-metric",
           "src": "src/pages/Home.jsx:266:19",
-          "chain": [
-            "src/App.jsx:357:44 (Home)",
-            "src/main.jsx:16:13 (App)",
-            "src/contexts/AuthContext.jsx:415:7 (RouterScope)",
-            "src/main.jsx:15:11 (AuthProvider)",
-            "src/contexts/ToastContext.jsx:75:5 (Provider)",
-            "src/main.jsx:14:9 (ToastProvider)",
-            "src/main.jsx:13:7 (HashRouter)",
-            "src/main.jsx:12:5 (ErrorBoundary)"
-          ],
+          "chain": ["src/App.jsx:357:44 (Home)", "src/main.jsx:16:13 (App)"],
           "html": "<div class=\"project-metric\"><svg width=\"14\" height=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBo",
           "onChangedLine": false
         },
@@ -679,16 +390,7 @@
           "rule": "color-contrast",
           "selector": ".project-card.reveal[data-reveal=\"true\"]:nth-child(2) > .project-card-body > .project-tag",
           "src": "src/pages/Home.jsx:263:19",
-          "chain": [
-            "src/App.jsx:357:44 (Home)",
-            "src/main.jsx:16:13 (App)",
-            "src/contexts/AuthContext.jsx:415:7 (RouterScope)",
-            "src/main.jsx:15:11 (AuthProvider)",
-            "src/contexts/ToastContext.jsx:75:5 (Provider)",
-            "src/main.jsx:14:9 (ToastProvider)",
-            "src/main.jsx:13:7 (HashRouter)",
-            "src/main.jsx:12:5 (ErrorBoundary)"
-          ],
+          "chain": ["src/App.jsx:357:44 (Home)", "src/main.jsx:16:13 (App)"],
           "html": "<span class=\"project-tag\">Pharma / PMC</span>",
           "onChangedLine": false
         },
@@ -697,16 +399,7 @@
           "rule": "color-contrast",
           "selector": ".project-card.reveal[data-reveal=\"true\"]:nth-child(2) > .project-card-body > .project-metric",
           "src": "src/pages/Home.jsx:266:19",
-          "chain": [
-            "src/App.jsx:357:44 (Home)",
-            "src/main.jsx:16:13 (App)",
-            "src/contexts/AuthContext.jsx:415:7 (RouterScope)",
-            "src/main.jsx:15:11 (AuthProvider)",
-            "src/contexts/ToastContext.jsx:75:5 (Provider)",
-            "src/main.jsx:14:9 (ToastProvider)",
-            "src/main.jsx:13:7 (HashRouter)",
-            "src/main.jsx:12:5 (ErrorBoundary)"
-          ],
+          "chain": ["src/App.jsx:357:44 (Home)", "src/main.jsx:16:13 (App)"],
           "html": "<div class=\"project-metric\"><svg width=\"14\" height=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBo",
           "onChangedLine": false
         },
@@ -715,16 +408,7 @@
           "rule": "color-contrast",
           "selector": ".btn-amber",
           "src": "src/pages/Home.jsx:289:13",
-          "chain": [
-            "src/App.jsx:357:44 (Home)",
-            "src/main.jsx:16:13 (App)",
-            "src/contexts/AuthContext.jsx:415:7 (RouterScope)",
-            "src/main.jsx:15:11 (AuthProvider)",
-            "src/contexts/ToastContext.jsx:75:5 (Provider)",
-            "src/main.jsx:14:9 (ToastProvider)",
-            "src/main.jsx:13:7 (HashRouter)",
-            "src/main.jsx:12:5 (ErrorBoundary)"
-          ],
+          "chain": ["src/App.jsx:357:44 (Home)", "src/main.jsx:16:13 (App)"],
           "html": "<a class=\"btn btn-amber\" href=\"#/contact\">",
           "onChangedLine": false
         },
@@ -733,16 +417,7 @@
           "rule": "color-contrast",
           "selector": ".footer-bottom > p",
           "src": "src/components/Footer.jsx:64:11",
-          "chain": [
-            "src/App.jsx:376:15 (Footer)",
-            "src/main.jsx:16:13 (App)",
-            "src/contexts/AuthContext.jsx:415:7 (RouterScope)",
-            "src/main.jsx:15:11 (AuthProvider)",
-            "src/contexts/ToastContext.jsx:75:5 (Provider)",
-            "src/main.jsx:14:9 (ToastProvider)",
-            "src/main.jsx:13:7 (HashRouter)",
-            "src/main.jsx:12:5 (ErrorBoundary)"
-          ],
+          "chain": ["src/App.jsx:376:15 (Footer)", "src/main.jsx:16:13 (App)"],
           "html": "<p>© 2026 ACS Chennai. All rights reserved.</p>",
           "onChangedLine": false
         },
@@ -751,16 +426,7 @@
           "rule": "color-contrast",
           "selector": "div > a[href$=\"privacy.html\"]",
           "src": "src/components/Footer.jsx:73:13",
-          "chain": [
-            "src/App.jsx:376:15 (Footer)",
-            "src/main.jsx:16:13 (App)",
-            "src/contexts/AuthContext.jsx:415:7 (RouterScope)",
-            "src/main.jsx:15:11 (AuthProvider)",
-            "src/contexts/ToastContext.jsx:75:5 (Provider)",
-            "src/main.jsx:14:9 (ToastProvider)",
-            "src/main.jsx:13:7 (HashRouter)",
-            "src/main.jsx:12:5 (ErrorBoundary)"
-          ],
+          "chain": ["src/App.jsx:376:15 (Footer)", "src/main.jsx:16:13 (App)"],
           "html": "<a href=\"/privacy.html\" style=\"font-size: 0.82rem;\">Privacy Policy</a>",
           "onChangedLine": false
         },
@@ -769,16 +435,7 @@
           "rule": "color-contrast",
           "selector": ".active",
           "src": "src/components/Header.jsx:59:13",
-          "chain": [
-            "src/App.jsx:354:15 (Header)",
-            "src/main.jsx:16:13 (App)",
-            "src/contexts/AuthContext.jsx:415:7 (RouterScope)",
-            "src/main.jsx:15:11 (AuthProvider)",
-            "src/contexts/ToastContext.jsx:75:5 (Provider)",
-            "src/main.jsx:14:9 (ToastProvider)",
-            "src/main.jsx:13:7 (HashRouter)",
-            "src/main.jsx:12:5 (ErrorBoundary)"
-          ],
+          "chain": ["src/App.jsx:354:15 (Header)", "src/main.jsx:16:13 (App)"],
           "html": "<a class=\"active\" href=\"#/\">Home</a>",
           "onChangedLine": false
         },
@@ -787,16 +444,7 @@
           "rule": "color-contrast",
           "selector": ".project-card.reveal[data-reveal=\"true\"]:nth-child(1) > .project-card-body > .project-tag",
           "src": "src/pages/Home.jsx:263:19",
-          "chain": [
-            "src/App.jsx:357:44 (Home)",
-            "src/main.jsx:16:13 (App)",
-            "src/contexts/AuthContext.jsx:415:7 (RouterScope)",
-            "src/main.jsx:15:11 (AuthProvider)",
-            "src/contexts/ToastContext.jsx:75:5 (Provider)",
-            "src/main.jsx:14:9 (ToastProvider)",
-            "src/main.jsx:13:7 (HashRouter)",
-            "src/main.jsx:12:5 (ErrorBoundary)"
-          ],
+          "chain": ["src/App.jsx:357:44 (Home)", "src/main.jsx:16:13 (App)"],
           "html": "<span class=\"project-tag\">Chemical / PMC</span>",
           "onChangedLine": false
         },
@@ -805,16 +453,7 @@
           "rule": "color-contrast",
           "selector": ".project-card.reveal[data-reveal=\"true\"]:nth-child(1) > .project-card-body > .project-metric",
           "src": "src/pages/Home.jsx:266:19",
-          "chain": [
-            "src/App.jsx:357:44 (Home)",
-            "src/main.jsx:16:13 (App)",
-            "src/contexts/AuthContext.jsx:415:7 (RouterScope)",
-            "src/main.jsx:15:11 (AuthProvider)",
-            "src/contexts/ToastContext.jsx:75:5 (Provider)",
-            "src/main.jsx:14:9 (ToastProvider)",
-            "src/main.jsx:13:7 (HashRouter)",
-            "src/main.jsx:12:5 (ErrorBoundary)"
-          ],
+          "chain": ["src/App.jsx:357:44 (Home)", "src/main.jsx:16:13 (App)"],
           "html": "<div class=\"project-metric\"><svg width=\"14\" height=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBo",
           "onChangedLine": false
         },
@@ -823,16 +462,7 @@
           "rule": "color-contrast",
           "selector": ".project-card.reveal[data-reveal=\"true\"]:nth-child(2) > .project-card-body > .project-tag",
           "src": "src/pages/Home.jsx:263:19",
-          "chain": [
-            "src/App.jsx:357:44 (Home)",
-            "src/main.jsx:16:13 (App)",
-            "src/contexts/AuthContext.jsx:415:7 (RouterScope)",
-            "src/main.jsx:15:11 (AuthProvider)",
-            "src/contexts/ToastContext.jsx:75:5 (Provider)",
-            "src/main.jsx:14:9 (ToastProvider)",
-            "src/main.jsx:13:7 (HashRouter)",
-            "src/main.jsx:12:5 (ErrorBoundary)"
-          ],
+          "chain": ["src/App.jsx:357:44 (Home)", "src/main.jsx:16:13 (App)"],
           "html": "<span class=\"project-tag\">Pharma / PMC</span>",
           "onChangedLine": false
         },
@@ -841,16 +471,7 @@
           "rule": "color-contrast",
           "selector": ".project-card.reveal[data-reveal=\"true\"]:nth-child(2) > .project-card-body > .project-metric",
           "src": "src/pages/Home.jsx:266:19",
-          "chain": [
-            "src/App.jsx:357:44 (Home)",
-            "src/main.jsx:16:13 (App)",
-            "src/contexts/AuthContext.jsx:415:7 (RouterScope)",
-            "src/main.jsx:15:11 (AuthProvider)",
-            "src/contexts/ToastContext.jsx:75:5 (Provider)",
-            "src/main.jsx:14:9 (ToastProvider)",
-            "src/main.jsx:13:7 (HashRouter)",
-            "src/main.jsx:12:5 (ErrorBoundary)"
-          ],
+          "chain": ["src/App.jsx:357:44 (Home)", "src/main.jsx:16:13 (App)"],
           "html": "<div class=\"project-metric\"><svg width=\"14\" height=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBo",
           "onChangedLine": false
         },
@@ -859,16 +480,7 @@
           "rule": "color-contrast",
           "selector": ".btn-amber",
           "src": "src/pages/Home.jsx:289:13",
-          "chain": [
-            "src/App.jsx:357:44 (Home)",
-            "src/main.jsx:16:13 (App)",
-            "src/contexts/AuthContext.jsx:415:7 (RouterScope)",
-            "src/main.jsx:15:11 (AuthProvider)",
-            "src/contexts/ToastContext.jsx:75:5 (Provider)",
-            "src/main.jsx:14:9 (ToastProvider)",
-            "src/main.jsx:13:7 (HashRouter)",
-            "src/main.jsx:12:5 (ErrorBoundary)"
-          ],
+          "chain": ["src/App.jsx:357:44 (Home)", "src/main.jsx:16:13 (App)"],
           "html": "<a class=\"btn btn-amber\" href=\"#/contact\">",
           "onChangedLine": false
         },
@@ -877,16 +489,7 @@
           "rule": "color-contrast",
           "selector": ".footer-bottom > p",
           "src": "src/components/Footer.jsx:64:11",
-          "chain": [
-            "src/App.jsx:376:15 (Footer)",
-            "src/main.jsx:16:13 (App)",
-            "src/contexts/AuthContext.jsx:415:7 (RouterScope)",
-            "src/main.jsx:15:11 (AuthProvider)",
-            "src/contexts/ToastContext.jsx:75:5 (Provider)",
-            "src/main.jsx:14:9 (ToastProvider)",
-            "src/main.jsx:13:7 (HashRouter)",
-            "src/main.jsx:12:5 (ErrorBoundary)"
-          ],
+          "chain": ["src/App.jsx:376:15 (Footer)", "src/main.jsx:16:13 (App)"],
           "html": "<p>© 2026 ACS Chennai. All rights reserved.</p>",
           "onChangedLine": false
         },
@@ -895,16 +498,7 @@
           "rule": "color-contrast",
           "selector": "div > a[href$=\"privacy.html\"]",
           "src": "src/components/Footer.jsx:73:13",
-          "chain": [
-            "src/App.jsx:376:15 (Footer)",
-            "src/main.jsx:16:13 (App)",
-            "src/contexts/AuthContext.jsx:415:7 (RouterScope)",
-            "src/main.jsx:15:11 (AuthProvider)",
-            "src/contexts/ToastContext.jsx:75:5 (Provider)",
-            "src/main.jsx:14:9 (ToastProvider)",
-            "src/main.jsx:13:7 (HashRouter)",
-            "src/main.jsx:12:5 (ErrorBoundary)"
-          ],
+          "chain": ["src/App.jsx:376:15 (Footer)", "src/main.jsx:16:13 (App)"],
           "html": "<a href=\"/privacy.html\" style=\"font-size: 0.82rem;\">Privacy Policy</a>",
           "onChangedLine": false
         }
@@ -918,16 +512,7 @@
           "rule": "color-contrast",
           "selector": ".active",
           "src": "src/components/Header.jsx:59:13",
-          "chain": [
-            "src/App.jsx:354:15 (Header)",
-            "src/main.jsx:16:13 (App)",
-            "src/contexts/AuthContext.jsx:415:7 (RouterScope)",
-            "src/main.jsx:15:11 (AuthProvider)",
-            "src/contexts/ToastContext.jsx:75:5 (Provider)",
-            "src/main.jsx:14:9 (ToastProvider)",
-            "src/main.jsx:13:7 (HashRouter)",
-            "src/main.jsx:12:5 (ErrorBoundary)"
-          ],
+          "chain": ["src/App.jsx:354:15 (Header)", "src/main.jsx:16:13 (App)"],
           "html": "<a class=\"active\" href=\"#/\">Home</a>",
           "onChangedLine": false
         },
@@ -936,16 +521,7 @@
           "rule": "color-contrast",
           "selector": ".project-card.reveal[data-reveal=\"true\"]:nth-child(1) > .project-card-body > .project-tag",
           "src": "src/pages/Home.jsx:263:19",
-          "chain": [
-            "src/App.jsx:357:44 (Home)",
-            "src/main.jsx:16:13 (App)",
-            "src/contexts/AuthContext.jsx:415:7 (RouterScope)",
-            "src/main.jsx:15:11 (AuthProvider)",
-            "src/contexts/ToastContext.jsx:75:5 (Provider)",
-            "src/main.jsx:14:9 (ToastProvider)",
-            "src/main.jsx:13:7 (HashRouter)",
-            "src/main.jsx:12:5 (ErrorBoundary)"
-          ],
+          "chain": ["src/App.jsx:357:44 (Home)", "src/main.jsx:16:13 (App)"],
           "html": "<span class=\"project-tag\">Chemical / PMC</span>",
           "onChangedLine": false
         },
@@ -954,16 +530,7 @@
           "rule": "color-contrast",
           "selector": ".project-card.reveal[data-reveal=\"true\"]:nth-child(1) > .project-card-body > .project-metric",
           "src": "src/pages/Home.jsx:266:19",
-          "chain": [
-            "src/App.jsx:357:44 (Home)",
-            "src/main.jsx:16:13 (App)",
-            "src/contexts/AuthContext.jsx:415:7 (RouterScope)",
-            "src/main.jsx:15:11 (AuthProvider)",
-            "src/contexts/ToastContext.jsx:75:5 (Provider)",
-            "src/main.jsx:14:9 (ToastProvider)",
-            "src/main.jsx:13:7 (HashRouter)",
-            "src/main.jsx:12:5 (ErrorBoundary)"
-          ],
+          "chain": ["src/App.jsx:357:44 (Home)", "src/main.jsx:16:13 (App)"],
           "html": "<div class=\"project-metric\"><svg width=\"14\" height=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBo",
           "onChangedLine": false
         },
@@ -972,16 +539,7 @@
           "rule": "color-contrast",
           "selector": ".project-card.reveal[data-reveal=\"true\"]:nth-child(2) > .project-card-body > .project-tag",
           "src": "src/pages/Home.jsx:263:19",
-          "chain": [
-            "src/App.jsx:357:44 (Home)",
-            "src/main.jsx:16:13 (App)",
-            "src/contexts/AuthContext.jsx:415:7 (RouterScope)",
-            "src/main.jsx:15:11 (AuthProvider)",
-            "src/contexts/ToastContext.jsx:75:5 (Provider)",
-            "src/main.jsx:14:9 (ToastProvider)",
-            "src/main.jsx:13:7 (HashRouter)",
-            "src/main.jsx:12:5 (ErrorBoundary)"
-          ],
+          "chain": ["src/App.jsx:357:44 (Home)", "src/main.jsx:16:13 (App)"],
           "html": "<span class=\"project-tag\">Pharma / PMC</span>",
           "onChangedLine": false
         },
@@ -990,16 +548,7 @@
           "rule": "color-contrast",
           "selector": ".project-card.reveal[data-reveal=\"true\"]:nth-child(2) > .project-card-body > .project-metric",
           "src": "src/pages/Home.jsx:266:19",
-          "chain": [
-            "src/App.jsx:357:44 (Home)",
-            "src/main.jsx:16:13 (App)",
-            "src/contexts/AuthContext.jsx:415:7 (RouterScope)",
-            "src/main.jsx:15:11 (AuthProvider)",
-            "src/contexts/ToastContext.jsx:75:5 (Provider)",
-            "src/main.jsx:14:9 (ToastProvider)",
-            "src/main.jsx:13:7 (HashRouter)",
-            "src/main.jsx:12:5 (ErrorBoundary)"
-          ],
+          "chain": ["src/App.jsx:357:44 (Home)", "src/main.jsx:16:13 (App)"],
           "html": "<div class=\"project-metric\"><svg width=\"14\" height=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBo",
           "onChangedLine": false
         },
@@ -1008,16 +557,7 @@
           "rule": "color-contrast",
           "selector": ".btn-amber",
           "src": "src/pages/Home.jsx:289:13",
-          "chain": [
-            "src/App.jsx:357:44 (Home)",
-            "src/main.jsx:16:13 (App)",
-            "src/contexts/AuthContext.jsx:415:7 (RouterScope)",
-            "src/main.jsx:15:11 (AuthProvider)",
-            "src/contexts/ToastContext.jsx:75:5 (Provider)",
-            "src/main.jsx:14:9 (ToastProvider)",
-            "src/main.jsx:13:7 (HashRouter)",
-            "src/main.jsx:12:5 (ErrorBoundary)"
-          ],
+          "chain": ["src/App.jsx:357:44 (Home)", "src/main.jsx:16:13 (App)"],
           "html": "<a class=\"btn btn-amber\" href=\"#/contact\">",
           "onChangedLine": false
         },
@@ -1026,16 +566,7 @@
           "rule": "color-contrast",
           "selector": ".footer-bottom > p",
           "src": "src/components/Footer.jsx:64:11",
-          "chain": [
-            "src/App.jsx:376:15 (Footer)",
-            "src/main.jsx:16:13 (App)",
-            "src/contexts/AuthContext.jsx:415:7 (RouterScope)",
-            "src/main.jsx:15:11 (AuthProvider)",
-            "src/contexts/ToastContext.jsx:75:5 (Provider)",
-            "src/main.jsx:14:9 (ToastProvider)",
-            "src/main.jsx:13:7 (HashRouter)",
-            "src/main.jsx:12:5 (ErrorBoundary)"
-          ],
+          "chain": ["src/App.jsx:376:15 (Footer)", "src/main.jsx:16:13 (App)"],
           "html": "<p>© 2026 ACS Chennai. All rights reserved.</p>",
           "onChangedLine": false
         },
@@ -1044,16 +575,7 @@
           "rule": "color-contrast",
           "selector": "div > a[href$=\"privacy.html\"]",
           "src": "src/components/Footer.jsx:73:13",
-          "chain": [
-            "src/App.jsx:376:15 (Footer)",
-            "src/main.jsx:16:13 (App)",
-            "src/contexts/AuthContext.jsx:415:7 (RouterScope)",
-            "src/main.jsx:15:11 (AuthProvider)",
-            "src/contexts/ToastContext.jsx:75:5 (Provider)",
-            "src/main.jsx:14:9 (ToastProvider)",
-            "src/main.jsx:13:7 (HashRouter)",
-            "src/main.jsx:12:5 (ErrorBoundary)"
-          ],
+          "chain": ["src/App.jsx:376:15 (Footer)", "src/main.jsx:16:13 (App)"],
           "html": "<a href=\"/privacy.html\" style=\"font-size: 0.82rem;\">Privacy Policy</a>",
           "onChangedLine": false
         },
@@ -1062,16 +584,7 @@
           "rule": "color-contrast",
           "selector": ".active",
           "src": "src/components/Header.jsx:59:13",
-          "chain": [
-            "src/App.jsx:354:15 (Header)",
-            "src/main.jsx:16:13 (App)",
-            "src/contexts/AuthContext.jsx:415:7 (RouterScope)",
-            "src/main.jsx:15:11 (AuthProvider)",
-            "src/contexts/ToastContext.jsx:75:5 (Provider)",
-            "src/main.jsx:14:9 (ToastProvider)",
-            "src/main.jsx:13:7 (HashRouter)",
-            "src/main.jsx:12:5 (ErrorBoundary)"
-          ],
+          "chain": ["src/App.jsx:354:15 (Header)", "src/main.jsx:16:13 (App)"],
           "html": "<a class=\"active\" href=\"#/\">Home</a>",
           "onChangedLine": false
         },
@@ -1080,16 +593,7 @@
           "rule": "color-contrast",
           "selector": ".project-card.reveal[data-reveal=\"true\"]:nth-child(1) > .project-card-body > .project-tag",
           "src": "src/pages/Home.jsx:263:19",
-          "chain": [
-            "src/App.jsx:357:44 (Home)",
-            "src/main.jsx:16:13 (App)",
-            "src/contexts/AuthContext.jsx:415:7 (RouterScope)",
-            "src/main.jsx:15:11 (AuthProvider)",
-            "src/contexts/ToastContext.jsx:75:5 (Provider)",
-            "src/main.jsx:14:9 (ToastProvider)",
-            "src/main.jsx:13:7 (HashRouter)",
-            "src/main.jsx:12:5 (ErrorBoundary)"
-          ],
+          "chain": ["src/App.jsx:357:44 (Home)", "src/main.jsx:16:13 (App)"],
           "html": "<span class=\"project-tag\">Chemical / PMC</span>",
           "onChangedLine": false
         },
@@ -1098,16 +602,7 @@
           "rule": "color-contrast",
           "selector": ".project-card.reveal[data-reveal=\"true\"]:nth-child(1) > .project-card-body > .project-metric",
           "src": "src/pages/Home.jsx:266:19",
-          "chain": [
-            "src/App.jsx:357:44 (Home)",
-            "src/main.jsx:16:13 (App)",
-            "src/contexts/AuthContext.jsx:415:7 (RouterScope)",
-            "src/main.jsx:15:11 (AuthProvider)",
-            "src/contexts/ToastContext.jsx:75:5 (Provider)",
-            "src/main.jsx:14:9 (ToastProvider)",
-            "src/main.jsx:13:7 (HashRouter)",
-            "src/main.jsx:12:5 (ErrorBoundary)"
-          ],
+          "chain": ["src/App.jsx:357:44 (Home)", "src/main.jsx:16:13 (App)"],
           "html": "<div class=\"project-metric\"><svg width=\"14\" height=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBo",
           "onChangedLine": false
         },
@@ -1116,16 +611,7 @@
           "rule": "color-contrast",
           "selector": ".project-card.reveal[data-reveal=\"true\"]:nth-child(2) > .project-card-body > .project-tag",
           "src": "src/pages/Home.jsx:263:19",
-          "chain": [
-            "src/App.jsx:357:44 (Home)",
-            "src/main.jsx:16:13 (App)",
-            "src/contexts/AuthContext.jsx:415:7 (RouterScope)",
-            "src/main.jsx:15:11 (AuthProvider)",
-            "src/contexts/ToastContext.jsx:75:5 (Provider)",
-            "src/main.jsx:14:9 (ToastProvider)",
-            "src/main.jsx:13:7 (HashRouter)",
-            "src/main.jsx:12:5 (ErrorBoundary)"
-          ],
+          "chain": ["src/App.jsx:357:44 (Home)", "src/main.jsx:16:13 (App)"],
           "html": "<span class=\"project-tag\">Pharma / PMC</span>",
           "onChangedLine": false
         },
@@ -1134,16 +620,7 @@
           "rule": "color-contrast",
           "selector": ".project-card.reveal[data-reveal=\"true\"]:nth-child(2) > .project-card-body > .project-metric",
           "src": "src/pages/Home.jsx:266:19",
-          "chain": [
-            "src/App.jsx:357:44 (Home)",
-            "src/main.jsx:16:13 (App)",
-            "src/contexts/AuthContext.jsx:415:7 (RouterScope)",
-            "src/main.jsx:15:11 (AuthProvider)",
-            "src/contexts/ToastContext.jsx:75:5 (Provider)",
-            "src/main.jsx:14:9 (ToastProvider)",
-            "src/main.jsx:13:7 (HashRouter)",
-            "src/main.jsx:12:5 (ErrorBoundary)"
-          ],
+          "chain": ["src/App.jsx:357:44 (Home)", "src/main.jsx:16:13 (App)"],
           "html": "<div class=\"project-metric\"><svg width=\"14\" height=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBo",
           "onChangedLine": false
         },
@@ -1152,16 +629,7 @@
           "rule": "color-contrast",
           "selector": ".btn-amber",
           "src": "src/pages/Home.jsx:289:13",
-          "chain": [
-            "src/App.jsx:357:44 (Home)",
-            "src/main.jsx:16:13 (App)",
-            "src/contexts/AuthContext.jsx:415:7 (RouterScope)",
-            "src/main.jsx:15:11 (AuthProvider)",
-            "src/contexts/ToastContext.jsx:75:5 (Provider)",
-            "src/main.jsx:14:9 (ToastProvider)",
-            "src/main.jsx:13:7 (HashRouter)",
-            "src/main.jsx:12:5 (ErrorBoundary)"
-          ],
+          "chain": ["src/App.jsx:357:44 (Home)", "src/main.jsx:16:13 (App)"],
           "html": "<a class=\"btn btn-amber\" href=\"#/contact\">",
           "onChangedLine": false
         },
@@ -1170,16 +638,7 @@
           "rule": "color-contrast",
           "selector": ".footer-bottom > p",
           "src": "src/components/Footer.jsx:64:11",
-          "chain": [
-            "src/App.jsx:376:15 (Footer)",
-            "src/main.jsx:16:13 (App)",
-            "src/contexts/AuthContext.jsx:415:7 (RouterScope)",
-            "src/main.jsx:15:11 (AuthProvider)",
-            "src/contexts/ToastContext.jsx:75:5 (Provider)",
-            "src/main.jsx:14:9 (ToastProvider)",
-            "src/main.jsx:13:7 (HashRouter)",
-            "src/main.jsx:12:5 (ErrorBoundary)"
-          ],
+          "chain": ["src/App.jsx:376:15 (Footer)", "src/main.jsx:16:13 (App)"],
           "html": "<p>© 2026 ACS Chennai. All rights reserved.</p>",
           "onChangedLine": false
         },
@@ -1188,16 +647,7 @@
           "rule": "color-contrast",
           "selector": "div > a[href$=\"privacy.html\"]",
           "src": "src/components/Footer.jsx:73:13",
-          "chain": [
-            "src/App.jsx:376:15 (Footer)",
-            "src/main.jsx:16:13 (App)",
-            "src/contexts/AuthContext.jsx:415:7 (RouterScope)",
-            "src/main.jsx:15:11 (AuthProvider)",
-            "src/contexts/ToastContext.jsx:75:5 (Provider)",
-            "src/main.jsx:14:9 (ToastProvider)",
-            "src/main.jsx:13:7 (HashRouter)",
-            "src/main.jsx:12:5 (ErrorBoundary)"
-          ],
+          "chain": ["src/App.jsx:376:15 (Footer)", "src/main.jsx:16:13 (App)"],
           "html": "<a href=\"/privacy.html\" style=\"font-size: 0.82rem;\">Privacy Policy</a>",
           "onChangedLine": false
         }
@@ -1211,16 +661,7 @@
           "rule": "color-contrast",
           "selector": ".active",
           "src": "src/components/Header.jsx:59:13",
-          "chain": [
-            "src/App.jsx:354:15 (Header)",
-            "src/main.jsx:16:13 (App)",
-            "src/contexts/AuthContext.jsx:415:7 (RouterScope)",
-            "src/main.jsx:15:11 (AuthProvider)",
-            "src/contexts/ToastContext.jsx:75:5 (Provider)",
-            "src/main.jsx:14:9 (ToastProvider)",
-            "src/main.jsx:13:7 (HashRouter)",
-            "src/main.jsx:12:5 (ErrorBoundary)"
-          ],
+          "chain": ["src/App.jsx:354:15 (Header)", "src/main.jsx:16:13 (App)"],
           "html": "<a class=\"active\" href=\"#/\">Home</a>",
           "onChangedLine": false
         },
@@ -1229,16 +670,7 @@
           "rule": "color-contrast",
           "selector": ".project-card.reveal[data-reveal=\"true\"]:nth-child(1) > .project-card-body > .project-tag",
           "src": "src/pages/Home.jsx:263:19",
-          "chain": [
-            "src/App.jsx:357:44 (Home)",
-            "src/main.jsx:16:13 (App)",
-            "src/contexts/AuthContext.jsx:415:7 (RouterScope)",
-            "src/main.jsx:15:11 (AuthProvider)",
-            "src/contexts/ToastContext.jsx:75:5 (Provider)",
-            "src/main.jsx:14:9 (ToastProvider)",
-            "src/main.jsx:13:7 (HashRouter)",
-            "src/main.jsx:12:5 (ErrorBoundary)"
-          ],
+          "chain": ["src/App.jsx:357:44 (Home)", "src/main.jsx:16:13 (App)"],
           "html": "<span class=\"project-tag\">Chemical / PMC</span>",
           "onChangedLine": false
         },
@@ -1247,16 +679,7 @@
           "rule": "color-contrast",
           "selector": ".project-card.reveal[data-reveal=\"true\"]:nth-child(1) > .project-card-body > .project-metric",
           "src": "src/pages/Home.jsx:266:19",
-          "chain": [
-            "src/App.jsx:357:44 (Home)",
-            "src/main.jsx:16:13 (App)",
-            "src/contexts/AuthContext.jsx:415:7 (RouterScope)",
-            "src/main.jsx:15:11 (AuthProvider)",
-            "src/contexts/ToastContext.jsx:75:5 (Provider)",
-            "src/main.jsx:14:9 (ToastProvider)",
-            "src/main.jsx:13:7 (HashRouter)",
-            "src/main.jsx:12:5 (ErrorBoundary)"
-          ],
+          "chain": ["src/App.jsx:357:44 (Home)", "src/main.jsx:16:13 (App)"],
           "html": "<div class=\"project-metric\"><svg width=\"14\" height=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBo",
           "onChangedLine": false
         },
@@ -1265,16 +688,7 @@
           "rule": "color-contrast",
           "selector": ".project-card.reveal[data-reveal=\"true\"]:nth-child(2) > .project-card-body > .project-tag",
           "src": "src/pages/Home.jsx:263:19",
-          "chain": [
-            "src/App.jsx:357:44 (Home)",
-            "src/main.jsx:16:13 (App)",
-            "src/contexts/AuthContext.jsx:415:7 (RouterScope)",
-            "src/main.jsx:15:11 (AuthProvider)",
-            "src/contexts/ToastContext.jsx:75:5 (Provider)",
-            "src/main.jsx:14:9 (ToastProvider)",
-            "src/main.jsx:13:7 (HashRouter)",
-            "src/main.jsx:12:5 (ErrorBoundary)"
-          ],
+          "chain": ["src/App.jsx:357:44 (Home)", "src/main.jsx:16:13 (App)"],
           "html": "<span class=\"project-tag\">Pharma / PMC</span>",
           "onChangedLine": false
         },
@@ -1283,16 +697,7 @@
           "rule": "color-contrast",
           "selector": ".project-card.reveal[data-reveal=\"true\"]:nth-child(2) > .project-card-body > .project-metric",
           "src": "src/pages/Home.jsx:266:19",
-          "chain": [
-            "src/App.jsx:357:44 (Home)",
-            "src/main.jsx:16:13 (App)",
-            "src/contexts/AuthContext.jsx:415:7 (RouterScope)",
-            "src/main.jsx:15:11 (AuthProvider)",
-            "src/contexts/ToastContext.jsx:75:5 (Provider)",
-            "src/main.jsx:14:9 (ToastProvider)",
-            "src/main.jsx:13:7 (HashRouter)",
-            "src/main.jsx:12:5 (ErrorBoundary)"
-          ],
+          "chain": ["src/App.jsx:357:44 (Home)", "src/main.jsx:16:13 (App)"],
           "html": "<div class=\"project-metric\"><svg width=\"14\" height=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBo",
           "onChangedLine": false
         },
@@ -1301,16 +706,7 @@
           "rule": "color-contrast",
           "selector": ".btn-amber",
           "src": "src/pages/Home.jsx:289:13",
-          "chain": [
-            "src/App.jsx:357:44 (Home)",
-            "src/main.jsx:16:13 (App)",
-            "src/contexts/AuthContext.jsx:415:7 (RouterScope)",
-            "src/main.jsx:15:11 (AuthProvider)",
-            "src/contexts/ToastContext.jsx:75:5 (Provider)",
-            "src/main.jsx:14:9 (ToastProvider)",
-            "src/main.jsx:13:7 (HashRouter)",
-            "src/main.jsx:12:5 (ErrorBoundary)"
-          ],
+          "chain": ["src/App.jsx:357:44 (Home)", "src/main.jsx:16:13 (App)"],
           "html": "<a class=\"btn btn-amber\" href=\"#/contact\">",
           "onChangedLine": false
         },
@@ -1319,16 +715,7 @@
           "rule": "color-contrast",
           "selector": ".footer-bottom > p",
           "src": "src/components/Footer.jsx:64:11",
-          "chain": [
-            "src/App.jsx:376:15 (Footer)",
-            "src/main.jsx:16:13 (App)",
-            "src/contexts/AuthContext.jsx:415:7 (RouterScope)",
-            "src/main.jsx:15:11 (AuthProvider)",
-            "src/contexts/ToastContext.jsx:75:5 (Provider)",
-            "src/main.jsx:14:9 (ToastProvider)",
-            "src/main.jsx:13:7 (HashRouter)",
-            "src/main.jsx:12:5 (ErrorBoundary)"
-          ],
+          "chain": ["src/App.jsx:376:15 (Footer)", "src/main.jsx:16:13 (App)"],
           "html": "<p>© 2026 ACS Chennai. All rights reserved.</p>",
           "onChangedLine": false
         },
@@ -1337,16 +724,7 @@
           "rule": "color-contrast",
           "selector": "div > a[href$=\"privacy.html\"]",
           "src": "src/components/Footer.jsx:73:13",
-          "chain": [
-            "src/App.jsx:376:15 (Footer)",
-            "src/main.jsx:16:13 (App)",
-            "src/contexts/AuthContext.jsx:415:7 (RouterScope)",
-            "src/main.jsx:15:11 (AuthProvider)",
-            "src/contexts/ToastContext.jsx:75:5 (Provider)",
-            "src/main.jsx:14:9 (ToastProvider)",
-            "src/main.jsx:13:7 (HashRouter)",
-            "src/main.jsx:12:5 (ErrorBoundary)"
-          ],
+          "chain": ["src/App.jsx:376:15 (Footer)", "src/main.jsx:16:13 (App)"],
           "html": "<a href=\"/privacy.html\" style=\"font-size: 0.82rem;\">Privacy Policy</a>",
           "onChangedLine": false
         },
@@ -1355,16 +733,7 @@
           "rule": "color-contrast",
           "selector": ".active",
           "src": "src/components/Header.jsx:59:13",
-          "chain": [
-            "src/App.jsx:354:15 (Header)",
-            "src/main.jsx:16:13 (App)",
-            "src/contexts/AuthContext.jsx:415:7 (RouterScope)",
-            "src/main.jsx:15:11 (AuthProvider)",
-            "src/contexts/ToastContext.jsx:75:5 (Provider)",
-            "src/main.jsx:14:9 (ToastProvider)",
-            "src/main.jsx:13:7 (HashRouter)",
-            "src/main.jsx:12:5 (ErrorBoundary)"
-          ],
+          "chain": ["src/App.jsx:354:15 (Header)", "src/main.jsx:16:13 (App)"],
           "html": "<a class=\"active\" href=\"#/\">Home</a>",
           "onChangedLine": false
         },
@@ -1373,16 +742,7 @@
           "rule": "color-contrast",
           "selector": ".project-card.reveal[data-reveal=\"true\"]:nth-child(1) > .project-card-body > .project-tag",
           "src": "src/pages/Home.jsx:263:19",
-          "chain": [
-            "src/App.jsx:357:44 (Home)",
-            "src/main.jsx:16:13 (App)",
-            "src/contexts/AuthContext.jsx:415:7 (RouterScope)",
-            "src/main.jsx:15:11 (AuthProvider)",
-            "src/contexts/ToastContext.jsx:75:5 (Provider)",
-            "src/main.jsx:14:9 (ToastProvider)",
-            "src/main.jsx:13:7 (HashRouter)",
-            "src/main.jsx:12:5 (ErrorBoundary)"
-          ],
+          "chain": ["src/App.jsx:357:44 (Home)", "src/main.jsx:16:13 (App)"],
           "html": "<span class=\"project-tag\">Chemical / PMC</span>",
           "onChangedLine": false
         },
@@ -1391,16 +751,7 @@
           "rule": "color-contrast",
           "selector": ".project-card.reveal[data-reveal=\"true\"]:nth-child(1) > .project-card-body > .project-metric",
           "src": "src/pages/Home.jsx:266:19",
-          "chain": [
-            "src/App.jsx:357:44 (Home)",
-            "src/main.jsx:16:13 (App)",
-            "src/contexts/AuthContext.jsx:415:7 (RouterScope)",
-            "src/main.jsx:15:11 (AuthProvider)",
-            "src/contexts/ToastContext.jsx:75:5 (Provider)",
-            "src/main.jsx:14:9 (ToastProvider)",
-            "src/main.jsx:13:7 (HashRouter)",
-            "src/main.jsx:12:5 (ErrorBoundary)"
-          ],
+          "chain": ["src/App.jsx:357:44 (Home)", "src/main.jsx:16:13 (App)"],
           "html": "<div class=\"project-metric\"><svg width=\"14\" height=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBo",
           "onChangedLine": false
         },
@@ -1409,16 +760,7 @@
           "rule": "color-contrast",
           "selector": ".project-card.reveal[data-reveal=\"true\"]:nth-child(2) > .project-card-body > .project-tag",
           "src": "src/pages/Home.jsx:263:19",
-          "chain": [
-            "src/App.jsx:357:44 (Home)",
-            "src/main.jsx:16:13 (App)",
-            "src/contexts/AuthContext.jsx:415:7 (RouterScope)",
-            "src/main.jsx:15:11 (AuthProvider)",
-            "src/contexts/ToastContext.jsx:75:5 (Provider)",
-            "src/main.jsx:14:9 (ToastProvider)",
-            "src/main.jsx:13:7 (HashRouter)",
-            "src/main.jsx:12:5 (ErrorBoundary)"
-          ],
+          "chain": ["src/App.jsx:357:44 (Home)", "src/main.jsx:16:13 (App)"],
           "html": "<span class=\"project-tag\">Pharma / PMC</span>",
           "onChangedLine": false
         },
@@ -1427,16 +769,7 @@
           "rule": "color-contrast",
           "selector": ".project-card.reveal[data-reveal=\"true\"]:nth-child(2) > .project-card-body > .project-metric",
           "src": "src/pages/Home.jsx:266:19",
-          "chain": [
-            "src/App.jsx:357:44 (Home)",
-            "src/main.jsx:16:13 (App)",
-            "src/contexts/AuthContext.jsx:415:7 (RouterScope)",
-            "src/main.jsx:15:11 (AuthProvider)",
-            "src/contexts/ToastContext.jsx:75:5 (Provider)",
-            "src/main.jsx:14:9 (ToastProvider)",
-            "src/main.jsx:13:7 (HashRouter)",
-            "src/main.jsx:12:5 (ErrorBoundary)"
-          ],
+          "chain": ["src/App.jsx:357:44 (Home)", "src/main.jsx:16:13 (App)"],
           "html": "<div class=\"project-metric\"><svg width=\"14\" height=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBo",
           "onChangedLine": false
         },
@@ -1445,16 +778,7 @@
           "rule": "color-contrast",
           "selector": ".btn-amber",
           "src": "src/pages/Home.jsx:289:13",
-          "chain": [
-            "src/App.jsx:357:44 (Home)",
-            "src/main.jsx:16:13 (App)",
-            "src/contexts/AuthContext.jsx:415:7 (RouterScope)",
-            "src/main.jsx:15:11 (AuthProvider)",
-            "src/contexts/ToastContext.jsx:75:5 (Provider)",
-            "src/main.jsx:14:9 (ToastProvider)",
-            "src/main.jsx:13:7 (HashRouter)",
-            "src/main.jsx:12:5 (ErrorBoundary)"
-          ],
+          "chain": ["src/App.jsx:357:44 (Home)", "src/main.jsx:16:13 (App)"],
           "html": "<a class=\"btn btn-amber\" href=\"#/contact\">",
           "onChangedLine": false
         },
@@ -1463,16 +787,7 @@
           "rule": "color-contrast",
           "selector": ".footer-bottom > p",
           "src": "src/components/Footer.jsx:64:11",
-          "chain": [
-            "src/App.jsx:376:15 (Footer)",
-            "src/main.jsx:16:13 (App)",
-            "src/contexts/AuthContext.jsx:415:7 (RouterScope)",
-            "src/main.jsx:15:11 (AuthProvider)",
-            "src/contexts/ToastContext.jsx:75:5 (Provider)",
-            "src/main.jsx:14:9 (ToastProvider)",
-            "src/main.jsx:13:7 (HashRouter)",
-            "src/main.jsx:12:5 (ErrorBoundary)"
-          ],
+          "chain": ["src/App.jsx:376:15 (Footer)", "src/main.jsx:16:13 (App)"],
           "html": "<p>© 2026 ACS Chennai. All rights reserved.</p>",
           "onChangedLine": false
         },
@@ -1481,16 +796,7 @@
           "rule": "color-contrast",
           "selector": "div > a[href$=\"privacy.html\"]",
           "src": "src/components/Footer.jsx:73:13",
-          "chain": [
-            "src/App.jsx:376:15 (Footer)",
-            "src/main.jsx:16:13 (App)",
-            "src/contexts/AuthContext.jsx:415:7 (RouterScope)",
-            "src/main.jsx:15:11 (AuthProvider)",
-            "src/contexts/ToastContext.jsx:75:5 (Provider)",
-            "src/main.jsx:14:9 (ToastProvider)",
-            "src/main.jsx:13:7 (HashRouter)",
-            "src/main.jsx:12:5 (ErrorBoundary)"
-          ],
+          "chain": ["src/App.jsx:376:15 (Footer)", "src/main.jsx:16:13 (App)"],
           "html": "<a href=\"/privacy.html\" style=\"font-size: 0.82rem;\">Privacy Policy</a>",
           "onChangedLine": false
         }
@@ -1504,16 +810,7 @@
           "rule": "color-contrast",
           "selector": ".active",
           "src": "src/components/Header.jsx:59:13",
-          "chain": [
-            "src/App.jsx:354:15 (Header)",
-            "src/main.jsx:16:13 (App)",
-            "src/contexts/AuthContext.jsx:415:7 (RouterScope)",
-            "src/main.jsx:15:11 (AuthProvider)",
-            "src/contexts/ToastContext.jsx:75:5 (Provider)",
-            "src/main.jsx:14:9 (ToastProvider)",
-            "src/main.jsx:13:7 (HashRouter)",
-            "src/main.jsx:12:5 (ErrorBoundary)"
-          ],
+          "chain": ["src/App.jsx:354:15 (Header)", "src/main.jsx:16:13 (App)"],
           "html": "<a class=\"active\" href=\"#/\">Home</a>",
           "onChangedLine": false
         },
@@ -1522,16 +819,7 @@
           "rule": "color-contrast",
           "selector": ".project-card.reveal[data-reveal=\"true\"]:nth-child(1) > .project-card-body > .project-tag",
           "src": "src/pages/Home.jsx:263:19",
-          "chain": [
-            "src/App.jsx:357:44 (Home)",
-            "src/main.jsx:16:13 (App)",
-            "src/contexts/AuthContext.jsx:415:7 (RouterScope)",
-            "src/main.jsx:15:11 (AuthProvider)",
-            "src/contexts/ToastContext.jsx:75:5 (Provider)",
-            "src/main.jsx:14:9 (ToastProvider)",
-            "src/main.jsx:13:7 (HashRouter)",
-            "src/main.jsx:12:5 (ErrorBoundary)"
-          ],
+          "chain": ["src/App.jsx:357:44 (Home)", "src/main.jsx:16:13 (App)"],
           "html": "<span class=\"project-tag\">Chemical / PMC</span>",
           "onChangedLine": false
         },
@@ -1540,16 +828,7 @@
           "rule": "color-contrast",
           "selector": ".project-card.reveal[data-reveal=\"true\"]:nth-child(1) > .project-card-body > .project-metric",
           "src": "src/pages/Home.jsx:266:19",
-          "chain": [
-            "src/App.jsx:357:44 (Home)",
-            "src/main.jsx:16:13 (App)",
-            "src/contexts/AuthContext.jsx:415:7 (RouterScope)",
-            "src/main.jsx:15:11 (AuthProvider)",
-            "src/contexts/ToastContext.jsx:75:5 (Provider)",
-            "src/main.jsx:14:9 (ToastProvider)",
-            "src/main.jsx:13:7 (HashRouter)",
-            "src/main.jsx:12:5 (ErrorBoundary)"
-          ],
+          "chain": ["src/App.jsx:357:44 (Home)", "src/main.jsx:16:13 (App)"],
           "html": "<div class=\"project-metric\"><svg width=\"14\" height=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBo",
           "onChangedLine": false
         },
@@ -1558,16 +837,7 @@
           "rule": "color-contrast",
           "selector": ".project-card.reveal[data-reveal=\"true\"]:nth-child(2) > .project-card-body > .project-tag",
           "src": "src/pages/Home.jsx:263:19",
-          "chain": [
-            "src/App.jsx:357:44 (Home)",
-            "src/main.jsx:16:13 (App)",
-            "src/contexts/AuthContext.jsx:415:7 (RouterScope)",
-            "src/main.jsx:15:11 (AuthProvider)",
-            "src/contexts/ToastContext.jsx:75:5 (Provider)",
-            "src/main.jsx:14:9 (ToastProvider)",
-            "src/main.jsx:13:7 (HashRouter)",
-            "src/main.jsx:12:5 (ErrorBoundary)"
-          ],
+          "chain": ["src/App.jsx:357:44 (Home)", "src/main.jsx:16:13 (App)"],
           "html": "<span class=\"project-tag\">Pharma / PMC</span>",
           "onChangedLine": false
         },
@@ -1576,16 +846,7 @@
           "rule": "color-contrast",
           "selector": ".project-card.reveal[data-reveal=\"true\"]:nth-child(2) > .project-card-body > .project-metric",
           "src": "src/pages/Home.jsx:266:19",
-          "chain": [
-            "src/App.jsx:357:44 (Home)",
-            "src/main.jsx:16:13 (App)",
-            "src/contexts/AuthContext.jsx:415:7 (RouterScope)",
-            "src/main.jsx:15:11 (AuthProvider)",
-            "src/contexts/ToastContext.jsx:75:5 (Provider)",
-            "src/main.jsx:14:9 (ToastProvider)",
-            "src/main.jsx:13:7 (HashRouter)",
-            "src/main.jsx:12:5 (ErrorBoundary)"
-          ],
+          "chain": ["src/App.jsx:357:44 (Home)", "src/main.jsx:16:13 (App)"],
           "html": "<div class=\"project-metric\"><svg width=\"14\" height=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBo",
           "onChangedLine": false
         },
@@ -1594,16 +855,7 @@
           "rule": "color-contrast",
           "selector": ".btn-amber",
           "src": "src/pages/Home.jsx:289:13",
-          "chain": [
-            "src/App.jsx:357:44 (Home)",
-            "src/main.jsx:16:13 (App)",
-            "src/contexts/AuthContext.jsx:415:7 (RouterScope)",
-            "src/main.jsx:15:11 (AuthProvider)",
-            "src/contexts/ToastContext.jsx:75:5 (Provider)",
-            "src/main.jsx:14:9 (ToastProvider)",
-            "src/main.jsx:13:7 (HashRouter)",
-            "src/main.jsx:12:5 (ErrorBoundary)"
-          ],
+          "chain": ["src/App.jsx:357:44 (Home)", "src/main.jsx:16:13 (App)"],
           "html": "<a class=\"btn btn-amber\" href=\"#/contact\">",
           "onChangedLine": false
         },
@@ -1612,16 +864,7 @@
           "rule": "color-contrast",
           "selector": ".footer-bottom > p",
           "src": "src/components/Footer.jsx:64:11",
-          "chain": [
-            "src/App.jsx:376:15 (Footer)",
-            "src/main.jsx:16:13 (App)",
-            "src/contexts/AuthContext.jsx:415:7 (RouterScope)",
-            "src/main.jsx:15:11 (AuthProvider)",
-            "src/contexts/ToastContext.jsx:75:5 (Provider)",
-            "src/main.jsx:14:9 (ToastProvider)",
-            "src/main.jsx:13:7 (HashRouter)",
-            "src/main.jsx:12:5 (ErrorBoundary)"
-          ],
+          "chain": ["src/App.jsx:376:15 (Footer)", "src/main.jsx:16:13 (App)"],
           "html": "<p>© 2026 ACS Chennai. All rights reserved.</p>",
           "onChangedLine": false
         },
@@ -1630,16 +873,7 @@
           "rule": "color-contrast",
           "selector": "div > a[href$=\"privacy.html\"]",
           "src": "src/components/Footer.jsx:73:13",
-          "chain": [
-            "src/App.jsx:376:15 (Footer)",
-            "src/main.jsx:16:13 (App)",
-            "src/contexts/AuthContext.jsx:415:7 (RouterScope)",
-            "src/main.jsx:15:11 (AuthProvider)",
-            "src/contexts/ToastContext.jsx:75:5 (Provider)",
-            "src/main.jsx:14:9 (ToastProvider)",
-            "src/main.jsx:13:7 (HashRouter)",
-            "src/main.jsx:12:5 (ErrorBoundary)"
-          ],
+          "chain": ["src/App.jsx:376:15 (Footer)", "src/main.jsx:16:13 (App)"],
           "html": "<a href=\"/privacy.html\" style=\"font-size: 0.82rem;\">Privacy Policy</a>",
           "onChangedLine": false
         },
@@ -1648,16 +882,7 @@
           "rule": "color-contrast",
           "selector": ".active",
           "src": "src/components/Header.jsx:59:13",
-          "chain": [
-            "src/App.jsx:354:15 (Header)",
-            "src/main.jsx:16:13 (App)",
-            "src/contexts/AuthContext.jsx:415:7 (RouterScope)",
-            "src/main.jsx:15:11 (AuthProvider)",
-            "src/contexts/ToastContext.jsx:75:5 (Provider)",
-            "src/main.jsx:14:9 (ToastProvider)",
-            "src/main.jsx:13:7 (HashRouter)",
-            "src/main.jsx:12:5 (ErrorBoundary)"
-          ],
+          "chain": ["src/App.jsx:354:15 (Header)", "src/main.jsx:16:13 (App)"],
           "html": "<a class=\"active\" href=\"#/\">Home</a>",
           "onChangedLine": false
         },
@@ -1666,16 +891,7 @@
           "rule": "color-contrast",
           "selector": ".project-card.reveal[data-reveal=\"true\"]:nth-child(1) > .project-card-body > .project-tag",
           "src": "src/pages/Home.jsx:263:19",
-          "chain": [
-            "src/App.jsx:357:44 (Home)",
-            "src/main.jsx:16:13 (App)",
-            "src/contexts/AuthContext.jsx:415:7 (RouterScope)",
-            "src/main.jsx:15:11 (AuthProvider)",
-            "src/contexts/ToastContext.jsx:75:5 (Provider)",
-            "src/main.jsx:14:9 (ToastProvider)",
-            "src/main.jsx:13:7 (HashRouter)",
-            "src/main.jsx:12:5 (ErrorBoundary)"
-          ],
+          "chain": ["src/App.jsx:357:44 (Home)", "src/main.jsx:16:13 (App)"],
           "html": "<span class=\"project-tag\">Chemical / PMC</span>",
           "onChangedLine": false
         },
@@ -1684,16 +900,7 @@
           "rule": "color-contrast",
           "selector": ".project-card.reveal[data-reveal=\"true\"]:nth-child(1) > .project-card-body > .project-metric",
           "src": "src/pages/Home.jsx:266:19",
-          "chain": [
-            "src/App.jsx:357:44 (Home)",
-            "src/main.jsx:16:13 (App)",
-            "src/contexts/AuthContext.jsx:415:7 (RouterScope)",
-            "src/main.jsx:15:11 (AuthProvider)",
-            "src/contexts/ToastContext.jsx:75:5 (Provider)",
-            "src/main.jsx:14:9 (ToastProvider)",
-            "src/main.jsx:13:7 (HashRouter)",
-            "src/main.jsx:12:5 (ErrorBoundary)"
-          ],
+          "chain": ["src/App.jsx:357:44 (Home)", "src/main.jsx:16:13 (App)"],
           "html": "<div class=\"project-metric\"><svg width=\"14\" height=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBo",
           "onChangedLine": false
         },
@@ -1702,16 +909,7 @@
           "rule": "color-contrast",
           "selector": ".project-card.reveal[data-reveal=\"true\"]:nth-child(2) > .project-card-body > .project-tag",
           "src": "src/pages/Home.jsx:263:19",
-          "chain": [
-            "src/App.jsx:357:44 (Home)",
-            "src/main.jsx:16:13 (App)",
-            "src/contexts/AuthContext.jsx:415:7 (RouterScope)",
-            "src/main.jsx:15:11 (AuthProvider)",
-            "src/contexts/ToastContext.jsx:75:5 (Provider)",
-            "src/main.jsx:14:9 (ToastProvider)",
-            "src/main.jsx:13:7 (HashRouter)",
-            "src/main.jsx:12:5 (ErrorBoundary)"
-          ],
+          "chain": ["src/App.jsx:357:44 (Home)", "src/main.jsx:16:13 (App)"],
           "html": "<span class=\"project-tag\">Pharma / PMC</span>",
           "onChangedLine": false
         },
@@ -1720,16 +918,7 @@
           "rule": "color-contrast",
           "selector": ".project-card.reveal[data-reveal=\"true\"]:nth-child(2) > .project-card-body > .project-metric",
           "src": "src/pages/Home.jsx:266:19",
-          "chain": [
-            "src/App.jsx:357:44 (Home)",
-            "src/main.jsx:16:13 (App)",
-            "src/contexts/AuthContext.jsx:415:7 (RouterScope)",
-            "src/main.jsx:15:11 (AuthProvider)",
-            "src/contexts/ToastContext.jsx:75:5 (Provider)",
-            "src/main.jsx:14:9 (ToastProvider)",
-            "src/main.jsx:13:7 (HashRouter)",
-            "src/main.jsx:12:5 (ErrorBoundary)"
-          ],
+          "chain": ["src/App.jsx:357:44 (Home)", "src/main.jsx:16:13 (App)"],
           "html": "<div class=\"project-metric\"><svg width=\"14\" height=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBo",
           "onChangedLine": false
         },
@@ -1738,16 +927,7 @@
           "rule": "color-contrast",
           "selector": ".btn-amber",
           "src": "src/pages/Home.jsx:289:13",
-          "chain": [
-            "src/App.jsx:357:44 (Home)",
-            "src/main.jsx:16:13 (App)",
-            "src/contexts/AuthContext.jsx:415:7 (RouterScope)",
-            "src/main.jsx:15:11 (AuthProvider)",
-            "src/contexts/ToastContext.jsx:75:5 (Provider)",
-            "src/main.jsx:14:9 (ToastProvider)",
-            "src/main.jsx:13:7 (HashRouter)",
-            "src/main.jsx:12:5 (ErrorBoundary)"
-          ],
+          "chain": ["src/App.jsx:357:44 (Home)", "src/main.jsx:16:13 (App)"],
           "html": "<a class=\"btn btn-amber\" href=\"#/contact\">",
           "onChangedLine": false
         },
@@ -1756,16 +936,7 @@
           "rule": "color-contrast",
           "selector": ".footer-bottom > p",
           "src": "src/components/Footer.jsx:64:11",
-          "chain": [
-            "src/App.jsx:376:15 (Footer)",
-            "src/main.jsx:16:13 (App)",
-            "src/contexts/AuthContext.jsx:415:7 (RouterScope)",
-            "src/main.jsx:15:11 (AuthProvider)",
-            "src/contexts/ToastContext.jsx:75:5 (Provider)",
-            "src/main.jsx:14:9 (ToastProvider)",
-            "src/main.jsx:13:7 (HashRouter)",
-            "src/main.jsx:12:5 (ErrorBoundary)"
-          ],
+          "chain": ["src/App.jsx:376:15 (Footer)", "src/main.jsx:16:13 (App)"],
           "html": "<p>© 2026 ACS Chennai. All rights reserved.</p>",
           "onChangedLine": false
         },
@@ -1774,16 +945,7 @@
           "rule": "color-contrast",
           "selector": "div > a[href$=\"privacy.html\"]",
           "src": "src/components/Footer.jsx:73:13",
-          "chain": [
-            "src/App.jsx:376:15 (Footer)",
-            "src/main.jsx:16:13 (App)",
-            "src/contexts/AuthContext.jsx:415:7 (RouterScope)",
-            "src/main.jsx:15:11 (AuthProvider)",
-            "src/contexts/ToastContext.jsx:75:5 (Provider)",
-            "src/main.jsx:14:9 (ToastProvider)",
-            "src/main.jsx:13:7 (HashRouter)",
-            "src/main.jsx:12:5 (ErrorBoundary)"
-          ],
+          "chain": ["src/App.jsx:376:15 (Footer)", "src/main.jsx:16:13 (App)"],
           "html": "<a href=\"/privacy.html\" style=\"font-size: 0.82rem;\">Privacy Policy</a>",
           "onChangedLine": false
         }

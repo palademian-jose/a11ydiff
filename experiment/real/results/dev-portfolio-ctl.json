@@ -1,10 +1,11 @@
 {
   "id": "dev-portfolio-ctl",
   "kind": "control",
+  "set": "small",
   "repo": "BeeBoo175/dev-portfolio",
-  "base": "e4a5644d545e1d3ef7682dd52e16e6a5cd88a941^",
+  "base": "8507a39978e4d7c0a018c3caedfbc7629008eb9d",
   "head": "e4a5644d545e1d3ef7682dd52e16e6a5cd88a941",
-  "seconds": 0,
+  "seconds": 41,
   "counts": {
     "base": 2,
     "base2": 2,
@@ -14,7 +15,28 @@
     "base": 2,
     "head": 2
   },
-  "changed": {},
+  "renders": {
+    "base": [
+      {
+        "state": "/studio",
+        "elements": 129,
+        "errors": []
+      }
+    ],
+    "head": [
+      {
+        "state": "/studio",
+        "elements": 129,
+        "errors": []
+      }
+    ]
+  },
+  "changed": {
+    "src/features/galaxy/components/CelestialBody.tsx": [
+      99, 101, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130,
+      131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142, 143, 144
+    ]
+  },
   "matchers": {
     "rule-count": {
       "flaky": [],

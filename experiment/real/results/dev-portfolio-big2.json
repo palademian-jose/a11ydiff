@@ -1,0 +1,263 @@
+{
+  "id": "dev-portfolio-big2",
+  "kind": "control",
+  "set": "tuned",
+  "repo": "BeeBoo175/dev-portfolio",
+  "base": "0234cd2a790d04bf7369f9232a193d952d3ab431",
+  "head": "e230a38ceb3c7fb18e3e4b2fcde0103548bdd9ae",
+  "seconds": 20,
+  "counts": {
+    "base": 0,
+    "base2": 0,
+    "head": 2
+  },
+  "located": {
+    "base": 0,
+    "head": 2
+  },
+  "renders": {
+    "base": [
+      {
+        "state": "/studio",
+        "elements": 99,
+        "errors": []
+      }
+    ],
+    "head": [
+      {
+        "state": "/studio",
+        "elements": 93,
+        "errors": []
+      }
+    ]
+  },
+  "changed": {
+    "src/features/galaxy-studio/GalaxyStudio.css": [
+      45, 49, 50, 73, 74, 75, 676, 680, 681, 682, 689, 733, 734, 735, 736, 737, 738, 739, 740, 741, 742, 743,
+      744, 745, 746, 747, 748, 749, 750, 751, 752, 753, 754, 755, 756, 757, 758, 759, 760, 761, 762, 763, 764
+    ],
+    "src/features/galaxy-studio/components/AppearancePanel.tsx": [
+      8, 9, 10, 11, 14, 15, 16, 17, 18, 19, 20, 21, 62, 69, 71, 72, 73, 74, 75, 76, 77, 78, 79, 85, 87, 92,
+      93, 94, 175, 176, 177, 178, 179, 181, 182, 183, 185, 186, 187, 189, 190, 191, 192, 193, 194, 195, 196,
+      197, 198, 199, 200, 201, 202, 203, 204, 205, 206, 207, 208, 209, 210, 211, 212, 213, 214, 215, 216, 217,
+      218, 219, 220, 221, 222, 223, 224, 225, 226, 227, 228, 229, 230, 231, 232, 233, 234, 235, 236, 237, 238,
+      239, 240, 241, 242, 244, 245, 246, 247, 248, 249, 251, 254, 257, 258, 259, 260, 261, 262, 263, 264, 265,
+      266, 267, 268, 269, 270, 271, 272, 273, 274, 275, 276, 277, 278, 279, 280, 281, 282, 283, 284
+    ],
+    "src/features/galaxy-studio/components/GalaxyStudio.tsx": [
+      227, 228, 229, 230, 231, 232, 233, 234, 235, 236, 238, 239, 240, 241, 242, 243, 244, 245, 246, 247
+    ],
+    "src/features/galaxy-studio/components/GalaxyToolbar.tsx": [32],
+    "src/features/galaxy-studio/components/MoonsPanel.tsx": [
+      1, 4, 5, 6, 15, 23, 48, 49, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133,
+      134, 135, 136, 137, 138, 139, 140, 141, 142, 143, 144, 146, 147, 148, 149, 150, 151, 152, 153, 154, 156,
+      158, 159, 160, 161, 163
+    ],
+    "src/features/galaxy-studio/components/Orbit3DPanel.tsx": [
+      7, 8, 9, 15, 16, 17, 18, 19, 20, 21, 37, 39, 44, 45, 46, 59, 64, 65, 66
+    ],
+    "src/features/galaxy-studio/components/SunPanel.tsx": [
+      119, 121, 122, 123, 124, 125, 139, 141, 142, 143, 156
+    ]
+  },
+  "matchers": {
+    "rule-count": {
+      "flaky": [],
+      "added": [
+        {
+          "state": "/studio",
+          "rule": "label",
+          "selector": "#sun-color",
+          "src": "src/features/galaxy-studio/components/SunPanel.tsx:126:25",
+          "chain": [
+            "src/features/galaxy-studio/components/GalaxyStudio.tsx:228:33 (SunPanel)",
+            "src/pages/StudioPage.tsx:18:13 (GalaxyStudio)",
+            "src/App.tsx:12:48 (StudioPage)",
+            "src/main.tsx:8:5 (App)"
+          ],
+          "html": "<input id=\"sun-color\" type=\"color\" value=\"#ffd76b\" style=\"\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/studio",
+          "rule": "label",
+          "selector": "#sun-flare-color",
+          "src": "src/features/galaxy-studio/components/SunPanel.tsx:144:25",
+          "chain": [
+            "src/features/galaxy-studio/components/GalaxyStudio.tsx:228:33 (SunPanel)",
+            "src/pages/StudioPage.tsx:18:13 (GalaxyStudio)",
+            "src/App.tsx:12:48 (StudioPage)",
+            "src/main.tsx:8:5 (App)"
+          ],
+          "html": "<input id=\"sun-flare-color\" type=\"color\" value=\"#fffbeb\" style=\"\">",
+          "onChangedLine": true
+        }
+      ]
+    },
+    "selector": {
+      "flaky": [],
+      "added": [
+        {
+          "state": "/studio",
+          "rule": "label",
+          "selector": "#sun-color",
+          "src": "src/features/galaxy-studio/components/SunPanel.tsx:126:25",
+          "chain": [
+            "src/features/galaxy-studio/components/GalaxyStudio.tsx:228:33 (SunPanel)",
+            "src/pages/StudioPage.tsx:18:13 (GalaxyStudio)",
+            "src/App.tsx:12:48 (StudioPage)",
+            "src/main.tsx:8:5 (App)"
+          ],
+          "html": "<input id=\"sun-color\" type=\"color\" value=\"#ffd76b\" style=\"\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/studio",
+          "rule": "label",
+          "selector": "#sun-flare-color",
+          "src": "src/features/galaxy-studio/components/SunPanel.tsx:144:25",
+          "chain": [
+            "src/features/galaxy-studio/components/GalaxyStudio.tsx:228:33 (SunPanel)",
+            "src/pages/StudioPage.tsx:18:13 (GalaxyStudio)",
+            "src/App.tsx:12:48 (StudioPage)",
+            "src/main.tsx:8:5 (App)"
+          ],
+          "html": "<input id=\"sun-flare-color\" type=\"color\" value=\"#fffbeb\" style=\"\">",
+          "onChangedLine": true
+        }
+      ]
+    },
+    "html-hash": {
+      "flaky": [],
+      "added": [
+        {
+          "state": "/studio",
+          "rule": "label",
+          "selector": "#sun-color",
+          "src": "src/features/galaxy-studio/components/SunPanel.tsx:126:25",
+          "chain": [
+            "src/features/galaxy-studio/components/GalaxyStudio.tsx:228:33 (SunPanel)",
+            "src/pages/StudioPage.tsx:18:13 (GalaxyStudio)",
+            "src/App.tsx:12:48 (StudioPage)",
+            "src/main.tsx:8:5 (App)"
+          ],
+          "html": "<input id=\"sun-color\" type=\"color\" value=\"#ffd76b\" style=\"\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/studio",
+          "rule": "label",
+          "selector": "#sun-flare-color",
+          "src": "src/features/galaxy-studio/components/SunPanel.tsx:144:25",
+          "chain": [
+            "src/features/galaxy-studio/components/GalaxyStudio.tsx:228:33 (SunPanel)",
+            "src/pages/StudioPage.tsx:18:13 (GalaxyStudio)",
+            "src/App.tsx:12:48 (StudioPage)",
+            "src/main.tsx:8:5 (App)"
+          ],
+          "html": "<input id=\"sun-flare-color\" type=\"color\" value=\"#fffbeb\" style=\"\">",
+          "onChangedLine": true
+        }
+      ]
+    },
+    "dom-similarity": {
+      "flaky": [],
+      "added": [
+        {
+          "state": "/studio",
+          "rule": "label",
+          "selector": "#sun-color",
+          "src": "src/features/galaxy-studio/components/SunPanel.tsx:126:25",
+          "chain": [
+            "src/features/galaxy-studio/components/GalaxyStudio.tsx:228:33 (SunPanel)",
+            "src/pages/StudioPage.tsx:18:13 (GalaxyStudio)",
+            "src/App.tsx:12:48 (StudioPage)",
+            "src/main.tsx:8:5 (App)"
+          ],
+          "html": "<input id=\"sun-color\" type=\"color\" value=\"#ffd76b\" style=\"\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/studio",
+          "rule": "label",
+          "selector": "#sun-flare-color",
+          "src": "src/features/galaxy-studio/components/SunPanel.tsx:144:25",
+          "chain": [
+            "src/features/galaxy-studio/components/GalaxyStudio.tsx:228:33 (SunPanel)",
+            "src/pages/StudioPage.tsx:18:13 (GalaxyStudio)",
+            "src/App.tsx:12:48 (StudioPage)",
+            "src/main.tsx:8:5 (App)"
+          ],
+          "html": "<input id=\"sun-flare-color\" type=\"color\" value=\"#fffbeb\" style=\"\">",
+          "onChangedLine": true
+        }
+      ]
+    },
+    "dom-similarity-strict": {
+      "flaky": [],
+      "added": [
+        {
+          "state": "/studio",
+          "rule": "label",
+          "selector": "#sun-color",
+          "src": "src/features/galaxy-studio/components/SunPanel.tsx:126:25",
+          "chain": [
+            "src/features/galaxy-studio/components/GalaxyStudio.tsx:228:33 (SunPanel)",
+            "src/pages/StudioPage.tsx:18:13 (GalaxyStudio)",
+            "src/App.tsx:12:48 (StudioPage)",
+            "src/main.tsx:8:5 (App)"
+          ],
+          "html": "<input id=\"sun-color\" type=\"color\" value=\"#ffd76b\" style=\"\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/studio",
+          "rule": "label",
+          "selector": "#sun-flare-color",
+          "src": "src/features/galaxy-studio/components/SunPanel.tsx:144:25",
+          "chain": [
+            "src/features/galaxy-studio/components/GalaxyStudio.tsx:228:33 (SunPanel)",
+            "src/pages/StudioPage.tsx:18:13 (GalaxyStudio)",
+            "src/App.tsx:12:48 (StudioPage)",
+            "src/main.tsx:8:5 (App)"
+          ],
+          "html": "<input id=\"sun-flare-color\" type=\"color\" value=\"#fffbeb\" style=\"\">",
+          "onChangedLine": true
+        }
+      ]
+    },
+    "source": {
+      "flaky": [],
+      "added": [
+        {
+          "state": "/studio",
+          "rule": "label",
+          "selector": "#sun-color",
+          "src": "src/features/galaxy-studio/components/SunPanel.tsx:126:25",
+          "chain": [
+            "src/features/galaxy-studio/components/GalaxyStudio.tsx:228:33 (SunPanel)",
+            "src/pages/StudioPage.tsx:18:13 (GalaxyStudio)",
+            "src/App.tsx:12:48 (StudioPage)",
+            "src/main.tsx:8:5 (App)"
+          ],
+          "html": "<input id=\"sun-color\" type=\"color\" value=\"#ffd76b\" style=\"\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/studio",
+          "rule": "label",
+          "selector": "#sun-flare-color",
+          "src": "src/features/galaxy-studio/components/SunPanel.tsx:144:25",
+          "chain": [
+            "src/features/galaxy-studio/components/GalaxyStudio.tsx:228:33 (SunPanel)",
+            "src/pages/StudioPage.tsx:18:13 (GalaxyStudio)",
+            "src/App.tsx:12:48 (StudioPage)",
+            "src/main.tsx:8:5 (App)"
+          ],
+          "html": "<input id=\"sun-flare-color\" type=\"color\" value=\"#fffbeb\" style=\"\">",
+          "onChangedLine": true
+        }
+      ]
+    }
+  }
+}

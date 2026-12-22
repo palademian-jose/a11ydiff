@@ -1,0 +1,156 @@
+{
+  "id": "the-omk-office-v1-jaas-l-held2",
+  "kind": "control",
+  "set": "held",
+  "repo": "Amdkn/The-OMK-Office-V1-JaaS-Landing-Site-Web",
+  "base": "470bbeb98edee0dc2996a7c725f738c49b94cc61",
+  "head": "ba34220694df295d0ae4207e7689735433788711",
+  "seconds": 20,
+  "counts": {
+    "base": 2,
+    "base2": 2,
+    "head": 3
+  },
+  "located": {
+    "base": 2,
+    "head": 3
+  },
+  "renders": {
+    "base": [
+      {
+        "state": "/",
+        "elements": 1229,
+        "errors": []
+      }
+    ],
+    "head": [
+      {
+        "state": "/",
+        "elements": 1218,
+        "errors": []
+      }
+    ]
+  },
+  "changed": {
+    "src/components/layout/Header.tsx": [132, 133],
+    "src/components/layout/Sidebar.tsx": [
+      9, 59, 60, 61, 539, 540, 541, 542, 545, 546, 548, 549, 550, 552, 553, 557, 558, 559, 560
+    ]
+  },
+  "matchers": {
+    "rule-count": {
+      "flaky": [],
+      "added": [
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".md\\:inline-flex > span",
+          "src": "src/components/profile/UserProfileButton.tsx:133:13",
+          "chain": [
+            "src/components/layout/Header.tsx:165:11 (UserProfileButton)",
+            "src/App.tsx:581:15 (Header)",
+            "src/App.tsx:677:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span>Espace Client</span>",
+          "onChangedLine": false
+        }
+      ]
+    },
+    "selector": {
+      "flaky": [],
+      "added": [
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".md\\:inline-flex > span",
+          "src": "src/components/profile/UserProfileButton.tsx:133:13",
+          "chain": [
+            "src/components/layout/Header.tsx:165:11 (UserProfileButton)",
+            "src/App.tsx:581:15 (Header)",
+            "src/App.tsx:677:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span>Espace Client</span>",
+          "onChangedLine": false
+        }
+      ]
+    },
+    "html-hash": {
+      "flaky": [],
+      "added": [
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".md\\:inline-flex > span",
+          "src": "src/components/profile/UserProfileButton.tsx:133:13",
+          "chain": [
+            "src/components/layout/Header.tsx:165:11 (UserProfileButton)",
+            "src/App.tsx:581:15 (Header)",
+            "src/App.tsx:677:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span>Espace Client</span>",
+          "onChangedLine": false
+        }
+      ]
+    },
+    "dom-similarity": {
+      "flaky": [],
+      "added": [
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".md\\:inline-flex > span",
+          "src": "src/components/profile/UserProfileButton.tsx:133:13",
+          "chain": [
+            "src/components/layout/Header.tsx:165:11 (UserProfileButton)",
+            "src/App.tsx:581:15 (Header)",
+            "src/App.tsx:677:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span>Espace Client</span>",
+          "onChangedLine": false
+        }
+      ]
+    },
+    "dom-similarity-strict": {
+      "flaky": [],
+      "added": [
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".md\\:inline-flex > span",
+          "src": "src/components/profile/UserProfileButton.tsx:133:13",
+          "chain": [
+            "src/components/layout/Header.tsx:165:11 (UserProfileButton)",
+            "src/App.tsx:581:15 (Header)",
+            "src/App.tsx:677:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span>Espace Client</span>",
+          "onChangedLine": false
+        }
+      ]
+    },
+    "source": {
+      "flaky": [],
+      "added": [
+        {
+          "state": "/",
+          "rule": "color-contrast",
+          "selector": ".md\\:inline-flex > span",
+          "src": "src/components/profile/UserProfileButton.tsx:133:13",
+          "chain": [
+            "src/components/layout/Header.tsx:165:11 (UserProfileButton)",
+            "src/App.tsx:581:15 (Header)",
+            "src/App.tsx:677:7 (DashboardLayout)",
+            "src/main.tsx:14:11 (App)"
+          ],
+          "html": "<span>Espace Client</span>",
+          "onChangedLine": false
+        }
+      ]
+    }
+  }
+}

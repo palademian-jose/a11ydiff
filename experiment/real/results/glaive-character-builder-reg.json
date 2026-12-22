@@ -4,7 +4,7 @@
   "repo": "gbbeason-hub/glaive-character-builder",
   "base": "9f96c785564469ce2115a13acab3e115f8d48bd4",
   "head": "3f206aedcd62b7ae9d3a3785a4f60dba9b38b17b",
-  "seconds": 0,
+  "seconds": 18,
   "counts": {
     "base": 0,
     "base2": 0,
@@ -13,6 +13,22 @@
   "located": {
     "base": 0,
     "head": 14
+  },
+  "renders": {
+    "base": [
+      {
+        "state": "/",
+        "elements": 571,
+        "errors": []
+      }
+    ],
+    "head": [
+      {
+        "state": "/",
+        "elements": 571,
+        "errors": []
+      }
+    ]
   },
   "changed": {
     "src/AncestryCard.tsx": [113, 114],
@@ -30,7 +46,7 @@
           "selector": ".input-tall",
           "src": "src/App.tsx:906:17",
           "chain": ["src/main.tsx:8:5 (App)"],
-          "html": "<input class=\"input-tall mb-2\" type=\"text\" value=\"Glaive Hero\">",
+          "html": "<input class=\"input-tall mb-2\" type=\"text\" value=\"Glaive Hero\" style=\"\">",
           "onChangedLine": true
         },
         {
@@ -161,7 +177,7 @@
           "selector": ".input-tall",
           "src": "src/App.tsx:906:17",
           "chain": ["src/main.tsx:8:5 (App)"],
-          "html": "<input class=\"input-tall mb-2\" type=\"text\" value=\"Glaive Hero\">",
+          "html": "<input class=\"input-tall mb-2\" type=\"text\" value=\"Glaive Hero\" style=\"\">",
           "onChangedLine": true
         },
         {
@@ -292,7 +308,7 @@
           "selector": ".input-tall",
           "src": "src/App.tsx:906:17",
           "chain": ["src/main.tsx:8:5 (App)"],
-          "html": "<input class=\"input-tall mb-2\" type=\"text\" value=\"Glaive Hero\">",
+          "html": "<input class=\"input-tall mb-2\" type=\"text\" value=\"Glaive Hero\" style=\"\">",
           "onChangedLine": true
         },
         {
@@ -423,7 +439,7 @@
           "selector": ".input-tall",
           "src": "src/App.tsx:906:17",
           "chain": ["src/main.tsx:8:5 (App)"],
-          "html": "<input class=\"input-tall mb-2\" type=\"text\" value=\"Glaive Hero\">",
+          "html": "<input class=\"input-tall mb-2\" type=\"text\" value=\"Glaive Hero\" style=\"\">",
           "onChangedLine": true
         },
         {
@@ -554,7 +570,7 @@
           "selector": ".input-tall",
           "src": "src/App.tsx:906:17",
           "chain": ["src/main.tsx:8:5 (App)"],
-          "html": "<input class=\"input-tall mb-2\" type=\"text\" value=\"Glaive Hero\">",
+          "html": "<input class=\"input-tall mb-2\" type=\"text\" value=\"Glaive Hero\" style=\"\">",
           "onChangedLine": true
         },
         {
@@ -685,7 +701,7 @@
           "selector": ".input-tall",
           "src": "src/App.tsx:906:17",
           "chain": ["src/main.tsx:8:5 (App)"],
-          "html": "<input class=\"input-tall mb-2\" type=\"text\" value=\"Glaive Hero\">",
+          "html": "<input class=\"input-tall mb-2\" type=\"text\" value=\"Glaive Hero\" style=\"\">",
           "onChangedLine": true
         },
         {

@@ -1,0 +1,457 @@
+{
+  "id": "portfolio-website-held2",
+  "kind": "control",
+  "set": "held",
+  "repo": "Youssef-Errachid/portfolio-website",
+  "base": "f5173a5a4a2a8021db1c54800e9c451722e3583d",
+  "head": "ef3476760835501a6982e5a4c2047ef45a33accd",
+  "seconds": 32,
+  "counts": {
+    "base": 35,
+    "base2": 35,
+    "head": 34
+  },
+  "located": {
+    "base": 35,
+    "head": 34
+  },
+  "renders": {
+    "base": [
+      {
+        "state": "/",
+        "elements": 766,
+        "errors": []
+      }
+    ],
+    "head": [
+      {
+        "state": "/",
+        "elements": 468,
+        "errors": []
+      }
+    ]
+  },
+  "changed": {
+    ".github/workflows/daily-rebuild.yml": [1, 3, 4, 5, 16, 18, 21, 23],
+    "package-lock.json": [
+      19, 20, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48,
+      49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74,
+      75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100,
+      101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121,
+      122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142,
+      143, 144, 145, 146, 147, 148, 149, 150, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163,
+      164, 165, 166, 167, 168, 169, 170, 171, 172, 173, 174, 175, 176, 177, 178, 179, 180, 181, 182, 183, 184,
+      185, 186, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200, 201, 202, 203, 204, 205,
+      206, 207, 208, 209, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 221, 222, 223, 224, 225, 226,
+      227, 228, 229, 230, 231, 232, 233, 234, 235, 236, 237, 238, 239, 240, 241, 242, 243, 244, 245, 246, 845,
+      846, 847, 848, 849, 850, 851, 852, 879, 880, 881, 882, 883, 884, 885, 886, 887, 888, 889, 890, 891, 892,
+      893, 894, 895, 896, 897, 898, 899, 900, 901, 902, 910, 911, 912, 913, 914, 915, 916, 917, 918, 919, 920,
+      921, 922, 923, 924, 925, 926, 927, 928, 929, 930, 941, 942, 943, 944, 945, 946, 947, 948, 949, 950, 951,
+      952, 953, 954, 955, 956, 957, 958, 959, 960, 961, 962, 963, 997, 998, 999, 1000, 1001, 1002, 1003, 1004,
+      1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015, 1016, 1017, 1018, 1019, 1020, 1021,
+      1022, 1023, 1024, 1025, 1026, 1027, 1028, 1029, 1030, 1031, 1032, 1033, 1034, 1035, 1036, 1037, 1038,
+      1039, 1040, 1041, 1042, 1043, 1044, 1045, 1046, 1047, 1048, 1049, 1050, 1051, 1052, 1053, 1054, 1055,
+      1056, 1057, 1319, 1320, 1321, 1322, 1323, 1324, 1325, 1326, 1327, 1328, 1329, 1330, 1331, 1332, 1333,
+      1334, 1335, 1404, 1405, 1406, 1407, 1408, 1409, 1410, 1411, 1412, 1413, 1414, 1415, 1416, 1466, 1467,
+      1468, 1469, 1470, 1471, 1472, 1473, 1474, 1475, 1506, 1507, 1508, 1509, 1510, 1511, 1512, 1513, 1514,
+      1515, 1549, 1550, 1551, 1552, 1553, 1554, 1555, 1556, 1557, 1558, 1559, 1560, 1561, 1578, 1579, 1580,
+      1581, 1582, 1583, 1584, 1602, 1603, 1604, 1605, 1606, 1607, 1608, 1609, 1610, 1611, 1612, 1613, 1614,
+      1615, 1616, 1617, 1618, 1619, 1620, 1621, 1622, 1623, 1624, 1625, 1626, 1627, 1628, 1629, 1630, 1631,
+      1632, 1633, 1634, 1635, 1636, 1637, 1638, 1639, 1640, 1641, 1642, 1643, 1644, 1645, 1646, 1647, 1648,
+      1649, 1650, 1651, 1652, 1653, 1654, 1655, 1656, 1657, 1735, 1736, 1737, 1738, 1739, 1740, 1741, 1742,
+      1743, 1744, 1745, 1746, 1747, 1748, 1749, 1750, 1751, 1752, 1753, 1754, 1755, 1756, 1757, 1758, 1759,
+      1760, 1761, 1762, 1763, 1764, 1765, 1766, 1767, 1768, 1769, 1770, 1771, 1772, 1773, 1774, 1775, 1776,
+      1777, 1778, 1779, 1780, 1781, 1782, 1783, 1784, 1785, 1786, 1787, 1788, 1789, 1790, 1791, 1792, 1793,
+      1794, 1795, 1796, 1797, 1798, 1799
+    ],
+    "package.json": [7, 9, 11, 24, 25],
+    "scripts/github/fetch.mjs": [
+      1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28,
+      29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54,
+      55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80,
+      81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104,
+      105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125,
+      126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146,
+      147, 148, 149, 150, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167,
+      168, 169, 170, 171, 172, 173, 174, 175, 176, 177, 178, 179, 180, 181, 182, 183, 184, 185, 186, 187, 188,
+      189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200, 201, 202, 203, 204, 205, 206, 207, 208, 209,
+      210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 221, 222, 223, 224, 225, 226, 227, 228, 229, 230,
+      231, 232, 233, 234, 235, 236, 237, 238, 239, 240, 241, 242, 243, 244, 245, 246, 247, 248, 249, 250, 251,
+      252, 253, 254, 255, 256, 257, 258, 259, 260, 261, 262, 263, 264, 265, 266, 267, 268, 269, 270, 271, 272,
+      273, 274, 275, 276, 277, 278, 279, 280, 281, 282, 283, 284, 285, 286, 287, 288, 289
+    ],
+    "scripts/github/shape.mjs": [
+      1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28,
+      29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54,
+      55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80,
+      81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104,
+      105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125,
+      126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146,
+      147, 148, 149, 150, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167,
+      168, 169, 170, 171, 172, 173, 174, 175, 176, 177, 178, 179, 180, 181, 182, 183, 184, 185, 186, 187, 188,
+      189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200, 201, 202, 203, 204, 205, 206, 207, 208, 209,
+      210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 221, 222, 223, 224, 225, 226, 227, 228, 229, 230,
+      231, 232, 233, 234, 235, 236, 237, 238, 239, 240, 241, 242, 243, 244, 245, 246, 247, 248, 249, 250, 251,
+      252, 253, 254, 255, 256, 257, 258, 259, 260, 261, 262, 263, 264, 265, 266, 267, 268, 269, 270, 271, 272,
+      273, 274, 275, 276, 277, 278, 279, 280, 281, 282, 283, 284, 285, 286, 287, 288, 289, 290, 291, 292, 293,
+      294, 295, 296, 297, 298, 299, 300, 301, 302, 303, 304, 305, 306, 307, 308, 309, 310, 311, 312, 313, 314,
+      315, 316, 317, 318, 319, 320, 321, 322, 323, 324, 325, 326, 327, 328, 329, 330, 331, 332, 333, 334, 335,
+      336, 337, 338, 339, 340, 341, 342, 343, 344, 345, 346, 347, 348, 349, 350, 351, 352, 353, 354, 355, 356,
+      357, 358, 359, 360, 361, 362, 363, 364, 365, 366, 367, 368, 369, 370, 371, 372, 373, 374, 375, 376, 377,
+      378, 379, 380, 381, 382, 383, 384, 385, 386, 387, 388, 389, 390, 391, 392, 393, 394, 395, 396
+    ],
+    "src/App.jsx": [9],
+    "src/components/Header.css": [402, 403],
+    "src/components/Header.jsx": [4, 10, 11, 20, 246, 247],
+    "src/components/Hero.jsx": [2, 0, 1],
+    "src/components/ui/index.js": [9],
+    "src/features/github/GithubProvider.jsx": [
+      1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28,
+      29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46
+    ],
+    "src/features/github/components/ActivityFeed.jsx": [1, 31],
+    "src/features/github/components/ContributionGraph.jsx": [66],
+    "src/features/github/components/GithubActivity.jsx": [1, 3, 4, 11, 12, 20, 29, 98, 132],
+    "src/features/github/components/LastPush.jsx": [1, 4, 18],
+    "src/features/github/components/ProjectModal.jsx": [
+      1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28,
+      29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54,
+      55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80,
+      81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104,
+      105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125,
+      126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146,
+      147, 148, 149, 150, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167,
+      168, 169, 170, 171, 172, 173, 174, 175, 176, 177, 178, 179, 180, 181, 182, 183, 184, 185, 186
+    ],
+    "src/features/github/components/Projects.jsx": [
+      1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28,
+      29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54,
+      55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80,
+      81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104,
+      105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125,
+      126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146,
+      147, 148, 149, 150, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167,
+      168, 169, 170, 171, 172, 173, 174, 175, 176, 177, 178, 179, 180, 181, 182, 183, 184, 185, 186, 187, 188,
+      189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200, 201, 202, 203, 204, 205, 206, 207, 208, 209,
+      210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 221, 222, 223, 224, 225, 226, 227, 228, 229, 230,
+      231, 232, 233, 234, 235, 236, 237, 238, 239, 240, 241, 242, 243, 244, 245, 246, 247, 248, 249, 250, 251,
+      252, 253, 254, 255, 256, 257, 258, 259, 260, 261, 262, 263, 264, 265, 266, 267, 268, 269, 270, 271, 272,
+      273, 274, 275, 276, 277, 278, 279, 280, 281, 282, 283, 284, 285, 286, 287, 288, 289, 290, 291, 292, 293,
+      294, 295, 296, 297, 298, 299, 300, 301, 302, 303, 304, 305, 306, 307, 308, 309, 310, 311, 312, 313
+    ],
+    "src/features/github/components/index.js": [1, 2, 3, 4, 5, 6],
+    "src/features/github/utils.js": [
+      1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28,
+      29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54,
+      55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 0
+    ],
+    "src/main.jsx": [3, 5, 10, 11, 12, 14]
+  },
+  "matchers": {
+    "rule-count": {
+      "flaky": [],
+      "added": []
+    },
+    "selector": {
+      "flaky": [],
+      "added": []
+    },
+    "html-hash": {
+      "flaky": [],
+      "added": [
+        {
+          "state": "/",
+          "rule": "label-content-name-mismatch",
+          "selector": ".header-avatar-wrapper",
+          "src": "src/components/Header.jsx:123:15",
+          "chain": ["src/App.jsx:48:7 (Header)", "src/main.jsx:11:7 (App)"],
+          "html": "<a href=\"https://github.com/Youssef-Errachid\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"header-avatar-wrapper\" aria-label=\"View Youssef Errachid's GitHub",
+          "onChangedLine": true
+        }
+      ]
+    },
+    "dom-similarity": {
+      "flaky": [],
+      "added": []
+    },
+    "dom-similarity-strict": {
+      "flaky": [],
+      "added": []
+    },
+    "source": {
+      "flaky": [],
+      "added": [
+        {
+          "state": "/",
+          "rule": "label-content-name-mismatch",
+          "selector": ".project.project-clickable[data-cat=\"java\"]:nth-child(1)",
+          "src": "src/features/github/components/Projects.jsx:213:13",
+          "chain": ["src/App.jsx:90:9 (Projects)", "src/main.jsx:11:7 (App)"],
+          "html": "<div class=\"project project-clickable reveal active\" data-cat=\"java\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for e-Social Systems – Enterprise Socia",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "label-content-name-mismatch",
+          "selector": ".project.project-clickable[data-cat=\"java\"]:nth-child(2)",
+          "src": "src/features/github/components/Projects.jsx:213:13",
+          "chain": ["src/App.jsx:90:9 (Projects)", "src/main.jsx:11:7 (App)"],
+          "html": "<div class=\"project project-clickable reveal active\" data-cat=\"java\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for FinPay – Payment & Invoicing Manage",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "label-content-name-mismatch",
+          "selector": ".project.project-clickable[data-cat=\"java\"]:nth-child(3)",
+          "src": "src/features/github/components/Projects.jsx:213:13",
+          "chain": ["src/App.jsx:90:9 (Projects)", "src/main.jsx:11:7 (App)"],
+          "html": "<div class=\"project project-clickable reveal active\" data-cat=\"java\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for XTrade – Simplified Trading System\"",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "label-content-name-mismatch",
+          "selector": ".project.project-clickable[data-cat=\"java\"]:nth-child(4)",
+          "src": "src/features/github/components/Projects.jsx:213:13",
+          "chain": ["src/App.jsx:90:9 (Projects)", "src/main.jsx:11:7 (App)"],
+          "html": "<div class=\"project project-clickable reveal active\" data-cat=\"java\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for E-BANK – Bank Management System\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "label-content-name-mismatch",
+          "selector": ".project.project-clickable[data-cat=\"java\"]:nth-child(5)",
+          "src": "src/features/github/components/Projects.jsx:213:13",
+          "chain": ["src/App.jsx:90:9 (Projects)", "src/main.jsx:11:7 (App)"],
+          "html": "<div class=\"project project-clickable reveal active\" data-cat=\"java\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for EduManager – Online Course Manageme",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "label-content-name-mismatch",
+          "selector": ".project.project-clickable[data-cat=\"javascript\"]:nth-child(6)",
+          "src": "src/features/github/components/Projects.jsx:213:13",
+          "chain": ["src/App.jsx:90:9 (Projects)", "src/main.jsx:11:7 (App)"],
+          "html": "<div class=\"project project-clickable reveal active\" data-cat=\"javascript\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for BiblioManager – Library Manag",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "label-content-name-mismatch",
+          "selector": ".project.project-clickable[data-cat=\"javascript\"]:nth-child(7)",
+          "src": "src/features/github/components/Projects.jsx:213:13",
+          "chain": ["src/App.jsx:90:9 (Projects)", "src/main.jsx:11:7 (App)"],
+          "html": "<div class=\"project project-clickable reveal active\" data-cat=\"javascript\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for Taskify – Interactive To-Do L",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "label-content-name-mismatch",
+          "selector": ".project.project-clickable[data-cat=\"javascript\"]:nth-child(8)",
+          "src": "src/features/github/components/Projects.jsx:213:13",
+          "chain": ["src/App.jsx:90:9 (Projects)", "src/main.jsx:11:7 (App)"],
+          "html": "<div class=\"project project-clickable reveal active\" data-cat=\"javascript\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for JS CALCULATOR – JavaScript Co",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "label-content-name-mismatch",
+          "selector": ".project.project-clickable[data-cat=\"cpp\"]:nth-child(9)",
+          "src": "src/features/github/components/Projects.jsx:213:13",
+          "chain": ["src/App.jsx:90:9 (Projects)", "src/main.jsx:11:7 (App)"],
+          "html": "<div class=\"project project-clickable reveal active\" data-cat=\"cpp\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for ROCK PAPER SCISSORS GAME – C++ Conso",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "label-content-name-mismatch",
+          "selector": ".project.project-clickable[data-cat=\"cpp\"]:nth-child(10)",
+          "src": "src/features/github/components/Projects.jsx:213:13",
+          "chain": ["src/App.jsx:90:9 (Projects)", "src/main.jsx:11:7 (App)"],
+          "html": "<div class=\"project project-clickable reveal active\" data-cat=\"cpp\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for MATH QUIZ GAME – C++ Console App\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "nested-interactive",
+          "selector": ".project.project-clickable[data-cat=\"java\"]:nth-child(1)",
+          "src": "src/features/github/components/Projects.jsx:213:13",
+          "chain": ["src/App.jsx:90:9 (Projects)", "src/main.jsx:11:7 (App)"],
+          "html": "<div class=\"project project-clickable reveal active\" data-cat=\"java\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for e-Social Systems – Enterprise Socia",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "nested-interactive",
+          "selector": ".project.project-clickable[data-cat=\"java\"]:nth-child(2)",
+          "src": "src/features/github/components/Projects.jsx:213:13",
+          "chain": ["src/App.jsx:90:9 (Projects)", "src/main.jsx:11:7 (App)"],
+          "html": "<div class=\"project project-clickable reveal active\" data-cat=\"java\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for FinPay – Payment & Invoicing Manage",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "nested-interactive",
+          "selector": ".project.project-clickable[data-cat=\"java\"]:nth-child(3)",
+          "src": "src/features/github/components/Projects.jsx:213:13",
+          "chain": ["src/App.jsx:90:9 (Projects)", "src/main.jsx:11:7 (App)"],
+          "html": "<div class=\"project project-clickable reveal active\" data-cat=\"java\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for XTrade – Simplified Trading System\"",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "nested-interactive",
+          "selector": ".project.project-clickable[data-cat=\"java\"]:nth-child(4)",
+          "src": "src/features/github/components/Projects.jsx:213:13",
+          "chain": ["src/App.jsx:90:9 (Projects)", "src/main.jsx:11:7 (App)"],
+          "html": "<div class=\"project project-clickable reveal active\" data-cat=\"java\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for E-BANK – Bank Management System\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "nested-interactive",
+          "selector": ".project.project-clickable[data-cat=\"java\"]:nth-child(5)",
+          "src": "src/features/github/components/Projects.jsx:213:13",
+          "chain": ["src/App.jsx:90:9 (Projects)", "src/main.jsx:11:7 (App)"],
+          "html": "<div class=\"project project-clickable reveal active\" data-cat=\"java\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for EduManager – Online Course Manageme",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "nested-interactive",
+          "selector": ".project.project-clickable[data-cat=\"javascript\"]:nth-child(6)",
+          "src": "src/features/github/components/Projects.jsx:213:13",
+          "chain": ["src/App.jsx:90:9 (Projects)", "src/main.jsx:11:7 (App)"],
+          "html": "<div class=\"project project-clickable reveal active\" data-cat=\"javascript\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for BiblioManager – Library Manag",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "nested-interactive",
+          "selector": ".project.project-clickable[data-cat=\"javascript\"]:nth-child(7)",
+          "src": "src/features/github/components/Projects.jsx:213:13",
+          "chain": ["src/App.jsx:90:9 (Projects)", "src/main.jsx:11:7 (App)"],
+          "html": "<div class=\"project project-clickable reveal active\" data-cat=\"javascript\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for Taskify – Interactive To-Do L",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "nested-interactive",
+          "selector": ".project.project-clickable[data-cat=\"javascript\"]:nth-child(8)",
+          "src": "src/features/github/components/Projects.jsx:213:13",
+          "chain": ["src/App.jsx:90:9 (Projects)", "src/main.jsx:11:7 (App)"],
+          "html": "<div class=\"project project-clickable reveal active\" data-cat=\"javascript\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for JS CALCULATOR – JavaScript Co",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "nested-interactive",
+          "selector": ".project.project-clickable[data-cat=\"cpp\"]:nth-child(9)",
+          "src": "src/features/github/components/Projects.jsx:213:13",
+          "chain": ["src/App.jsx:90:9 (Projects)", "src/main.jsx:11:7 (App)"],
+          "html": "<div class=\"project project-clickable reveal active\" data-cat=\"cpp\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for ROCK PAPER SCISSORS GAME – C++ Conso",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "nested-interactive",
+          "selector": ".project.project-clickable[data-cat=\"cpp\"]:nth-child(10)",
+          "src": "src/features/github/components/Projects.jsx:213:13",
+          "chain": ["src/App.jsx:90:9 (Projects)", "src/main.jsx:11:7 (App)"],
+          "html": "<div class=\"project project-clickable reveal active\" data-cat=\"cpp\" role=\"button\" tabindex=\"0\" aria-label=\"Open details for MATH QUIZ GAME – C++ Console App\">",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "target-size",
+          "selector": ".project.project-clickable[data-cat=\"java\"]:nth-child(1) > .project-content > .project-top > .project-links > a[aria-label=\"GitHub repository\"][target=\"_blank\"][rel=\"noopener noreferrer\"]",
+          "src": "src/features/github/components/Projects.jsx:241:21",
+          "chain": ["src/App.jsx:90:9 (Projects)", "src/main.jsx:11:7 (App)"],
+          "html": "<a href=\"https://github.com/Youssef-Errachid/e-Social-Systems.git\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"GitHub repository\"><i class=\"fab fa-git",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "target-size",
+          "selector": ".project.project-clickable[data-cat=\"java\"]:nth-child(2) > .project-content > .project-top > .project-links > a[aria-label=\"GitHub repository\"][target=\"_blank\"][rel=\"noopener noreferrer\"]",
+          "src": "src/features/github/components/Projects.jsx:241:21",
+          "chain": ["src/App.jsx:90:9 (Projects)", "src/main.jsx:11:7 (App)"],
+          "html": "<a href=\"https://github.com/Youssef-Errachid/FinPay\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"GitHub repository\"><i class=\"fab fa-github\"></i></a>",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "target-size",
+          "selector": ".project.project-clickable[data-cat=\"java\"]:nth-child(3) > .project-content > .project-top > .project-links > a[aria-label=\"GitHub repository\"][target=\"_blank\"][rel=\"noopener noreferrer\"]",
+          "src": "src/features/github/components/Projects.jsx:241:21",
+          "chain": ["src/App.jsx:90:9 (Projects)", "src/main.jsx:11:7 (App)"],
+          "html": "<a href=\"https://github.com/Youssef-Errachid/Xtrade-App\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"GitHub repository\"><i class=\"fab fa-github\"></i><",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "target-size",
+          "selector": ".project.project-clickable[data-cat=\"java\"]:nth-child(4) > .project-content > .project-top > .project-links > a[aria-label=\"GitHub repository\"][target=\"_blank\"][rel=\"noopener noreferrer\"]",
+          "src": "src/features/github/components/Projects.jsx:241:21",
+          "chain": ["src/App.jsx:90:9 (Projects)", "src/main.jsx:11:7 (App)"],
+          "html": "<a href=\"https://github.com/Youssef-Errachid/E-BANK-Bank-Management-System\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"GitHub repository\"><i class=\"f",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "target-size",
+          "selector": ".project.project-clickable[data-cat=\"java\"]:nth-child(5) > .project-content > .project-top > .project-links > a[aria-label=\"GitHub repository\"][target=\"_blank\"][rel=\"noopener noreferrer\"]",
+          "src": "src/features/github/components/Projects.jsx:241:21",
+          "chain": ["src/App.jsx:90:9 (Projects)", "src/main.jsx:11:7 (App)"],
+          "html": "<a href=\"https://github.com/Youssef-Errachid/System-de-gestion-de-cours-en-line.git\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"GitHub repository\"><i",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "target-size",
+          "selector": ".project.project-clickable[data-cat=\"javascript\"]:nth-child(6) > .project-content > .project-top > .project-links > a[aria-label=\"GitHub repository\"][target=\"_blank\"][rel=\"noopener noreferrer\"]",
+          "src": "src/features/github/components/Projects.jsx:241:21",
+          "chain": ["src/App.jsx:90:9 (Projects)", "src/main.jsx:11:7 (App)"],
+          "html": "<a href=\"https://github.com/Youssef-Errachid/Library-Management-System\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"GitHub repository\"><i class=\"fab f",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "target-size",
+          "selector": ".project.project-clickable[data-cat=\"javascript\"]:nth-child(7) > .project-content > .project-top > .project-links > a[aria-label=\"GitHub repository\"][target=\"_blank\"][rel=\"noopener noreferrer\"]",
+          "src": "src/features/github/components/Projects.jsx:241:21",
+          "chain": ["src/App.jsx:90:9 (Projects)", "src/main.jsx:11:7 (App)"],
+          "html": "<a href=\"https://github.com/Youssef-Errachid/Todo-List-Manager\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"GitHub repository\"><i class=\"fab fa-github",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "target-size",
+          "selector": ".project.project-clickable[data-cat=\"javascript\"]:nth-child(8) > .project-content > .project-top > .project-links > a[aria-label=\"GitHub repository\"][target=\"_blank\"][rel=\"noopener noreferrer\"]",
+          "src": "src/features/github/components/Projects.jsx:241:21",
+          "chain": ["src/App.jsx:90:9 (Projects)", "src/main.jsx:11:7 (App)"],
+          "html": "<a href=\"https://github.com/Youssef-Errachid/calculator-project\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"GitHub repository\"><i class=\"fab fa-githu",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "target-size",
+          "selector": ".project.project-clickable[data-cat=\"cpp\"]:nth-child(9) > .project-content > .project-top > .project-links > a[aria-label=\"GitHub repository\"][target=\"_blank\"][rel=\"noopener noreferrer\"]",
+          "src": "src/features/github/components/Projects.jsx:241:21",
+          "chain": ["src/App.jsx:90:9 (Projects)", "src/main.jsx:11:7 (App)"],
+          "html": "<a href=\"https://github.com/Youssef-Errachid/Rock-Paper-ScissRock-Paper-Scissors-gameors-game/tree/master\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=",
+          "onChangedLine": true
+        },
+        {
+          "state": "/",
+          "rule": "target-size",
+          "selector": ".project.project-clickable[data-cat=\"cpp\"]:nth-child(10) > .project-content > .project-top > .project-links > a[aria-label=\"GitHub repository\"][target=\"_blank\"][rel=\"noopener noreferrer\"]",
+          "src": "src/features/github/components/Projects.jsx:241:21",
+          "chain": ["src/App.jsx:90:9 (Projects)", "src/main.jsx:11:7 (App)"],
+          "html": "<a href=\"https://github.com/Youssef-Errachid/Math-Quiz-Game/blob/master/MathOperationsQuiz.cpp\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"GitHub rep",
+          "onChangedLine": true
+        }
+      ]
+    }
+  }
+}

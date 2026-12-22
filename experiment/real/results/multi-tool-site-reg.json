@@ -4,7 +4,7 @@
   "repo": "daxt61/multi-tool-site",
   "base": "3b80b8faca3c89a7ea906247fdade197859b39e6",
   "head": "b8668b4f753772296389e06a1308021834440c0a",
-  "seconds": 0,
+  "seconds": 32,
   "counts": {
     "base": 19,
     "base2": 19,
@@ -13,6 +13,22 @@
   "located": {
     "base": 19,
     "head": 22
+  },
+  "renders": {
+    "base": [
+      {
+        "state": "/en/outil/fire-calculator",
+        "elements": 206,
+        "errors": ["Vl"]
+      }
+    ],
+    "head": [
+      {
+        "state": "/en/outil/fire-calculator",
+        "elements": 187,
+        "errors": ["Vl"]
+      }
+    ]
   },
   "changed": {
     ".Jules/palette.md": [0, 1],
@@ -36,8 +52,7 @@
             "App.tsx:7614:11 (FIRECalculator)",
             "App.tsx:7453:50 (ToolView)",
             "App.tsx:7674:7 (MainApp)",
-            "main.tsx:9:5 (App)",
-            "main.tsx:8:3 (BrowserRouter)"
+            "main.tsx:9:5 (App)"
           ],
           "html": "<input type=\"number\" class=\"w-full p-3 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl font-bold focus:ring-2 focus:ring-ind",
           "onChangedLine": true
@@ -51,8 +66,7 @@
             "App.tsx:7614:11 (FIRECalculator)",
             "App.tsx:7453:50 (ToolView)",
             "App.tsx:7674:7 (MainApp)",
-            "main.tsx:9:5 (App)",
-            "main.tsx:8:3 (BrowserRouter)"
+            "main.tsx:9:5 (App)"
           ],
           "html": "<input type=\"number\" class=\"w-full p-3 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl font-bold focus:ring-2 focus:ring-ind",
           "onChangedLine": true
@@ -66,8 +80,7 @@
             "App.tsx:7614:11 (FIRECalculator)",
             "App.tsx:7453:50 (ToolView)",
             "App.tsx:7674:7 (MainApp)",
-            "main.tsx:9:5 (App)",
-            "main.tsx:8:3 (BrowserRouter)"
+            "main.tsx:9:5 (App)"
           ],
           "html": "<input type=\"number\" class=\"w-full p-3 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl font-bold focus:ring-2 focus:ring-ind",
           "onChangedLine": true
@@ -81,8 +94,7 @@
             "App.tsx:7614:11 (FIRECalculator)",
             "App.tsx:7453:50 (ToolView)",
             "App.tsx:7674:7 (MainApp)",
-            "main.tsx:9:5 (App)",
-            "main.tsx:8:3 (BrowserRouter)"
+            "main.tsx:9:5 (App)"
           ],
           "html": "<input type=\"number\" step=\"0.1\" class=\"w-full p-3 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl font-bold focus:ring-2 foc",
           "onChangedLine": true
@@ -96,8 +108,7 @@
             "App.tsx:7614:11 (FIRECalculator)",
             "App.tsx:7453:50 (ToolView)",
             "App.tsx:7674:7 (MainApp)",
-            "main.tsx:9:5 (App)",
-            "main.tsx:8:3 (BrowserRouter)"
+            "main.tsx:9:5 (App)"
           ],
           "html": "<input type=\"number\" step=\"0.1\" class=\"w-full p-3 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl font-bold focus:ring-2 foc",
           "onChangedLine": true
@@ -111,8 +122,7 @@
             "App.tsx:7614:11 (FIRECalculator)",
             "App.tsx:7453:50 (ToolView)",
             "App.tsx:7674:7 (MainApp)",
-            "main.tsx:9:5 (App)",
-            "main.tsx:8:3 (BrowserRouter)"
+            "main.tsx:9:5 (App)"
           ],
           "html": "<input type=\"number\" step=\"0.1\" class=\"w-full p-3 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl font-bold focus:ring-2 foc",
           "onChangedLine": true
@@ -127,12 +137,7 @@
           "rule": "color-contrast",
           "selector": "kbd > span",
           "src": "components/ui/Kbd.tsx:31:27",
-          "chain": [
-            "App.tsx:7219:15 (Kbd)",
-            "App.tsx:7674:7 (MainApp)",
-            "main.tsx:9:5 (App)",
-            "main.tsx:8:3 (BrowserRouter)"
-          ],
+          "chain": ["App.tsx:7219:15 (Kbd)", "App.tsx:7674:7 (MainApp)", "main.tsx:9:5 (App)"],
           "html": "<span>Ctrl + </span>",
           "onChangedLine": false
         },
@@ -145,8 +150,7 @@
             "App.tsx:7614:11 (FIRECalculator)",
             "App.tsx:7453:50 (ToolView)",
             "App.tsx:7674:7 (MainApp)",
-            "main.tsx:9:5 (App)",
-            "main.tsx:8:3 (BrowserRouter)"
+            "main.tsx:9:5 (App)"
           ],
           "html": "<span class=\"text-xs font-black uppercase tracking-widest text-slate-400\">Options</span>",
           "onChangedLine": true
@@ -160,8 +164,7 @@
             "App.tsx:7614:11 (FIRECalculator)",
             "App.tsx:7453:50 (ToolView)",
             "App.tsx:7674:7 (MainApp)",
-            "main.tsx:9:5 (App)",
-            "main.tsx:8:3 (BrowserRouter)"
+            "main.tsx:9:5 (App)"
           ],
           "html": "<label class=\"text-[10px] font-bold text-slate-400 uppercase\">Current Savings (€)</label>",
           "onChangedLine": true
@@ -175,8 +178,7 @@
             "App.tsx:7614:11 (FIRECalculator)",
             "App.tsx:7453:50 (ToolView)",
             "App.tsx:7674:7 (MainApp)",
-            "main.tsx:9:5 (App)",
-            "main.tsx:8:3 (BrowserRouter)"
+            "main.tsx:9:5 (App)"
           ],
           "html": "<label class=\"text-[10px] font-bold text-slate-400 uppercase\">Monthly Savings (€)</label>",
           "onChangedLine": true
@@ -190,8 +192,7 @@
             "App.tsx:7614:11 (FIRECalculator)",
             "App.tsx:7453:50 (ToolView)",
             "App.tsx:7674:7 (MainApp)",
-            "main.tsx:9:5 (App)",
-            "main.tsx:8:3 (BrowserRouter)"
+            "main.tsx:9:5 (App)"
           ],
           "html": "<label class=\"text-[10px] font-bold text-slate-400 uppercase\">Annual Spending (€)</label>",
           "onChangedLine": true
@@ -205,8 +206,7 @@
             "App.tsx:7614:11 (FIRECalculator)",
             "App.tsx:7453:50 (ToolView)",
             "App.tsx:7674:7 (MainApp)",
-            "main.tsx:9:5 (App)",
-            "main.tsx:8:3 (BrowserRouter)"
+            "main.tsx:9:5 (App)"
           ],
           "html": "<label class=\"text-[10px] font-bold text-slate-400 uppercase\">Annual Return (%)</label>",
           "onChangedLine": true
@@ -220,8 +220,7 @@
             "App.tsx:7614:11 (FIRECalculator)",
             "App.tsx:7453:50 (ToolView)",
             "App.tsx:7674:7 (MainApp)",
-            "main.tsx:9:5 (App)",
-            "main.tsx:8:3 (BrowserRouter)"
+            "main.tsx:9:5 (App)"
           ],
           "html": "<label class=\"text-[10px] font-bold text-slate-400 uppercase\">Withdrawal Rate (%)</label>",
           "onChangedLine": true
@@ -235,8 +234,7 @@
             "App.tsx:7614:11 (FIRECalculator)",
             "App.tsx:7453:50 (ToolView)",
             "App.tsx:7674:7 (MainApp)",
-            "main.tsx:9:5 (App)",
-            "main.tsx:8:3 (BrowserRouter)"
+            "main.tsx:9:5 (App)"
           ],
           "html": "<label class=\"text-[10px] font-bold text-slate-400 uppercase\">fire.inflation_rate</label>",
           "onChangedLine": true
@@ -250,8 +248,7 @@
             "App.tsx:7614:11 (FIRECalculator)",
             "App.tsx:7453:50 (ToolView)",
             "App.tsx:7674:7 (MainApp)",
-            "main.tsx:9:5 (App)",
-            "main.tsx:8:3 (BrowserRouter)"
+            "main.tsx:9:5 (App)"
           ],
           "html": "<input type=\"number\" class=\"w-full p-3 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl font-bold focus:ring-2 focus:ring-ind",
           "onChangedLine": true
@@ -265,8 +262,7 @@
             "App.tsx:7614:11 (FIRECalculator)",
             "App.tsx:7453:50 (ToolView)",
             "App.tsx:7674:7 (MainApp)",
-            "main.tsx:9:5 (App)",
-            "main.tsx:8:3 (BrowserRouter)"
+            "main.tsx:9:5 (App)"
           ],
           "html": "<input type=\"number\" class=\"w-full p-3 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl font-bold focus:ring-2 focus:ring-ind",
           "onChangedLine": true
@@ -280,8 +276,7 @@
             "App.tsx:7614:11 (FIRECalculator)",
             "App.tsx:7453:50 (ToolView)",
             "App.tsx:7674:7 (MainApp)",
-            "main.tsx:9:5 (App)",
-            "main.tsx:8:3 (BrowserRouter)"
+            "main.tsx:9:5 (App)"
           ],
           "html": "<input type=\"number\" class=\"w-full p-3 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl font-bold focus:ring-2 focus:ring-ind",
           "onChangedLine": true
@@ -295,8 +290,7 @@
             "App.tsx:7614:11 (FIRECalculator)",
             "App.tsx:7453:50 (ToolView)",
             "App.tsx:7674:7 (MainApp)",
-            "main.tsx:9:5 (App)",
-            "main.tsx:8:3 (BrowserRouter)"
+            "main.tsx:9:5 (App)"
           ],
           "html": "<input type=\"number\" step=\"0.1\" class=\"w-full p-3 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl font-bold focus:ring-2 foc",
           "onChangedLine": true
@@ -310,8 +304,7 @@
             "App.tsx:7614:11 (FIRECalculator)",
             "App.tsx:7453:50 (ToolView)",
             "App.tsx:7674:7 (MainApp)",
-            "main.tsx:9:5 (App)",
-            "main.tsx:8:3 (BrowserRouter)"
+            "main.tsx:9:5 (App)"
           ],
           "html": "<input type=\"number\" step=\"0.1\" class=\"w-full p-3 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl font-bold focus:ring-2 foc",
           "onChangedLine": true
@@ -325,8 +318,7 @@
             "App.tsx:7614:11 (FIRECalculator)",
             "App.tsx:7453:50 (ToolView)",
             "App.tsx:7674:7 (MainApp)",
-            "main.tsx:9:5 (App)",
-            "main.tsx:8:3 (BrowserRouter)"
+            "main.tsx:9:5 (App)"
           ],
           "html": "<input type=\"number\" step=\"0.1\" class=\"w-full p-3 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl font-bold focus:ring-2 foc",
           "onChangedLine": true
@@ -341,12 +333,7 @@
           "rule": "color-contrast",
           "selector": "kbd > span",
           "src": "components/ui/Kbd.tsx:31:27",
-          "chain": [
-            "App.tsx:7219:15 (Kbd)",
-            "App.tsx:7674:7 (MainApp)",
-            "main.tsx:9:5 (App)",
-            "main.tsx:8:3 (BrowserRouter)"
-          ],
+          "chain": ["App.tsx:7219:15 (Kbd)", "App.tsx:7674:7 (MainApp)", "main.tsx:9:5 (App)"],
           "html": "<span>Ctrl + </span>",
           "onChangedLine": false
         },
@@ -359,8 +346,7 @@
             "App.tsx:7614:11 (FIRECalculator)",
             "App.tsx:7453:50 (ToolView)",
             "App.tsx:7674:7 (MainApp)",
-            "main.tsx:9:5 (App)",
-            "main.tsx:8:3 (BrowserRouter)"
+            "main.tsx:9:5 (App)"
           ],
           "html": "<span class=\"text-xs font-black uppercase tracking-widest text-slate-400\">Options</span>",
           "onChangedLine": true
@@ -374,8 +360,7 @@
             "App.tsx:7614:11 (FIRECalculator)",
             "App.tsx:7453:50 (ToolView)",
             "App.tsx:7674:7 (MainApp)",
-            "main.tsx:9:5 (App)",
-            "main.tsx:8:3 (BrowserRouter)"
+            "main.tsx:9:5 (App)"
           ],
           "html": "<label class=\"text-[10px] font-bold text-slate-400 uppercase\">Current Savings (€)</label>",
           "onChangedLine": true
@@ -389,8 +374,7 @@
             "App.tsx:7614:11 (FIRECalculator)",
             "App.tsx:7453:50 (ToolView)",
             "App.tsx:7674:7 (MainApp)",
-            "main.tsx:9:5 (App)",
-            "main.tsx:8:3 (BrowserRouter)"
+            "main.tsx:9:5 (App)"
           ],
           "html": "<label class=\"text-[10px] font-bold text-slate-400 uppercase\">Monthly Savings (€)</label>",
           "onChangedLine": true
@@ -404,8 +388,7 @@
             "App.tsx:7614:11 (FIRECalculator)",
             "App.tsx:7453:50 (ToolView)",
             "App.tsx:7674:7 (MainApp)",
-            "main.tsx:9:5 (App)",
-            "main.tsx:8:3 (BrowserRouter)"
+            "main.tsx:9:5 (App)"
           ],
           "html": "<label class=\"text-[10px] font-bold text-slate-400 uppercase\">Annual Spending (€)</label>",
           "onChangedLine": true
@@ -419,8 +402,7 @@
             "App.tsx:7614:11 (FIRECalculator)",
             "App.tsx:7453:50 (ToolView)",
             "App.tsx:7674:7 (MainApp)",
-            "main.tsx:9:5 (App)",
-            "main.tsx:8:3 (BrowserRouter)"
+            "main.tsx:9:5 (App)"
           ],
           "html": "<label class=\"text-[10px] font-bold text-slate-400 uppercase\">Annual Return (%)</label>",
           "onChangedLine": true
@@ -434,8 +416,7 @@
             "App.tsx:7614:11 (FIRECalculator)",
             "App.tsx:7453:50 (ToolView)",
             "App.tsx:7674:7 (MainApp)",
-            "main.tsx:9:5 (App)",
-            "main.tsx:8:3 (BrowserRouter)"
+            "main.tsx:9:5 (App)"
           ],
           "html": "<label class=\"text-[10px] font-bold text-slate-400 uppercase\">Withdrawal Rate (%)</label>",
           "onChangedLine": true
@@ -449,8 +430,7 @@
             "App.tsx:7614:11 (FIRECalculator)",
             "App.tsx:7453:50 (ToolView)",
             "App.tsx:7674:7 (MainApp)",
-            "main.tsx:9:5 (App)",
-            "main.tsx:8:3 (BrowserRouter)"
+            "main.tsx:9:5 (App)"
           ],
           "html": "<label class=\"text-[10px] font-bold text-slate-400 uppercase\">fire.inflation_rate</label>",
           "onChangedLine": true
@@ -464,8 +444,7 @@
             "App.tsx:7614:11 (FIRECalculator)",
             "App.tsx:7453:50 (ToolView)",
             "App.tsx:7674:7 (MainApp)",
-            "main.tsx:9:5 (App)",
-            "main.tsx:8:3 (BrowserRouter)"
+            "main.tsx:9:5 (App)"
           ],
           "html": "<input type=\"number\" class=\"w-full p-3 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl font-bold focus:ring-2 focus:ring-ind",
           "onChangedLine": true
@@ -479,8 +458,7 @@
             "App.tsx:7614:11 (FIRECalculator)",
             "App.tsx:7453:50 (ToolView)",
             "App.tsx:7674:7 (MainApp)",
-            "main.tsx:9:5 (App)",
-            "main.tsx:8:3 (BrowserRouter)"
+            "main.tsx:9:5 (App)"
           ],
           "html": "<input type=\"number\" class=\"w-full p-3 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl font-bold focus:ring-2 focus:ring-ind",
           "onChangedLine": true
@@ -494,8 +472,7 @@
             "App.tsx:7614:11 (FIRECalculator)",
             "App.tsx:7453:50 (ToolView)",
             "App.tsx:7674:7 (MainApp)",
-            "main.tsx:9:5 (App)",
-            "main.tsx:8:3 (BrowserRouter)"
+            "main.tsx:9:5 (App)"
           ],
           "html": "<input type=\"number\" class=\"w-full p-3 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl font-bold focus:ring-2 focus:ring-ind",
           "onChangedLine": true
@@ -509,8 +486,7 @@
             "App.tsx:7614:11 (FIRECalculator)",
             "App.tsx:7453:50 (ToolView)",
             "App.tsx:7674:7 (MainApp)",
-            "main.tsx:9:5 (App)",
-            "main.tsx:8:3 (BrowserRouter)"
+            "main.tsx:9:5 (App)"
           ],
           "html": "<input type=\"number\" step=\"0.1\" class=\"w-full p-3 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl font-bold focus:ring-2 foc",
           "onChangedLine": true
@@ -524,8 +500,7 @@
             "App.tsx:7614:11 (FIRECalculator)",
             "App.tsx:7453:50 (ToolView)",
             "App.tsx:7674:7 (MainApp)",
-            "main.tsx:9:5 (App)",
-            "main.tsx:8:3 (BrowserRouter)"
+            "main.tsx:9:5 (App)"
           ],
           "html": "<input type=\"number\" step=\"0.1\" class=\"w-full p-3 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl font-bold focus:ring-2 foc",
           "onChangedLine": true
@@ -539,8 +514,7 @@
             "App.tsx:7614:11 (FIRECalculator)",
             "App.tsx:7453:50 (ToolView)",
             "App.tsx:7674:7 (MainApp)",
-            "main.tsx:9:5 (App)",
-            "main.tsx:8:3 (BrowserRouter)"
+            "main.tsx:9:5 (App)"
           ],
           "html": "<input type=\"number\" step=\"0.1\" class=\"w-full p-3 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl font-bold focus:ring-2 foc",
           "onChangedLine": true
@@ -559,8 +533,7 @@
             "App.tsx:7614:11 (FIRECalculator)",
             "App.tsx:7453:50 (ToolView)",
             "App.tsx:7674:7 (MainApp)",
-            "main.tsx:9:5 (App)",
-            "main.tsx:8:3 (BrowserRouter)"
+            "main.tsx:9:5 (App)"
           ],
           "html": "<input type=\"number\" class=\"w-full p-3 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl font-bold focus:ring-2 focus:ring-ind",
           "onChangedLine": true
@@ -574,8 +547,7 @@
             "App.tsx:7614:11 (FIRECalculator)",
             "App.tsx:7453:50 (ToolView)",
             "App.tsx:7674:7 (MainApp)",
-            "main.tsx:9:5 (App)",
-            "main.tsx:8:3 (BrowserRouter)"
+            "main.tsx:9:5 (App)"
           ],
           "html": "<input type=\"number\" class=\"w-full p-3 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl font-bold focus:ring-2 focus:ring-ind",
           "onChangedLine": true
@@ -589,8 +561,7 @@
             "App.tsx:7614:11 (FIRECalculator)",
             "App.tsx:7453:50 (ToolView)",
             "App.tsx:7674:7 (MainApp)",
-            "main.tsx:9:5 (App)",
-            "main.tsx:8:3 (BrowserRouter)"
+            "main.tsx:9:5 (App)"
           ],
           "html": "<input type=\"number\" class=\"w-full p-3 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl font-bold focus:ring-2 focus:ring-ind",
           "onChangedLine": true
@@ -604,8 +575,7 @@
             "App.tsx:7614:11 (FIRECalculator)",
             "App.tsx:7453:50 (ToolView)",
             "App.tsx:7674:7 (MainApp)",
-            "main.tsx:9:5 (App)",
-            "main.tsx:8:3 (BrowserRouter)"
+            "main.tsx:9:5 (App)"
           ],
           "html": "<input type=\"number\" step=\"0.1\" class=\"w-full p-3 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl font-bold focus:ring-2 foc",
           "onChangedLine": true
@@ -619,8 +589,7 @@
             "App.tsx:7614:11 (FIRECalculator)",
             "App.tsx:7453:50 (ToolView)",
             "App.tsx:7674:7 (MainApp)",
-            "main.tsx:9:5 (App)",
-            "main.tsx:8:3 (BrowserRouter)"
+            "main.tsx:9:5 (App)"
           ],
           "html": "<input type=\"number\" step=\"0.1\" class=\"w-full p-3 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl font-bold focus:ring-2 foc",
           "onChangedLine": true
@@ -634,8 +603,7 @@
             "App.tsx:7614:11 (FIRECalculator)",
             "App.tsx:7453:50 (ToolView)",
             "App.tsx:7674:7 (MainApp)",
-            "main.tsx:9:5 (App)",
-            "main.tsx:8:3 (BrowserRouter)"
+            "main.tsx:9:5 (App)"
           ],
           "html": "<input type=\"number\" step=\"0.1\" class=\"w-full p-3 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl font-bold focus:ring-2 foc",
           "onChangedLine": true
@@ -654,8 +622,7 @@
             "App.tsx:7614:11 (FIRECalculator)",
             "App.tsx:7453:50 (ToolView)",
             "App.tsx:7674:7 (MainApp)",
-            "main.tsx:9:5 (App)",
-            "main.tsx:8:3 (BrowserRouter)"
+            "main.tsx:9:5 (App)"
           ],
           "html": "<label class=\"text-[10px] font-bold text-slate-400 uppercase\">fire.inflation_rate</label>",
           "onChangedLine": true
@@ -669,8 +636,7 @@
             "App.tsx:7614:11 (FIRECalculator)",
             "App.tsx:7453:50 (ToolView)",
             "App.tsx:7674:7 (MainApp)",
-            "main.tsx:9:5 (App)",
-            "main.tsx:8:3 (BrowserRouter)"
+            "main.tsx:9:5 (App)"
           ],
           "html": "<input type=\"number\" class=\"w-full p-3 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl font-bold focus:ring-2 focus:ring-ind",
           "onChangedLine": true
@@ -684,8 +650,7 @@
             "App.tsx:7614:11 (FIRECalculator)",
             "App.tsx:7453:50 (ToolView)",
             "App.tsx:7674:7 (MainApp)",
-            "main.tsx:9:5 (App)",
-            "main.tsx:8:3 (BrowserRouter)"
+            "main.tsx:9:5 (App)"
           ],
           "html": "<input type=\"number\" class=\"w-full p-3 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl font-bold focus:ring-2 focus:ring-ind",
           "onChangedLine": true
@@ -699,8 +664,7 @@
             "App.tsx:7614:11 (FIRECalculator)",
             "App.tsx:7453:50 (ToolView)",
             "App.tsx:7674:7 (MainApp)",
-            "main.tsx:9:5 (App)",
-            "main.tsx:8:3 (BrowserRouter)"
+            "main.tsx:9:5 (App)"
           ],
           "html": "<input type=\"number\" class=\"w-full p-3 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl font-bold focus:ring-2 focus:ring-ind",
           "onChangedLine": true
@@ -714,8 +678,7 @@
             "App.tsx:7614:11 (FIRECalculator)",
             "App.tsx:7453:50 (ToolView)",
             "App.tsx:7674:7 (MainApp)",
-            "main.tsx:9:5 (App)",
-            "main.tsx:8:3 (BrowserRouter)"
+            "main.tsx:9:5 (App)"
           ],
           "html": "<input type=\"number\" step=\"0.1\" class=\"w-full p-3 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl font-bold focus:ring-2 foc",
           "onChangedLine": true
@@ -729,8 +692,7 @@
             "App.tsx:7614:11 (FIRECalculator)",
             "App.tsx:7453:50 (ToolView)",
             "App.tsx:7674:7 (MainApp)",
-            "main.tsx:9:5 (App)",
-            "main.tsx:8:3 (BrowserRouter)"
+            "main.tsx:9:5 (App)"
           ],
           "html": "<input type=\"number\" step=\"0.1\" class=\"w-full p-3 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl font-bold focus:ring-2 foc",
           "onChangedLine": true
@@ -744,8 +706,7 @@
             "App.tsx:7614:11 (FIRECalculator)",
             "App.tsx:7453:50 (ToolView)",
             "App.tsx:7674:7 (MainApp)",
-            "main.tsx:9:5 (App)",
-            "main.tsx:8:3 (BrowserRouter)"
+            "main.tsx:9:5 (App)"
           ],
           "html": "<input type=\"number\" step=\"0.1\" class=\"w-full p-3 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl font-bold focus:ring-2 foc",
           "onChangedLine": true
@@ -764,8 +725,7 @@
             "App.tsx:7614:11 (FIRECalculator)",
             "App.tsx:7453:50 (ToolView)",
             "App.tsx:7674:7 (MainApp)",
-            "main.tsx:9:5 (App)",
-            "main.tsx:8:3 (BrowserRouter)"
+            "main.tsx:9:5 (App)"
           ],
           "html": "<input type=\"number\" class=\"w-full p-3 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl font-bold focus:ring-2 focus:ring-ind",
           "onChangedLine": true
@@ -779,8 +739,7 @@
             "App.tsx:7614:11 (FIRECalculator)",
             "App.tsx:7453:50 (ToolView)",
             "App.tsx:7674:7 (MainApp)",
-            "main.tsx:9:5 (App)",
-            "main.tsx:8:3 (BrowserRouter)"
+            "main.tsx:9:5 (App)"
           ],
           "html": "<input type=\"number\" class=\"w-full p-3 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl font-bold focus:ring-2 focus:ring-ind",
           "onChangedLine": true
@@ -794,8 +753,7 @@
             "App.tsx:7614:11 (FIRECalculator)",
             "App.tsx:7453:50 (ToolView)",
             "App.tsx:7674:7 (MainApp)",
-            "main.tsx:9:5 (App)",
-            "main.tsx:8:3 (BrowserRouter)"
+            "main.tsx:9:5 (App)"
           ],
           "html": "<input type=\"number\" class=\"w-full p-3 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl font-bold focus:ring-2 focus:ring-ind",
           "onChangedLine": true
@@ -809,8 +767,7 @@
             "App.tsx:7614:11 (FIRECalculator)",
             "App.tsx:7453:50 (ToolView)",
             "App.tsx:7674:7 (MainApp)",
-            "main.tsx:9:5 (App)",
-            "main.tsx:8:3 (BrowserRouter)"
+            "main.tsx:9:5 (App)"
           ],
           "html": "<input type=\"number\" step=\"0.1\" class=\"w-full p-3 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl font-bold focus:ring-2 foc",
           "onChangedLine": true
@@ -824,8 +781,7 @@
             "App.tsx:7614:11 (FIRECalculator)",
             "App.tsx:7453:50 (ToolView)",
             "App.tsx:7674:7 (MainApp)",
-            "main.tsx:9:5 (App)",
-            "main.tsx:8:3 (BrowserRouter)"
+            "main.tsx:9:5 (App)"
           ],
           "html": "<input type=\"number\" step=\"0.1\" class=\"w-full p-3 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl font-bold focus:ring-2 foc",
           "onChangedLine": true
@@ -839,8 +795,7 @@
             "App.tsx:7614:11 (FIRECalculator)",
             "App.tsx:7453:50 (ToolView)",
             "App.tsx:7674:7 (MainApp)",
-            "main.tsx:9:5 (App)",
-            "main.tsx:8:3 (BrowserRouter)"
+            "main.tsx:9:5 (App)"
           ],
           "html": "<input type=\"number\" step=\"0.1\" class=\"w-full p-3 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl font-bold focus:ring-2 foc",
           "onChangedLine": true

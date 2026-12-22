@@ -1,10 +1,11 @@
 {
   "id": "myportfolio-ctl",
   "kind": "control",
+  "set": "small",
   "repo": "Mahamad-Rafi-Sogi/MyPortfolio",
-  "base": "6493cba69f78339d73481ef2046ff6055c8508e0^",
+  "base": "985475764ebe8dac4e661b3dff5fb84708bace5e",
   "head": "6493cba69f78339d73481ef2046ff6055c8508e0",
-  "seconds": 0,
+  "seconds": 147,
   "counts": {
     "base": 9,
     "base2": 9,
@@ -14,7 +15,29 @@
     "base": 9,
     "head": 9
   },
-  "changed": {},
+  "renders": {
+    "base": [
+      {
+        "state": "/",
+        "elements": 651,
+        "errors": []
+      }
+    ],
+    "head": [
+      {
+        "state": "/",
+        "elements": 651,
+        "errors": []
+      }
+    ]
+  },
+  "changed": {
+    "src/components/ChatAssistant.tsx": [
+      40, 45, 46, 47, 48, 49, 50, 51, 58, 59, 60, 61, 62, 63, 64, 70, 71, 72, 73, 74, 75, 76, 77, 80, 81, 82,
+      83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 109, 115, 118, 119,
+      120, 123, 124, 125, 130, 135, 139
+    ]
+  },
   "matchers": {
     "rule-count": {
       "flaky": [],

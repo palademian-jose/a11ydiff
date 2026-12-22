@@ -30,11 +30,14 @@ git clone <this repository> a11ydiff
 cd a11ydiff
 npm ci
 npm run build
-npm pack            # writes a11ydiff-0.1.0.tgz
+mkdir -p ../your-app/vendor
+npm pack --pack-destination ../your-app/vendor
 cd ../your-app
-npm install --save-dev ../a11ydiff/a11ydiff-0.1.0.tgz
+npm install --save-dev ./vendor/a11ydiff-0.1.0.tgz
 npx playwright install chromium
 ```
+
+Commit the file in `vendor`, so that `npm ci` finds it in CI.
 
 Add the Vite plugin before the React plugin. Enable it only for scans, so a normal build has no locations in it. The plugin adds a `data-a11y-src` attribute to every JSX element.
 
@@ -60,6 +63,7 @@ export default defineConfig({
   states: [
     { name: 'catalog', path: '/' },
     { name: 'cart', path: '/#cart' },
+    { name: 'checkout', path: '/#checkout' },
     { name: 'checkout, gift', run: (page) => page.getByRole('checkbox').first().check() },
   ],
 });
@@ -77,7 +81,7 @@ npx a11ydiff scan [--config a11ydiff.config.ts] [--url <address>] [--out snapsho
 npx a11ydiff compare <base.json> <head.json> [--out report.md] [--json report.json] [--repo <address>]
 ```
 
-`scan` exits with 0 when it saved a snapshot, and with 2 when something went wrong. `compare` exits with 0 when there are no new defects, with 1 when there are new defects, and with 2 when something went wrong. Without `--out`, `compare` prints the report. A snapshot holds the source files, so two snapshots can be compared on any machine.
+`scan` exits with 0 when it saved a snapshot, and with 2 when something went wrong. A state that shows no element from your source counts as wrong: an app that crashed has no violations, and must not pass. `compare` exits with 0 when there are no new defects, with 1 when there are new defects, and with 2 when something went wrong. Without `--out`, `compare` prints the report. A snapshot holds the source files, so two snapshots can be compared on any machine.
 
 A GitHub Actions example for your project. It scans the base and the head commit and compares them. Adapt the server start to your project.
 
@@ -131,11 +135,12 @@ The check fails when `compare` exits with 1. Each commit gets its own port, so t
 
 The build plugin writes the position of every JSX element into the page, as `file:line:col|Component|tag`. The collector runs axe, reads that attribute from each violating element, and also reads the React component call sites that rendered it. The result is a chain from the element up to the root, for example `IconButton` used in `Header`, used in `App`.
 
-To compare two scans, each base element must be paired with its head element. The pairing has three steps:
+To compare two scans, each base element must be paired with its head element. The pairing has four steps:
 
 1. Subtrees that are unique and identical apart from whitespace are linked, largest first. This follows code that was moved, wrapped or extracted to another file.
 2. Elements that start on lines the line diff keeps are linked.
-3. The rest are linked by similarity of attributes, text, neighbours and place, most similar first. A component call is only linked to a call of the same import, so renaming the import keeps the link.
+3. A component that each scan's source calls exactly once is linked to its only call.
+4. The rest are linked by similarity of attributes, text, neighbours and place, most similar first. A component call is only linked to a call with the same name or the same import.
 
 A violation is identified by its element and the call sites around it, after base locations are mapped to head locations. A violation with no location falls back to DOM similarity.
 
@@ -231,55 +236,75 @@ Conclusion.
 - A DOM similarity matcher that is tuned well ties with source matching. The intervals overlap or touch in every table. The claim that source is better than DOM similarity is not supported by this data.
 - What source adds for certain is the file and line, and the chain of call sites, in the report.
 
-## Real pull requests
+## Real commits
 
-Question: on real commits of real projects, does a11ydiff catch a defect that comes back, and stay quiet on an ordinary change?
+Question: on real commits, does a11ydiff catch a defect that comes back, and stay quiet on an ordinary change?
 
-Method. A GitHub search found 25 commits that fix an accessibility defect axe can detect, in 23 small open-source React and Vite apps: portfolios, landing pages, calculators and dashboards with demo data. Each fix was turned around: the base is the fix and the head is the commit before it, so the head is a pull request that brings the defect back. Such a commit often changes other things too, from a renamed file to a new colour theme. For each repository one ordinary commit by the same author that is not about accessibility was taken as a control. Each case was checked out, installed without install scripts, served by Vite with the plugin added through a wrapper config, and scanned with the page states that show the fixed element. The base was scanned twice to find unstable pages. The scripts are in `experiment/real`.
+Method. A search on GitHub found 25 commits that fix a defect axe can detect, in 23 small open-source React and Vite apps: portfolios, landing pages, calculators and dashboards with demo data. There are two kinds of case.
 
-Labels. Every violation that any method reported as new was labelled new or old. Where the base had no violation of that rule in that state, it is new. The other 14 groups were labelled by reading the diff and the code, without knowing which method had reported which violation. The labels and the reason for each are in `experiment/real/manual.json`.
+- **Reversed fixes.** The base is the fix and the head is the commit before it, so the head brings the defect back.
+- **Ordinary commits.** One small commit per project was chosen by hand. The large ones were chosen by a rule: of the 60 commits before the fix, those that change the most lines of existing JSX and are not about accessibility. The first two per project were used to improve the matcher. The next two were held out, and were scanned after the last change to it.
 
-25 fixes and 23 controls give 48 cases. One fix could not be checked out on Windows, because its repository has a file name with a colon in it. In three fixes no scanned state showed the defect: it needs a phone-width layout, a click into a planner, or a quiz that did not start. They are left out of the first column. 21 fixes and 23 controls remain.
+Each side was checked out, installed without install scripts, served by Vite and scanned. The base was scanned twice to find unstable pages. Of 117 cases, 14 are left out because a side could not be checked out on Windows or did not render, and 2 because no scanned page showed the fixed element. `experiment/real/results/summary.md` names them.
 
-| Method                | Reversed fixes caught | Harmless commits that fail | New violations missed | Reported violations that are really new |
-| --------------------- | --------------------- | -------------------------- | --------------------- | --------------------------------------- |
-| rule-count            | 100% (21/21, 85-100)  | 0% (0/23, 0-14)            | 5% (22/461, 3-7)      | 97% (439/451, 95-98)                    |
-| selector              | 100% (21/21, 85-100)  | 4% (1/23, 1-21)            | 0% (0/461, 0-1)       | 24% (461/1923, 22-26)                   |
-| html-hash             | 100% (21/21, 85-100)  | 4% (1/23, 1-21)            | 0% (0/461, 0-1)       | 24% (461/1925, 22-26)                   |
-| dom-similarity        | 100% (21/21, 85-100)  | 0% (0/23, 0-14)            | 0% (0/461, 0-1)       | 100% (461/462, 99-100)                  |
-| dom-similarity-strict | 100% (21/21, 85-100)  | 4% (1/23, 1-21)            | 0% (0/461, 0-1)       | 98% (461/472, 96-99)                    |
-| source                | 100% (21/21, 85-100)  | 0% (0/23, 0-14)            | 0% (0/461, 0-1)       | 100% (461/462, 99-100)                  |
+Labels. Where the base has no violation of a rule on a page, a violation in the head is new. The others were labelled by reading the code, without seeing which method had reported them. For the ordinary commits this was done twice. The two passes agree on 249 of 252. The labels and reasons are in `experiment/real/manual.json`. A defect that every method missed is not counted.
 
-"New violations missed" counts only violations that some method reported, so a violation every method missed is not in it. The one wrong report of `source` and `dom-similarity` is a badge whose colour comes from generated demo data. `selector` and `html-hash` report 1,462 old violations as new, nearly all in two cases where the fix changed classes or labels on large grids. The failing control is the same dashboard with demo data.
+Reversed fixes, 19 cases:
 
-Does the report point at the line that caused the defect? For each correct report of `source`, the test asks whether the change touched the opening tag of the element or of one of its call sites.
+| Method                | Cases caught         | New violations missed | Old violations reported as new | Cases with one    |
+| --------------------- | -------------------- | --------------------- | ------------------------------ | ----------------- |
+| rule-count            | 100% (19/19, 83-100) | 5% (22/443, 3-7)      | 11                             | 11% (2/19, 3-31)  |
+| selector              | 100% (19/19, 83-100) | 0% (0/443, 0-1)       | 1456                           | 32% (6/19, 15-54) |
+| html-hash             | 100% (19/19, 83-100) | 0% (0/443, 0-1)       | 1458                           | 37% (7/19, 19-59) |
+| dom-similarity        | 100% (19/19, 83-100) | 0% (1/443, 0-1)       | 1                              | 5% (1/19, 1-25)   |
+| dom-similarity-strict | 100% (19/19, 83-100) | 0% (1/443, 0-1)       | 2                              | 11% (2/19, 3-31)  |
+| source                | 100% (19/19, 83-100) | 0% (0/443, 0-1)       | 0                              | 0% (0/19, 0-17)   |
 
-| Rule                                                      | Correct reports by source | Of them at a changed JSX line |
-| --------------------------------------------------------- | ------------------------- | ----------------------------- |
-| color-contrast                                            | 181                       | 60% (109/181, 53-67)          |
-| whole page (html-has-lang, meta-viewport, document-title) | 2                         | 0% (0/2, 0-66)                |
-| all other rules                                           | 278                       | 96% (267/278, 93-98)          |
+Large ordinary commits, held out, 26 cases:
 
-A colour usually changes in a style sheet, and the language of the page in `index.html`, so no JSX line can be the cause there. The 11 other misses are buttons that became too small a target because the card around them was made a button: the report names the right button, but the edit was to the card.
+| Method                | Commits with a false alarm | Old violations reported as new | New violations missed |
+| --------------------- | -------------------------- | ------------------------------ | --------------------- |
+| rule-count            | 4% (1/26, 1-19)            | 3                              | 63% (5/8, 31-86)      |
+| selector              | 27% (7/26, 14-46)          | 19                             | 0% (0/8, 0-32)        |
+| html-hash             | 31% (8/26, 17-50)          | 32                             | 0% (0/8, 0-32)        |
+| dom-similarity        | 4% (1/26, 1-19)            | 1                              | 13% (1/8, 2-47)       |
+| dom-similarity-strict | 15% (4/26, 6-34)           | 12                             | 13% (1/8, 2-47)       |
+| source                | 4% (1/26, 1-19)            | 30                             | 50% (4/8, 22-78)      |
 
-The study found two bugs in a11ydiff, and the table above is after the fixes. A JSX file that does not parse, a draft the app never imports, made the comparison fail. That was one control. On Windows and macOS an import may spell a file with other capitals than the disk does, and a commit that corrected that spelling and renamed the import raised one old defect again. Before the fixes, `source` failed 1 of 23 controls and had 2 wrong reports.
+Does the report name a line that caused the defect? For the correct reports of `source` on the reversed fixes, the test asks whether the change touched the opening tag of the element or of one of its call sites.
+
+| Rule            | Correct reports on reversed fixes | Of them at a changed line |
+| --------------- | --------------------------------- | ------------------------- |
+| color-contrast  | 164                               | 71% (117/164, 64-78)      |
+| all other rules | 279                               | 96% (268/279, 93-98)      |
+
+A colour usually changes in a style sheet, so there a JSX line is often not the cause.
+
+What went wrong.
+
+- The one false alarm of `source` on the held-out commits is 30 reports. The commit copied `Projects.jsx` to a new folder and left the old file behind, unused. The old elements were linked to the unused copy.
+- All 4 defects that `source` missed there are new entries in one list. The report counts a place in the code once, so a list that already had the defect can grow without a report.
+- The commits used for improvement showed that a new provider around the app made every old defect new. That is fixed. One commit of that set still fails, with 16 wrong reports after a rewrite of the page frame.
+- The first version of this study, still in the history of this repository, was wrong. A shell removed the `^` from `<commit>^`, so ordinary commits were compared with themselves, and two pages that did not render were counted. The scripts now check both, and `scan` fails when an app does not render.
 
 Conclusion.
 
-- On these commits every method except `rule-count` finds all the defects that came back.
-- Keys made of selector or HTML report three old violations for every new one when a commit touches classes or labels. Source matching and DOM similarity do not.
-- Source matching and a well-tuned DOM similarity give the same results here as well. The difference is in the report: for element rules, 96% of the reports name a line that the pull request changed.
-- The sample is small and was chosen for ease: small personal projects whose pages render without a backend. It says little about large apps.
+- Every method catches the defects that came back. The difference is in the noise. `selector` and `html-hash` raise a false alarm on 27% and 31% of the held-out commits.
+- `source` and `dom-similarity` each raise one on 1 of 26. On all 82 ordinary commits together both raise one on 2 and miss 9 of 93 new violations. Nothing here shows that source matching is better at telling old from new. When it fails, it fails for many elements at once: 46 wrong reports against 3.
+- What source adds is the place. For rules other than colour contrast, 96% of its reports name a line that the change touched.
+- The sample is small and was chosen for ease: small projects whose pages render without a backend. The intervals are wide.
 
-The per-case table is in `experiment/real/results/summary.md`. To run the study again, see the header of `experiment/real/run.ts`. It clones the repositories and runs their Vite configs, so run it in a place where that is safe.
+To run the study again, see the header of `experiment/real/run.ts`. It clones the projects and runs their Vite configs, so run it in a place where that is safe.
 
 ## Limits
 
 - The synthetic pull requests are mutations. The real ones are reversed fixes in small projects, not pull requests as they were opened.
+- A violation belongs to the page state it was seen in. When you add a state to the config, or rename one, the old defects seen there are reported as new once.
+- JSX in `.js` files gets no location. React 17 or later is needed.
 - The synthetic experiment uses two apps, and the author wrote both.
 - In the synthetic experiment, the ground truth reads component call sites with the same code as the source matcher. That makes the test friendlier to the source matcher than a neutral one would be.
 - It works with React and Vite only.
-- A list that renders more elements with the same old defect is not reported, because there is still one place to fix.
+- A list that renders more elements with the same old defect is not reported, because there is still one place to fix. A new entry with a missing `alt` text can pass this way.
 - A component created without JSX, or with an anonymous default export, can get a less exact call site.
 - Server components carry no call sites.
 - Snapshots contain source code. Treat them like the repository.

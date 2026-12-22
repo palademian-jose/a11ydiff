@@ -8,7 +8,7 @@
 //   node experiment/real/summary.ts    scores the matchers and writes results/summary.md
 import { spawn, spawnSync, type ChildProcess } from 'node:child_process';
 import { createServer } from 'node:net';
-import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 import type { Violation } from '../../src/collect.ts';
@@ -29,6 +29,12 @@ export interface StateSpec {
 export interface Case {
   id: string;
   kind: 'regression' | 'control';
+  /**
+   * Controls only. `small`: one ordinary commit per project, chosen by hand. `tuned` and `held`: from the
+   * 60 commits before the fix, the first and the next two that change the most lines of existing JSX.
+   * Errors on `tuned` led to changes in the matcher. `held` was scanned after the last change.
+   */
+  set?: 'small' | 'tuned' | 'held';
   repo: string;
   dir: string;
   pm: 'npm' | 'pnpm' | 'yarn';
@@ -47,11 +53,12 @@ const OUT = path.join(HERE, 'results');
 const CASES: Case[] = JSON.parse(readFileSync(path.join(HERE, 'cases.json'), 'utf8'));
 
 function run(cmd: string, args: string[], cwd: string, allowFail = false): string {
-  // npm and npx are .cmd files on Windows and need a shell. The arguments are fixed strings.
+  // npm and npx are .cmd files on Windows and need a shell. Git must not get one: cmd.exe drops the
+  // caret of `sha^`, and the case would compare a commit with itself.
   const r = spawnSync(cmd, args, {
     cwd,
     encoding: 'utf8',
-    shell: process.platform === 'win32',
+    shell: process.platform === 'win32' && cmd !== 'git',
     maxBuffer: 1 << 28,
   });
   if (r.status !== 0 && !allowFail)
@@ -59,8 +66,10 @@ function run(cmd: string, args: string[], cwd: string, allowFail = false): strin
   return r.status === 0 ? r.stdout : '';
 }
 
-function checkout(c: Case, sha: string): string {
-  const repo = path.join(WORK, c.repo.replace('/', '__'));
+const repoOf = (c: Case) => path.join(WORK, c.repo.replace('/', '__'));
+
+function checkout(c: Case, ref: string): string {
+  const repo = repoOf(c);
   if (!existsSync(repo)) {
     mkdirSync(WORK, { recursive: true });
     run(
@@ -77,9 +86,14 @@ function checkout(c: Case, sha: string): string {
       WORK,
     );
   }
-  run('git', ['-c', 'core.longpaths=true', 'checkout', '--quiet', '--force', sha], repo);
+  run('git', ['-c', 'core.longpaths=true', 'checkout', '--quiet', '--force', ref], repo);
+  const at = resolve(c, 'HEAD');
+  if (at !== resolve(c, ref)) throw new Error(`${ref} was not checked out, but ${at}`);
   return repo;
 }
+
+const resolve = (c: Case, ref: string) =>
+  run('git', ['rev-parse', '--verify', `${ref}^{commit}`], repoOf(c)).trim();
 
 const LOCKS = ['package-lock.json', 'pnpm-lock.yaml', 'yarn.lock'];
 
@@ -101,6 +115,7 @@ function install(c: Case, app: string): void {
       : c.pm === 'yarn'
         ? [['npx', ['--yes', 'yarn@1', 'install', '--frozen-lockfile', '--ignore-scripts']]]
         : [
+            ['npm', ['ci', '--ignore-scripts', '--no-audit', '--no-fund']],
             ['npm', ['ci', '--ignore-scripts', '--no-audit', '--no-fund', '--legacy-peer-deps']],
             ['npm', ['install', '--ignore-scripts', '--no-audit', '--no-fund', '--legacy-peer-deps']],
           ];
@@ -183,7 +198,15 @@ function stop(child: ChildProcess): void {
   else child.kill('SIGTERM');
 }
 
-function scanConfig(c: Case, app: string, port: number): Config {
+/** What a scan saw, so that a page that did not render cannot count as one without violations. */
+export interface Render {
+  state: string;
+  /** Elements written in the app's own source. */
+  elements: number;
+  errors: string[];
+}
+
+function scanConfig(c: Case, app: string, port: number, side: string, renders: Render[]): Config {
   return {
     url: `http://127.0.0.1:${port}`,
     root: app,
@@ -199,23 +222,34 @@ function scanConfig(c: Case, app: string, port: number): Config {
             .first()
             .click();
         await page.waitForTimeout(800);
+        const elements = await page.locator('[data-a11y-src]').count();
+        const errors = (await page.pageErrors()).map((e) => redact(e.message.slice(0, 200)));
+        renders.push({ state: s.name, elements, errors });
+        const shot = `${c.id}.${side}.${renders.length}.jpg`;
+        await page.screenshot({ path: path.join(WORK, 'screens', shot), type: 'jpeg', quality: 50 });
       },
     })),
   };
 }
 
 /** Scans one commit. The first scan warms Vite's dependency cache and is thrown away. */
-async function scanCommit(c: Case, sha: string, times: number): Promise<Snapshot[]> {
+type Shot = Snapshot & { renders: Render[] };
+
+async function scanCommit(c: Case, sha: string, side: string, times: number): Promise<Shot[]> {
   const port = await freePort();
   const repo = checkout(c, sha);
   const app = path.join(repo, c.dir);
   install(c, app);
   const server = await serve(app, wrapViteConfig(app), port);
   try {
-    const config = scanConfig(c, app, port);
-    await takeSnapshot(config);
-    const shots: Snapshot[] = [];
-    for (let i = 0; i < times; i++) shots.push(await takeSnapshot(config));
+    const scan = async (): Promise<Shot> => {
+      const renders: Render[] = [];
+      return { ...(await takeSnapshot(scanConfig(c, app, port, side, renders))), renders };
+    };
+    // A cold start can be slow. If something is really wrong, the next scan says so.
+    await scan().catch(() => {});
+    const shots: Shot[] = [];
+    for (let i = 0; i < times; i++) shots.push(await scan());
     return shots;
   } finally {
     stop(server);
@@ -281,12 +315,12 @@ async function runCase(c: Case): Promise<void> {
   // Snapshots hold the projects' source, so they stay in the work folder and out of the repository.
   const shots = path.join(WORK, 'snapshots');
   const saved = (side: string) => path.join(shots, `${c.id}.${side}.json`);
-  let base: Snapshot | undefined, base2: Snapshot | undefined, head: Snapshot | undefined;
+  let base: Shot | undefined, base2: Shot | undefined, head: Shot | undefined;
   if (!process.env.RESCAN && ['base', 'base2', 'head'].every((s) => existsSync(saved(s)))) {
     [base, base2, head] = ['base', 'base2', 'head'].map((s) => JSON.parse(readFileSync(saved(s), 'utf8')));
   } else {
-    [base, base2] = await scanCommit(c, c.base, 2);
-    [head] = await scanCommit(c, c.head, 1);
+    [base, base2] = await scanCommit(c, c.base, 'base', 2);
+    [head] = await scanCommit(c, c.head, 'head', 1);
     mkdirSync(shots, { recursive: true });
     for (const [side, s] of [
       ['base', base],
@@ -297,18 +331,21 @@ async function runCase(c: Case): Promise<void> {
   }
   const files = (s: Snapshot): Files => new Map(Object.entries(s.files));
   const lines = changedLines(c);
+  if (!lines.size) throw new Error('the base and the head are the same');
   const result = {
     id: c.id,
     kind: c.kind,
+    set: c.set,
     repo: c.repo,
-    base: c.base,
-    head: c.head,
+    base: resolve(c, c.base),
+    head: resolve(c, c.head),
     seconds: Math.round((Date.now() - started) / 1000),
     counts: { base: base!.violations.length, base2: base2!.violations.length, head: head!.violations.length },
     located: {
       base: base!.violations.filter((v) => v.src || v.chain.length).length,
       head: head!.violations.filter((v) => v.src || v.chain.length).length,
     },
+    renders: { base: base!.renders, head: head!.renders },
     changed: Object.fromEntries([...lines].map(([f, s]) => [f, [...s]])),
     matchers: Object.fromEntries(
       MATCHERS.map((m) => {
@@ -342,6 +379,8 @@ async function runCase(c: Case): Promise<void> {
 const wanted = process.argv.slice(2);
 const todo = wanted.length ? CASES.filter((c) => wanted.includes(c.id)) : CASES;
 for (const c of todo) {
+  // Nothing of an earlier run may stand in for a case that fails now.
+  for (const end of ['json', 'error.txt']) rmSync(path.join(OUT, `${c.id}.${end}`), { force: true });
   try {
     await runCase(c);
   } catch (e) {
